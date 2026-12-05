@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
-import { TabBar } from "@/components/TabBar";
+import { AppNav } from "@/components/AppNav";
 import { RegisterSW } from "@/components/RegisterSW";
 
 export const metadata: Metadata = {
@@ -19,10 +19,7 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover",
-  themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#FAF8F5" },
-    { media: "(prefers-color-scheme: dark)", color: "#141312" },
-  ],
+  themeColor: "#FAF8F5",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -30,7 +27,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="es">
       <body>
         {children}
-        <TabBar />
+        <AppNav />
         <RegisterSW />
       </body>
     </html>

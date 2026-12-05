@@ -4,33 +4,42 @@ import { describe, expect, it, vi, beforeEach } from "vitest";
 let pathname = "/";
 vi.mock("next/navigation", () => ({ usePathname: () => pathname }));
 
-import { TabBar } from "./TabBar";
+import { AppNav } from "./AppNav";
 
-describe("TabBar", () => {
+describe("AppNav", () => {
   beforeEach(() => {
     pathname = "/";
   });
 
-  it("muestra las cinco pestañas en orden", () => {
-    render(<TabBar />);
-    expect(screen.getAllByRole("link").map((l) => l.textContent)).toEqual([
+  it("muestra las seis secciones en orden", () => {
+    render(<AppNav />);
+    expect(screen.getAllByRole("link").map((l) => l.getAttribute("aria-label"))).toEqual([
       "Hoy",
       "Leer",
-      "Vocab",
+      "Vocabulario",
+      "Legal English",
       "Examen",
       "Notas",
     ]);
   });
 
-  it("marca como actual la pestaña de la ruta", () => {
+  it("muestra la marca de la app", () => {
+    render(<AppNav />);
+    expect(screen.getByText("English")).toBeInTheDocument();
+  });
+
+  it("marca como actual la sección de la ruta", () => {
     pathname = "/examen/reading/r-mc-5";
-    render(<TabBar />);
+    render(<AppNav />);
     expect(screen.getByRole("link", { name: "Examen" })).toHaveAttribute("aria-current", "page");
     expect(screen.getByRole("link", { name: "Hoy" })).not.toHaveAttribute("aria-current");
   });
 
   it("marca Hoy solo en la raíz", () => {
-    render(<TabBar />);
+    render(<AppNav />);
     expect(screen.getByRole("link", { name: "Hoy" })).toHaveAttribute("aria-current", "page");
+    pathname = "/legal";
+    render(<AppNav />);
+    expect(screen.getAllByRole("link", { name: "Legal English" }).at(-1)).toHaveAttribute("aria-current", "page");
   });
 });
