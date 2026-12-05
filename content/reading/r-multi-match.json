@@ -1,0 +1,60 @@
+[
+  {
+    "id": "r-multi-match-0001",
+    "type": "r-multi-match",
+    "level": "B1",
+    "source": "bank",
+    "texts": [
+      { "label": "A", "title": "Sophie", "body": "I joined the choir because a friend asked me to, and I was terrified at first because I can't read music. Luckily nobody else could either! We meet on Tuesday evenings in the church hall. The best part for me is the concert at Christmas, when we sing for the residents of the local care home." },
+      { "label": "B", "title": "Daniel", "body": "I've been in the walking group for three years. We go out every Sunday, whatever the weather, and usually walk about fifteen kilometres. I used to have back problems, but they've almost disappeared since I started. I've also made some really good friends, which I didn't expect." },
+      { "label": "C", "title": "Priya", "body": "The book club meets once a month in a café. Each member chooses a book in turn, so I've read lots of things I would never have picked myself. Sometimes the discussions get quite heated, but that's what makes it fun. I only wish we met more often." },
+      { "label": "D", "title": "Mark", "body": "I started volunteering at the animal shelter after I retired. I go three mornings a week to walk the dogs and clean the cages. It's hard work, and you get very attached to the animals, so it's sad when they leave. But it's wonderful when they find a good home." }
+    ],
+    "prompts": [
+      { "text": "This person's health has improved.", "answer": 1, "explanation": "Daniel: «I used to have back problems, but they've almost disappeared»." },
+      { "text": "This person would like the activity to happen more frequently.", "answer": 2, "explanation": "Priya: «I only wish we met more often»." },
+      { "text": "This person was worried about not having a particular skill.", "answer": 0, "explanation": "Sophie: tenía miedo porque no sabe leer música." },
+      { "text": "This person finds one aspect of the activity emotionally difficult.", "answer": 3, "explanation": "Mark: «it's sad when they leave»." },
+      { "text": "This person was surprised to make friends.", "answer": 1, "explanation": "Daniel: «I've also made some really good friends, which I didn't expect»." }
+    ]
+  },
+  {
+    "id": "r-multi-match-0002",
+    "type": "r-multi-match",
+    "level": "C1",
+    "source": "bank",
+    "texts": [
+      { "label": "A", "title": "Commercial litigation", "body": "Litigation suits people who enjoy argument and can cope with uncertainty. Cases can drag on for years, and the outcome often depends on factors outside your control. The work is intensely research-driven in the early stages, but as trial approaches it becomes all-consuming. Junior lawyers should expect to spend a great deal of time reviewing documents, which can be tedious, but there is nothing quite like the adrenaline of a hearing." },
+      { "label": "B", "title": "Mergers and acquisitions", "body": "M&A work is defined by deadlines. A deal can be quiet for weeks and then demand eighteen-hour days as signing approaches. The real skill lies less in knowing the law than in understanding what the client is trying to achieve commercially and anticipating where the other side will push back. Trainees often start with due diligence, which teaches you more about how businesses actually work than any textbook." },
+      { "label": "C", "title": "Banking and finance", "body": "Finance lawyers spend much of their time drafting and negotiating loan documentation, which is highly standardised. That can make the early years feel repetitive, but it also means you quickly become genuinely expert. The hours are more predictable than in some other practice areas, although large refinancings can be just as intense as any acquisition." },
+      { "label": "D", "title": "Employment law", "body": "Employment law is unusual in that it touches people's lives very directly. One day you might be advising a board on restructuring, the next negotiating an exit for a senior executive. Clients range from multinationals to individuals, and the work combines advisory, contentious and transactional elements. It suits lawyers who are interested in people as much as in legal principle." }
+    ],
+    "prompts": [
+      { "text": "The work can involve both large organisations and private individuals as clients.", "answer": 3, "explanation": "D: «Clients range from multinationals to individuals»." },
+      { "text": "Commercial awareness is more important than legal knowledge alone.", "answer": 1, "explanation": "B: «The real skill lies less in knowing the law than in understanding what the client is trying to achieve commercially»." },
+      { "text": "The routine nature of the work helps junior lawyers develop expertise quickly.", "answer": 2, "explanation": "C: la documentación es estandarizada y repetitiva, «but it also means you quickly become genuinely expert»." },
+      { "text": "Lawyers must accept that results are sometimes unpredictable.", "answer": 0, "explanation": "A: «cope with uncertainty… the outcome often depends on factors outside your control»." },
+      { "text": "Working hours are generally easier to plan than in other areas.", "answer": 2, "explanation": "C: «The hours are more predictable than in some other practice areas»." },
+      { "text": "An early task for beginners provides valuable practical insight into business.", "answer": 1, "explanation": "B: la due diligence «teaches you more about how businesses actually work than any textbook»." }
+    ]
+  },
+  {
+    "id": "r-multi-match-0003",
+    "type": "r-multi-match",
+    "level": "C2",
+    "source": "bank",
+    "texts": [
+      { "label": "A", "title": "On ambition", "body": "We tend to speak of ambition as if it were a single quality, but it comes in at least two varieties. One is the desire to excel at something for its own sake; the other is the desire to be seen to excel. The first can sustain a lifetime of work. The second is notoriously fragile, since it depends on an audience whose attention is fickle and whose approval can be withdrawn without warning." },
+      { "label": "B", "title": "On failure", "body": "It has become fashionable to celebrate failure as a necessary step on the road to success. There is some truth in this, but the cheerful version overlooks how much failure costs, and who bears that cost. Those with savings, connections and a safety net can afford to fail repeatedly; for others, a single misstep can be decisive. Advice to 'fail fast' is rarely addressed to them." },
+      { "label": "C", "title": "On rest", "body": "The most productive people I know are, without exception, disciplined about doing nothing. They protect their evenings, take proper holidays and refuse to treat exhaustion as a badge of honour. This is not laziness but strategy. Ideas, in my experience, rarely arrive at the desk; they turn up on walks, in the shower or in the half-hour before sleep." },
+      { "label": "D", "title": "On advice", "body": "Most advice is autobiography in disguise. When successful people explain what made them successful, they describe the choices they remember making, not the luck they failed to notice. That does not make their advice worthless, but it should be taken as one person's story rather than a set of instructions. The more confidently it is offered, the more carefully it should be examined." }
+    ],
+    "prompts": [
+      { "text": "The writer argues that a popular attitude ignores inequality.", "answer": 1, "explanation": "B: celebrar el fracaso ignora quién puede permitírselo." },
+      { "text": "The writer warns against accepting guidance that is delivered with great certainty.", "answer": 3, "explanation": "D: «The more confidently it is offered, the more carefully it should be examined»." },
+      { "text": "The writer distinguishes between a motivation that lasts and one that does not.", "answer": 0, "explanation": "A: una ambición sostiene toda una vida; la otra es frágil." },
+      { "text": "The writer suggests that creative thinking often happens away from work.", "answer": 2, "explanation": "C: las ideas llegan en paseos, en la ducha o antes de dormir." },
+      { "text": "The writer points out that people tend to underestimate the role of chance in their own lives.", "answer": 3, "explanation": "D: describen sus decisiones, «not the luck they failed to notice»." }
+    ]
+  }
+]

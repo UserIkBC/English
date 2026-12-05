@@ -1,0 +1,80 @@
+[
+  {
+    "id": "r-missing-sentence-0001",
+    "type": "r-missing-sentence",
+    "level": "B1",
+    "source": "bank",
+    "title": "A library with a difference",
+    "text": "In a small village in Wales, an old red telephone box has been turned into a library. {{1}} Instead, local people decided to fill it with shelves and books. The rules are simple. {{2}} There is no card to show and nobody checks what you take. At first, some people thought the books would quickly disappear. {{3}} In fact, the box now holds more books than when it opened. It has also become a place where neighbours stop and talk. {{4}} The idea has been so popular that three other villages nearby have copied it. {{5}}",
+    "options": [
+      "The phone had not been used for years, and the company wanted to remove the box.",
+      "You take a book you want to read and leave one you have finished.",
+      "But that hasn't happened.",
+      "Many of them had never spoken to each other before.",
+      "Now there are plans to open one in the town centre as well.",
+      "The books are mostly novels and children's stories.",
+      "It costs a small amount of money to join.",
+      "The telephone box was painted red in 1935."
+    ],
+    "answers": [0, 1, 2, 3, 4],
+    "explanations": [
+      "«Instead» indica que la gente hizo otra cosa en lugar de lo que quería la compañía (retirar la cabina).",
+      "«The rules are simple» se explica con la norma de coger un libro y dejar otro.",
+      "«But that hasn't happened» contradice el temor de que los libros desaparecieran, y lo confirma «In fact…».",
+      "«Many of them» se refiere a «neighbours».",
+      "Tras copiarlo otros pueblos, se cierra con el siguiente paso: abrir otra en el centro del pueblo."
+    ]
+  },
+  {
+    "id": "r-missing-sentence-0002",
+    "type": "r-missing-sentence",
+    "level": "C1",
+    "source": "bank",
+    "title": "The four-day week",
+    "text": "When a mid-sized software company in Leeds announced that it was moving to a four-day week without reducing salaries, many observers predicted that productivity would collapse. {{1}} After a year, output had risen slightly, sick leave had fallen by a third and the company had no trouble recruiting. {{2}} Meetings were shortened or abolished, and staff were encouraged to block out periods of uninterrupted time for focused work. Not everyone found the transition easy. {{3}} For them, compressing five days of tasks into four sometimes meant longer and more stressful days. The company responded by reviewing workloads individually. {{4}} Even so, the managing director is careful not to present the experiment as a universal solution. {{5}}",
+    "options": [
+      "The results proved them wrong.",
+      "Much of the gain came from rethinking how time was used rather than from working harder.",
+      "Employees in client-facing roles, who needed to be available whenever customers called, struggled most.",
+      "In some cases, this meant hiring additional staff to cover the fifth day on a rotating basis.",
+      "'It works for us because of the kind of work we do,' she says. 'I'm not sure it would work in a hospital.'",
+      "Several competitors have announced that they will follow the company's example next year.",
+      "Salaries were reduced by twenty per cent to compensate for the shorter week.",
+      "The company was founded in 2009 by two former university friends."
+    ],
+    "answers": [0, 1, 2, 3, 4],
+    "explanations": [
+      "«The results proved them wrong» contradice la predicción de los observadores y anuncia los datos.",
+      "Esta frase introduce la explicación que siguen los ejemplos de reuniones y tiempo sin interrupciones.",
+      "«For them» necesita un grupo concreto de personas: los empleados de cara al cliente.",
+      "«In some cases, this meant…» desarrolla la revisión individual de cargas de trabajo.",
+      "La cita de la directora («she») ilustra que no lo presenta como solución universal. La opción de los salarios contradice el texto."
+    ]
+  },
+  {
+    "id": "r-missing-sentence-0003",
+    "type": "r-missing-sentence",
+    "level": "C2",
+    "source": "bank",
+    "title": "The limits of transparency",
+    "text": "Transparency has become one of the defining virtues of modern governance. {{1}} Yet there is a growing recognition among those who study institutions that openness, pursued without discrimination, can produce effects quite contrary to those intended. {{2}} Officials who know that every email may be published tend to stop writing anything of substance, preferring to conduct sensitive discussions by telephone or in person. {{3}} Far from making decisions more accountable, then, excessive transparency may simply drive the real decision-making out of sight. {{4}} A minister who cannot test an unpopular idea in confidence may never propose it at all, even if it is the right one. None of this amounts to a case for secrecy. {{5}}",
+    "options": [
+      "Few politicians would dare to argue against it, and fewer still would be believed if they did.",
+      "The most obvious of these concerns the written record.",
+      "The paradoxical result is that there is less documentary evidence of how decisions were reached than there was before.",
+      "There is also a subtler cost, which lies in the quality of deliberation itself.",
+      "It is, rather, an argument for distinguishing more carefully between the information the public needs and the space officials need to think.",
+      "Transparency was first introduced as a principle of government in Sweden in 1766.",
+      "Most officials welcome the publication of their correspondence as an opportunity to explain their work.",
+      "For this reason, all government meetings should now be broadcast live."
+    ],
+    "answers": [0, 1, 2, 3, 4],
+    "explanations": [
+      "Refuerza la idea de virtud indiscutible que el «Yet» siguiente va a matizar.",
+      "«The most obvious of these» se refiere a los efectos contrarios mencionados; el ejemplo de los emails lo desarrolla.",
+      "«The paradoxical result» es la consecuencia de que los funcionarios dejen de escribir lo importante.",
+      "Anuncia un segundo coste, la calidad de la deliberación, que ilustra el ejemplo del ministro.",
+      "«It is, rather, an argument for…» responde a «None of this amounts to a case for secrecy»."
+    ]
+  }
+]

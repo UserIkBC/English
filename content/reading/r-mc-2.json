@@ -1,0 +1,38 @@
+[
+  {
+    "id": "r-mc-2-0001",
+    "type": "r-mc-2",
+    "level": "B1",
+    "source": "bank",
+    "title": "Volunteer of the month",
+    "text": "This month we would like to thank Peter Hall, who has been helping at the community garden every Saturday for the last two years. Peter first came along because his doctor told him to get more exercise, but he soon discovered that he enjoyed the company as much as the gardening. Last spring he organised a vegetable-growing course for local schoolchildren, and more than forty pupils took part. 'Seeing the kids taste a tomato they'd grown themselves was wonderful,' he says. Peter is now planning a similar course for adults.",
+    "questions": [
+      { "prompt": "Why did Peter start going to the community garden?", "options": ["He wanted to meet new people.", "He had been advised to be more active.", "He wanted to teach children."], "answer": 1, "explanation": "El texto dice que fue porque su médico le dijo que hiciera más ejercicio." },
+      { "prompt": "What is Peter going to do next?", "options": ["Organise a course for grown-ups.", "Repeat the course for schoolchildren.", "Start growing tomatoes at home."], "answer": 0, "explanation": "«Peter is now planning a similar course for adults»: adultos = «grown-ups»." }
+    ]
+  },
+  {
+    "id": "r-mc-2-0002",
+    "type": "r-mc-2",
+    "level": "C1",
+    "source": "bank",
+    "title": "Book review: The Quiet Ledger",
+    "text": "On the face of it, a 400-page history of double-entry bookkeeping hardly sounds like a page-turner. Yet Helen Moreau has managed to turn what could have been a dry technical survey into something closer to a detective story. Her central claim – that the humble balance sheet did more to shape modern capitalism than any single invention – is argued with considerable flair, though specialists may feel she occasionally overstates her case. Where the book really excels is in its portraits of the merchants, monks and clerks who refined the system over centuries, most of whom have been entirely forgotten. Moreau's achievement is to restore them to the story without ever losing sight of the bigger picture.",
+    "questions": [
+      { "prompt": "What reservation does the reviewer express about the book?", "options": ["It is too long for a general reader.", "Its main argument may be somewhat exaggerated.", "It focuses too much on technical detail.", "It ignores the role of individuals."], "answer": 1, "explanation": "«Specialists may feel she occasionally overstates her case»: exagera a veces su tesis." },
+      { "prompt": "According to the reviewer, the book's greatest strength is", "options": ["its clear explanation of bookkeeping methods.", "its comparison of different economic systems.", "its depiction of people history has overlooked.", "its fast-moving detective plot."], "answer": 2, "explanation": "«Where the book really excels is in its portraits of… [people] who have been entirely forgotten»." }
+    ]
+  },
+  {
+    "id": "r-mc-2-0003",
+    "type": "r-mc-2",
+    "level": "C2",
+    "source": "bank",
+    "title": "Letter to the editor",
+    "text": "Your correspondent's enthusiasm for the proposed riverside development is understandable, but it rests on a curious reading of the council's own figures. The promised four hundred 'affordable' homes are, by the developer's admission, to be priced at eighty per cent of market rents – a level that remains well beyond the reach of most young families in the area. Nor does the plan say anything about schools, surgeries or transport, all of which are already stretched to breaking point. I do not doubt that the scheme will transform the riverside. I merely question whether those who currently live there will be among its beneficiaries.",
+    "questions": [
+      { "prompt": "The writer suggests that the newspaper's correspondent", "options": ["has misinterpreted official data.", "has been influenced by the developer.", "is opposed to any new housing.", "has exaggerated the number of homes."], "answer": 0, "explanation": "«It rests on a curious reading of the council's own figures»: interpreta los datos de forma discutible." },
+      { "prompt": "What is the writer's main concern?", "options": ["The development will spoil the riverside.", "Local residents may not benefit from the scheme.", "The new homes will be of poor quality.", "The council's figures are out of date."], "answer": 1, "explanation": "La última frase lo resume: duda de que los residentes actuales se beneficien." }
+    ]
+  }
+]

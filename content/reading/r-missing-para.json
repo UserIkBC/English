@@ -1,0 +1,74 @@
+[
+  {
+    "id": "r-missing-para-0001",
+    "type": "r-missing-para",
+    "level": "B2",
+    "source": "bank",
+    "title": "Learning to sail at forty",
+    "text": "I had always told myself I would learn to sail one day. Then, on my fortieth birthday, my sister handed me an envelope containing a voucher for a week-long beginners' course on the south coast. There was no longer any excuse.\n\n{{1}}\n\nThe instructor, a calm woman called Ruth, did not seem worried. She spent the first morning on land, explaining the parts of the boat and making us practise knots until we could tie them with our eyes closed.\n\n{{2}}\n\nThat first afternoon on the water was a disaster. I turned the wrong way, the sail swung across and I very nearly fell in. Ruth simply laughed and told me that everyone does that once.\n\n{{3}}\n\nBy Wednesday, something had changed. I had stopped thinking about every movement, and for the first time I actually began to enjoy the feeling of the wind pulling the boat forward.\n\n{{4}}\n\nOn the last day, Ruth let me take the boat out on my own. I was nervous, but I managed to sail across the bay and back without any problems.\n\n{{5}}\n\nI have now bought a small second-hand boat of my own. It needs a lot of work, but I am in no hurry. After all, it took me forty years to get started.",
+    "options": [
+      "I arrived on the Sunday evening feeling more nervous than excited. The other five students were all at least ten years younger than me, and two of them had clearly sailed before.",
+      "I found this frustrating at the time. I had come to sail, not to sit in a classroom. Later, of course, I understood that she was right.",
+      "Unfortunately, it happened to me more than once. By the end of the day my arms were aching and I was beginning to wonder whether I had made a mistake.",
+      "The others noticed it too. 'You look like you know what you're doing,' said one of the younger students, which was the nicest thing anyone had said to me all week.",
+      "When I stepped back onto the jetty, the whole group was waiting for me. It is a small thing, but I don't think I have ever felt so proud.",
+      "The weather that week was perfect, with clear skies and a steady breeze, which the instructor said was unusual for the time of year."
+    ],
+    "answers": [0, 1, 2, 3, 4],
+    "explanations": [
+      "Tras recibir el regalo, el narrador llega al curso. «The other five students» prepara «The instructor… did not seem worried» (no le preocupaba que fuera mayor).",
+      "«This» se refiere a la mañana en tierra practicando nudos; «I had come to sail, not to sit in a classroom».",
+      "«It happened to me more than once» retoma «everyone does that once».",
+      "«The others noticed it too» se refiere al cambio del miércoles: empezaba a disfrutar y a hacerlo bien.",
+      "Tras navegar solo y volver, «When I stepped back onto the jetty» encaja con el final del último día."
+    ]
+  },
+  {
+    "id": "r-missing-para-0002",
+    "type": "r-missing-para",
+    "level": "C1",
+    "source": "bank",
+    "title": "The memory of trees",
+    "text": "For most of the twentieth century, foresters regarded trees as solitary competitors, each struggling against its neighbours for light, water and nutrients. Forests were managed accordingly: weaker specimens were removed so that the strongest could flourish.\n\n{{1}}\n\nThe researcher who did most to change this picture was a Canadian ecologist working in the forests of British Columbia. In the 1990s, she injected trees with traceable forms of carbon and then measured where the carbon ended up.\n\n{{2}}\n\nThe mechanism, it turned out, lay underground. The roots of most trees are colonised by fungi, whose thread-like filaments extend far into the soil and connect one root system to another.\n\n{{3}}\n\nNot all scientists accept this interpretation. Some argue that the evidence for deliberate sharing is weaker than popular accounts suggest, and that the fungi may simply be acting in their own interests.\n\n{{4}}\n\nWhatever the final verdict, the research has already had practical consequences. In several countries, forestry guidelines now recommend leaving older trees standing during harvesting, rather than clearing entire areas.\n\n{{5}}\n\nThat is perhaps the most important lesson of all. A forest, it seems, is less a collection of individuals than a community, and it is in the connections between its members that its strength resides.",
+    "options": [
+      "That view has since been challenged by a growing body of research suggesting that, beneath the surface, trees may be far more cooperative than anyone had imagined.",
+      "To her surprise, it did not stay where it had been put. Carbon from large, well-lit trees was turning up in smaller trees growing in the shade, sometimes several metres away.",
+      "Through this network, often described as the 'wood wide web', trees appear able to exchange not only carbon but water, nitrogen and even chemical warning signals when under attack.",
+      "These critics do not deny that resources move between trees. Their objection is to the language used to describe it, which they feel attributes intentions to organisms that have none.",
+      "The reasoning is simple. Older trees, with their extensive fungal connections, appear to help young seedlings establish themselves, making the whole forest more resilient.",
+      "The fungi themselves are among the oldest organisms on the planet, and some individual networks are thought to cover several square kilometres."
+    ],
+    "answers": [0, 1, 2, 3, 4],
+    "explanations": [
+      "«That view» retoma la idea de los árboles como competidores solitarios y anuncia el cambio de paradigma.",
+      "«It did not stay where it had been put» se refiere al carbono inyectado; «her surprise» encaja con «she».",
+      "«Through this network» continúa la descripción de los filamentos de los hongos que conectan raíces.",
+      "«These critics» retoma «some argue…» del párrafo anterior.",
+      "«The reasoning is simple» explica por qué se recomienda dejar en pie los árboles viejos."
+    ]
+  },
+  {
+    "id": "r-missing-para-0003",
+    "type": "r-missing-para",
+    "level": "C1",
+    "source": "bank",
+    "title": "My first deal",
+    "text": "Nothing in law school prepared me for my first acquisition. I had studied contract law, company law and competition law, and I had passed every exam. But on my first morning in the corporate department, the partner handed me a data room password and told me to start the due diligence report by Friday.\n\n{{1}}\n\nThe target was a family-owned manufacturer with around two hundred employees. On paper it was a straightforward deal: the buyer, a private equity fund, wanted the business and the family wanted to retire.\n\n{{2}}\n\nIt was on the Wednesday night, at about eleven o'clock, that I found it. Buried in a supply agreement with the company's largest customer was a change of control clause allowing the customer to terminate if the business was sold.\n\n{{3}}\n\nThe partner was calmer than I expected. She read the clause twice, made a phone call and then told me that this was exactly the kind of thing due diligence was for.\n\n{{4}}\n\nIn the end, the customer agreed to waive its right in exchange for a modest price reduction on its next order. The deal closed six weeks later, and the family held a small party at the factory.\n\n{{5}}\n\nI have worked on dozens of transactions since then, many of them far larger. But I still read every change of control clause twice, and I still think of that Wednesday night.",
+    "options": [
+      "I spent most of that first day simply trying to understand how the data room was organised. There were hundreds of folders, many of them with names that meant nothing to me.",
+      "In reality, nothing about it was straightforward. The company had never been audited properly, and its contracts were scattered across three different filing systems.",
+      "I read it three times to make sure I had understood it correctly. Then I sat for several minutes wondering whether I should wake the partner or wait until the morning.",
+      "Over the following days, the clause became the focus of the negotiation. The buyer's team made it clear that, without the customer's consent, the price would have to come down substantially.",
+      "I was not invited, of course. But the partner forwarded me a photograph of the founder raising a glass, with a short message: 'Your clause.'",
+      "The seller's lawyers, for their part, insisted that the clause had never been enforced and that the customer had no interest in walking away."
+    ],
+    "answers": [0, 1, 2, 3, 4],
+    "explanations": [
+      "Sigue al encargo del lunes: «that first day» y el desconcierto ante la data room.",
+      "«In reality, nothing about it was straightforward» contrasta con «On paper it was a straightforward deal».",
+      "«I read it three times» reacciona al hallazgo de la cláusula; la duda de despertar a la socia prepara su reacción.",
+      "Tras decir que para eso está la due diligence, la cláusula pasa a ser el centro de la negociación.",
+      "«I was not invited» sigue a la fiesta de la familia; la foto con «Your clause» cierra la anécdota."
+    ]
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "r-gap-mc-5-0001",
+    "type": "r-gap-mc-5",
+    "level": "B1",
+    "source": "bank",
+    "title": "A new start",
+    "text": "When Lucy moved to Edinburgh for her first job, she didn't know anyone in the city. At first she {{1}} most evenings alone in her flat. Then a colleague suggested she {{2}} a running club that met twice a week near the office. Lucy wasn't very fit, but she decided to {{3}} it a try. The other members were friendly and patient, and nobody seemed to {{4}} that she was always the last to finish. Six months later, she has run her first half marathon and has a whole new {{5}} of friends.",
+    "gaps": [
+      { "options": ["spent", "passed", "used"], "answer": 0, "explanation": "Con periodos de tiempo se dice «spend time/evenings»." },
+      { "options": ["joined", "entered", "became"], "answer": 0, "explanation": "Uno se une a un club: «join a club». «Enter» se usa para una competición o un lugar." },
+      { "options": ["give", "make", "have"], "answer": 0, "explanation": "La expresión fija es «give something a try» (intentarlo)." },
+      { "options": ["mind", "care", "worry"], "answer": 0, "explanation": "«Mind that…» = importarle a alguien. «Care» necesitaría «about» y «worry» no encaja con «that» en este sentido." },
+      { "options": ["circle", "round", "ring"], "answer": 0, "explanation": "«A circle of friends» es la colocación habitual para un grupo de amigos." }
+    ]
+  },
+  {
+    "id": "r-gap-mc-5-0002",
+    "type": "r-gap-mc-5",
+    "level": "C1",
+    "source": "bank",
+    "title": "The cost of convenience",
+    "text": "Few inventions have reshaped daily life as profoundly as next-day delivery, yet its environmental cost is only now coming to {{1}}. Each parcel that arrives within twenty-four hours may require a half-empty van to {{2}} a route it would otherwise have combined with others. Retailers, keen to {{3}} their share of an intensely competitive market, have been reluctant to slow things down. Some, however, are beginning to offer customers a modest discount in {{4}} for waiting a few extra days. Early results suggest that, when the trade-off is made explicit, a surprising number of shoppers are perfectly willing to {{5}} their patience for a lower price.",
+    "gaps": [
+      { "options": ["light", "view", "sight", "notice"], "answer": 0, "explanation": "«Come to light» = salir a la luz, hacerse conocido." },
+      { "options": ["cover", "travel", "drive", "pass"], "answer": 0, "explanation": "«Cover a route/distance» es la colocación correcta: recorrer." },
+      { "options": ["protect", "guard", "shelter", "secure"], "answer": 0, "explanation": "«Protect one's market share» es la expresión habitual en contextos empresariales." },
+      { "options": ["return", "place", "turn", "respect"], "answer": 0, "explanation": "«In return for» = a cambio de. «In place of» (en lugar de), «in turn» (a su vez) y «in respect of» (en relación con) no tienen ese sentido." },
+      { "options": ["trade", "swap", "barter", "deal"], "answer": 0, "explanation": "«Trade X for Y» = cambiar algo por otra cosa asumiendo un coste. «Swap» es más informal y no se usa con algo abstracto como la paciencia." }
+    ]
+  },
+  {
+    "id": "r-gap-mc-5-0003",
+    "type": "r-gap-mc-5",
+    "level": "C2",
+    "source": "bank",
+    "title": "On second thoughts",
+    "text": "It is often assumed that changing one's mind is a {{1}} of weakness, particularly among those in positions of authority. Politicians who revise their views are routinely accused of performing a U-turn, as though consistency were a virtue in its own {{2}}, regardless of whether the original position was sound. Yet the capacity to {{3}} new evidence and adjust accordingly is arguably the hallmark of a mature mind. Psychologists have found that people who are willing to {{4}} their errors tend to make better decisions over time, precisely because they are not {{5}} to defending choices that no longer serve them.",
+    "gaps": [
+      { "options": ["sign", "mark", "signal", "hint"], "answer": 0, "explanation": "«A sign of weakness» es la colocación fija." },
+      { "options": ["right", "way", "sake", "account"], "answer": 0, "explanation": "«In its own right» = por sí mismo, independientemente de otras cosas." },
+      { "options": ["weigh", "measure", "count", "balance"], "answer": 0, "explanation": "«Weigh (up) evidence» = sopesar las pruebas." },
+      { "options": ["own up to", "come up with", "put up with", "face up"], "answer": 0, "explanation": "«Own up to one's errors» = reconocer los propios errores. «Face up» necesitaría «to»." },
+      { "options": ["wedded", "married", "joined", "bound"], "answer": 0, "explanation": "«Be wedded to an idea» = estar aferrado a una idea; es un uso figurado fijo de «wedded»." }
+    ]
+  }
+]

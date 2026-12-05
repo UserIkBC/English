@@ -1,0 +1,32 @@
+[
+  {
+    "id": "r-gap-mc-1-0001",
+    "type": "r-gap-mc-1",
+    "level": "B2",
+    "source": "bank",
+    "sentence": "The negotiations finally {{1}} down when neither side was willing to compromise on price.",
+    "options": ["broke", "fell", "let", "turned"],
+    "answer": 0,
+    "explanation": "«Break down» es el phrasal verb que se usa cuando unas negociaciones o conversaciones fracasan. «Fall down», «let down» y «turn down» tienen otros significados (caerse, decepcionar, rechazar)."
+  },
+  {
+    "id": "r-gap-mc-1-0002",
+    "type": "r-gap-mc-1",
+    "level": "C1",
+    "source": "bank",
+    "sentence": "The board's decision to delay the merger came as a complete surprise, {{1}} that the deal had been described as all but certain only a week earlier.",
+    "options": ["given", "despite", "although", "whereas"],
+    "answer": 0,
+    "explanation": "«Given that» (teniendo en cuenta que) introduce la razón de la sorpresa. «Despite» no va seguido de «that», «although» no encaja delante de «that» y «whereas» expresa contraste entre dos hechos paralelos."
+  },
+  {
+    "id": "r-gap-mc-1-0003",
+    "type": "r-gap-mc-1",
+    "level": "C2",
+    "source": "bank",
+    "sentence": "Her argument, while superficially persuasive, does not {{1}} up to close scrutiny.",
+    "options": ["resist", "stand", "withstand", "endure"],
+    "answer": 1,
+    "explanation": "La expresión fija es «stand up to scrutiny» (resistir un análisis detallado). «Resist», «withstand» y «endure» tienen un significado parecido, pero no se combinan con «up to»: se diría «withstand scrutiny»."
+  }
+]

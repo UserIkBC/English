@@ -1,0 +1,44 @@
+[
+  {
+    "id": "r-short-mc-0001",
+    "type": "r-short-mc",
+    "level": "B1",
+    "source": "bank",
+    "text": "NOTICE\nThe staff car park will be closed for resurfacing from Monday 12 to Wednesday 14 May. Staff who normally drive to work are asked to use the public car park on Mill Road, where parking will be free on those days on presentation of a staff ID card.",
+    "options": [
+      "Staff can park on Mill Road without paying for three days.",
+      "The staff car park will reopen with more spaces on 14 May.",
+      "Staff must buy a special ticket to park on Mill Road."
+    ],
+    "answer": 0,
+    "explanation": "El aviso dice que el aparcamiento de Mill Road será gratuito esos días (del 12 al 14) enseñando la tarjeta de empleado. No menciona más plazas ni ningún billete especial."
+  },
+  {
+    "id": "r-short-mc-0002",
+    "type": "r-short-mc",
+    "level": "B2",
+    "source": "bank",
+    "text": "Hi Marta,\nThanks for sending the draft so quickly. I've had a look and it's mostly fine, but the figures in section 3 don't match the ones we agreed with the client last week. Could you check them against the meeting notes before it goes to Daniel? No rush – Friday is fine.\nTom",
+    "options": [
+      "Tom wants Marta to send the draft to Daniel immediately.",
+      "Tom has found an inconsistency that Marta should verify.",
+      "Tom thinks section 3 needs to be completely rewritten."
+    ],
+    "answer": 1,
+    "explanation": "Tom detecta que las cifras de la sección 3 no coinciden con lo acordado y pide a Marta que las compruebe. No pide enviarlo ya («no rush») ni reescribir toda la sección."
+  },
+  {
+    "id": "r-short-mc-0003",
+    "type": "r-short-mc",
+    "level": "C1",
+    "source": "bank",
+    "text": "Subscribers should note that, notwithstanding the changes to our terms of service announced last month, existing annual plans will continue to be honoured at their original price until their renewal date, at which point the revised pricing will apply.",
+    "options": [
+      "Annual subscribers will pay the new price from next month.",
+      "The price change will not affect current annual plans until they renew.",
+      "The terms of service changes have been cancelled for annual subscribers."
+    ],
+    "answer": 1,
+    "explanation": "«Will continue to be honoured at their original price until their renewal date» significa que el precio antiguo se mantiene hasta la renovación. «Notwithstanding» (a pesar de) indica que los cambios siguen en pie: no se cancelan."
+  }
+]
