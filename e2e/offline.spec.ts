@@ -1,6 +1,7 @@
 import { expect, test } from "@playwright/test";
 
 test("sin conexión se puede practicar entrando por enlaces", async ({ page, context }) => {
+  test.setTimeout(60_000); // la primera visita precachea todas las páginas
   await page.goto("/examen");
   await page.evaluate(async () => {
     await navigator.serviceWorker.ready;

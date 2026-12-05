@@ -16,3 +16,8 @@ test("sin sesión la API de sincronización se niega", async ({ request }) => {
   const res = await request.post("/api/sync", { data: { attempts: [] } });
   expect(res.status()).toBe(401);
 });
+
+test("sin sesión la API de simulacros se niega", async ({ request }) => {
+  const res = await request.post("/api/sync/mocks", { data: { mocks: [] } });
+  expect(res.status()).toBe(401);
+});

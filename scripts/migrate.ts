@@ -23,6 +23,22 @@ async function main() {
     create index if not exists attempt_user_idx on attempt (user_id);
   `);
   console.log("Tabla attempt lista");
+
+  await pool.query(`
+    create table if not exists mock_result (
+      id text primary key,
+      user_id text not null references "user"(id) on delete cascade,
+      kind text not null,
+      score int not null,
+      cefr text not null,
+      correct int not null,
+      total int not null,
+      duration_ms int not null,
+      at bigint not null
+    );
+    create index if not exists mock_result_user_idx on mock_result (user_id);
+  `);
+  console.log("Tabla mock_result lista");
   await pool.end();
 }
 

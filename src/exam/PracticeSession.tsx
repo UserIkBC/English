@@ -29,7 +29,7 @@ export function missingMessage(type: ReadingType, missing: number[]): string {
   return `Responde ${body} antes de comprobar.`;
 }
 
-function emptyResponse(item: ReadingItem): ReadingResponse {
+export function emptyResponse(item: ReadingItem): ReadingResponse {
   if (SINGLE_TYPES.includes(item.type)) return null;
   const n = partCount(item);
   return item.type === "r-open-gap-5" ? Array(n).fill("") : Array(n).fill(null);

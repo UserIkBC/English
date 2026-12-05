@@ -8,7 +8,7 @@
 - Coste cero. Sin IA en tiempo de ejecución.
 - Cada ítem: formato de §8, una sola respuesta correcta inequívoca, explicación en español.
 - Inglés nativo sin adaptar; temas variados (trabajo, ciencia, sociedad, negocio, derecho mercantil a menudo).
-- Niveles B1-C2 con peso en B2-C1 (≈ 15 % B1, 35 % B2, 35 % C1, 15 % C2).
+- Niveles B1-C2. Tanda 1: ≈ 15 % B1, 35 % B2, 35 % C1, 15 % C2. Desde la tanda 2, más peso arriba a petición del usuario (quiere quedar más cerca de C2 que de B2): ≈ 10 % B1, 25 % B2, 40 % C1, 25 % C2.
 - ≈ 15 % de cada tipo marcado `reserved: true` (solo simulacros).
 - Todo pasa `npm run validate:content` y una relectura ítem a ítem antes de entrar.
 

@@ -1,5 +1,6 @@
 import Dexie, { type EntityTable } from "dexie";
 import type { Attempt } from "./attempts";
+import type { MockResult } from "./mocks";
 
 export function newUid(): string {
   return globalThis.crypto?.randomUUID?.() ?? `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
@@ -7,6 +8,7 @@ export function newUid(): string {
 
 export class EnglishDB extends Dexie {
   attempts!: EntityTable<Attempt, "id">;
+  mocks!: EntityTable<MockResult, "id">;
 
   constructor() {
     super("english");
@@ -22,6 +24,8 @@ export class EnglishDB extends Dexie {
             if (!a.uid) a.uid = newUid();
           }),
       );
+    // v3: resultados de simulacros.
+    this.version(3).stores({ mocks: "++id, &uid, kind, at" });
   }
 }
 

@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 
 test("practicar párrafos que faltan en móvil", async ({ page }) => {
-  await page.goto("/examen");
+  await page.goto("/examen", { waitUntil: "networkidle" });
   await page.getByRole("link", { name: /Párrafos que faltan/ }).click();
   await expect(page.getByRole("heading", { name: "Párrafos que faltan" })).toBeVisible();
 
