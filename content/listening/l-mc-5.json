@@ -1,1 +1,247 @@
-[]
+[
+  {
+    "id": "l-mc-5-0001",
+    "type": "l-mc-5",
+    "level": "B1",
+    "source": "bank",
+    "context": "You will hear a radio interview with a woman who runs a small bakery.",
+    "clips": [{ "segments": [
+      { "speaker": "Presenter", "voice": "bm_george", "text": "My guest today is Laura Bennett, who opened a bakery in our town three years ago. Laura, what made you start the business?" },
+      { "speaker": "Laura", "voice": "bf_emma", "text": "Well, I'd worked in an office for nearly fifteen years, and I was bored. I'd always baked at home for friends and family, and they kept telling me I should sell my bread. In the end, when my company offered everyone the chance to leave with some money, I took it and used it to open the shop." },
+      { "speaker": "Presenter", "voice": "bm_george", "text": "Was it difficult at the beginning?" },
+      { "speaker": "Laura", "voice": "bf_emma", "text": "Very. The hardest thing wasn't the baking; it was the hours. I start at four in the morning, and in the first year I often didn't get home until eight at night. I had no idea how tiring it would be. These days I have two assistants, so it's much better." },
+      { "speaker": "Presenter", "voice": "bm_george", "text": "What sells best?" },
+      { "speaker": "Laura", "voice": "bf_emma", "text": "People expect me to say croissants, but actually it's our sourdough bread. We sell around a hundred loaves on a Saturday. The cakes are popular too, but mainly for birthdays and special occasions." },
+      { "speaker": "Presenter", "voice": "bm_george", "text": "There's a big supermarket opening on the edge of town next month. Are you worried?" },
+      { "speaker": "Laura", "voice": "bf_emma", "text": "A little, of course. But I don't think we're really competing. People come to us because they know us, and because they can see the bread being made. A supermarket can't offer that. I'm more worried about the cost of flour and electricity, which has gone up a lot this year." },
+      { "speaker": "Presenter", "voice": "bm_george", "text": "And what's next for the bakery?" },
+      { "speaker": "Laura", "voice": "bf_emma", "text": "I'd love to start running baking classes in the evenings. Lots of customers have asked about it. We'd need a bigger kitchen, though, so that's probably a plan for next year rather than this one." }
+    ] }],
+    "questions": [
+      { "prompt": "Why did Laura decide to open a bakery?", "options": ["She lost her office job unexpectedly.", "She wanted a change and people encouraged her.", "She had trained as a professional baker."], "answer": 1, "explanation": "Estaba aburrida en la oficina y sus amigos le decían que vendiera su pan. No la despidieron: aceptó una oferta voluntaria de salida." },
+      { "prompt": "What did Laura find hardest at first?", "options": ["The long working day", "Learning new recipes", "Finding staff"], "answer": 0, "explanation": "«The hardest thing wasn't the baking; it was the hours»: lo más duro era la jornada." },
+      { "prompt": "What is the bakery's best-selling product?", "options": ["Croissants", "Birthday cakes", "Sourdough bread"], "answer": 2, "explanation": "La gente espera que diga cruasanes, pero lo que más vende es el pan de masa madre." },
+      { "prompt": "What worries Laura most at the moment?", "options": ["The new supermarket", "Rising costs", "Losing regular customers"], "answer": 1, "explanation": "El supermercado le preocupa «un poco», pero le preocupa más el precio de la harina y la electricidad." },
+      { "prompt": "Why can't Laura start baking classes this year?", "options": ["She doesn't have enough space.", "Customers aren't interested.", "She doesn't have time in the evenings."], "answer": 0, "explanation": "Necesitarían una cocina más grande. Los clientes sí lo han pedido." }
+    ]
+  },
+  {
+    "id": "l-mc-5-0002",
+    "type": "l-mc-5",
+    "level": "B2",
+    "source": "bank",
+    "context": "You will hear an interview with a man who changed career to become a primary school teacher.",
+    "clips": [{ "segments": [
+      { "speaker": "Interviewer", "voice": "af_sarah", "text": "Daniel, you spent ten years working in banking before retraining as a teacher. What made you change?" },
+      { "speaker": "Daniel", "voice": "am_michael", "text": "People assume it was the stress, but honestly I didn't mind the pressure. What got to me was that I couldn't see the point of what I was doing. I'd spend weeks on a report that someone would glance at for five minutes. I'd done some volunteering at a reading club for kids, and that was the only part of my week where I felt I was making a real difference." },
+      { "speaker": "Interviewer", "voice": "af_sarah", "text": "Was the training what you expected?" },
+      { "speaker": "Daniel", "voice": "am_michael", "text": "The theory was fine. I'm used to studying. What surprised me was how much of teaching is about managing a room. You can plan the perfect lesson, but if three children are upset because of something that happened at lunchtime, the plan goes out of the window. Nobody really prepares you for that." },
+      { "speaker": "Interviewer", "voice": "af_sarah", "text": "And the drop in salary?" },
+      { "speaker": "Daniel", "voice": "am_michael", "text": "It was significant, I won't pretend otherwise. We had to move to a smaller flat. But my partner was very supportive, and we'd saved for a couple of years before I made the jump, so it wasn't a shock. I'd say to anyone thinking of doing the same: plan the money side carefully first." },
+      { "speaker": "Interviewer", "voice": "af_sarah", "text": "Has your banking background been useful at all?" },
+      { "speaker": "Daniel", "voice": "am_michael", "text": "More than I expected, actually. Not the finance itself, but the organisation. I'm good at spreadsheets and deadlines, so the paperwork side of teaching, which a lot of my colleagues hate, doesn't bother me much. I've ended up helping other teachers with their planning." },
+      { "speaker": "Interviewer", "voice": "af_sarah", "text": "Any regrets?" },
+      { "speaker": "Daniel", "voice": "am_michael", "text": "Only that I didn't do it sooner. There are hard days, of course. But I go home tired rather than empty, if that makes sense. That's a very different feeling." }
+    ] }],
+    "questions": [
+      { "prompt": "Why did Daniel leave banking?", "options": ["He found the work too stressful.", "He felt his work had no real purpose.", "He wanted more free time."], "answer": 1, "explanation": "Dice que la presión no le importaba; lo que le molestaba era no ver el sentido de su trabajo." },
+      { "prompt": "What surprised Daniel about teacher training?", "options": ["How difficult the theory was", "How important classroom management is", "How long it took to plan lessons"], "answer": 1, "explanation": "Le sorprendió cuánto de la enseñanza consiste en gestionar el aula y las emociones de los niños." },
+      { "prompt": "How did Daniel deal with the lower salary?", "options": ["He had prepared for it financially.", "He took a second job.", "His partner found a better-paid job."], "answer": 0, "explanation": "Habían ahorrado durante un par de años antes del cambio, así que no fue un golpe." },
+      { "prompt": "How has his banking experience helped him?", "options": ["He teaches maths more effectively.", "He finds administrative work easy.", "He understands school budgets."], "answer": 1, "explanation": "No le sirven las finanzas, sino la organización: el papeleo no le cuesta." },
+      { "prompt": "How does Daniel feel about his decision now?", "options": ["He wishes he had changed earlier.", "He sometimes misses banking.", "He finds teaching less tiring than expected."], "answer": 0, "explanation": "«Only that I didn't do it sooner»: su único arrepentimiento es no haberlo hecho antes." }
+    ]
+  },
+  {
+    "id": "l-mc-5-0003",
+    "type": "l-mc-5",
+    "level": "B2",
+    "source": "bank",
+    "context": "You will hear a talk by a woman who organises music festivals.",
+    "clips": [{ "segments": [
+      { "speaker": "Speaker", "voice": "af_heart", "text": "When I tell people I organise festivals, they imagine I spend my summers backstage chatting to bands. The reality is that most of my year is spent in meetings about toilets, car parks and insurance. The music is honestly the easy part. The first festival I ran, twelve years ago, had about two thousand people. We lost money, mainly because it rained for three days and half the people who'd bought tickets didn't turn up, so we sold almost no food or drink. That taught me a lesson I've never forgotten: never rely on sales on the day. These days, our biggest concern isn't the weather but the cost of everything. Security, fencing, staging: prices have nearly doubled in five years, and we can't simply pass all of that on to customers, because young people in particular just can't afford it. So we've had to be creative. We've cut the number of stages from four to three, and we've started working with local businesses, who run the food stalls in exchange for a share of the profits. Another thing that's changed is what audiences want. Ten years ago, it was all about the headline act. Now people care just as much about the overall experience: good food, clean facilities, somewhere to sit down. We've also seen a big rise in families, which has meant creating a separate camping area with quieter hours. If I had one piece of advice for anyone starting out, it would be this: start small, and spend your money on the basics before the big names. A famous band won't save a festival where people queue for an hour for the toilets." }
+    ] }],
+    "questions": [
+      { "prompt": "What does the speaker say about her job?", "options": ["It involves a lot of practical planning.", "She spends a lot of time with musicians.", "Choosing the bands is the hardest part."], "answer": 0, "explanation": "La mayor parte del año la pasa en reuniones sobre aseos, aparcamiento y seguros. La música es «la parte fácil»." },
+      { "prompt": "Why did her first festival lose money?", "options": ["Too few tickets were sold in advance.", "Many people stayed away because of the weather.", "The bands were too expensive."], "answer": 1, "explanation": "Llovió tres días y la mitad de quienes tenían entrada no fueron, así que apenas vendieron comida y bebida." },
+      { "prompt": "How has the festival responded to rising costs?", "options": ["By raising ticket prices significantly", "By reducing the number of stages", "By booking fewer famous bands"], "answer": 1, "explanation": "Pasaron de cuatro escenarios a tres y colaboran con negocios locales. Dice que no pueden subir mucho los precios." },
+      { "prompt": "How have audiences changed?", "options": ["They care more about the whole experience.", "They are mainly interested in the headline act.", "They are younger than before."], "answer": 0, "explanation": "Ahora importa tanto la experiencia general (comida, instalaciones) como el cabeza de cartel. Además hay más familias, no gente más joven." },
+      { "prompt": "What is her advice to new festival organisers?", "options": ["Book a famous band to attract people.", "Focus on basic facilities first.", "Rely on food sales for profit."], "answer": 1, "explanation": "«Spend your money on the basics before the big names»." }
+    ]
+  },
+  {
+    "id": "l-mc-5-0004",
+    "type": "l-mc-5",
+    "level": "B2",
+    "source": "bank",
+    "reserved": true,
+    "context": "You will hear an interview with a journalist who writes about technology.",
+    "clips": [{ "segments": [
+      { "speaker": "Interviewer", "voice": "bm_fable", "text": "Rachel, you've just written a book about how smartphones affect our concentration. Where did the idea come from?" },
+      { "speaker": "Rachel", "voice": "bf_isabella", "text": "From my own life, really. I realised I couldn't read a novel for more than ten minutes without checking my phone. And I'm someone who used to read for hours. I wanted to understand whether that was just me, or something much wider." },
+      { "speaker": "Interviewer", "voice": "bm_fable", "text": "And what did you find?" },
+      { "speaker": "Rachel", "voice": "bf_isabella", "text": "That it's very common, but that the picture is more complicated than the headlines suggest. A lot of articles claim our attention span is now shorter than a goldfish's. That's nonsense; the research behind it doesn't exist. What the evidence does show is that constant interruptions make it harder to get back into deep work. It can take twenty minutes to fully refocus after checking a message." },
+      { "speaker": "Interviewer", "voice": "bm_fable", "text": "Do you blame the technology companies?" },
+      { "speaker": "Rachel", "voice": "bf_isabella", "text": "Partly. Their apps are deliberately designed to keep us coming back. But I don't think it's helpful to see ourselves purely as victims. We make choices too, and some quite simple changes make a real difference." },
+      { "speaker": "Interviewer", "voice": "bm_fable", "text": "Such as?" },
+      { "speaker": "Rachel", "voice": "bf_isabella", "text": "The most effective one, in my experience, is physical distance. Not switching the phone off, which people find stressful, but simply putting it in another room. Studies show that even having your phone face down on the desk reduces performance on difficult tasks." },
+      { "speaker": "Interviewer", "voice": "bm_fable", "text": "Has writing the book changed your own habits?" },
+      { "speaker": "Rachel", "voice": "bf_isabella", "text": "Yes, though I'm far from perfect. I've deleted social media from my phone, and I read for half an hour every evening with the phone downstairs. The surprising thing is how quickly the ability came back. Within a couple of weeks, I was reading for an hour at a time again." }
+    ] }],
+    "questions": [
+      { "prompt": "What gave Rachel the idea for her book?", "options": ["A scientific study she read", "Her own difficulty in concentrating", "Complaints from her readers"], "answer": 1, "explanation": "Se dio cuenta de que no podía leer una novela más de diez minutos sin mirar el móvil." },
+      { "prompt": "What does Rachel say about the 'goldfish' claim?", "options": ["It is not supported by evidence.", "It is slightly exaggerated.", "It applies mainly to young people."], "answer": 0, "explanation": "Dice que es una tontería: la investigación que lo respaldaría no existe." },
+      { "prompt": "What is Rachel's view of technology companies?", "options": ["They are entirely to blame.", "They share responsibility with users.", "They are trying to solve the problem."], "answer": 1, "explanation": "Les culpa «en parte», pero dice que también nosotros tomamos decisiones." },
+      { "prompt": "What does Rachel recommend most?", "options": ["Switching the phone off", "Keeping the phone face down", "Keeping the phone in another room"], "answer": 2, "explanation": "Lo más eficaz es la distancia física. Apagarlo genera estrés y tenerlo boca abajo sigue afectando al rendimiento." },
+      { "prompt": "What surprised Rachel about changing her habits?", "options": ["How fast her concentration improved", "How difficult it was at first", "How much she missed social media"], "answer": 0, "explanation": "Le sorprendió lo rápido que volvió la capacidad: en un par de semanas leía una hora seguida." }
+    ]
+  },
+  {
+    "id": "l-mc-5-0005",
+    "type": "l-mc-5",
+    "level": "C1",
+    "source": "bank",
+    "context": "You will hear an interview with a senior partner at an international law firm about the legal profession.",
+    "clips": [{ "segments": [
+      { "speaker": "Interviewer", "voice": "af_nicole", "text": "Catherine, you've been a corporate lawyer for over twenty-five years. How has the job changed?" },
+      { "speaker": "Catherine", "voice": "bf_emma", "text": "The obvious answer is technology, but I think the more profound change is in what clients expect from us. When I started, clients wanted a technically perfect answer and were prepared to wait for it. Now they want a commercially useful answer, quickly, and they'll happily accept eighty percent certainty if it lets them make a decision this week rather than next month." },
+      { "speaker": "Interviewer", "voice": "af_nicole", "text": "Is that a good thing?" },
+      { "speaker": "Catherine", "voice": "bf_emma", "text": "On balance, yes. It's forced us to think like business advisers rather than academics. The risk is that some junior lawyers hear 'be commercial' and think it means 'be less careful'. It doesn't. It means understanding which risks actually matter to this client and being honest about the ones that don't." },
+      { "speaker": "Interviewer", "voice": "af_nicole", "text": "What about artificial intelligence? There's a lot of talk about it replacing junior lawyers." },
+      { "speaker": "Catherine", "voice": "bf_emma", "text": "It's already transformed document review in due diligence, which used to keep armies of trainees busy for weeks. I don't mourn that work, frankly; it was mind-numbing. But I do worry about how young lawyers will learn. Reading thousands of contracts was tedious, but it was also how you developed an instinct for what's normal and what's unusual. We have to find another way to build that judgement." },
+      { "speaker": "Interviewer", "voice": "af_nicole", "text": "What do you look for when you recruit?" },
+      { "speaker": "Catherine", "voice": "bf_emma", "text": "Academic ability is a given; everyone we interview has it. What distinguishes people is whether they can explain something complicated simply, and whether they're curious about the client's business, not just its legal problem. I'd take a candidate who asks good questions over one with perfect grades every time." },
+      { "speaker": "Interviewer", "voice": "af_nicole", "text": "And your advice for someone starting out?" },
+      { "speaker": "Catherine", "voice": "bf_emma", "text": "Learn to write well. It sounds old-fashioned, but a clear two-page memo is worth more than a brilliant twenty-page one that nobody finishes reading. And find a partner who'll give you honest feedback, even when it stings." }
+    ] }],
+    "questions": [
+      { "prompt": "According to Catherine, what is the most significant change in the profession?", "options": ["The introduction of new technology", "Clients' demand for fast, practical advice", "The increasing complexity of the law"], "answer": 1, "explanation": "Dice que lo obvio sería la tecnología, pero el cambio más profundo es lo que esperan los clientes: respuestas útiles y rápidas." },
+      { "prompt": "What concern does Catherine express about being 'commercial'?", "options": ["Junior lawyers may misinterpret it as carelessness.", "Clients may take on too much risk.", "It may reduce the quality of legal research."], "answer": 0, "explanation": "Algunos jóvenes entienden «ser comercial» como «ser menos cuidadoso», y no lo es." },
+      { "prompt": "How does Catherine feel about AI in document review?", "options": ["She regrets the loss of that work for trainees.", "She is concerned about how lawyers will develop judgement.", "She doubts it is as accurate as human review."], "answer": 1, "explanation": "No echa de menos ese trabajo tedioso, pero le preocupa cómo desarrollarán los jóvenes el criterio que daba." },
+      { "prompt": "What does Catherine value most in candidates?", "options": ["Outstanding academic results", "Communication skills and curiosity", "Experience of business"], "answer": 1, "explanation": "Lo que distingue es explicar lo complicado de forma sencilla y tener curiosidad por el negocio del cliente." },
+      { "prompt": "What is Catherine's main point about writing?", "options": ["Concise writing is more valuable.", "Lawyers should write longer memos.", "Writing skills are less important today."], "answer": 0, "explanation": "Un memo claro de dos páginas vale más que uno brillante de veinte que nadie termina de leer." }
+    ]
+  },
+  {
+    "id": "l-mc-5-0006",
+    "type": "l-mc-5",
+    "level": "C1",
+    "source": "bank",
+    "context": "You will hear a discussion between two economists about remote working.",
+    "clips": [{ "segments": [
+      { "speaker": "Host", "voice": "bm_george", "text": "Joining me are two economists, Mark Hayes and Priya Shah. Mark, let's start with you. Is remote working good for productivity?" },
+      { "speaker": "Mark", "voice": "am_fenrir", "text": "It depends enormously on the task. For focused individual work, writing code, drafting documents, the evidence suggests people are at least as productive at home, often more so. Where it falls down is anything that relies on spontaneous collaboration or on newer employees learning by watching others." },
+      { "speaker": "Host", "voice": "bm_george", "text": "Priya, do you agree?" },
+      { "speaker": "Priya", "voice": "bf_isabella", "text": "Broadly, but I'd question how we measure productivity in the first place. Many of the studies showing gains rely on employees' own assessments, and people are notoriously generous about their own performance. The more rigorous studies, which use actual output data, show a much more mixed picture." },
+      { "speaker": "Host", "voice": "bm_george", "text": "So why are so many companies now insisting on a return to the office?" },
+      { "speaker": "Mark", "voice": "am_fenrir", "text": "Part of it is genuine concern about training and culture. But I suspect a fair amount is simply managers who are uncomfortable when they can't see their teams. That's about control rather than output." },
+      { "speaker": "Priya", "voice": "bf_isabella", "text": "I'd be a little more charitable. There's also the commercial property question. Many firms signed long leases before the pandemic, and empty offices are an embarrassing cost. That doesn't make the decision right, but it's an understandable pressure." },
+      { "speaker": "Host", "voice": "bm_george", "text": "What about the wider economy? City centres, for instance." },
+      { "speaker": "Priya", "voice": "bf_isabella", "text": "That's where I think the real long-term impact lies. Sandwich shops and dry cleaners near office districts have been hit hard, while suburban high streets have actually benefited. It's less a loss than a redistribution of spending." },
+      { "speaker": "Host", "voice": "bm_george", "text": "Final thoughts. Where will we be in five years?" },
+      { "speaker": "Mark", "voice": "am_fenrir", "text": "Hybrid, almost certainly. The debate will move from whether people come in to what they come in for. Offices will become places for meetings and mentoring rather than for sitting at a desk answering emails." }
+    ] }],
+    "questions": [
+      { "prompt": "According to Mark, remote working is less effective for", "options": ["tasks that require concentration.", "learning from colleagues.", "experienced employees."], "answer": 1, "explanation": "Falla en la colaboración espontánea y en el aprendizaje de los empleados nuevos observando a otros." },
+      { "prompt": "What is Priya's reservation about productivity studies?", "options": ["Many rely on unreliable self-reporting.", "They focus only on certain industries.", "They are now out of date."], "answer": 0, "explanation": "Muchos estudios se basan en autoevaluaciones, y la gente es generosa consigo misma." },
+      { "prompt": "Mark suggests that some return-to-office policies are motivated by", "options": ["evidence of falling output.", "managers' desire for control.", "concerns about employee wellbeing."], "answer": 1, "explanation": "Sospecha que en parte se debe a jefes incómodos cuando no ven a sus equipos: control, no resultados." },
+      { "prompt": "How does Priya's view of these policies differ from Mark's?", "options": ["She thinks they are fully justified.", "She points to financial pressures on firms.", "She believes they will soon be abandoned."], "answer": 1, "explanation": "Es «más caritativa»: señala el coste de los alquileres firmados antes de la pandemia. No dice que la decisión sea correcta." },
+      { "prompt": "What does Priya say about the impact on city centres?", "options": ["Spending has shifted elsewhere rather than disappeared.", "It will be reversed within a few years.", "It has been exaggerated by the media."], "answer": 0, "explanation": "«Less a loss than a redistribution of spending»: el gasto se ha desplazado a las zonas residenciales." }
+    ]
+  },
+  {
+    "id": "l-mc-5-0007",
+    "type": "l-mc-5",
+    "level": "C1",
+    "source": "bank",
+    "context": "You will hear a talk by a scientist about memory.",
+    "clips": [{ "segments": [
+      { "speaker": "Speaker", "voice": "bm_fable", "text": "Most of us think of memory as a kind of recording: something happens, it's stored, and later we play it back. It's an intuitive picture, and it's almost entirely wrong. Every time you recall an event, you don't retrieve the original; you reconstruct it, using fragments of the experience together with your current knowledge and expectations. And, crucially, the act of remembering changes the memory itself. That's why two people who witnessed the same event can sincerely give quite different accounts. Neither is lying. This has serious consequences in the courtroom. For decades, eyewitness testimony was treated as among the most persuasive forms of evidence. Juries find a confident witness extremely convincing. Yet when wrongful convictions have later been overturned through DNA evidence, mistaken eyewitness identification has turned out to be a factor in the majority of cases. Confidence, it turns out, is a poor guide to accuracy, particularly when it has grown over time, as it often does when a witness is repeatedly asked about an event. None of this means memory is useless. For the gist of what happened, it's generally reliable. Where it fails is on specific details: the colour of a car, the exact words someone used, the order of events. Which brings me to the practical lesson. If something matters, write it down, and do it quickly, before you've had time to talk it over with others. Conversation is one of the most powerful ways in which memories are reshaped. Lawyers know this, which is why contemporaneous notes carry such weight. A note written at the time is not perfect, but it is far more reliable than the most vivid recollection a year later." }
+    ] }],
+    "questions": [
+      { "prompt": "What is the speaker's main point about how memory works?", "options": ["Memories are stored like recordings.", "Memories are rebuilt each time they are recalled.", "Most memories are lost over time."], "answer": 1, "explanation": "Cada vez que recordamos reconstruimos el recuerdo, y el propio acto de recordar lo modifica." },
+      { "prompt": "Why do witnesses sometimes give different accounts of the same event?", "options": ["Some of them are deliberately lying.", "They reconstruct their memories differently.", "They saw different parts of the event."], "answer": 1, "explanation": "«Neither is lying»: cada uno reconstruye el recuerdo de forma distinta." },
+      { "prompt": "What does the speaker say about confident witnesses?", "options": ["Their confidence does not reliably indicate accuracy.", "They are usually correct about details.", "Juries tend to distrust them."], "answer": 0, "explanation": "La confianza es mala guía de la exactitud, sobre todo si ha crecido con el tiempo. Los jurados, al contrario, las encuentran muy convincentes." },
+      { "prompt": "According to the speaker, memory is most reliable for", "options": ["the general idea of what happened.", "the order in which events occurred.", "exact words that were spoken."], "answer": 0, "explanation": "Es fiable para lo esencial («the gist») y falla en los detalles concretos." },
+      { "prompt": "Why does the speaker advise writing things down quickly?", "options": ["Discussing events with others can alter memories.", "Written notes are required as legal evidence.", "Memories fade completely within days."], "answer": 0, "explanation": "La conversación es una de las formas más potentes de remodelar los recuerdos, así que hay que anotar antes de comentarlo." }
+    ]
+  },
+  {
+    "id": "l-mc-5-0008",
+    "type": "l-mc-5",
+    "level": "C1",
+    "source": "bank",
+    "reserved": true,
+    "context": "You will hear an interview with the founder of a company that makes plant-based food.",
+    "clips": [{ "segments": [
+      { "speaker": "Interviewer", "voice": "af_bella", "text": "Tom, your company has grown remarkably fast. What do you think explains that?" },
+      { "speaker": "Tom", "voice": "am_puck", "text": "Timing, mostly. I'd love to say it was our brilliant strategy, but we launched just as supermarkets were desperate for plant-based products to put on their shelves. Five years earlier, we'd have struggled to get a meeting." },
+      { "speaker": "Interviewer", "voice": "af_bella", "text": "The sector has had a difficult couple of years, though. Several of your competitors have gone under." },
+      { "speaker": "Tom", "voice": "am_puck", "text": "That's right. There was a period of enormous hype, and a lot of companies raised money on the assumption that growth would continue forever. When it slowed, they were spending far more than they earned. We were lucky, in a way, because investors weren't very interested in us at the start, so we had to be profitable early. That discipline saved us." },
+      { "speaker": "Interviewer", "voice": "af_bella", "text": "Why do you think growth slowed?" },
+      { "speaker": "Tom", "voice": "am_puck", "text": "Honestly? A lot of the products weren't very good. People tried them once out of curiosity and didn't come back. The industry spent too much on marketing and not enough on making food that people actually wanted to eat again. Taste is everything. Health and environmental arguments get someone to try a product; only taste gets them to buy it a second time." },
+      { "speaker": "Interviewer", "voice": "af_bella", "text": "Price is also an issue, isn't it?" },
+      { "speaker": "Tom", "voice": "am_puck", "text": "It is, and I don't think we'll really break through until plant-based products are cheaper than meat, not just comparable. That's achievable, but it requires scale, and scale requires investment, which brings us back to the problem of investor confidence." },
+      { "speaker": "Interviewer", "voice": "af_bella", "text": "Do you have any regrets?" },
+      { "speaker": "Tom", "voice": "am_puck", "text": "We expanded into too many countries too soon. We were in six markets at one point, and we didn't understand most of them properly. We've pulled back to three, and the business is much healthier for it." }
+    ] }],
+    "questions": [
+      { "prompt": "What does Tom say was the main reason for his company's success?", "options": ["Its innovative strategy", "Launching at the right moment", "Strong support from investors"], "answer": 1, "explanation": "«Timing, mostly»: lanzaron justo cuando los supermercados buscaban productos vegetales." },
+      { "prompt": "Why did Tom's company survive when competitors failed?", "options": ["It raised more money than its rivals.", "It was forced to become profitable early.", "It had a wider range of products."], "answer": 1, "explanation": "Como los inversores no se interesaron al principio, tuvieron que ser rentables pronto, y esa disciplina les salvó." },
+      { "prompt": "According to Tom, why did growth in the sector slow down?", "options": ["Many products did not taste good enough.", "Consumers lost interest in health issues.", "Supermarkets reduced shelf space."], "answer": 0, "explanation": "Muchos productos no eran buenos: la gente los probaba una vez y no repetía." },
+      { "prompt": "What does Tom believe is necessary for a breakthrough?", "options": ["Better marketing campaigns", "Prices lower than those of meat", "Government support"], "answer": 1, "explanation": "No basta con precios comparables: tienen que ser más baratos que la carne." },
+      { "prompt": "What does Tom regret?", "options": ["Expanding internationally too quickly", "Not raising more investment", "Reducing the number of products"], "answer": 0, "explanation": "Entraron en demasiados países demasiado pronto; ahora se han replegado a tres." }
+    ]
+  },
+  {
+    "id": "l-mc-5-0009",
+    "type": "l-mc-5",
+    "level": "C2",
+    "source": "bank",
+    "context": "You will hear a discussion between a judge and a legal academic about plain language in contracts.",
+    "clips": [{ "segments": [
+      { "speaker": "Host", "voice": "af_nicole", "text": "Should contracts be written so that ordinary people can understand them? Professor Ellis, you've campaigned for this for years." },
+      { "speaker": "Ellis", "voice": "bm_george", "text": "I have, and I'd go further: much legal drafting isn't even clear to lawyers. We cling to archaic formulations, 'hereinafter', 'notwithstanding the foregoing', not because they add precision but because they signal membership of a profession. It's a kind of tribal dress." },
+      { "speaker": "Host", "voice": "af_nicole", "text": "Judge Morgan, you've been more sceptical." },
+      { "speaker": "Morgan", "voice": "bf_emma", "text": "Of the rhetoric, yes; of the goal, much less so. I'd certainly welcome the end of 'hereinafter'. But I've seen what happens when well-meaning drafters replace a phrase that's been interpreted by the courts a hundred times with a plainer one that hasn't. You trade familiarity for uncertainty, and uncertainty is precisely what leads to litigation." },
+      { "speaker": "Ellis", "voice": "bm_george", "text": "That argument would freeze the language forever. Every settled phrase was new once." },
+      { "speaker": "Morgan", "voice": "bf_emma", "text": "Quite so, and I'm not arguing for paralysis. I'm arguing for selectivity. Modernise the boilerplate by all means, but think twice before rewriting the handful of terms whose meaning has been fought over and settled. Those are load-bearing walls, not decoration." },
+      { "speaker": "Host", "voice": "af_nicole", "text": "What about consumer contracts, where the reader genuinely isn't a lawyer?" },
+      { "speaker": "Morgan", "voice": "bf_emma", "text": "There, I'm entirely with the Professor. If a business wants to rely on a term against a consumer, it should have to express it in a way the consumer could reasonably understand. That's already the direction of the law, and rightly so." },
+      { "speaker": "Ellis", "voice": "bm_george", "text": "Though I'd note that 'could reasonably understand' is doing a great deal of work in that sentence. Most consumers never read the terms at all. Clarity is necessary, but it isn't sufficient. The real question is whether certain terms should be permitted at all, however clearly they're expressed." },
+      { "speaker": "Morgan", "voice": "bf_emma", "text": "Now that's a question for Parliament rather than for drafters, and on that we may genuinely part company." }
+    ] }],
+    "questions": [
+      { "prompt": "What does Professor Ellis suggest about archaic legal language?", "options": ["It mainly serves to mark professional identity.", "It is necessary for precision.", "It is gradually disappearing."], "answer": 0, "explanation": "Dice que esas fórmulas no aportan precisión sino que señalan pertenencia a la profesión: «tribal dress»." },
+      { "prompt": "What is Judge Morgan's main concern about rewriting contracts in plain language?", "options": ["It makes contracts longer.", "It may replace well-established meanings with uncertain ones.", "Lawyers will refuse to adopt it."], "answer": 1, "explanation": "Sustituir una expresión interpretada mil veces por los tribunales por otra nueva cambia familiaridad por incertidumbre, que genera litigios." },
+      { "prompt": "What does Judge Morgan mean by 'load-bearing walls'?", "options": ["Terms whose meaning has been settled by the courts", "Standard clauses that could easily be modernised", "Sections that protect the weaker party"], "answer": 0, "explanation": "Son los pocos términos cuyo significado ya se ha discutido y fijado; el resto (boilerplate) sí se puede modernizar." },
+      { "prompt": "On consumer contracts, Judge Morgan", "options": ["disagrees with Professor Ellis.", "agrees with Professor Ellis.", "thinks the law should not change."], "answer": 1, "explanation": "«There, I'm entirely with the Professor»." },
+      { "prompt": "What further point does Professor Ellis make about consumer contracts?", "options": ["Clear language alone does not solve the problem.", "Consumers should be required to read the terms.", "Courts should interpret terms more strictly."], "answer": 0, "explanation": "La claridad es necesaria pero no suficiente: la cuestión es si ciertas cláusulas deberían permitirse." }
+    ]
+  },
+  {
+    "id": "l-mc-5-0010",
+    "type": "l-mc-5",
+    "level": "C2",
+    "source": "bank",
+    "context": "You will hear an interview with a historian about her biography of a nineteenth-century businesswoman.",
+    "clips": [{ "segments": [
+      { "speaker": "Interviewer", "voice": "bm_fable", "text": "Your new book tells the story of Eliza Harcourt, who ran one of the largest textile firms in England in the 1850s. Why has she been so neglected?" },
+      { "speaker": "Historian", "voice": "bf_isabella", "text": "Partly because she was so good at disappearing. Women couldn't easily own a business in their own name at the time, so the firm officially belonged to her brother, who was, by all accounts, entirely uninterested in it. Eliza signed nothing. The irony is that her skill at remaining invisible is precisely what's made her so hard to recover." },
+      { "speaker": "Interviewer", "voice": "bm_fable", "text": "So how did you piece her story together?" },
+      { "speaker": "Historian", "voice": "bf_isabella", "text": "Largely through other people's letters. Suppliers, bankers and rivals all wrote about 'Miss Harcourt' with a mixture of irritation and grudging respect. One banker complains that negotiating with her was 'like attempting to bargain with arithmetic'. That's not a compliment, exactly, but it tells you a great deal." },
+      { "speaker": "Interviewer", "voice": "bm_fable", "text": "There's a temptation, with figures like this, to turn them into heroines." },
+      { "speaker": "Historian", "voice": "bf_isabella", "text": "And I've tried hard to resist it. Eliza was remarkable, but she wasn't a reformer. Her mills paid no better than anyone else's, and she fought hard against the legislation limiting children's working hours. It would be dishonest to celebrate her ingenuity while passing over that. I'd rather readers found her admirable and troubling at the same time." },
+      { "speaker": "Interviewer", "voice": "bm_fable", "text": "Did anything about her surprise you?" },
+      { "speaker": "Historian", "voice": "bf_isabella", "text": "Her late letters. In her sixties, she writes to a niece about the business with something close to boredom. All that energy, all that ingenuity, and at the end she seems to regard it as a game she'd simply grown tired of winning. I found that rather moving, and quite unexpected." },
+      { "speaker": "Interviewer", "voice": "bm_fable", "text": "What do you hope readers take from the book?" },
+      { "speaker": "Historian", "voice": "bf_isabella", "text": "A degree of humility about the record. The archives reflect who had the power to sign things, not who actually did things. If Eliza could vanish so completely, one wonders how many others did." }
+    ] }],
+    "questions": [
+      { "prompt": "According to the historian, why has Eliza Harcourt been overlooked?", "options": ["Her business was relatively small.", "She left almost no official trace of her role.", "Her brother deliberately concealed her work."], "answer": 1, "explanation": "La empresa estaba a nombre de su hermano y ella no firmaba nada: su habilidad para ser invisible la ha hecho difícil de rescatar. No dice que el hermano lo ocultara a propósito." },
+      { "prompt": "What does the banker's comment suggest about Eliza?", "options": ["She was a cold and exacting negotiator.", "She was poor at financial calculations.", "She was popular with business contacts."], "answer": 0, "explanation": "Negociar con ella era «como regatear con la aritmética»: implacable y exacta. Los contemporáneos la miraban con irritación y respeto." },
+      { "prompt": "How does the historian approach Eliza's character?", "options": ["She presents her as a social reformer.", "She acknowledges her less admirable actions.", "She focuses only on her business achievements."], "answer": 1, "explanation": "Evita convertirla en heroína: se opuso a limitar el trabajo infantil y la autora no quiere pasarlo por alto." },
+      { "prompt": "What surprised the historian about Eliza's later letters?", "options": ["They showed regret for her treatment of workers.", "They suggested she had lost interest in her success.", "They revealed financial difficulties."], "answer": 1, "explanation": "En la vejez habla del negocio casi con aburrimiento, como un juego que se había cansado de ganar." },
+      { "prompt": "What wider point does the historian make about historical records?", "options": ["They often misrepresent who held real influence.", "They are usually incomplete for businesses.", "They were often destroyed deliberately."], "answer": 0, "explanation": "Los archivos reflejan quién tenía poder para firmar, no quién hacía las cosas realmente." }
+    ]
+  }
+]

@@ -1,1 +1,184 @@
-[]
+[
+  {
+    "id": "l-sentence-0001",
+    "type": "l-sentence",
+    "level": "B1",
+    "source": "bank",
+    "context": "You will hear a guide talking to a group of visitors at a castle.",
+    "clips": [{ "segments": [
+      { "speaker": "Guide", "voice": "bf_emma", "text": "Good morning, everyone, and welcome to Hartley Castle. The tour today will take about ninety minutes, and we'll finish in the gardens. The castle was built in 1350, although most of what you can see today was added much later. Please remember that photography is allowed everywhere except in the library, because the old books can be damaged by the light from cameras. Halfway through the tour, we'll stop for a short break in the café, which is famous for its chocolate cake, so I'd recommend trying a slice. At the end, you're very welcome to visit the gift shop, which closes at five o'clock. If you have any questions, please ask me at any time." }
+    ] }],
+    "text": "The tour lasts about {{1}}.\nThe castle was built in {{2}}.\nVisitors cannot take photos in the {{3}}.\nThe café is well known for its {{4}}.\nThe gift shop closes at {{5}}.",
+    "gaps": [
+      { "accepted": ["ninety minutes", "90 minutes", "1.5 hours"], "explanation": "«The tour today will take about ninety minutes»." },
+      { "accepted": ["1350", "thirteen fifty"], "explanation": "«The castle was built in 1350»." },
+      { "accepted": ["library", "the library"], "explanation": "Se pueden hacer fotos en todas partes excepto en la biblioteca." },
+      { "accepted": ["chocolate cake", "cake"], "explanation": "El café es famoso por su tarta de chocolate." },
+      { "accepted": ["five o'clock", "five", "5", "5 o'clock", "5pm", "5 pm", "five pm"], "explanation": "La tienda cierra a las cinco." }
+    ]
+  },
+  {
+    "id": "l-sentence-0002",
+    "type": "l-sentence",
+    "level": "B2",
+    "source": "bank",
+    "context": "You will hear a woman talking about her job as a translator.",
+    "clips": [{ "segments": [
+      { "speaker": "Woman", "voice": "af_bella", "text": "I've been a freelance translator for about twelve years now, working mainly from Spanish and Portuguese into English. People often assume I translate novels, but in fact most of my work is technical: instruction manuals, safety documents, that kind of thing. It isn't glamorous, but it pays the bills. The biggest change in my time has been machine translation. Clients now often send me a text that's already been translated by software and ask me to correct it, which is called post-editing. It's quicker, but honestly I find it less satisfying than translating from scratch. The thing I value most about freelancing is the flexibility. I can work from anywhere, and last winter I spent two months working from a small village in Portugal." }
+    ] }],
+    "text": "She has worked as a translator for about {{1}}.\nMost of her work consists of {{2}} texts.\nThe biggest change in her career has been {{3}}.\nCorrecting a text translated by software is called {{4}}.\nShe recently spent two months working in {{5}}.",
+    "gaps": [
+      { "accepted": ["twelve years", "12 years"], "explanation": "«About twelve years now»." },
+      { "accepted": ["technical"], "explanation": "La mayor parte de su trabajo es técnico: manuales, documentos de seguridad." },
+      { "accepted": ["machine translation"], "explanation": "«The biggest change in my time has been machine translation»." },
+      { "accepted": ["post-editing", "post editing", "postediting"], "explanation": "Corregir un texto ya traducido por software se llama «post-editing»." },
+      { "accepted": ["portugal", "a village", "a small village", "village in portugal"], "explanation": "Pasó dos meses en un pueblo pequeño de Portugal." }
+    ]
+  },
+  {
+    "id": "l-sentence-0003",
+    "type": "l-sentence",
+    "level": "B2",
+    "source": "bank",
+    "context": "You will hear a man giving information about a new recycling scheme.",
+    "clips": [{ "segments": [
+      { "speaker": "Man", "voice": "bm_george", "text": "From the first of March, the council is changing the way household waste is collected. Instead of one large bin for all recycling, every home will receive three smaller boxes: a blue one for paper and cardboard, a green one for glass, and a black one for plastic and cans. Food waste will continue to go in the brown caddy, which will now be collected every week rather than every fortnight. General rubbish, on the other hand, will only be collected once every three weeks, so it's really worth recycling as much as you can. If you need extra boxes, you can order them free of charge on the council website. And please make sure everything is rinsed before it goes in, as dirty items can't be recycled." }
+    ] }],
+    "text": "The new scheme starts on {{1}}.\nGlass should go in the {{2}} box.\nFood waste will be collected {{3}}.\nGeneral rubbish will be collected every {{4}}.\nItems must be {{5}} before recycling.",
+    "gaps": [
+      { "accepted": ["first of march", "1 march", "1st march", "march 1st", "march 1", "march the first"], "explanation": "«From the first of March»." },
+      { "accepted": ["green"], "explanation": "Caja verde para el vidrio; azul para papel y negra para plásticos y latas." },
+      { "accepted": ["every week", "weekly", "once a week"], "explanation": "Ahora se recogerá cada semana en lugar de cada quince días." },
+      { "accepted": ["three weeks", "3 weeks"], "explanation": "La basura general solo se recogerá cada tres semanas." },
+      { "accepted": ["rinsed", "washed", "cleaned"], "explanation": "«Make sure everything is rinsed»: hay que enjuagarlo." }
+    ]
+  },
+  {
+    "id": "l-sentence-0004",
+    "type": "l-sentence",
+    "level": "B2",
+    "source": "bank",
+    "reserved": true,
+    "context": "You will hear a woman talking about a cycling holiday.",
+    "clips": [{ "segments": [
+      { "speaker": "Woman", "voice": "bf_isabella", "text": "Last summer my partner and I cycled the length of the Danube, from Germany to Hungary. It took us just over three weeks, and we covered around a thousand kilometres. People imagine it must be exhausting, but the route is almost completely flat, so it's ideal for beginners. We stayed in small guesthouses along the way, which we booked a day or two in advance. The highlight for me was Vienna, where we took a day off and visited the art galleries. The only real problem we had was with the weather. We had nearly a week of heavy rain in Austria, and by the end everything we owned was wet. My advice to anyone thinking of doing it would be to pack light, because you'll be carrying everything yourself." }
+    ] }],
+    "text": "The trip took just over {{1}}.\nThe route is suitable for beginners because it is {{2}}.\nThey stayed in small {{3}}.\nIn Vienna they visited the {{4}}.\nShe recommends that people {{5}}.",
+    "gaps": [
+      { "accepted": ["three weeks", "3 weeks"], "explanation": "«Just over three weeks»." },
+      { "accepted": ["flat", "almost flat", "completely flat", "almost completely flat"], "explanation": "La ruta es casi totalmente llana." },
+      { "accepted": ["guesthouses", "guest houses"], "explanation": "Se alojaron en pequeñas casas de huéspedes." },
+      { "accepted": ["art galleries", "galleries"], "explanation": "En Viena se tomaron un día libre y visitaron galerías de arte." },
+      { "accepted": ["pack light", "travel light"], "explanation": "Su consejo: llevar poco equipaje." }
+    ]
+  },
+  {
+    "id": "l-sentence-0005",
+    "type": "l-sentence",
+    "level": "C1",
+    "source": "bank",
+    "context": "You will hear a lawyer giving a talk to students about mergers and acquisitions.",
+    "clips": [{ "segments": [
+      { "speaker": "Lawyer", "voice": "bm_fable", "text": "When students think about M&A, they tend to picture the signing ceremony: the champagne, the handshakes. In reality, the most important work happens months earlier, during due diligence. That's when the buyer's advisers go through the target company in detail, looking for anything that might affect the price or the structure of the deal. On a typical mid-sized transaction, the data room might contain anywhere between five and twenty thousand documents. Inevitably, you'll find problems. The question is what you do with them. Some issues will be reflected in a lower price; others will be dealt with through warranties, which are statements about the state of the business that the seller promises are true. For known risks, though, buyers usually insist on a specific indemnity, which gives them a pound-for-pound recovery if the risk materialises. The final piece of the puzzle is the disclosure letter, in which the seller lists exceptions to the warranties." }
+    ] }],
+    "text": "The most important work in M&A usually happens during {{1}}.\nA typical data room may contain up to {{2}} documents.\nStatements about the state of the business are called {{3}}.\nFor known risks, buyers usually ask for a specific {{4}}.\nThe seller lists exceptions to the warranties in the {{5}}.",
+    "gaps": [
+      { "accepted": ["due diligence"], "explanation": "El trabajo clave ocurre meses antes, durante la due diligence." },
+      { "accepted": ["twenty thousand", "20,000", "20000", "20 thousand"], "explanation": "Entre cinco mil y veinte mil documentos." },
+      { "accepted": ["warranties"], "explanation": "Las «warranties» son manifestaciones sobre el estado del negocio que el vendedor garantiza." },
+      { "accepted": ["indemnity"], "explanation": "Para riesgos conocidos se pide una indemnidad específica, con recuperación libra por libra." },
+      { "accepted": ["disclosure letter"], "explanation": "En la carta de revelación (disclosure letter) el vendedor enumera las excepciones." }
+    ]
+  },
+  {
+    "id": "l-sentence-0006",
+    "type": "l-sentence",
+    "level": "C1",
+    "source": "bank",
+    "context": "You will hear a researcher talking about urban trees.",
+    "clips": [{ "segments": [
+      { "speaker": "Researcher", "voice": "af_nicole", "text": "Over the past five years, our team has been measuring the effect of street trees on summer temperatures in three European cities. The headline finding is that a street with mature trees can be up to six degrees cooler at pavement level than a similar street without them. That's not just a matter of comfort; during heatwaves, it can be the difference between life and death for elderly residents. But the benefits go well beyond temperature. Trees absorb rainwater, which reduces the risk of flash flooding, and there's growing evidence of benefits for mental health. The challenge is that young trees take a long time to deliver these effects. A newly planted sapling may need twenty or thirty years before it provides meaningful shade. So our main recommendation to city councils is simple: protecting the trees you already have is at least as important as planting new ones." }
+    ] }],
+    "text": "The research was carried out in {{1}} European cities.\nStreets with mature trees can be up to {{2}} cooler.\nTrees reduce the risk of {{3}}.\nNew trees may take {{4}} years to provide real shade.\nThe researchers recommend that councils focus on {{5}} trees.",
+    "gaps": [
+      { "accepted": ["three", "3"], "explanation": "«In three European cities»." },
+      { "accepted": ["six degrees", "6 degrees", "six", "6"], "explanation": "Hasta seis grados más frescas a nivel de acera." },
+      { "accepted": ["flash flooding", "flooding", "floods", "flash floods"], "explanation": "Absorben el agua de lluvia y reducen el riesgo de inundaciones repentinas." },
+      { "accepted": ["twenty or thirty", "20 or 30", "twenty to thirty", "20 to 30", "20-30"], "explanation": "Un árbol joven puede necesitar veinte o treinta años." },
+      { "accepted": ["protecting existing", "protecting", "existing", "protecting the existing"], "explanation": "Recomiendan proteger los árboles que ya existen tanto como plantar nuevos." }
+    ]
+  },
+  {
+    "id": "l-sentence-0007",
+    "type": "l-sentence",
+    "level": "C1",
+    "source": "bank",
+    "context": "You will hear a businessman talking about how he started his company.",
+    "clips": [{ "segments": [
+      { "speaker": "Man", "voice": "am_michael", "text": "I started the business from my spare bedroom in 2015 with savings of about eight thousand dollars. The idea came from my own frustration: I was a keen cyclist, and I couldn't find a decent waterproof bag that didn't look like it belonged on a building site. The first hundred bags I made by hand, and I sold them at weekend markets. What really changed things was a review in an outdoor magazine. Overnight, we had orders from all over the country, and I had to find a manufacturer fast. That was the hardest period, because I'd never managed suppliers before and I made a lot of mistakes with quality. Today we employ forty people, and around sixty percent of our sales come from overseas. If I had to do it again, I'd spend far less time perfecting the product and far more time talking to customers." }
+    ] }],
+    "text": "He started the business with savings of about {{1}}.\nHe first sold his bags at {{2}}.\nThe business grew quickly after a {{3}} in a magazine.\nAt first, he had problems with the {{4}} of the products.\nAbout {{5}} of sales now come from abroad.",
+    "gaps": [
+      { "accepted": ["eight thousand dollars", "$8,000", "8000 dollars", "8,000 dollars", "$8000", "eight thousand"], "explanation": "Empezó con unos ahorros de ocho mil dólares." },
+      { "accepted": ["weekend markets", "markets"], "explanation": "Vendía las primeras bolsas en mercadillos de fin de semana." },
+      { "accepted": ["review"], "explanation": "Lo que cambió todo fue una reseña en una revista." },
+      { "accepted": ["quality"], "explanation": "Cometió muchos errores con la calidad al gestionar proveedores." },
+      { "accepted": ["sixty percent", "60 percent", "60%", "sixty per cent", "60 per cent"], "explanation": "Alrededor del sesenta por ciento de las ventas son del extranjero." }
+    ]
+  },
+  {
+    "id": "l-sentence-0008",
+    "type": "l-sentence",
+    "level": "C1",
+    "source": "bank",
+    "reserved": true,
+    "context": "You will hear a talk about arbitration in international business disputes.",
+    "clips": [{ "segments": [
+      { "speaker": "Speaker", "voice": "bf_emma", "text": "Why do so many international businesses choose arbitration rather than going to court? The first reason is neutrality. Neither party wants to litigate in the other's home courts, so they agree on a neutral venue, such as London, Paris or Singapore. The second is confidentiality. Court proceedings are generally public, whereas arbitration hearings take place in private, which matters a great deal when trade secrets are involved. But the decisive factor, for many companies, is enforcement. Thanks to the New York Convention, an arbitral award can be enforced in more than one hundred and seventy countries, which is something no national court judgment can match. The main drawback is that the right of appeal is extremely limited. If the tribunal gets it wrong, there's usually very little you can do about it." }
+    ] }],
+    "text": "Parties choose a neutral {{1}} for arbitration.\nUnlike court cases, arbitration hearings are held {{2}}.\nFor many companies, the most important factor is {{3}}.\nAwards can be enforced in over {{4}} countries.\nThe main disadvantage is the limited {{5}}.",
+    "gaps": [
+      { "accepted": ["venue", "place", "location", "seat"], "explanation": "Acuerdan una sede neutral como Londres, París o Singapur." },
+      { "accepted": ["in private", "privately"], "explanation": "Las audiencias de arbitraje son privadas, a diferencia de los juicios." },
+      { "accepted": ["enforcement"], "explanation": "«The decisive factor, for many companies, is enforcement»." },
+      { "accepted": ["170", "hundred and seventy", "one hundred seventy"], "explanation": "Gracias al Convenio de Nueva York, en más de ciento setenta países." },
+      { "accepted": ["right of appeal", "appeal", "appeals"], "explanation": "El derecho a recurrir es muy limitado." }
+    ]
+  },
+  {
+    "id": "l-sentence-0009",
+    "type": "l-sentence",
+    "level": "C2",
+    "source": "bank",
+    "context": "You will hear a psychologist talking about decision-making.",
+    "clips": [{ "segments": [
+      { "speaker": "Psychologist", "voice": "am_fenrir", "text": "We tend to assume that more information leads to better decisions. Up to a point, that's true. But beyond a certain threshold, additional data doesn't improve our judgement; it merely increases our confidence in it, which is a rather different thing. In one well-known study, horse-racing handicappers were given progressively more information about each race. Their accuracy barely changed, but their confidence rose steadily. The same pattern has since been observed among doctors, investors and, I'm sorry to say, judges. One practical remedy is what's sometimes called a pre-mortem. Before committing to a decision, the team imagines that it has already failed and works backwards to explain why. It sounds gloomy, but it legitimises dissent, and it surfaces risks that people were reluctant to mention." }
+    ] }],
+    "text": "Beyond a certain point, more information mainly increases our {{1}}.\nThe well-known study involved horse-racing {{2}}.\nThe same pattern has been found among doctors, investors and {{3}}.\nIn a pre-mortem, a team imagines that a decision has {{4}}.\nThis technique helps to bring hidden {{5}} to light.",
+    "gaps": [
+      { "accepted": ["confidence"], "explanation": "Más datos no mejoran el juicio; solo aumentan la confianza en él." },
+      { "accepted": ["handicappers"], "explanation": "El estudio se hizo con «handicappers» de carreras de caballos (pronosticadores)." },
+      { "accepted": ["judges"], "explanation": "«Doctors, investors and, I'm sorry to say, judges»." },
+      { "accepted": ["already failed", "failed"], "explanation": "Se imagina que la decisión ya ha fracasado y se trabaja hacia atrás." },
+      { "accepted": ["risks"], "explanation": "Saca a la luz riesgos que la gente no se atrevía a mencionar." }
+    ]
+  },
+  {
+    "id": "l-sentence-0010",
+    "type": "l-sentence",
+    "level": "C2",
+    "source": "bank",
+    "context": "You will hear a corporate lawyer talking about shareholder agreements.",
+    "clips": [{ "segments": [
+      { "speaker": "Lawyer", "voice": "bf_isabella", "text": "When founders set up a company together, the shareholder agreement is often treated as a formality, something to sign and file away. That's a mistake, because its real function is to govern what happens when relationships deteriorate. Three provisions matter most. The first is the deadlock mechanism. In a fifty-fifty company, if the two shareholders can't agree, the business can grind to a halt, so you need a way out, such as a so-called Russian roulette clause, where one party names a price and the other must either buy or sell at it. The second is drag-along rights, which allow a majority to force the minority to sell on the same terms if a buyer wants the whole company. And the third, which is the most frequently neglected, is the leaver provisions: what happens to the shares of a founder who walks away in the early years. Get those wrong, and someone who left after six months can end up owning a third of a very valuable business." }
+    ] }],
+    "text": "The real purpose of a shareholder agreement is to deal with situations where relationships {{1}}.\nIn a fifty-fifty company, disagreement can cause {{2}}.\nUnder one deadlock clause, a party names a {{3}}.\nDrag-along rights let a majority force the minority to {{4}}.\nThe most frequently neglected provisions are the {{5}} provisions.",
+    "gaps": [
+      { "accepted": ["deteriorate", "break down", "go wrong"], "explanation": "Su función real es regular qué pasa cuando las relaciones se deterioran." },
+      { "accepted": ["deadlock", "a deadlock"], "explanation": "Si los dos socios al cincuenta por ciento no se ponen de acuerdo, se produce un bloqueo." },
+      { "accepted": ["price"], "explanation": "En la cláusula «Russian roulette», una parte fija un precio y la otra compra o vende a ese precio." },
+      { "accepted": ["sell"], "explanation": "El derecho de arrastre obliga a la minoría a vender en las mismas condiciones." },
+      { "accepted": ["leaver"], "explanation": "Las cláusulas de «leaver» (qué pasa con las acciones de un fundador que se marcha) son las más olvidadas." }
+    ]
+  }
+]
