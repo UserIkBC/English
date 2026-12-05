@@ -1,69 +1,20 @@
-import Image from "next/image";
-import styles from "./page.module.css";
+import { LargeTitle, SectionLabel } from "@/components/ui/LargeTitle";
+import { GroupedList } from "@/components/ui/GroupedList";
 
-export default function Home() {
+export default function HoyPage() {
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>
-            To get started, edit the{" "}
-            <code className={styles.code}>page.tsx</code> file.
-          </h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+    <main className="page">
+      <LargeTitle title="Buenos días, Iker" subtitle="Un poco cada día. El C1 está más cerca de lo que parece." />
+      <SectionLabel>Linguaskill</SectionLabel>
+      <GroupedList>
+        <GroupedList.Row href="/examen" icon="check" label="Practicar Reading" sub="9 tipos de tarea del examen" />
+      </GroupedList>
+      <SectionLabel>Próximamente</SectionLabel>
+      <GroupedList>
+        <GroupedList.Row icon="book" label="Historia del día" />
+        <GroupedList.Row icon="cards" label="Repaso de vocabulario" />
+        <GroupedList.Row icon="scale" label="Legal English" />
+      </GroupedList>
+    </main>
   );
 }
