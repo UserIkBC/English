@@ -4,7 +4,7 @@ import { validateBank } from "./validate";
 import { getReadingItems } from "./load";
 
 describe("banco de Reading", () => {
-  const report = validateBank();
+  const report = validateBank("reading");
 
   it("existe un archivo por cada tipo", () => {
     expect(report.files.map((f) => f.type).sort()).toEqual(READING_TYPES.map((t) => t.id).sort());

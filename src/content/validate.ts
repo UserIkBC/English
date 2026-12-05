@@ -1,6 +1,8 @@
 import { readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
+import type { z } from "zod";
 import { readingItemSchema, type Level } from "./schema/reading";
+import { listeningItemSchema } from "./schema/listening";
 
 export type BankReport = {
   files: { type: string; count: number; levels: Partial<Record<Level, number>> }[];
@@ -9,12 +11,19 @@ export type BankReport = {
   wrongType: string[];
 };
 
-/** Valida todos los archivos de content/reading. Lo usan el test del banco y el script validate:content. */
-export function validateBank(dir = path.join(process.cwd(), "content", "reading")): BankReport {
+const SECTIONS = {
+  reading: readingItemSchema,
+  listening: listeningItemSchema,
+} as const;
+
+/** Valida los archivos de content/<sección>. Lo usan los tests del banco y el script validate:content. */
+export function validateBank(section: keyof typeof SECTIONS = "reading", root = path.join(process.cwd(), "content")): BankReport {
+  const dir = path.join(root, section);
+  const schema: z.ZodType<{ id: string; type: string; level: Level }> = SECTIONS[section];
   const report: BankReport = { files: [], errors: [], duplicateIds: [], wrongType: [] };
   const seen = new Set<string>();
 
-  for (const file of readdirSync(dir).filter((f) => f.endsWith(".json")).sort()) {
+  for (const file of readdirSync(dir).filter((f) => f.endsWith(".json") && f !== "audio-manifest.json").sort()) {
     const type = file.replace(/\.json$/, "");
     let raw: unknown;
     try {
@@ -29,7 +38,7 @@ export function validateBank(dir = path.join(process.cwd(), "content", "reading"
     }
     const levels: Partial<Record<Level, number>> = {};
     raw.forEach((item, i) => {
-      const parsed = readingItemSchema.safeParse(item);
+      const parsed = schema.safeParse(item);
       const id = (item as { id?: string })?.id ?? `#${i}`;
       if (!parsed.success) {
         const issues = parsed.error.issues.map((x) => `${x.path.join(".")}: ${x.message}`).join("; ");

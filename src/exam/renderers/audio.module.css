@@ -1,0 +1,142 @@
+.player {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  background: var(--surface);
+  border: 0.5px solid var(--hair);
+  border-radius: var(--radius-card);
+  padding: var(--space-3) var(--space-4);
+  margin-bottom: var(--space-3);
+}
+
+.play {
+  flex: none;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: none;
+  background: var(--accent);
+  color: var(--on-accent);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.play:disabled {
+  background: var(--track);
+  color: var(--text-3);
+  cursor: default;
+}
+
+.play:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.body {
+  flex: 1;
+  min-width: 0;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-2);
+  font-size: 15px;
+}
+
+.label {
+  font-weight: 600;
+}
+
+.time {
+  font-variant-numeric: tabular-nums;
+  color: var(--text-2);
+  font-size: 13px;
+}
+
+.track {
+  height: 4px;
+  border-radius: 2px;
+  background: var(--track);
+  margin: var(--space-2) 0;
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  background: var(--accent);
+}
+
+.fill[data-tts] {
+  transition: width 30s linear;
+}
+
+.status {
+  font-size: 12px;
+  color: var(--text-3);
+}
+
+.note {
+  color: var(--text-3);
+}
+
+.transcript {
+  margin-top: var(--space-4);
+  font-size: 15px;
+}
+
+.transcript summary {
+  cursor: pointer;
+  color: var(--accent);
+  min-height: 44px;
+  line-height: 44px;
+}
+
+.transcript p {
+  margin: 0 0 var(--space-3);
+  line-height: 1.55;
+  font-family: var(--font-serif);
+}
+
+.speaker {
+  font-family: var(--font-sans, inherit);
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--text-2);
+  margin-right: var(--space-2);
+}
+
+.context {
+  font-size: 16px;
+  color: var(--text);
+  margin: 0 0 var(--space-4);
+  font-style: italic;
+}
+
+.optionList {
+  list-style: none;
+  margin: 0 0 var(--space-4);
+  padding: 0;
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+.optionList li {
+  display: flex;
+  gap: var(--space-2);
+  margin-bottom: var(--space-2);
+}
+
+.optionLetter {
+  flex: none;
+  font-weight: 600;
+  color: var(--accent-3);
+  width: 1.2em;
+}
+
+.letters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}

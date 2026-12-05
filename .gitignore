@@ -49,3 +49,6 @@ playwright-report
 
 .vercel
 .env*
+
+# audio temporal del generador
+.audio-tmp.wav

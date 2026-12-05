@@ -64,18 +64,18 @@ export type ReadingType = (typeof READING_TYPES)[number]["id"];
 const TYPE_IDS = READING_TYPES.map((t) => t.id) as [ReadingType, ...ReadingType[]];
 export const readingTypeSchema = z.enum(TYPE_IDS);
 
-const common = {
+export const common = {
   id: z.string().regex(/^[a-z0-9-]+$/),
   level: z.enum(LEVELS),
   reserved: z.boolean().optional(),
   source: z.literal("bank"),
 };
 
-const str = z.string().min(1);
-const options = (min: number, max: number) => z.array(str).min(min).max(max);
+export const str = z.string().min(1);
+export const options = (min: number, max: number) => z.array(str).min(min).max(max);
 
 /** Comprueba que el texto contiene exactamente {{1}}..{{n}}, cada uno una vez. */
-function checkMarkers(text: string, n: number, ctx: z.RefinementCtx, path: string) {
+export function checkMarkers(text: string, n: number, ctx: z.RefinementCtx, path: string) {
   const found = [...text.matchAll(/\{\{(\d+)\}\}/g)].map((m) => Number(m[1]));
   const expected = Array.from({ length: n }, (_, i) => i + 1);
   const sorted = [...found].sort((a, b) => a - b);
@@ -84,7 +84,7 @@ function checkMarkers(text: string, n: number, ctx: z.RefinementCtx, path: strin
   }
 }
 
-function inRange(value: number, len: number, ctx: z.RefinementCtx, path: (string | number)[]) {
+export function inRange(value: number, len: number, ctx: z.RefinementCtx, path: (string | number)[]) {
   if (!Number.isInteger(value) || value < 0 || value >= len) {
     ctx.addIssue({ code: "custom", path, message: "Respuesta fuera de rango" });
   }

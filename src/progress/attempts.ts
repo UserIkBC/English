@@ -1,4 +1,5 @@
-import { READING_TYPES, type Level, type ReadingType } from "@/content/schema/reading";
+import { READING_TYPES, type Level } from "@/content/schema/reading";
+import type { ExamType } from "@/content/schema/exam";
 import { getDb, newUid, resetDb } from "./db";
 
 export type Attempt = {
@@ -6,7 +7,7 @@ export type Attempt = {
   /** Identificador único del intento (también en la cuenta). */
   uid?: string;
   itemId: string;
-  type: ReadingType;
+  type: ExamType;
   level: Level;
   correct: number;
   total: number;
@@ -41,9 +42,12 @@ export async function getAttempts(): Promise<Attempt[]> {
   }
 }
 
-export function statsByType(attempts: Attempt[]): Record<ReadingType, { items: number; accuracy: number | null }> {
-  const out = {} as Record<ReadingType, { items: number; accuracy: number | null }>;
-  for (const t of READING_TYPES) {
+export function statsByType(
+  attempts: Attempt[],
+  types: readonly { id: ExamType }[] = READING_TYPES,
+): Record<string, { items: number; accuracy: number | null }> {
+  const out = {} as Record<string, { items: number; accuracy: number | null }>;
+  for (const t of types) {
     const mine = attempts.filter((a) => a.type === t.id);
     const total = mine.reduce((n, a) => n + a.total, 0);
     const correct = mine.reduce((n, a) => n + a.correct, 0);

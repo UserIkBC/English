@@ -1,4 +1,4 @@
-import type { ReadingItem } from "@/content/schema/reading";
+import type { ExamItem } from "@/content/schema/exam";
 
 /**
  * Respuesta del usuario:
@@ -21,28 +21,36 @@ export function normalizeOpenAnswer(s: string): string {
 }
 
 /** Respuestas correctas por parte (índices) para los tipos de elección. */
-function expectedIndices(item: ReadingItem): number[] {
+function expectedIndices(item: ExamItem): number[] {
   switch (item.type) {
     case "r-short-mc":
     case "r-gap-mc-1":
+    case "l-mc-1":
       return [item.answer];
     case "r-gap-mc-5":
       return item.gaps.map((g) => g.answer);
     case "r-mc-5":
     case "r-mc-2":
+    case "l-mc-2":
+    case "l-mc-5":
       return item.questions.map((q) => q.answer);
+    case "l-match-1":
+      return item.answers;
+    case "l-match-2":
+      return [...item.tasks[0].answers, ...item.tasks[1].answers];
     case "r-missing-para":
     case "r-missing-sentence":
       return item.answers;
     case "r-multi-match":
       return item.prompts.map((p) => p.answer);
     case "r-open-gap-5":
-      throw new Error("r-open-gap-5 no usa índices");
+    case "l-sentence":
+      throw new Error(`${item.type} no usa índices`);
   }
 }
 
-export function partCount(item: ReadingItem): number {
-  return item.type === "r-open-gap-5" ? item.gaps.length : expectedIndices(item).length;
+export function partCount(item: ExamItem): number {
+  return item.type === "r-open-gap-5" || item.type === "l-sentence" ? item.gaps.length : expectedIndices(item).length;
 }
 
 function asArray(response: ReadingResponse, n: number): (number | string | null)[] {
@@ -50,11 +58,11 @@ function asArray(response: ReadingResponse, n: number): (number | string | null)
   return n === 1 ? [response] : Array(n).fill(null);
 }
 
-export function grade(item: ReadingItem, response: ReadingResponse): GradeResult {
+export function grade(item: ExamItem, response: ReadingResponse): GradeResult {
   const n = partCount(item);
   const given = asArray(response, n);
   let perPart: boolean[];
-  if (item.type === "r-open-gap-5") {
+  if (item.type === "r-open-gap-5" || item.type === "l-sentence") {
     perPart = item.gaps.map((g, i) => {
       const v = given[i];
       if (typeof v !== "string") return false;
@@ -67,7 +75,7 @@ export function grade(item: ReadingItem, response: ReadingResponse): GradeResult
   return { correct: perPart.filter(Boolean).length, total: n, perPart };
 }
 
-export function isComplete(item: ReadingItem, response: ReadingResponse): { complete: boolean; missing: number[] } {
+export function isComplete(item: ExamItem, response: ReadingResponse): { complete: boolean; missing: number[] } {
   const n = partCount(item);
   const given = asArray(response, n);
   const missing: number[] = [];

@@ -1,10 +1,11 @@
-import type { Level, ReadingType } from "@/content/schema/reading";
+import type { Level } from "@/content/schema/reading";
+import type { ExamType } from "@/content/schema/exam";
 import { getDb } from "./db";
 
 export type RemoteAttempt = {
   uid: string;
   itemId: string;
-  type: ReadingType;
+  type: ExamType;
   level: Level;
   correct: number;
   total: number;

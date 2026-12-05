@@ -59,3 +59,31 @@ describe("isComplete", () => {
     expect(isComplete(item("r-short-mc"), null)).toEqual({ complete: false, missing: [1] });
   });
 });
+
+describe("grade · Listening", async () => {
+  const { listeningItemSchema } = await import("@/content/schema/listening");
+  const { validListening } = await import("@/test/listeningFixtures");
+  const l = (k: keyof typeof validListening) => listeningItemSchema.parse(validListening[k]);
+
+  it("audio corto: una respuesta", () => {
+    expect(grade(l("l-mc-1"), 2)).toEqual({ correct: 1, total: 1, perPart: [true] });
+    expect(isComplete(l("l-mc-1"), null).complete).toBe(false);
+  });
+
+  it("completar frases: acepta mayúsculas y espacios de más", () => {
+    const r = grade(l("l-sentence"), [" Three  Words here. ", "x", "", "y", "X"]);
+    expect(r.perPart).toEqual([true, true, false, false, true]);
+    expect(isComplete(l("l-sentence"), ["a", "", "b", "c", "d"]).missing).toEqual([2]);
+  });
+
+  it("emparejar 5 hablantes y 3 hablantes × 2 tareas", () => {
+    expect(grade(l("l-match-1"), [3, 0, 7, 2, 5]).correct).toBe(4);
+    const r = grade(l("l-match-2"), [4, 0, 2, 1, 3, 4]);
+    expect(r.total).toBe(6);
+    expect(r.perPart).toEqual([true, true, true, true, true, false]);
+  });
+
+  it("audio largo: 5 preguntas", () => {
+    expect(grade(l("l-mc-5"), [0, 1, 2, 0, 0]).correct).toBe(4);
+  });
+});

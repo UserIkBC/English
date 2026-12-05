@@ -18,3 +18,23 @@ const ALL: ReadingItem[] = z
 export function getReadingItems(type?: ReadingType): ReadingItem[] {
   return type ? ALL.filter((i) => i.type === type) : ALL;
 }
+
+import { listeningItemSchema, type ListeningItem, type ListeningType } from "./schema/listening";
+import { audioUrls, type AudioManifest } from "./audio";
+import lMc1 from "../../content/listening/l-mc-1.json";
+import lMc2 from "../../content/listening/l-mc-2.json";
+import lMc5 from "../../content/listening/l-mc-5.json";
+import lSentence from "../../content/listening/l-sentence.json";
+import lMatch1 from "../../content/listening/l-match-1.json";
+import lMatch2 from "../../content/listening/l-match-2.json";
+import manifest from "../../content/listening/audio-manifest.json";
+
+const LISTENING: ListeningItem[] = z
+  .array(listeningItemSchema)
+  .parse([...lMc1, ...lMc2, ...lMc5, ...lSentence, ...lMatch1, ...lMatch2])
+  .map((it) => ({ ...it, audio: audioUrls(it, manifest as AudioManifest) }));
+
+/** Ejercicios de Listening con la URL de su audio (o null si aún no se ha generado). */
+export function getListeningItems(type?: ListeningType): ListeningItem[] {
+  return type ? LISTENING.filter((i) => i.type === type) : LISTENING;
+}

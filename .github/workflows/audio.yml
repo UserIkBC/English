@@ -1,0 +1,58 @@
+# Genera los MP3 de Listening con Kokoro cuando cambian los guiones.
+# Gratis: el repositorio es público y GitHub no cobra estos minutos.
+name: Audio de Listening
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "content/listening/**"
+      - "!content/listening/audio-manifest.json"
+      - "scripts/generate-audio.ts"
+      - "src/content/audio.ts"
+      - ".github/workflows/audio.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: audio
+  cancel-in-progress: false
+
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Instalar dependencias y Kokoro
+        run: |
+          npm ci
+          npm install --no-save kokoro-js@1.2.1
+          command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+
+      - name: Caché del modelo de voz
+        uses: actions/cache@v4
+        with:
+          path: node_modules/@huggingface/transformers/.cache
+          key: kokoro-82m-q8-v1
+
+      - name: Generar audio
+        run: npx tsx scripts/generate-audio.ts
+
+      - name: Guardar los audios en el repositorio
+        run: |
+          git config user.name "UserIkBC"
+          git config user.email "352790445+UserIkBC@users.noreply.github.com"
+          git add -A public/audio/listening content/listening/audio-manifest.json
+          if git diff --cached --quiet; then echo "Nada nuevo"; exit 0; fi
+          git commit -m "audio: Listening generado con Kokoro"
+          git pull --rebase origin main
+          git push origin HEAD:main

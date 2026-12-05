@@ -1,4 +1,6 @@
-import type { Level, ReadingItem } from "@/content/schema/reading";
+import type { Level } from "@/content/schema/reading";
+
+type Pickable = { id: string; level: Level; reserved?: boolean };
 import type { Attempt } from "@/progress/attempts";
 
 /**
@@ -6,11 +8,11 @@ import type { Attempt } from "@/progress/attempts";
  * Orden: no vistos (al azar) → si todos vistos, peor último resultado y, a igualdad, el más antiguo.
  * Los ítems reservados para simulacros nunca se ofrecen.
  */
-export function pickNext(
-  items: ReadingItem[],
+export function pickNext<T extends Pickable>(
+  items: T[],
   attempts: Attempt[],
   opts: { level?: Level; excludeId?: string },
-): { item: ReadingItem | null; cycled: boolean } {
+): { item: T | null; cycled: boolean } {
   const pool = items.filter((i) => !i.reserved && (!opts.level || i.level === opts.level));
   if (pool.length === 0) return { item: null, cycled: false };
 
@@ -25,7 +27,7 @@ export function pickNext(
   const unseen = candidates.filter((i) => !last.has(i.id));
   if (unseen.length > 0) return { item: randomOf(unseen), cycled: false };
 
-  const score = (i: ReadingItem) => {
+  const score = (i: T) => {
     const a = last.get(i.id)!;
     return { ratio: a.total ? a.correct / a.total : 0, at: a.at };
   };

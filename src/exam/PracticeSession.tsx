@@ -1,24 +1,25 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
-import { LEVELS, type Level, type ReadingItem, type ReadingType } from "@/content/schema/reading";
+import { LEVELS, type Level } from "@/content/schema/reading";
+import type { ExamItem, ExamType } from "@/content/schema/exam";
 import { getAttempts, recordAttempt, storageAvailable, type Attempt } from "@/progress/attempts";
 import { Button } from "@/components/ui/Button";
 import { grade, isComplete, partCount, type GradeResult, type ReadingResponse } from "./grade";
 import { pickNext } from "./pick";
-import { ReadingRenderer } from "./renderers/ReadingRenderer";
+import { ExamRenderer } from "./renderers/ExamRenderer";
 import styles from "./renderers/exam.module.css";
 import session from "./PracticeSession.module.css";
 
-const GAP_TYPES: ReadingType[] = ["r-gap-mc-5", "r-open-gap-5", "r-missing-para", "r-missing-sentence"];
-const SINGLE_TYPES: ReadingType[] = ["r-short-mc", "r-gap-mc-1"];
+const GAP_TYPES: ExamType[] = ["r-gap-mc-5", "r-open-gap-5", "r-missing-para", "r-missing-sentence", "l-sentence"];
+const SINGLE_TYPES: ExamType[] = ["r-short-mc", "r-gap-mc-1", "l-mc-1"];
 
 function listJoin(nums: number[]): string {
   return nums.length === 1 ? String(nums[0]) : `${nums.slice(0, -1).join(", ")} y ${nums[nums.length - 1]}`;
 }
 
 /** Mensaje en línea cuando faltan respuestas antes de comprobar. */
-export function missingMessage(type: ReadingType, missing: number[]): string {
+export function missingMessage(type: ExamType, missing: number[]): string {
   if (SINGLE_TYPES.includes(type)) return "Elige una respuesta antes de comprobar.";
   const gap = GAP_TYPES.includes(type);
   let body: string;
@@ -29,18 +30,18 @@ export function missingMessage(type: ReadingType, missing: number[]): string {
   return `Responde ${body} antes de comprobar.`;
 }
 
-export function emptyResponse(item: ReadingItem): ReadingResponse {
+export function emptyResponse(item: ExamItem): ReadingResponse {
   if (SINGLE_TYPES.includes(item.type)) return null;
   const n = partCount(item);
-  return item.type === "r-open-gap-5" ? Array(n).fill("") : Array(n).fill(null);
+  return item.type === "r-open-gap-5" || item.type === "l-sentence" ? Array(n).fill("") : Array(n).fill(null);
 }
 
-export function PracticeSession({ type, items }: { type: ReadingType; items: ReadingItem[] }) {
+export function PracticeSession({ type, items }: { type: ExamType; items: ExamItem[] }) {
   const [ready, setReady] = useState(false);
   const [canSave, setCanSave] = useState(true);
   const [attempts, setAttempts] = useState<Attempt[]>([]);
   const [level, setLevel] = useState<Level | undefined>(undefined);
-  const [item, setItem] = useState<ReadingItem | null>(null);
+  const [item, setItem] = useState<ExamItem | null>(null);
   const [cycled, setCycled] = useState(false);
   const [response, setResponse] = useState<ReadingResponse>(null);
   const [result, setResult] = useState<GradeResult | null>(null);
@@ -127,7 +128,7 @@ export function PracticeSession({ type, items }: { type: ReadingType; items: Rea
             </p>
           )}
           <p className={session.meta}>Nivel {item.level}</p>
-          <ReadingRenderer key={item.id} item={item} response={response} onChange={(r) => { setResponse(r); setError(null); }} result={result} />
+          <ExamRenderer key={item.id} item={item} response={response} onChange={(r) => { setResponse(r); setError(null); }} result={result} />
 
           <div className={session.actions}>
             {error && (

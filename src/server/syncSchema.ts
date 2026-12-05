@@ -1,10 +1,11 @@
 import { z } from "zod";
-import { LEVELS, READING_TYPES } from "@/content/schema/reading";
+import { LEVELS } from "@/content/schema/reading";
+import { EXAM_TYPE_IDS } from "@/content/schema/exam";
 
 const attempt = z.object({
   uid: z.string().min(8).max(64),
   itemId: z.string().min(1).max(80),
-  type: z.enum(READING_TYPES.map((t) => t.id) as [string, ...string[]]),
+  type: z.enum(EXAM_TYPE_IDS),
   level: z.enum(LEVELS),
   correct: z.number().int().min(0).max(100),
   total: z.number().int().min(0).max(100),
