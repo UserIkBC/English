@@ -1,0 +1,32 @@
+// Crea o actualiza las tablas en la base de datos.
+// Uso: npm run db:migrate (lee DATABASE_URL de .env.local)
+import { getMigrations } from "better-auth/db/migration";
+import { authOptions } from "../src/server/auth";
+import { pool } from "../src/server/db";
+
+async function main() {
+  const { toBeCreated, toBeAdded, runMigrations } = await getMigrations(authOptions);
+  console.log(`Better Auth: ${toBeCreated.length} tablas nuevas, ${toBeAdded.length} con campos nuevos`);
+  await runMigrations();
+
+  await pool.query(`
+    create table if not exists attempt (
+      id text primary key,
+      user_id text not null references "user"(id) on delete cascade,
+      item_id text not null,
+      type text not null,
+      level text not null,
+      correct int not null,
+      total int not null,
+      at bigint not null
+    );
+    create index if not exists attempt_user_idx on attempt (user_id);
+  `);
+  console.log("Tabla attempt lista");
+  await pool.end();
+}
+
+main().catch((e) => {
+  console.error(e);
+  process.exit(1);
+});

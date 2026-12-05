@@ -18,6 +18,18 @@
   display: none;
 }
 
+/* La cuenta va al pie de la barra lateral; en el móvil se llega desde Hoy. */
+.account {
+  display: none !important;
+}
+
+@media (min-width: 900px) {
+  .account {
+    display: flex !important;
+    margin-top: auto;
+  }
+}
+
 .item {
   display: flex;
   flex-direction: column;

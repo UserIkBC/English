@@ -1,8 +1,10 @@
 import { READING_TYPES, type Level, type ReadingType } from "@/content/schema/reading";
-import { getDb, resetDb } from "./db";
+import { getDb, newUid, resetDb } from "./db";
 
 export type Attempt = {
   id?: number;
+  /** Identificador único del intento (también en la cuenta). */
+  uid?: string;
   itemId: string;
   type: ReadingType;
   level: Level;
@@ -15,11 +17,14 @@ export async function storageAvailable(): Promise<boolean> {
   return (await getDb()) !== null;
 }
 
-export async function recordAttempt(a: Omit<Attempt, "id">): Promise<boolean> {
+export const ATTEMPT_RECORDED = "english:attempt-recorded";
+
+export async function recordAttempt(a: Omit<Attempt, "id" | "uid">): Promise<boolean> {
   try {
     const db = await getDb();
     if (!db) return false;
-    await db.attempts.add(a);
+    await db.attempts.add({ ...a, uid: newUid() });
+    if (typeof window !== "undefined") window.dispatchEvent(new Event(ATTEMPT_RECORDED));
     return true;
   } catch {
     return false;

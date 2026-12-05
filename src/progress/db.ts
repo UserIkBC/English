@@ -1,12 +1,27 @@
 import Dexie, { type EntityTable } from "dexie";
 import type { Attempt } from "./attempts";
 
+export function newUid(): string {
+  return globalThis.crypto?.randomUUID?.() ?? `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
+}
+
 export class EnglishDB extends Dexie {
   attempts!: EntityTable<Attempt, "id">;
 
   constructor() {
     super("english");
     this.version(1).stores({ attempts: "++id, itemId, type, at" });
+    // v2: identificador único por intento para sincronizar con la cuenta.
+    this.version(2)
+      .stores({ attempts: "++id, &uid, itemId, type, at" })
+      .upgrade((tx) =>
+        tx
+          .table("attempts")
+          .toCollection()
+          .modify((a: Attempt) => {
+            if (!a.uid) a.uid = newUid();
+          }),
+      );
   }
 }
 

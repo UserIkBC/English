@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { getAttempts } from "@/progress/attempts";
 import { readingSummary } from "@/progress/summary";
+import { SYNCED } from "@/account/AccountSync";
 import styles from "./home.module.css";
 
 /** Tarjeta de Linguaskill: aciertos reales en Reading guardados en este dispositivo. */
@@ -11,9 +12,13 @@ export function ExamCard() {
   const [s, setS] = useState<{ done: number; accuracy: number | null } | null>(null);
 
   useEffect(() => {
-    getAttempts()
-      .then((a) => setS(readingSummary(a)))
-      .catch(() => setS({ done: 0, accuracy: null }));
+    const load = () =>
+      getAttempts()
+        .then((a) => setS(readingSummary(a)))
+        .catch(() => setS({ done: 0, accuracy: null }));
+    load();
+    window.addEventListener(SYNCED, load);
+    return () => window.removeEventListener(SYNCED, load);
   }, []);
 
   const pct = s?.accuracy ?? 0;

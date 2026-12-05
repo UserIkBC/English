@@ -1,0 +1,18 @@
+import { expect, test } from "@playwright/test";
+
+test.use({ viewport: { width: 1280, height: 800 } });
+
+test("desde la barra lateral se llega a la cuenta y el formulario valida", async ({ page }) => {
+  await page.goto("/", { waitUntil: "networkidle" });
+  await page.getByRole("link", { name: "Cuenta" }).click();
+  await expect(page).toHaveURL(/\/cuenta$/);
+  await expect(page.getByRole("heading", { name: "Cuenta" })).toBeVisible();
+  await expect(page.getByLabel("Email")).toBeVisible();
+  await page.getByRole("button", { name: "Entrar" }).click();
+  await expect(page.getByRole("main").getByRole("alert")).toHaveText("Escribe tu email y tu contraseña.");
+});
+
+test("sin sesión la API de sincronización se niega", async ({ request }) => {
+  const res = await request.post("/api/sync", { data: { attempts: [] } });
+  expect(res.status()).toBe(401);
+});

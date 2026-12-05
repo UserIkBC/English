@@ -1,0 +1,52 @@
+"use client";
+
+import { useEffect, useRef } from "react";
+import { ATTEMPT_RECORDED } from "@/progress/attempts";
+import { sendToServer, syncAttempts } from "@/progress/sync";
+import { authClient } from "./client";
+
+export const SYNCED = "english:synced";
+const LAST_SYNC = "english:lastSync";
+
+export function lastSync(): number | null {
+  const v = typeof localStorage !== "undefined" ? localStorage.getItem(LAST_SYNC) : null;
+  return v ? Number(v) : null;
+}
+
+/** Con la sesión iniciada, sincroniza al abrir la app, al practicar y al volver a la ventana. */
+export function AccountSync() {
+  const { data } = authClient.useSession();
+  const userId = data?.user.id;
+  const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  useEffect(() => {
+    if (!userId) return;
+    let running = false;
+    const run = async () => {
+      if (running || !navigator.onLine) return;
+      running = true;
+      const r = await syncAttempts(sendToServer);
+      running = false;
+      if (r.ok) {
+        localStorage.setItem(LAST_SYNC, String(Date.now()));
+        window.dispatchEvent(new CustomEvent(SYNCED, { detail: r }));
+      }
+    };
+    const soon = () => {
+      if (timer.current) clearTimeout(timer.current);
+      timer.current = setTimeout(run, 1500);
+    };
+    run();
+    window.addEventListener(ATTEMPT_RECORDED, soon);
+    window.addEventListener("online", run);
+    window.addEventListener("focus", soon);
+    return () => {
+      window.removeEventListener(ATTEMPT_RECORDED, soon);
+      window.removeEventListener("online", run);
+      window.removeEventListener("focus", soon);
+      if (timer.current) clearTimeout(timer.current);
+    };
+  }, [userId]);
+
+  return null;
+}

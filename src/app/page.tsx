@@ -7,7 +7,7 @@ import styles from "@/home/home.module.css";
 export default function HoyPage() {
   return (
     <main className="page">
-      <TodayHeader name="Iker" />
+      <TodayHeader />
       <div className={styles.grid}>
         <article className={`${styles.card} ${styles.story}`}>
           <div className={styles.cover}>

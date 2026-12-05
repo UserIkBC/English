@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import styles from "./AppNav.module.css";
 import { Icon, type IconName } from "./ui/Icon";
+import { AccountLink } from "@/account/AccountLink";
 
 const SECTIONS: { href: string; label: string; short: string; icon: IconName }[] = [
   { href: "/", label: "Hoy", short: "Hoy", icon: "home" },
@@ -42,6 +43,10 @@ export function AppNav() {
           </Link>
         );
       })}
+      <AccountLink
+        className={isActive(pathname, "/cuenta") ? `${styles.item} ${styles.account} ${styles.active}` : `${styles.item} ${styles.account}`}
+        active={isActive(pathname, "/cuenta")}
+      />
     </nav>
   );
 }

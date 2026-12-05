@@ -4,7 +4,7 @@
 // - Datos de navegación interna (RSC): nunca se guardan. Sin conexión fallan,
 //   y Next.js recurre entonces a una navegación completa, que sí sale de la caché.
 // - Recursos estáticos (/_next/static, iconos): caché primero y actualización en segundo plano.
-const VERSION = "v3";
+const VERSION = "v4";
 const PAGES = `pages-${VERSION}`;
 const ASSETS = `assets-${VERSION}`;
 const READING_TYPES = [
@@ -25,6 +25,7 @@ const SHELL = [
   "/vocab",
   "/notas",
   "/legal",
+  "/cuenta",
   ...READING_TYPES.map((t) => `/examen/reading/${t}`),
 ];
 
@@ -96,6 +97,9 @@ self.addEventListener("fetch", (event) => {
     );
     return;
   }
+
+  // API (cuenta y sincronización): siempre red, nunca caché.
+  if (url.pathname.startsWith("/api/")) return;
 
   // Navegación interna de Next.js: solo red. Sin conexión, error → navegación completa.
   if (isRsc(req, url)) {

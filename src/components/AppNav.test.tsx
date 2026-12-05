@@ -4,6 +4,8 @@ import { describe, expect, it, vi, beforeEach } from "vitest";
 let pathname = "/";
 vi.mock("next/navigation", () => ({ usePathname: () => pathname }));
 
+vi.mock("@/account/client", () => ({ authClient: { useSession: () => ({ data: null }) } }));
+
 import { AppNav } from "./AppNav";
 
 describe("AppNav", () => {
@@ -20,6 +22,7 @@ describe("AppNav", () => {
       "Legal English",
       "Examen",
       "Notas",
+      "Cuenta",
     ]);
   });
 

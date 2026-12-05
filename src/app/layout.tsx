@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import { AppNav } from "@/components/AppNav";
+import { AccountSync } from "@/account/AccountSync";
 import { RegisterSW } from "@/components/RegisterSW";
 
 export const metadata: Metadata = {
@@ -28,6 +29,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body>
         {children}
         <AppNav />
+        <AccountSync />
         <RegisterSW />
       </body>
     </html>
