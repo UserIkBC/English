@@ -67,11 +67,18 @@
   cursor: default;
 }
 
-.choiceRight {
+.choice.choiceRight,
+.choice.choiceRight[aria-checked] {
   border-color: var(--accent);
+  border-width: 1.5px;
 }
 
-.choiceWrong {
+.choice.choiceRight[aria-checked="true"] {
+  background: var(--accent-soft);
+}
+
+.choice.choiceWrong,
+.choice.choiceWrong[aria-checked="true"] {
   border-color: var(--accent-2);
   background: var(--accent-2-soft);
 }
