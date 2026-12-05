@@ -33,9 +33,13 @@ jobs:
           cache: npm
 
       - name: Instalar dependencias y Kokoro
+        env:
+          # Solo CPU: no descargar los binarios de GPU de onnxruntime.
+          ONNXRUNTIME_NODE_INSTALL_CUDA: skip
+          npm_config_onnxruntime_node_install_cuda: skip
         run: |
           set -o pipefail
-          report() { tail -n 10 "$1" | sed 's/^/::error::/'; exit 1; }
+          report() { echo "::error::Falló: $1"; grep -m 9 'npm error' "$1" | sed 's/^/::error::/'; exit 1; }
           npm ci --no-audit --no-fund > npm-ci.log 2>&1 || report npm-ci.log
           npm install --no-save --no-audit --no-fund --legacy-peer-deps kokoro-js@1.2.1 > npm-kokoro.log 2>&1 || report npm-kokoro.log
           command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
