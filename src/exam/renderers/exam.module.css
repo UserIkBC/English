@@ -1,3 +1,38 @@
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-4);
+}
+
+.passage > :last-child,
+.answers > :last-child {
+  margin-bottom: 0;
+}
+
+.answers > .question:first-child {
+  margin-top: 0;
+}
+
+@media (min-width: 1000px) {
+  .split {
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    gap: var(--space-6);
+    align-items: start;
+  }
+
+  .splitSolo {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 760px;
+  }
+
+  .split:not(.splitSolo) .passage {
+    position: sticky;
+    top: var(--space-5);
+    max-height: calc(100dvh - 2 * var(--space-5));
+    overflow-y: auto;
+  }
+}
+
 .reading {
   font-family: var(--font-serif);
   font-size: 17px;

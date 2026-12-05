@@ -1,5 +1,6 @@
 import styles from "./exam.module.css";
 import { Feedback } from "./Feedback";
+import { Split } from "./Split";
 import type { ReadingItemOf } from "@/content/schema/reading";
 
 type Item = ReadingItemOf<"r-multi-match">;
@@ -17,8 +18,8 @@ export function MatchTable({
 }) {
   const graded = !!perPart;
   return (
-    <>
-      {item.texts.map((t) => (
+    <Split
+      passage={item.texts.map((t) => (
         <section key={t.label} className={styles.card}>
           <h3 className={styles.textTitle}>
             {t.label}
@@ -29,7 +30,7 @@ export function MatchTable({
           </div>
         </section>
       ))}
-      {item.prompts.map((p, i) => (
+      answers={item.prompts.map((p, i) => (
         <div key={i} className={styles.question}>
           <p className={styles.prompt}>
             {i + 1}. {p.text}
@@ -62,6 +63,6 @@ export function MatchTable({
           {perPart && <Feedback ok={perPart[i]} correct={item.texts[p.answer].label} explanation={p.explanation} />}
         </div>
       ))}
-    </>
+    />
   );
 }

@@ -30,6 +30,13 @@
   margin-top: var(--space-5);
 }
 
+@media (min-width: 1000px) {
+  .actions {
+    max-width: 360px;
+    margin-left: auto;
+  }
+}
+
 .error {
   color: var(--accent-2);
   font-size: 14px;

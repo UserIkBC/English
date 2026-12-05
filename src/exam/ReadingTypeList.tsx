@@ -1,30 +1,44 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useState } from "react";
 import { READING_TYPES, type ReadingType } from "@/content/schema/reading";
 import { getAttempts, statsByType } from "@/progress/attempts";
-import { GroupedList } from "@/components/ui/GroupedList";
+import styles from "./ReadingTypeList.module.css";
 
 type Stats = ReturnType<typeof statsByType>;
 
-/** Lista de los 9 tipos de Reading con nº de ejercicios y % de acierto guardado en el dispositivo. */
+/** Tarjetas de los 9 tipos de Reading con nº de ejercicios, avance y % de acierto guardado en el dispositivo. */
 export function ReadingTypeList({ counts }: { counts: Record<ReadingType, number> }) {
   const [stats, setStats] = useState<Stats | null>(null);
 
   useEffect(() => {
-    getAttempts().then((a) => setStats(statsByType(a)));
+    getAttempts()
+      .then((a) => setStats(statsByType(a)))
+      .catch(() => setStats(null));
   }, []);
 
   return (
-    <GroupedList>
-      {READING_TYPES.map((t) => {
+    <ul className={styles.grid}>
+      {READING_TYPES.map((t, i) => {
         const s = stats?.[t.id];
+        const total = counts[t.id];
+        const done = Math.min(s?.items ?? 0, total);
         const sub =
-          s && s.accuracy !== null
-            ? `${s.items} de ${counts[t.id]} hechos · ${s.accuracy}% de acierto`
-            : `${counts[t.id]} ejercicios`;
-        return <GroupedList.Row key={t.id} href={`/examen/reading/${t.id}`} label={t.nombre} sub={sub} />;
+          s && s.accuracy !== null ? `${done} de ${total} hechos · ${s.accuracy}% de acierto` : `${total} ejercicios`;
+        return (
+          <li key={t.id}>
+            <Link href={`/examen/reading/${t.id}`} className={styles.card}>
+              <span className={styles.part}>Parte {i + 1}</span>
+              <span className={styles.name}>{t.nombre}</span>
+              <span className={styles.sub}>{sub}</span>
+              <span className={styles.track} aria-hidden="true">
+                <span className={styles.fill} style={{ width: `${total ? (done / total) * 100 : 0}%` }} />
+              </span>
+            </Link>
+          </li>
+        );
       })}
-    </GroupedList>
+    </ul>
   );
 }

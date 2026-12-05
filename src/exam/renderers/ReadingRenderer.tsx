@@ -9,6 +9,7 @@ import { GappedText, GapMarker, LETTERS } from "./GappedText";
 import { OpenGapText } from "./OpenGapText";
 import { SlotPicker, shuffledOrder } from "./SlotPicker";
 import { MatchTable } from "./MatchTable";
+import { Split } from "./Split";
 
 type Props = {
   item: ReadingItem;
@@ -33,46 +34,60 @@ export function ReadingRenderer({ item, response, onChange, result }: Props) {
   switch (item.type) {
     case "r-short-mc":
       return (
-        <>
-          <div className={styles.card}>
-            <div className={styles.reading}>
-              <p>{item.text}</p>
+        <Split
+          passage={
+            <div className={styles.card}>
+              <div className={styles.reading}>
+                <p>{item.text}</p>
+              </div>
             </div>
-          </div>
-          <ChoiceList
-            seed={item.id}
-            label="Respuesta"
-            options={item.options}
-            value={response as number | null}
-            onChange={onChange}
-            correctIndex={result ? item.answer : undefined}
-          />
-          {pp && <Feedback ok={pp[0]} correct={item.options[item.answer]} explanation={item.explanation} />}
-        </>
+          }
+          answers={
+            <>
+              <ChoiceList
+                seed={item.id}
+                label="Respuesta"
+                options={item.options}
+                value={response as number | null}
+                onChange={onChange}
+                correctIndex={result ? item.answer : undefined}
+              />
+              {pp && <Feedback ok={pp[0]} correct={item.options[item.answer]} explanation={item.explanation} />}
+            </>
+          }
+        />
       );
 
     case "r-gap-mc-1":
       return (
-        <>
-          <GappedText text={item.sentence} renderGap={(n) => <GapMarker n={n} />} />
-          <ChoiceList
-            seed={item.id}
-            label="Respuesta"
-            options={item.options}
-            value={response as number | null}
-            onChange={onChange}
-            correctIndex={result ? item.answer : undefined}
-          />
-          {pp && <Feedback ok={pp[0]} correct={item.options[item.answer]} explanation={item.explanation} />}
-        </>
+        <Split
+          passage={<GappedText text={item.sentence} renderGap={(n) => <GapMarker n={n} />} />}
+          answers={
+            <>
+              <ChoiceList
+                seed={item.id}
+                label="Respuesta"
+                options={item.options}
+                value={response as number | null}
+                onChange={onChange}
+                correctIndex={result ? item.answer : undefined}
+              />
+              {pp && <Feedback ok={pp[0]} correct={item.options[item.answer]} explanation={item.explanation} />}
+            </>
+          }
+        />
       );
 
     case "r-gap-mc-5":
       return (
-        <>
-          <Title title={item.title} />
-          <GappedText text={item.text} renderGap={(n) => <GapMarker n={n} />} />
-          {item.gaps.map((g, i) => (
+        <Split
+          passage={
+            <>
+              <Title title={item.title} />
+              <GappedText text={item.text} renderGap={(n) => <GapMarker n={n} />} />
+            </>
+          }
+          answers={item.gaps.map((g, i) => (
             <div key={i} className={styles.question}>
               <p className={styles.prompt}>Hueco {i + 1}</p>
               <ChoiceList
@@ -86,31 +101,41 @@ export function ReadingRenderer({ item, response, onChange, result }: Props) {
               {pp && <Feedback ok={pp[i]} correct={g.options[g.answer]} explanation={g.explanation} />}
             </div>
           ))}
-        </>
+        />
       );
 
     case "r-open-gap-5":
       return (
-        <>
-          <Title title={item.title} />
-          <OpenGapText text={item.text} value={response as string[]} onChange={onChange} disabled={!!result} />
-          {pp &&
+        <Split
+          passage={
+            <>
+              <Title title={item.title} />
+              <OpenGapText text={item.text} value={response as string[]} onChange={onChange} disabled={!!result} />
+            </>
+          }
+          answers={
+            pp &&
             item.gaps.map((g, i) => (
               <div key={i} className={styles.question}>
                 <p className={styles.prompt}>Hueco {i + 1}</p>
                 <Feedback ok={pp[i]} correct={g.accepted.join(" / ")} explanation={g.explanation} />
               </div>
-            ))}
-        </>
+            ))
+          }
+        />
       );
 
     case "r-mc-5":
     case "r-mc-2":
       return (
-        <>
-          <Title title={item.title} />
-          <GappedText text={item.text} renderGap={(n) => <GapMarker n={n} />} />
-          {item.questions.map((q, i) => (
+        <Split
+          passage={
+            <>
+              <Title title={item.title} />
+              <GappedText text={item.text} renderGap={(n) => <GapMarker n={n} />} />
+            </>
+          }
+          answers={item.questions.map((q, i) => (
             <div key={i} className={styles.question}>
               <p className={styles.prompt}>
                 {i + 1}. {q.prompt}
@@ -126,31 +151,37 @@ export function ReadingRenderer({ item, response, onChange, result }: Props) {
               {pp && <Feedback ok={pp[i]} correct={q.options[q.answer]} explanation={q.explanation} />}
             </div>
           ))}
-        </>
+        />
       );
 
     case "r-missing-para":
     case "r-missing-sentence": {
       const order = shuffledOrder(item.id, item.options.length);
       return (
-        <>
-          <Title title={item.title} />
-          <SlotPicker
-            seed={item.id}
-            text={item.text}
-            options={item.options}
-            value={arr}
-            onChange={onChange}
-            disabled={!!result}
-          />
-          {pp &&
+        <Split
+          passage={
+            <>
+              <Title title={item.title} />
+              <SlotPicker
+                seed={item.id}
+                text={item.text}
+                options={item.options}
+                value={arr}
+                onChange={onChange}
+                disabled={!!result}
+              />
+            </>
+          }
+          answers={
+            pp &&
             item.answers.map((a, i) => (
               <div key={i} className={styles.question}>
                 <p className={styles.prompt}>Hueco {i + 1}</p>
                 <Feedback ok={pp[i]} correct={LETTERS[order.indexOf(a)]} explanation={item.explanations[i]} />
               </div>
-            ))}
-        </>
+            ))
+          }
+        />
       );
     }
 
