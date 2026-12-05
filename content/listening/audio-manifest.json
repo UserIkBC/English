@@ -1,4 +1,404 @@
 {
+  "l-match-1-0001#0": {
+    "file": "l-match-1-0001-0-d57282b4fc.mp3",
+    "hash": "d57282b4fc",
+    "seconds": 21
+  },
+  "l-match-1-0001#1": {
+    "file": "l-match-1-0001-1-bf09539938.mp3",
+    "hash": "bf09539938",
+    "seconds": 18.4
+  },
+  "l-match-1-0001#2": {
+    "file": "l-match-1-0001-2-0f490c29cd.mp3",
+    "hash": "0f490c29cd",
+    "seconds": 19
+  },
+  "l-match-1-0001#3": {
+    "file": "l-match-1-0001-3-0c5da23a08.mp3",
+    "hash": "0c5da23a08",
+    "seconds": 20.9
+  },
+  "l-match-1-0001#4": {
+    "file": "l-match-1-0001-4-dd9237e37d.mp3",
+    "hash": "dd9237e37d",
+    "seconds": 15.7
+  },
+  "l-match-1-0002#0": {
+    "file": "l-match-1-0002-0-40375bf831.mp3",
+    "hash": "40375bf831",
+    "seconds": 20.7
+  },
+  "l-match-1-0002#1": {
+    "file": "l-match-1-0002-1-20553c1bdc.mp3",
+    "hash": "20553c1bdc",
+    "seconds": 27.1
+  },
+  "l-match-1-0002#2": {
+    "file": "l-match-1-0002-2-ad640de54c.mp3",
+    "hash": "ad640de54c",
+    "seconds": 18.4
+  },
+  "l-match-1-0002#3": {
+    "file": "l-match-1-0002-3-f85503d511.mp3",
+    "hash": "f85503d511",
+    "seconds": 16.7
+  },
+  "l-match-1-0002#4": {
+    "file": "l-match-1-0002-4-fd4bf60485.mp3",
+    "hash": "fd4bf60485",
+    "seconds": 18.6
+  },
+  "l-match-1-0003#0": {
+    "file": "l-match-1-0003-0-f585b35ada.mp3",
+    "hash": "f585b35ada",
+    "seconds": 21.8
+  },
+  "l-match-1-0003#1": {
+    "file": "l-match-1-0003-1-a990e7179e.mp3",
+    "hash": "a990e7179e",
+    "seconds": 20.4
+  },
+  "l-match-1-0003#2": {
+    "file": "l-match-1-0003-2-ed1f5b361b.mp3",
+    "hash": "ed1f5b361b",
+    "seconds": 15.1
+  },
+  "l-match-1-0003#3": {
+    "file": "l-match-1-0003-3-2c6d7a8bd7.mp3",
+    "hash": "2c6d7a8bd7",
+    "seconds": 16.5
+  },
+  "l-match-1-0003#4": {
+    "file": "l-match-1-0003-4-bfe0303e6d.mp3",
+    "hash": "bfe0303e6d",
+    "seconds": 17.6
+  },
+  "l-match-1-0004#0": {
+    "file": "l-match-1-0004-0-e92e3cc9aa.mp3",
+    "hash": "e92e3cc9aa",
+    "seconds": 19.5
+  },
+  "l-match-1-0004#1": {
+    "file": "l-match-1-0004-1-f5b4e1c813.mp3",
+    "hash": "f5b4e1c813",
+    "seconds": 16.2
+  },
+  "l-match-1-0004#2": {
+    "file": "l-match-1-0004-2-1a5a459bf9.mp3",
+    "hash": "1a5a459bf9",
+    "seconds": 18
+  },
+  "l-match-1-0004#3": {
+    "file": "l-match-1-0004-3-8f316fe4d4.mp3",
+    "hash": "8f316fe4d4",
+    "seconds": 22
+  },
+  "l-match-1-0004#4": {
+    "file": "l-match-1-0004-4-4cdd0f93e6.mp3",
+    "hash": "4cdd0f93e6",
+    "seconds": 19.3
+  },
+  "l-match-1-0005#0": {
+    "file": "l-match-1-0005-0-8c619203e1.mp3",
+    "hash": "8c619203e1",
+    "seconds": 20.6
+  },
+  "l-match-1-0005#1": {
+    "file": "l-match-1-0005-1-ae322a3023.mp3",
+    "hash": "ae322a3023",
+    "seconds": 22.1
+  },
+  "l-match-1-0005#2": {
+    "file": "l-match-1-0005-2-a7b38cc509.mp3",
+    "hash": "a7b38cc509",
+    "seconds": 21.9
+  },
+  "l-match-1-0005#3": {
+    "file": "l-match-1-0005-3-7108fc2fdc.mp3",
+    "hash": "7108fc2fdc",
+    "seconds": 21.7
+  },
+  "l-match-1-0005#4": {
+    "file": "l-match-1-0005-4-0230505767.mp3",
+    "hash": "0230505767",
+    "seconds": 27.3
+  },
+  "l-match-1-0006#0": {
+    "file": "l-match-1-0006-0-d2a90e9f08.mp3",
+    "hash": "d2a90e9f08",
+    "seconds": 20.6
+  },
+  "l-match-1-0006#1": {
+    "file": "l-match-1-0006-1-378da6c110.mp3",
+    "hash": "378da6c110",
+    "seconds": 18.3
+  },
+  "l-match-1-0006#2": {
+    "file": "l-match-1-0006-2-774b29f6b5.mp3",
+    "hash": "774b29f6b5",
+    "seconds": 21.4
+  },
+  "l-match-1-0006#3": {
+    "file": "l-match-1-0006-3-2e7c829360.mp3",
+    "hash": "2e7c829360",
+    "seconds": 18.4
+  },
+  "l-match-1-0006#4": {
+    "file": "l-match-1-0006-4-5349d5bb57.mp3",
+    "hash": "5349d5bb57",
+    "seconds": 17.6
+  },
+  "l-match-1-0007#0": {
+    "file": "l-match-1-0007-0-fab09b3f05.mp3",
+    "hash": "fab09b3f05",
+    "seconds": 20.5
+  },
+  "l-match-1-0007#1": {
+    "file": "l-match-1-0007-1-95f9d71a87.mp3",
+    "hash": "95f9d71a87",
+    "seconds": 20.7
+  },
+  "l-match-1-0007#2": {
+    "file": "l-match-1-0007-2-f59bbd4833.mp3",
+    "hash": "f59bbd4833",
+    "seconds": 19.9
+  },
+  "l-match-1-0007#3": {
+    "file": "l-match-1-0007-3-d552ae556b.mp3",
+    "hash": "d552ae556b",
+    "seconds": 16.9
+  },
+  "l-match-1-0007#4": {
+    "file": "l-match-1-0007-4-589da1754c.mp3",
+    "hash": "589da1754c",
+    "seconds": 17.9
+  },
+  "l-match-1-0008#0": {
+    "file": "l-match-1-0008-0-f50e38652b.mp3",
+    "hash": "f50e38652b",
+    "seconds": 22.5
+  },
+  "l-match-1-0008#1": {
+    "file": "l-match-1-0008-1-1c1e5843a8.mp3",
+    "hash": "1c1e5843a8",
+    "seconds": 21.6
+  },
+  "l-match-1-0008#2": {
+    "file": "l-match-1-0008-2-de578196c8.mp3",
+    "hash": "de578196c8",
+    "seconds": 24.8
+  },
+  "l-match-1-0008#3": {
+    "file": "l-match-1-0008-3-db08226a71.mp3",
+    "hash": "db08226a71",
+    "seconds": 17.8
+  },
+  "l-match-1-0008#4": {
+    "file": "l-match-1-0008-4-9573ef36af.mp3",
+    "hash": "9573ef36af",
+    "seconds": 17.9
+  },
+  "l-match-1-0009#0": {
+    "file": "l-match-1-0009-0-7d9dbd7398.mp3",
+    "hash": "7d9dbd7398",
+    "seconds": 20.6
+  },
+  "l-match-1-0009#1": {
+    "file": "l-match-1-0009-1-943de9de37.mp3",
+    "hash": "943de9de37",
+    "seconds": 21.7
+  },
+  "l-match-1-0009#2": {
+    "file": "l-match-1-0009-2-29309719da.mp3",
+    "hash": "29309719da",
+    "seconds": 18.1
+  },
+  "l-match-1-0009#3": {
+    "file": "l-match-1-0009-3-e40a4b0813.mp3",
+    "hash": "e40a4b0813",
+    "seconds": 22.1
+  },
+  "l-match-1-0009#4": {
+    "file": "l-match-1-0009-4-86df8d19c8.mp3",
+    "hash": "86df8d19c8",
+    "seconds": 16.4
+  },
+  "l-match-1-0010#0": {
+    "file": "l-match-1-0010-0-e326d2903f.mp3",
+    "hash": "e326d2903f",
+    "seconds": 17
+  },
+  "l-match-1-0010#1": {
+    "file": "l-match-1-0010-1-53ff5c0830.mp3",
+    "hash": "53ff5c0830",
+    "seconds": 19.1
+  },
+  "l-match-1-0010#2": {
+    "file": "l-match-1-0010-2-6e2f09c1e8.mp3",
+    "hash": "6e2f09c1e8",
+    "seconds": 21.6
+  },
+  "l-match-1-0010#3": {
+    "file": "l-match-1-0010-3-952e469bca.mp3",
+    "hash": "952e469bca",
+    "seconds": 16.4
+  },
+  "l-match-1-0010#4": {
+    "file": "l-match-1-0010-4-0e1ac2e656.mp3",
+    "hash": "0e1ac2e656",
+    "seconds": 17.7
+  },
+  "l-match-2-0001#0": {
+    "file": "l-match-2-0001-0-0434356375.mp3",
+    "hash": "0434356375",
+    "seconds": 26.9
+  },
+  "l-match-2-0001#1": {
+    "file": "l-match-2-0001-1-9d0c5ac11e.mp3",
+    "hash": "9d0c5ac11e",
+    "seconds": 26.4
+  },
+  "l-match-2-0001#2": {
+    "file": "l-match-2-0001-2-090fe25fc4.mp3",
+    "hash": "090fe25fc4",
+    "seconds": 20.8
+  },
+  "l-match-2-0002#0": {
+    "file": "l-match-2-0002-0-18d457feee.mp3",
+    "hash": "18d457feee",
+    "seconds": 34.6
+  },
+  "l-match-2-0002#1": {
+    "file": "l-match-2-0002-1-b0e625d385.mp3",
+    "hash": "b0e625d385",
+    "seconds": 24.6
+  },
+  "l-match-2-0002#2": {
+    "file": "l-match-2-0002-2-557815eb41.mp3",
+    "hash": "557815eb41",
+    "seconds": 21.1
+  },
+  "l-match-2-0003#0": {
+    "file": "l-match-2-0003-0-42527a93b3.mp3",
+    "hash": "42527a93b3",
+    "seconds": 23.9
+  },
+  "l-match-2-0003#1": {
+    "file": "l-match-2-0003-1-5917ffc5a1.mp3",
+    "hash": "5917ffc5a1",
+    "seconds": 24.9
+  },
+  "l-match-2-0003#2": {
+    "file": "l-match-2-0003-2-01dc5d52bb.mp3",
+    "hash": "01dc5d52bb",
+    "seconds": 18.4
+  },
+  "l-match-2-0004#0": {
+    "file": "l-match-2-0004-0-b5d817aa88.mp3",
+    "hash": "b5d817aa88",
+    "seconds": 23.9
+  },
+  "l-match-2-0004#1": {
+    "file": "l-match-2-0004-1-41b8714e4e.mp3",
+    "hash": "41b8714e4e",
+    "seconds": 24.4
+  },
+  "l-match-2-0004#2": {
+    "file": "l-match-2-0004-2-53b4ba6a25.mp3",
+    "hash": "53b4ba6a25",
+    "seconds": 20.4
+  },
+  "l-match-2-0005#0": {
+    "file": "l-match-2-0005-0-34b1c2877a.mp3",
+    "hash": "34b1c2877a",
+    "seconds": 26.9
+  },
+  "l-match-2-0005#1": {
+    "file": "l-match-2-0005-1-d9570c1284.mp3",
+    "hash": "d9570c1284",
+    "seconds": 25.7
+  },
+  "l-match-2-0005#2": {
+    "file": "l-match-2-0005-2-06c178e07d.mp3",
+    "hash": "06c178e07d",
+    "seconds": 31
+  },
+  "l-match-2-0006#0": {
+    "file": "l-match-2-0006-0-e7d75651e2.mp3",
+    "hash": "e7d75651e2",
+    "seconds": 28.6
+  },
+  "l-match-2-0006#1": {
+    "file": "l-match-2-0006-1-ffa3e00d44.mp3",
+    "hash": "ffa3e00d44",
+    "seconds": 34.7
+  },
+  "l-match-2-0006#2": {
+    "file": "l-match-2-0006-2-a24b46c61a.mp3",
+    "hash": "a24b46c61a",
+    "seconds": 23.9
+  },
+  "l-match-2-0007#0": {
+    "file": "l-match-2-0007-0-57f519be2c.mp3",
+    "hash": "57f519be2c",
+    "seconds": 26.3
+  },
+  "l-match-2-0007#1": {
+    "file": "l-match-2-0007-1-5e6ce6774c.mp3",
+    "hash": "5e6ce6774c",
+    "seconds": 25.9
+  },
+  "l-match-2-0007#2": {
+    "file": "l-match-2-0007-2-564104fd9d.mp3",
+    "hash": "564104fd9d",
+    "seconds": 24.6
+  },
+  "l-match-2-0008#0": {
+    "file": "l-match-2-0008-0-b3e10cdd74.mp3",
+    "hash": "b3e10cdd74",
+    "seconds": 28.3
+  },
+  "l-match-2-0008#1": {
+    "file": "l-match-2-0008-1-100405c360.mp3",
+    "hash": "100405c360",
+    "seconds": 23.5
+  },
+  "l-match-2-0008#2": {
+    "file": "l-match-2-0008-2-21c0fdd9bb.mp3",
+    "hash": "21c0fdd9bb",
+    "seconds": 21.7
+  },
+  "l-match-2-0009#0": {
+    "file": "l-match-2-0009-0-525cb2c780.mp3",
+    "hash": "525cb2c780",
+    "seconds": 24.9
+  },
+  "l-match-2-0009#1": {
+    "file": "l-match-2-0009-1-f5dbe0dff8.mp3",
+    "hash": "f5dbe0dff8",
+    "seconds": 43.4
+  },
+  "l-match-2-0009#2": {
+    "file": "l-match-2-0009-2-21505ac124.mp3",
+    "hash": "21505ac124",
+    "seconds": 29.3
+  },
+  "l-match-2-0010#0": {
+    "file": "l-match-2-0010-0-f181f86683.mp3",
+    "hash": "f181f86683",
+    "seconds": 23.3
+  },
+  "l-match-2-0010#1": {
+    "file": "l-match-2-0010-1-c09794d49d.mp3",
+    "hash": "c09794d49d",
+    "seconds": 26
+  },
+  "l-match-2-0010#2": {
+    "file": "l-match-2-0010-2-a9f447a9a9.mp3",
+    "hash": "a9f447a9a9",
+    "seconds": 22.4
+  },
   "l-mc-1-0001#0": {
     "file": "l-mc-1-0001-0-2bba2c0d0b.mp3",
     "hash": "2bba2c0d0b",
@@ -48,5 +448,155 @@
     "file": "l-mc-1-0010-0-09d645dcf4.mp3",
     "hash": "09d645dcf4",
     "seconds": 23.8
+  },
+  "l-mc-2-0001#0": {
+    "file": "l-mc-2-0001-0-c3b8b19719.mp3",
+    "hash": "c3b8b19719",
+    "seconds": 42.2
+  },
+  "l-mc-2-0002#0": {
+    "file": "l-mc-2-0002-0-f645b21f85.mp3",
+    "hash": "f645b21f85",
+    "seconds": 43.6
+  },
+  "l-mc-2-0003#0": {
+    "file": "l-mc-2-0003-0-a4c2e6c13c.mp3",
+    "hash": "a4c2e6c13c",
+    "seconds": 43.6
+  },
+  "l-mc-2-0004#0": {
+    "file": "l-mc-2-0004-0-c081089fc9.mp3",
+    "hash": "c081089fc9",
+    "seconds": 43
+  },
+  "l-mc-2-0005#0": {
+    "file": "l-mc-2-0005-0-085582d65a.mp3",
+    "hash": "085582d65a",
+    "seconds": 51.5
+  },
+  "l-mc-2-0006#0": {
+    "file": "l-mc-2-0006-0-3defb6d31d.mp3",
+    "hash": "3defb6d31d",
+    "seconds": 63.3
+  },
+  "l-mc-2-0007#0": {
+    "file": "l-mc-2-0007-0-801de92ec3.mp3",
+    "hash": "801de92ec3",
+    "seconds": 48
+  },
+  "l-mc-2-0008#0": {
+    "file": "l-mc-2-0008-0-62f4d6ecf1.mp3",
+    "hash": "62f4d6ecf1",
+    "seconds": 39
+  },
+  "l-mc-2-0009#0": {
+    "file": "l-mc-2-0009-0-e54a9388e0.mp3",
+    "hash": "e54a9388e0",
+    "seconds": 67.5
+  },
+  "l-mc-2-0010#0": {
+    "file": "l-mc-2-0010-0-5df6443b21.mp3",
+    "hash": "5df6443b21",
+    "seconds": 44.2
+  },
+  "l-mc-5-0001#0": {
+    "file": "l-mc-5-0001-0-3ff7e6f160.mp3",
+    "hash": "3ff7e6f160",
+    "seconds": 111.6
+  },
+  "l-mc-5-0002#0": {
+    "file": "l-mc-5-0002-0-19cd6a8f83.mp3",
+    "hash": "19cd6a8f83",
+    "seconds": 128.7
+  },
+  "l-mc-5-0003#0": {
+    "file": "l-mc-5-0003-0-9c87323bb2.mp3",
+    "hash": "9c87323bb2",
+    "seconds": 104.1
+  },
+  "l-mc-5-0004#0": {
+    "file": "l-mc-5-0004-0-8b8ca7b2b8.mp3",
+    "hash": "8b8ca7b2b8",
+    "seconds": 118.8
+  },
+  "l-mc-5-0005#0": {
+    "file": "l-mc-5-0005-0-e31eaf2610.mp3",
+    "hash": "e31eaf2610",
+    "seconds": 138.1
+  },
+  "l-mc-5-0006#0": {
+    "file": "l-mc-5-0006-0-9dc99cac7a.mp3",
+    "hash": "9dc99cac7a",
+    "seconds": 136.4
+  },
+  "l-mc-5-0007#0": {
+    "file": "l-mc-5-0007-0-86ca1299bc.mp3",
+    "hash": "86ca1299bc",
+    "seconds": 114.6
+  },
+  "l-mc-5-0008#0": {
+    "file": "l-mc-5-0008-0-58768efc2c.mp3",
+    "hash": "58768efc2c",
+    "seconds": 118.1
+  },
+  "l-mc-5-0009#0": {
+    "file": "l-mc-5-0009-0-c9115c3b3d.mp3",
+    "hash": "c9115c3b3d",
+    "seconds": 141.5
+  },
+  "l-mc-5-0010#0": {
+    "file": "l-mc-5-0010-0-3b7b2b705a.mp3",
+    "hash": "3b7b2b705a",
+    "seconds": 132.3
+  },
+  "l-sentence-0001#0": {
+    "file": "l-sentence-0001-0-9ed78d59b2.mp3",
+    "hash": "9ed78d59b2",
+    "seconds": 42.9
+  },
+  "l-sentence-0002#0": {
+    "file": "l-sentence-0002-0-9710410ac9.mp3",
+    "hash": "9710410ac9",
+    "seconds": 53.1
+  },
+  "l-sentence-0003#0": {
+    "file": "l-sentence-0003-0-b5435d33d6.mp3",
+    "hash": "b5435d33d6",
+    "seconds": 52.1
+  },
+  "l-sentence-0004#0": {
+    "file": "l-sentence-0004-0-6bcde37acc.mp3",
+    "hash": "6bcde37acc",
+    "seconds": 46.7
+  },
+  "l-sentence-0005#0": {
+    "file": "l-sentence-0005-0-f897d508a0.mp3",
+    "hash": "f897d508a0",
+    "seconds": 61.6
+  },
+  "l-sentence-0006#0": {
+    "file": "l-sentence-0006-0-a79e3fc92e.mp3",
+    "hash": "a79e3fc92e",
+    "seconds": 88.2
+  },
+  "l-sentence-0007#0": {
+    "file": "l-sentence-0007-0-bc0285ac95.mp3",
+    "hash": "bc0285ac95",
+    "seconds": 60.9
+  },
+  "l-sentence-0008#0": {
+    "file": "l-sentence-0008-0-6ef5b18f56.mp3",
+    "hash": "6ef5b18f56",
+    "seconds": 55.4
+  },
+  "l-sentence-0009#0": {
+    "file": "l-sentence-0009-0-2d17464e24.mp3",
+    "hash": "2d17464e24",
+    "seconds": 55.5
+  },
+  "l-sentence-0010#0": {
+    "file": "l-sentence-0010-0-9d7aee2ee9.mp3",
+    "hash": "9d7aee2ee9",
+    "seconds": 62
   }
 }
