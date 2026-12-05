@@ -1,0 +1,48 @@
+.levels {
+  display: flex;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-5);
+}
+
+.meta {
+  font-size: 12px;
+  color: var(--text-3);
+  margin: 0 0 var(--space-3);
+}
+
+.notice {
+  font-size: 14px;
+  color: var(--text-2);
+  background: var(--surface-2);
+  border-radius: var(--radius-row);
+  padding: var(--space-3);
+  margin: 0 0 var(--space-4);
+}
+
+.empty {
+  text-align: center;
+  padding: var(--space-6) 0;
+  color: var(--text-2);
+}
+
+.actions {
+  margin-top: var(--space-5);
+}
+
+.error {
+  color: var(--accent-2);
+  font-size: 14px;
+  margin: 0 0 var(--space-3);
+}
+
+.score {
+  text-align: center;
+  font-size: 15px;
+  color: var(--text-2);
+  margin: 0 0 var(--space-3);
+}
+
+.muted {
+  color: var(--text-3);
+}
