@@ -1,1 +1,52 @@
-{}
+{
+  "l-mc-1-0001#0": {
+    "file": "l-mc-1-0001-0-2bba2c0d0b.mp3",
+    "hash": "2bba2c0d0b",
+    "seconds": 23.3
+  },
+  "l-mc-1-0002#0": {
+    "file": "l-mc-1-0002-0-831462f8f4.mp3",
+    "hash": "831462f8f4",
+    "seconds": 28.7
+  },
+  "l-mc-1-0003#0": {
+    "file": "l-mc-1-0003-0-a4deff8706.mp3",
+    "hash": "a4deff8706",
+    "seconds": 26.9
+  },
+  "l-mc-1-0004#0": {
+    "file": "l-mc-1-0004-0-25f32f2b40.mp3",
+    "hash": "25f32f2b40",
+    "seconds": 29.7
+  },
+  "l-mc-1-0005#0": {
+    "file": "l-mc-1-0005-0-4491b0c375.mp3",
+    "hash": "4491b0c375",
+    "seconds": 27.1
+  },
+  "l-mc-1-0006#0": {
+    "file": "l-mc-1-0006-0-05569bc478.mp3",
+    "hash": "05569bc478",
+    "seconds": 30.5
+  },
+  "l-mc-1-0007#0": {
+    "file": "l-mc-1-0007-0-81c6ccc0c8.mp3",
+    "hash": "81c6ccc0c8",
+    "seconds": 25.8
+  },
+  "l-mc-1-0008#0": {
+    "file": "l-mc-1-0008-0-d96d6dd80d.mp3",
+    "hash": "d96d6dd80d",
+    "seconds": 32.5
+  },
+  "l-mc-1-0009#0": {
+    "file": "l-mc-1-0009-0-2a8364e5e1.mp3",
+    "hash": "2a8364e5e1",
+    "seconds": 23.3
+  },
+  "l-mc-1-0010#0": {
+    "file": "l-mc-1-0010-0-09d645dcf4.mp3",
+    "hash": "09d645dcf4",
+    "seconds": 23.8
+  }
+}
