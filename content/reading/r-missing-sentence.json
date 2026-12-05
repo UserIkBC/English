@@ -7,16 +7,22 @@
     "title": "A library with a difference",
     "text": "In a small village in Wales, an old red telephone box has been turned into a library. {{1}} Instead, local people decided to fill it with shelves and books. The rules are simple. {{2}} There is no card to show and nobody checks what you take. At first, some people thought the books would quickly disappear. {{3}} In fact, the box now holds more books than when it opened. It has also become a place where neighbours stop and talk. {{4}} The idea has been so popular that three other villages nearby have copied it. {{5}}",
     "options": [
+      "The books are mostly novels and children's stories.",
+      "But that hasn't happened.",
+      "It costs a small amount of money to join.",
       "The phone had not been used for years, and the company wanted to remove the box.",
       "You take a book you want to read and leave one you have finished.",
-      "But that hasn't happened.",
       "Many of them had never spoken to each other before.",
-      "Now there are plans to open one in the town centre as well.",
-      "The books are mostly novels and children's stories.",
-      "It costs a small amount of money to join.",
-      "The telephone box was painted red in 1935."
+      "The telephone box was painted red in 1935.",
+      "Now there are plans to open one in the town centre as well."
     ],
-    "answers": [0, 1, 2, 3, 4],
+    "answers": [
+      3,
+      4,
+      1,
+      5,
+      7
+    ],
     "explanations": [
       "«Instead» indica que la gente hizo otra cosa en lugar de lo que quería la compañía (retirar la cabina).",
       "«The rules are simple» se explica con la norma de coger un libro y dejar otro.",
@@ -33,16 +39,22 @@
     "title": "The four-day week",
     "text": "When a mid-sized software company in Leeds announced that it was moving to a four-day week without reducing salaries, many observers predicted that productivity would collapse. {{1}} After a year, output had risen slightly, sick leave had fallen by a third and the company had no trouble recruiting. {{2}} Meetings were shortened or abolished, and staff were encouraged to block out periods of uninterrupted time for focused work. Not everyone found the transition easy. {{3}} For them, compressing five days of tasks into four sometimes meant longer and more stressful days. The company responded by reviewing workloads individually. {{4}} Even so, the managing director is careful not to present the experiment as a universal solution. {{5}}",
     "options": [
-      "The results proved them wrong.",
-      "Much of the gain came from rethinking how time was used rather than from working harder.",
       "Employees in client-facing roles, who needed to be available whenever customers called, struggled most.",
+      "Much of the gain came from rethinking how time was used rather than from working harder.",
+      "The results proved them wrong.",
       "In some cases, this meant hiring additional staff to cover the fifth day on a rotating basis.",
-      "'It works for us because of the kind of work we do,' she says. 'I'm not sure it would work in a hospital.'",
-      "Several competitors have announced that they will follow the company's example next year.",
       "Salaries were reduced by twenty per cent to compensate for the shorter week.",
-      "The company was founded in 2009 by two former university friends."
+      "The company was founded in 2009 by two former university friends.",
+      "Several competitors have announced that they will follow the company's example next year.",
+      "'It works for us because of the kind of work we do,' she says. 'I'm not sure it would work in a hospital.'"
     ],
-    "answers": [0, 1, 2, 3, 4],
+    "answers": [
+      2,
+      1,
+      0,
+      3,
+      7
+    ],
     "explanations": [
       "«The results proved them wrong» contradice la predicción de los observadores y anuncia los datos.",
       "Esta frase introduce la explicación que siguen los ejemplos de reuniones y tiempo sin interrupciones.",
@@ -59,22 +71,414 @@
     "title": "The limits of transparency",
     "text": "Transparency has become one of the defining virtues of modern governance. {{1}} Yet there is a growing recognition among those who study institutions that openness, pursued without discrimination, can produce effects quite contrary to those intended. {{2}} Officials who know that every email may be published tend to stop writing anything of substance, preferring to conduct sensitive discussions by telephone or in person. {{3}} Far from making decisions more accountable, then, excessive transparency may simply drive the real decision-making out of sight. {{4}} A minister who cannot test an unpopular idea in confidence may never propose it at all, even if it is the right one. None of this amounts to a case for secrecy. {{5}}",
     "options": [
-      "Few politicians would dare to argue against it, and fewer still would be believed if they did.",
-      "The most obvious of these concerns the written record.",
-      "The paradoxical result is that there is less documentary evidence of how decisions were reached than there was before.",
       "There is also a subtler cost, which lies in the quality of deliberation itself.",
-      "It is, rather, an argument for distinguishing more carefully between the information the public needs and the space officials need to think.",
+      "The paradoxical result is that there is less documentary evidence of how decisions were reached than there was before.",
       "Transparency was first introduced as a principle of government in Sweden in 1766.",
+      "For this reason, all government meetings should now be broadcast live.",
+      "It is, rather, an argument for distinguishing more carefully between the information the public needs and the space officials need to think.",
+      "Few politicians would dare to argue against it, and fewer still would be believed if they did.",
       "Most officials welcome the publication of their correspondence as an opportunity to explain their work.",
-      "For this reason, all government meetings should now be broadcast live."
+      "The most obvious of these concerns the written record."
     ],
-    "answers": [0, 1, 2, 3, 4],
+    "answers": [
+      5,
+      7,
+      1,
+      0,
+      4
+    ],
     "explanations": [
       "Refuerza la idea de virtud indiscutible que el «Yet» siguiente va a matizar.",
       "«The most obvious of these» se refiere a los efectos contrarios mencionados; el ejemplo de los emails lo desarrolla.",
       "«The paradoxical result» es la consecuencia de que los funcionarios dejen de escribir lo importante.",
       "Anuncia un segundo coste, la calidad de la deliberación, que ilustra el ejemplo del ministro.",
       "«It is, rather, an argument for…» responde a «None of this amounts to a case for secrecy»."
+    ]
+  },
+  {
+    "id": "r-missing-sentence-0004",
+    "type": "r-missing-sentence",
+    "level": "B1",
+    "source": "bank",
+    "title": "The school garden",
+    "text": "Last year, our school turned an empty piece of land behind the sports hall into a vegetable garden. {{1}} Each class has its own small area, and the children decide together what to grow. {{2}} The younger pupils are especially excited when the first beans and tomatoes appear. {{3}} Some of the vegetables are used in the school kitchen, so the children can eat what they have grown at lunchtime. {{4}} During the summer holidays, parents and teachers take turns to water the plants. {{5}}",
+    "options": [
+      "Unfortunately, the children are not allowed to visit the garden.",
+      "The head teacher prefers football to gardening.",
+      "Before that, it was used only for storing old chairs and tables.",
+      "Next year, we hope to add some fruit trees and a small pond.",
+      "Most choose easy vegetables such as carrots, lettuce and beans.",
+      "The sports hall was built more than forty years ago.",
+      "Others are sold to parents at the school gate, and the money is used to buy more seeds.",
+      "Many of them run outside every morning to see how much the plants have grown."
+    ],
+    "answers": [
+      2,
+      4,
+      7,
+      6,
+      3
+    ],
+    "explanations": [
+      "Describe el terreno antes de convertirlo en huerto («Before that»).",
+      "Concreta qué deciden cultivar los niños.",
+      "«Many of them» se refiere a los alumnos más pequeños que se emocionan con las primeras judías.",
+      "«Others» contrasta con «Some of the vegetables» que se usan en la cocina.",
+      "Cierre con planes para el año siguiente. Las demás opciones son irrelevantes o contradicen el texto (los niños sí visitan el huerto)."
+    ]
+  },
+  {
+    "id": "r-missing-sentence-0005",
+    "type": "r-missing-sentence",
+    "level": "B1",
+    "source": "bank",
+    "title": "A hotel review",
+    "text": "We stayed at the Harbour View Hotel for three nights in July. {{1}} Our room was small but very clean, and the bed was comfortable. {{2}} The breakfast was excellent, with fresh bread, local cheese and plenty of fruit. {{3}} The only problem was the noise from the bar downstairs, which stayed open until after midnight. {{4}} When we mentioned it at reception, the manager immediately offered us a quieter room for our last night. {{5}}",
+    "options": [
+      "We ate breakfast in a café in the town every morning.",
+      "We would definitely stay there again, but we would ask for a room on a higher floor.",
+      "On the first night, we hardly slept at all.",
+      "The harbour was built in the nineteenth century.",
+      "The best thing about it, though, was the little balcony where we had a drink every evening.",
+      "Unfortunately, the staff were not very helpful.",
+      "As the name suggests, it is right next to the harbour, and we could see the boats from our window.",
+      "We also liked the fact that it was served until eleven, so we never had to rush."
+    ],
+    "answers": [
+      6,
+      4,
+      7,
+      2,
+      1
+    ],
+    "explanations": [
+      "Presenta el hotel y explica su nombre.",
+      "«The best thing about it» sigue hablando de la habitación.",
+      "«It» se refiere al desayuno, que se servía hasta las once.",
+      "Consecuencia del ruido del bar.",
+      "Conclusión de la reseña. Los distractores contradicen el texto: desayunaban en el hotel y el personal sí ayudó."
+    ]
+  },
+  {
+    "id": "r-missing-sentence-0006",
+    "type": "r-missing-sentence",
+    "level": "B2",
+    "source": "bank",
+    "title": "Why we forget names",
+    "text": "Almost everyone has had the embarrassing experience of forgetting someone's name just seconds after being introduced. {{1}} According to psychologists, the problem is not usually our memory but our attention. {{2}} We are often so busy thinking about the impression we are making that we don't really listen. {{3}} One simple technique is to repeat the person's name as soon as you hear it, for example by saying 'Nice to meet you, Sarah.' {{4}} Another is to link the name to something memorable about the person. {{5}}",
+    "options": [
+      "If you meet someone called Rose who works as a gardener, for instance, the connection will be easy to recall.",
+      "Psychologists have found that memory gets worse with age.",
+      "It can be particularly awkward when you meet the same person again later that day.",
+      "This not only helps you remember it but also shows the other person that you were paying attention.",
+      "Most people have a better memory for faces than for numbers.",
+      "Forgetting a name is usually a sign of a serious memory problem.",
+      "As a result, the name never gets stored properly in the first place.",
+      "When we meet someone new, our minds are busy with many other things at the same time."
+    ],
+    "answers": [
+      2,
+      7,
+      6,
+      3,
+      0
+    ],
+    "explanations": [
+      "Amplía la situación incómoda de olvidar un nombre.",
+      "Explica por qué el problema es la atención: la mente está ocupada con otras cosas.",
+      "«As a result» indica la consecuencia de no escuchar de verdad.",
+      "«This» se refiere a repetir el nombre en voz alta.",
+      "Ejemplo de asociar el nombre con algo memorable. La última opción contradice el texto, que dice que no es un problema de memoria."
+    ]
+  },
+  {
+    "id": "r-missing-sentence-0007",
+    "type": "r-missing-sentence",
+    "level": "B2",
+    "source": "bank",
+    "title": "Cold-water swimming",
+    "text": "Swimming outdoors in cold water has become surprisingly popular in recent years. {{1}} Supporters claim that it improves their mood, helps them sleep and makes them feel more alive. {{2}} However, doctors warn that it also carries real risks. {{3}} For this reason, beginners are advised never to swim alone and to start with just a minute or two. {{4}} It is also important to warm up gradually afterwards rather than jumping straight into a hot shower. {{5}}",
+    "options": [
+      "On winter mornings, groups of swimmers can be seen at lakes and beaches across the country.",
+      "The time can then be increased slowly as the body gets used to the temperature.",
+      "Doctors recommend that everyone should try it at least once a week.",
+      "Indoor swimming pools are usually heated to around 28 degrees.",
+      "Following these simple rules, most healthy adults can enjoy the activity safely.",
+      "The sudden shock of cold water can cause breathing difficulties, and in extreme cases it can affect the heart.",
+      "Some go further, saying it has helped them cope with anxiety or depression.",
+      "Cold-water swimming was banned in many countries until recently."
+    ],
+    "answers": [
+      0,
+      6,
+      5,
+      1,
+      4
+    ],
+    "explanations": [
+      "Ilustra lo popular que se ha vuelto.",
+      "«Some go further» amplía los beneficios que defienden sus partidarios.",
+      "Concreta los «real risks» de los que advierten los médicos.",
+      "«The time» retoma el minuto o dos con que deben empezar los principiantes.",
+      "Conclusión tras las recomendaciones. Los médicos no lo recomiendan semanalmente: advierten de riesgos."
+    ]
+  },
+  {
+    "id": "r-missing-sentence-0008",
+    "type": "r-missing-sentence",
+    "level": "B2",
+    "source": "bank",
+    "title": "Job interviews by video",
+    "text": "Many companies now hold the first round of job interviews by video call. {{1}} For candidates, this saves time and travel costs, but it also brings new challenges. {{2}} Experts recommend testing your camera, microphone and internet connection well before the interview starts. {{3}} It is also worth thinking about what the interviewer will see behind you. {{4}} Finally, remember to look at the camera rather than the screen when you are speaking. {{5}}",
+    "options": [
+      "Having a backup plan, such as a phone number to call, can also reduce stress if something goes wrong.",
+      "Most companies prefer to meet candidates in person for the first interview.",
+      "Video calls were first invented in the 1960s.",
+      "A plain wall or a tidy bookshelf is far better than an unmade bed or a pile of washing.",
+      "This allows them to see more applicants in a shorter time.",
+      "This may feel unnatural, but it gives the impression that you are making eye contact.",
+      "Technical problems, for example, can make even a well-prepared candidate appear disorganised.",
+      "Interviewers rarely notice what is behind the candidate."
+    ],
+    "answers": [
+      4,
+      6,
+      0,
+      3,
+      5
+    ],
+    "explanations": [
+      "Explica la ventaja para las empresas («them»).",
+      "Ejemplo de «new challenges»: los problemas técnicos.",
+      "Amplía los consejos técnicos con un plan alternativo.",
+      "Concreta qué conviene que se vea detrás.",
+      "«This» se refiere a mirar a la cámara. Los distractores contradicen el texto o no tienen relación."
+    ]
+  },
+  {
+    "id": "r-missing-sentence-0009",
+    "type": "r-missing-sentence",
+    "level": "B2",
+    "source": "bank",
+    "reserved": true,
+    "title": "Reading on screens",
+    "text": "More and more of our reading now takes place on screens rather than on paper. {{1}} Some researchers, however, believe that this shift may affect how well we understand what we read. {{2}} In several studies, people who read a text on paper remembered more details than those who read the same text on a screen. {{3}} One possible explanation is that we tend to skim when reading digitally. {{4}} The good news is that the difference seems to disappear when readers are told in advance that they will be tested. {{5}}",
+    "options": [
+      "The effect was strongest for longer and more complex texts.",
+      "Paper is becoming increasingly expensive to produce.",
+      "In the studies, nobody was able to remember anything they had read.",
+      "We are so used to scrolling quickly through messages and news that we carry the habit over to everything else.",
+      "This suggests that the problem lies less in the screen than in our attitude towards it.",
+      "Their concern is not that screens are bad in themselves, but that we read on them in a different way.",
+      "For many people, a phone or tablet has replaced newspapers, magazines and even books.",
+      "Most researchers agree that screens damage people's eyesight."
+    ],
+    "answers": [
+      6,
+      5,
+      0,
+      3,
+      4
+    ],
+    "explanations": [
+      "Ejemplifica el cambio del papel a la pantalla.",
+      "«Their concern» se refiere a los investigadores mencionados antes.",
+      "Precisa el resultado de los estudios.",
+      "Desarrolla la explicación de que leemos en diagonal en formato digital.",
+      "«This suggests» interpreta el dato de que la diferencia desaparece: el problema es la actitud. El último distractor exagera los resultados."
+    ]
+  },
+  {
+    "id": "r-missing-sentence-0010",
+    "type": "r-missing-sentence",
+    "level": "C1",
+    "source": "bank",
+    "title": "Non-compete clauses",
+    "text": "Non-compete clauses, which prevent employees from working for a rival for a period after leaving, have long been a feature of senior employment contracts. {{1}} In many jurisdictions, however, courts treat them with considerable suspicion. {{2}} A clause is therefore likely to be enforced only if it protects a legitimate business interest and goes no further than reasonably necessary. {{3}} A twelve-month restriction covering the whole of Europe, for example, may be struck down where a six-month restriction limited to one city would have survived. {{4}} For this reason, careful drafters tend to tailor each clause to the individual role rather than relying on a standard form. {{5}}",
+    "options": [
+      "Non-compete clauses are mainly used for junior staff.",
+      "Employers see them as essential for protecting client relationships and confidential information.",
+      "Most employees are happy to sign non-compete clauses without negotiation.",
+      "Courts generally enforce any restriction that the employee has freely agreed to.",
+      "Their concern is that such restrictions can prevent people from earning a living and reduce competition in the labour market.",
+      "Crucially, in some systems a court will not rewrite an excessive clause to make it acceptable; it will simply refuse to enforce it at all.",
+      "Some go further still, preferring alternatives such as garden leave, which keeps the employee away from competitors while still on the payroll.",
+      "What counts as reasonable will depend on the employee's seniority, the nature of the business and the duration and geographical scope of the restriction."
+    ],
+    "answers": [
+      1,
+      4,
+      7,
+      5,
+      6
+    ],
+    "explanations": [
+      "Expone el punto de vista de los empleadores antes del contraste «however».",
+      "«Their concern» explica por qué los tribunales recelan.",
+      "Desarrolla qué significa «reasonably necessary».",
+      "Explica por qué una cláusula excesiva puede caer entera, lo que justifica el ejemplo anterior y la conclusión siguiente.",
+      "«Some go further still» amplía la práctica de los redactores cuidadosos. Los distractores contradicen el texto (los tribunales no aplican cualquier restricción; se usan en contratos de directivos)."
+    ]
+  },
+  {
+    "id": "r-missing-sentence-0011",
+    "type": "r-missing-sentence",
+    "level": "C1",
+    "source": "bank",
+    "title": "Urban foxes",
+    "text": "Foxes were once creatures of the countryside, but in many European cities they are now a familiar sight. {{1}} Their success in urban areas owes a great deal to their adaptability. {{2}} Studies of city foxes have found that they eat almost anything, from discarded takeaways to garden fruit and small rodents. {{3}} Their presence divides opinion among residents. {{4}} Wildlife experts point out, however, that foxes rarely pose any threat to people. {{5}}",
+    "options": [
+      "Attacks are extremely uncommon, and most foxes will run away as soon as they see a human.",
+      "Some welcome them as a reminder of nature in the city, while others regard them as noisy, messy pests.",
+      "City foxes refuse to eat anything except meat.",
+      "Unlike many species, they are able to change their diet and behaviour to suit their surroundings.",
+      "This flexibility means that they are rarely short of food, even in the middle of winter.",
+      "In London alone, there are estimated to be around ten thousand of them.",
+      "Foxes are mainly found in remote mountain areas.",
+      "Most residents would like to see more foxes in their gardens."
+    ],
+    "answers": [
+      5,
+      3,
+      4,
+      1,
+      0
+    ],
+    "explanations": [
+      "Da una cifra que ilustra lo habituales que son.",
+      "Explica en qué consiste su capacidad de adaptación.",
+      "«This flexibility» retoma lo variado de su dieta.",
+      "Concreta cómo divide opiniones su presencia.",
+      "Desarrolla que rara vez suponen una amenaza. Los distractores contradicen el texto."
+    ]
+  },
+  {
+    "id": "r-missing-sentence-0012",
+    "type": "r-missing-sentence",
+    "level": "C1",
+    "source": "bank",
+    "title": "Corporate governance codes",
+    "text": "Most listed companies in Europe are expected to follow a national corporate governance code. {{1}} Unusually, these codes are not generally binding in the strict legal sense. {{2}} The idea is that companies should have the flexibility to depart from best practice where their circumstances justify it. {{3}} Critics argue that this approach places too much faith in the market's willingness to scrutinise companies' explanations. {{4}} Defenders reply that rigid rules would be worse, encouraging box-ticking rather than genuine reflection. {{5}}",
+    "options": [
+      "These codes set out principles on matters such as board composition, executive pay and the role of independent directors.",
+      "Instead, they operate on a 'comply or explain' basis: companies must either follow the provisions or explain publicly why they have not.",
+      "In practice, they say, many explanations are vague and formulaic, and investors seldom challenge them.",
+      "Investors usually read every explanation in detail.",
+      "Companies that fail to comply with the code are automatically fined.",
+      "Governance codes apply only to private companies.",
+      "The debate is likely to continue, particularly as regulators come under pressure to respond to high-profile corporate failures.",
+      "A small company with a founder still closely involved, for example, may reasonably adopt a different board structure from a large multinational."
+    ],
+    "answers": [
+      0,
+      1,
+      7,
+      2,
+      6
+    ],
+    "explanations": [
+      "Explica qué contienen los códigos.",
+      "«Instead» presenta la alternativa a la obligatoriedad legal: «cumplir o explicar».",
+      "Ejemplo de circunstancias que justifican apartarse de las buenas prácticas.",
+      "«They say» desarrolla el argumento de los críticos.",
+      "Cierre sobre el debate. Los distractores contradicen el texto (no hay multas automáticas; los inversores rara vez cuestionan las explicaciones)."
+    ]
+  },
+  {
+    "id": "r-missing-sentence-0013",
+    "type": "r-missing-sentence",
+    "level": "C1",
+    "source": "bank",
+    "reserved": true,
+    "title": "The placebo effect",
+    "text": "The placebo effect – the improvement patients experience after receiving a treatment with no active ingredient – has long been a source of fascination for doctors. {{1}} For many years, it was assumed to depend entirely on deception: patients improved because they believed they were taking real medicine. {{2}} In one study, patients with a bowel condition were given pills clearly labelled as placebos and told that they contained nothing but sugar. {{3}} Researchers are still debating how this can be explained. {{4}} Whatever the mechanism, the findings raise intriguing questions about the role of expectation in medicine. {{5}}",
+    "options": [
+      "Doctors have now stopped testing new drugs against placebos.",
+      "Remarkably, many of them still reported a significant reduction in their symptoms.",
+      "Some doctors now wonder whether the effect could be harnessed openly and ethically as part of treatment.",
+      "Recent research, however, suggests that this may not be the whole story.",
+      "Placebos are usually more expensive than real medicines.",
+      "It is so powerful that new drugs must be shown to outperform it before they can be approved.",
+      "The patients in the study were not told what the pills contained.",
+      "One theory is that the ritual of taking a pill, and the care that comes with it, triggers the body's own healing responses."
+    ],
+    "answers": [
+      5,
+      3,
+      1,
+      7,
+      2
+    ],
+    "explanations": [
+      "Ilustra por qué interesa a los médicos: los fármacos nuevos deben superarlo.",
+      "«However» anuncia que el engaño quizá no lo explica todo, antes del estudio.",
+      "«Many of them» se refiere a los pacientes que sabían que tomaban placebo.",
+      "Presenta una de las teorías que se debaten.",
+      "Consecuencia práctica de las preguntas que plantea. Un distractor contradice el estudio: a los pacientes sí se les dijo qué contenían."
+    ]
+  },
+  {
+    "id": "r-missing-sentence-0014",
+    "type": "r-missing-sentence",
+    "level": "C2",
+    "source": "bank",
+    "title": "Good faith in contracts",
+    "text": "Civil law systems have long recognised a general duty of good faith in the performance of contracts. {{1}} English law, by contrast, has traditionally refused to imply any such general principle. {{2}} The concern is that a vague duty of good faith would give judges too much latitude to rewrite bargains that sophisticated parties have freely struck. {{3}} That is not to say English law is indifferent to unfair dealing. {{4}} Recent decisions have also shown a greater willingness to imply a duty of good faith into so-called relational contracts, such as long-term joint ventures. {{5}}",
+    "options": [
+      "Judges in England are free to rewrite any contract they consider unfair.",
+      "Its courts have preferred to develop piecemeal solutions to specific problems rather than embrace an overarching doctrine.",
+      "Civil law systems have abandoned the principle of good faith.",
+      "Doctrines such as misrepresentation, duress and the implied duty not to exercise discretion irrationally all address particular forms of unfairness.",
+      "Whether this marks the beginning of a broader shift, or merely a carefully confined exception, remains a matter of lively debate.",
+      "Commercial certainty, in this view, is worth more than the occasional unjust outcome in an individual case.",
+      "English courts now apply a general duty of good faith to every commercial contract.",
+      "In German and French law, for instance, it informs how courts interpret obligations and can even limit the exercise of contractual rights."
+    ],
+    "answers": [
+      7,
+      1,
+      5,
+      3,
+      4
+    ],
+    "explanations": [
+      "Ejemplifica cómo opera la buena fe en los sistemas continentales.",
+      "Precisa la postura inglesa: soluciones parciales en lugar de una doctrina general.",
+      "Explica el fundamento de la preocupación: la seguridad comercial pesa más.",
+      "Concreta cómo el derecho inglés sí aborda la deslealtad mediante doctrinas específicas.",
+      "Valora la tendencia reciente de los contratos relacionales. Los distractores contradicen el texto."
+    ]
+  },
+  {
+    "id": "r-missing-sentence-0015",
+    "type": "r-missing-sentence",
+    "level": "C2",
+    "source": "bank",
+    "title": "The paradox of choice",
+    "text": "Conventional economic thinking holds that more choice is always better: the wider the range of options, the more likely each of us is to find exactly what we want. {{1}} Yet psychological research has repeatedly cast doubt on this assumption. {{2}} Shoppers offered a few varieties of jam, for instance, were considerably more likely to buy one than those confronted with several dozen. {{3}} Even when people do choose, an abundance of alternatives can leave them less satisfied with their decision. {{4}} None of this implies that restricting choice is desirable in itself. {{5}}",
+    "options": [
+      "What it does suggest is that the value of choice depends heavily on how it is presented and on how much effort it demands of us.",
+      "People are always happier when they have more options.",
+      "Most economists now believe that consumers should be given fewer choices by law.",
+      "Beyond a certain point, it seems, additional options can paralyse rather than liberate.",
+      "The more options they have rejected, the easier it is to imagine that one of them would have been better.",
+      "Jam is one of the most popular products sold in supermarkets.",
+      "Faced with too many possibilities, many simply walked away without buying anything at all.",
+      "It is an idea so deeply embedded in modern consumer culture that it is rarely questioned."
+    ],
+    "answers": [
+      7,
+      3,
+      6,
+      4,
+      0
+    ],
+    "explanations": [
+      "Comenta lo arraigada que está la idea de que más opciones siempre es mejor.",
+      "Concreta en qué se pone en duda: el exceso de opciones paraliza.",
+      "Desarrolla el ejemplo de la mermelada: muchos se fueron sin comprar.",
+      "Explica por qué la abundancia reduce la satisfacción.",
+      "«What it does suggest» completa «None of this implies…». Los distractores contradicen el texto."
     ]
   }
 ]

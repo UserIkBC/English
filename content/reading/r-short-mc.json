@@ -40,5 +40,175 @@
     ],
     "answer": 1,
     "explanation": "«Will continue to be honoured at their original price until their renewal date» significa que el precio antiguo se mantiene hasta la renovación. «Notwithstanding» (a pesar de) indica que los cambios siguen en pie: no se cancelan."
+  },
+  {
+    "id": "r-short-mc-0004",
+    "type": "r-short-mc",
+    "level": "B1",
+    "source": "bank",
+    "text": "LIBRARY\nBooks may be renewed online up to three times unless another reader has reserved them. Items not returned within two weeks of the due date will be charged at the full replacement cost.",
+    "options": [
+      "You cannot renew a book that someone else is waiting for.",
+      "You can renew any book as many times as you like online.",
+      "You will pay a small fine for each day a book is late."
+    ],
+    "answer": 0,
+    "explanation": "Se puede renovar hasta tres veces salvo que otro lector lo haya reservado. No hay renovaciones ilimitadas y no se habla de multa diaria, sino de pagar el coste completo pasadas dos semanas."
+  },
+  {
+    "id": "r-short-mc-0005",
+    "type": "r-short-mc",
+    "level": "B1",
+    "source": "bank",
+    "text": "Hi Sam,\nThe plumber can't come on Thursday after all, so he's moved the appointment to Saturday morning. I'll be away, so could you make sure someone is in to let him in? He says it'll only take an hour.\nAnna",
+    "options": [
+      "Anna will be at home when the plumber arrives on Saturday.",
+      "Anna needs someone to be at home on Saturday morning.",
+      "The plumber will need the whole of Saturday to do the job."
+    ],
+    "answer": 1,
+    "explanation": "Anna estará fuera y pide a Sam que haya alguien en casa para abrir al fontanero el sábado por la mañana. El trabajo durará solo una hora."
+  },
+  {
+    "id": "r-short-mc-0006",
+    "type": "r-short-mc",
+    "level": "B2",
+    "source": "bank",
+    "text": "PLEASE NOTE\nRefunds can only be issued to the card used for the original purchase. If that card has since expired or been cancelled, please speak to a member of staff, who will be able to offer a credit note instead.",
+    "options": [
+      "Customers with an expired card cannot receive anything back.",
+      "Refunds are paid in cash if the original card is no longer valid.",
+      "An alternative to a card refund is available in some cases."
+    ],
+    "answer": 2,
+    "explanation": "Si la tarjeta original ha caducado o se ha cancelado, ofrecen un vale (credit note) como alternativa. No se queda sin nada ni se devuelve en efectivo."
+  },
+  {
+    "id": "r-short-mc-0007",
+    "type": "r-short-mc",
+    "level": "B2",
+    "source": "bank",
+    "text": "To all staff\nFollowing feedback from several teams, the weekly all-hands meeting will now be held every other Monday and will be capped at 30 minutes. Agendas will be circulated the previous Friday, and anyone wishing to add an item should contact Priya by Thursday.",
+    "options": [
+      "The meeting will take place less often and be shorter.",
+      "Staff will decide the agenda during the meeting itself.",
+      "Priya will now be responsible for running the meeting."
+    ],
+    "answer": 0,
+    "explanation": "«Every other Monday» (cada dos lunes) significa menos frecuencia y «capped at 30 minutes» limita la duración. El orden del día se envía antes, y Priya solo recibe propuestas; no dice que dirija la reunión."
+  },
+  {
+    "id": "r-short-mc-0008",
+    "type": "r-short-mc",
+    "level": "B2",
+    "source": "bank",
+    "text": "Dear Mr Hughes,\nWe regret that the item you ordered is temporarily out of stock. Rather than cancel your order, we have placed it on hold and will dispatch it as soon as new stock arrives, which we expect to be within ten days. You will not be charged until then.",
+    "options": [
+      "Mr Hughes must place a new order in ten days' time.",
+      "Mr Hughes's order will be sent later and paid for on dispatch.",
+      "Mr Hughes has already paid and will receive a refund."
+    ],
+    "answer": 1,
+    "explanation": "El pedido queda en espera y se enviará cuando llegue el stock; no se cobrará hasta entonces. No tiene que volver a pedirlo y no ha pagado todavía."
+  },
+  {
+    "id": "r-short-mc-0009",
+    "type": "r-short-mc",
+    "level": "B2",
+    "source": "bank",
+    "reserved": true,
+    "text": "Jo – the client has pushed the signing back to the 20th, which actually suits us, as it gives us time to sort out the disclosure schedule properly. Don't cancel the room booking yet, though; they've said there's still a slim chance it'll go ahead as planned.\nMark",
+    "options": [
+      "The signing will definitely take place on the 20th.",
+      "Mark is worried that the delay will cause problems.",
+      "The original arrangements should be kept for now."
+    ],
+    "answer": 2,
+    "explanation": "Mark pide no cancelar la sala porque aún hay una pequeña posibilidad de firmar en la fecha prevista. No es seguro que sea el 20 y el retraso, de hecho, les viene bien («suits us»)."
+  },
+  {
+    "id": "r-short-mc-0010",
+    "type": "r-short-mc",
+    "level": "C1",
+    "source": "bank",
+    "text": "GUESTS ARE KINDLY REMINDED\nThe hotel accepts no liability for valuables left in rooms. A safe is provided in each room free of charge; items of significant value may also be deposited at reception, where a receipt will be issued.",
+    "options": [
+      "Guests who leave valuables unsecured do so at their own risk.",
+      "Guests must hand all valuable items in at reception.",
+      "Guests are charged a fee for using the reception safe."
+    ],
+    "answer": 0,
+    "explanation": "«Accepts no liability» significa que el hotel no responde por objetos dejados en la habitación: es riesgo del cliente. Depositarlos en recepción es una opción («may»), no una obligación, y no se menciona ninguna tarifa."
+  },
+  {
+    "id": "r-short-mc-0011",
+    "type": "r-short-mc",
+    "level": "C1",
+    "source": "bank",
+    "text": "Hi Laura,\nI've gone through the supplier's revised terms. On the whole they've met us halfway, but the limitation of liability clause is still drafted far too broadly for my liking. I'd be inclined to hold off on signing until they've narrowed it – unless commercial are under real pressure to close this week.\nBen",
+    "options": [
+      "Ben thinks the revised terms are now acceptable in full.",
+      "Ben would delay signing, depending on the commercial situation.",
+      "Ben wants the commercial team to renegotiate the whole contract."
+    ],
+    "answer": 1,
+    "explanation": "Ben preferiría esperar a que acoten la cláusula de limitación de responsabilidad, salvo que el equipo comercial tenga mucha prisa por cerrar. No acepta todo ni pide renegociar todo el contrato."
+  },
+  {
+    "id": "r-short-mc-0012",
+    "type": "r-short-mc",
+    "level": "C1",
+    "source": "bank",
+    "text": "Applicants should note that, owing to the volume of applications we receive, we are unable to provide individual feedback to candidates who are not shortlisted. If you have not heard from us within four weeks of the closing date, please assume that your application has been unsuccessful.",
+    "options": [
+      "Unsuccessful applicants will be told why within four weeks.",
+      "Only shortlisted candidates will be contacted by the employer.",
+      "Applicants should contact the employer after four weeks."
+    ],
+    "answer": 1,
+    "explanation": "Si no tienes noticias en cuatro semanas, debes entender que no has sido seleccionado: solo contactan a los preseleccionados. No dan explicaciones a los demás ni piden que se les llame."
+  },
+  {
+    "id": "r-short-mc-0013",
+    "type": "r-short-mc",
+    "level": "C1",
+    "source": "bank",
+    "reserved": true,
+    "text": "NOTICE TO SHAREHOLDERS\nThe Annual General Meeting will be held on 14 June. Shareholders unable to attend in person may appoint a proxy to vote on their behalf. Proxy forms must reach the company secretary no later than 48 hours before the meeting; forms received after that time will be disregarded.",
+    "options": [
+      "Shareholders can vote at the meeting only if they attend in person.",
+      "A late proxy form will not be taken into account.",
+      "Shareholders must send their votes to the company secretary."
+    ],
+    "answer": 1,
+    "explanation": "Los formularios de representación recibidos fuera de plazo «will be disregarded» (no se tendrán en cuenta). Se puede votar por medio de representante, y lo que se envía es el formulario, no el voto."
+  },
+  {
+    "id": "r-short-mc-0014",
+    "type": "r-short-mc",
+    "level": "C2",
+    "source": "bank",
+    "text": "Re: Tuesday\nI take your point about the timeline, but I'd be wary of committing to a date in writing before we've seen the due diligence findings. Let's keep it to a 'target' rather than a deadline for now – we can always firm it up once we know what we're dealing with.\nH.",
+    "options": [
+      "H. disagrees with the proposed timeline and wants to change it.",
+      "H. would rather avoid a firm written commitment at this stage.",
+      "H. believes the due diligence will cause the deadline to be missed."
+    ],
+    "answer": 1,
+    "explanation": "H. acepta el argumento sobre el calendario («I take your point»), pero prefiere hablar de fecha objetivo y no de plazo cerrado hasta ver los resultados de la due diligence. No rechaza el calendario ni predice un retraso."
+  },
+  {
+    "id": "r-short-mc-0015",
+    "type": "r-short-mc",
+    "level": "C2",
+    "source": "bank",
+    "text": "While every effort has been made to ensure the accuracy of the information on this website, it is provided for general guidance only and does not constitute legal advice. Readers should not act, or refrain from acting, on the basis of any content without first seeking advice specific to their circumstances.",
+    "options": [
+      "The website guarantees that its information is accurate and up to date.",
+      "Readers should obtain tailored advice before relying on the content.",
+      "Readers are advised not to take any action concerning legal matters."
+    ],
+    "answer": 1,
+    "explanation": "Es un aviso legal: la información es orientativa y hay que pedir asesoramiento adaptado al caso antes de actuar (o dejar de actuar) basándose en ella. No garantiza exactitud ni desaconseja actuar en general."
   }
 ]

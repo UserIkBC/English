@@ -7,11 +7,61 @@
     "title": "The bakery that never closed",
     "text": "When Anna Kowalski took over her grandfather's bakery in a small town in the north of England, everyone expected her to modernise it. She was twenty-six, had a degree in business and had spent three years working for a supermarket chain in London. Instead, she did almost the opposite.\n\n'The first thing I did was get rid of the bread we were buying in frozen,' she explains. 'My grandfather had started doing that in the nineties because it was cheaper, and I understand why. But people could taste the difference.' Anna went back to baking everything on the premises, starting at four o'clock every morning. For the first six months, she barely made a profit.\n\nWhat changed things was not advertising but conversation. Anna noticed that many of her older customers came in not only for bread but for a chat, and that several of them lived alone. She put two small tables by the window and began offering free tea to anyone who bought a loaf. Within a year, the bakery had become a meeting point for the whole street.\n\nToday the business employs six people and supplies three local cafés. Anna has been offered money to open a second shop in a nearby city, but she has turned it down. 'Growing isn't the same as getting better,' she says. 'If I opened another shop, I'd have to spend my time managing people instead of baking, and I'd lose the thing that makes this place work.'\n\nShe admits the hours are tough and that she rarely takes a holiday. But she has no regrets. 'In London I was good at my job, but I never knew who I was doing it for. Here, I know every single one of them.'",
     "questions": [
-      { "prompt": "What did people expect Anna to do when she took over the bakery?", "options": ["Sell it to a supermarket chain.", "Introduce more up-to-date methods.", "Move it to a bigger town.", "Keep it exactly as it was."], "answer": 1, "explanation": "«Everyone expected her to modernise it»." },
-      { "prompt": "Why had Anna's grandfather started buying frozen bread?", "options": ["Customers preferred it.", "He could no longer bake early in the morning.", "It cost less.", "The bakery was too small."], "answer": 2, "explanation": "«Because it was cheaper»." },
-      { "prompt": "According to the third paragraph, the bakery became successful mainly because", "options": ["Anna spent money on advertising.", "Anna created a place where people could socialise.", "Anna lowered the price of her bread.", "Anna started selling tea and cakes."], "answer": 1, "explanation": "El éxito vino de la conversación: las mesas y el té gratis la convirtieron en un punto de encuentro." },
-      { "prompt": "Why has Anna refused to open a second shop?", "options": ["She cannot find enough staff.", "She does not have enough money.", "She believes it would change the nature of her work.", "She does not like the nearby city."], "answer": 2, "explanation": "Tendría que gestionar personas en lugar de hornear y perdería lo que hace funcionar el negocio." },
-      { "prompt": "What does Anna say about her job in London?", "options": ["She was not very good at it.", "She felt disconnected from the people she served.", "It was more tiring than running the bakery.", "It paid much better than the bakery."], "answer": 1, "explanation": "«I never knew who I was doing it for»: no sentía conexión con aquellos para quienes trabajaba." }
+      {
+        "prompt": "What did people expect Anna to do when she took over the bakery?",
+        "options": [
+          "Sell it to a supermarket chain.",
+          "Introduce more up-to-date methods.",
+          "Move it to a bigger town.",
+          "Keep it exactly as it was."
+        ],
+        "answer": 1,
+        "explanation": "«Everyone expected her to modernise it»."
+      },
+      {
+        "prompt": "Why had Anna's grandfather started buying frozen bread?",
+        "options": [
+          "Customers preferred it.",
+          "He could no longer bake early in the morning.",
+          "It cost less.",
+          "The bakery was too small."
+        ],
+        "answer": 2,
+        "explanation": "«Because it was cheaper»."
+      },
+      {
+        "prompt": "According to the third paragraph, the bakery became successful mainly because",
+        "options": [
+          "Anna spent money on advertising.",
+          "Anna created a place where people could socialise.",
+          "Anna lowered the price of her bread.",
+          "Anna started selling tea and cakes."
+        ],
+        "answer": 1,
+        "explanation": "El éxito vino de la conversación: las mesas y el té gratis la convirtieron en un punto de encuentro."
+      },
+      {
+        "prompt": "Why has Anna refused to open a second shop?",
+        "options": [
+          "She cannot find enough staff.",
+          "She does not have enough money.",
+          "She believes it would change the nature of her work.",
+          "She does not like the nearby city."
+        ],
+        "answer": 2,
+        "explanation": "Tendría que gestionar personas en lugar de hornear y perdería lo que hace funcionar el negocio."
+      },
+      {
+        "prompt": "What does Anna say about her job in London?",
+        "options": [
+          "She was not very good at it.",
+          "She felt disconnected from the people she served.",
+          "It was more tiring than running the bakery.",
+          "It paid much better than the bakery."
+        ],
+        "answer": 1,
+        "explanation": "«I never knew who I was doing it for»: no sentía conexión con aquellos para quienes trabajaba."
+      }
     ]
   },
   {
@@ -22,11 +72,61 @@
     "title": "The trouble with targets",
     "text": "In the early 2000s, a hospital trust in the south of England was praised for dramatically cutting the time patients spent waiting in its emergency department. Within months, the proportion of patients seen within four hours had risen from under seventy per cent to almost ninety-eight. It was only later that investigators discovered how this had been achieved: patients were being kept in ambulances outside the building, where the clock had not yet started ticking.\n\nThe episode has become a textbook example of what economists call Goodhart's law – the observation that when a measure becomes a target, it ceases to be a good measure. The point is not that the staff involved were dishonest, although some may have been. It is that targets inevitably shape behaviour in ways their designers never intended. People are remarkably inventive when it comes to hitting a number, and far less so when it comes to pursuing the goal the number was meant to represent.\n\nNone of this means that organisations should abandon measurement altogether. Without some way of tracking performance, it is impossible to know whether a change has made things better or worse, and decisions end up being made on the basis of anecdote and instinct. The difficulty lies in using figures as a guide rather than a verdict.\n\nSome organisations have tried to solve the problem by multiplying their targets, on the theory that it is harder to game ten indicators than one. In practice, this tends to produce a different kind of distortion: managers become so preoccupied with the dashboard that they lose sight of the people the dashboard is supposed to describe. Others have gone in the opposite direction, keeping a small number of measures but rotating them regularly, so that no one has time to learn how to manipulate them.\n\nPerhaps the most promising approach is also the least glamorous. It involves treating every striking improvement in the figures with a degree of suspicion, and asking, before celebrating, what exactly has changed on the ground. It requires managers who are willing to visit the ward, the classroom or the call centre and look for themselves. That is harder than reading a report, but it is the only reliable way to discover whether the numbers are telling the truth.",
     "questions": [
-      { "prompt": "What does the writer reveal about the hospital trust in the first paragraph?", "options": ["Its improvement had been exaggerated by the media.", "Its results had been achieved by a misleading practice.", "It had invested heavily in its emergency department.", "Its staff had been punished for missing targets."], "answer": 1, "explanation": "Los pacientes se quedaban en ambulancias fuera para que el reloj no empezara: un método engañoso." },
-      { "prompt": "In the second paragraph, the writer argues that the main problem with targets is that", "options": ["they attract dishonest employees.", "they are usually set too high.", "they encourage people to focus on the figure itself.", "they are designed by people with no practical experience."], "answer": 2, "explanation": "La gente es ingeniosa para alcanzar el número, no para perseguir el objetivo que representa." },
-      { "prompt": "What is the writer's view of measurement in the third paragraph?", "options": ["It is essential but should not be treated as final.", "It is less reliable than personal experience.", "It should be used only for major decisions.", "It has been largely discredited."], "answer": 0, "explanation": "«Using figures as a guide rather than a verdict»: necesaria, pero no definitiva." },
-      { "prompt": "According to the fourth paragraph, increasing the number of targets", "options": ["makes it impossible to manipulate them.", "creates its own set of problems.", "is more effective than rotating them.", "has been widely successful."], "answer": 1, "explanation": "«This tends to produce a different kind of distortion»." },
-      { "prompt": "What does the writer recommend in the final paragraph?", "options": ["Publishing more detailed reports.", "Replacing managers who rely on figures.", "Checking dramatic improvements in person.", "Abolishing targets in public services."], "answer": 2, "explanation": "Recomienda desconfiar de las mejoras llamativas e ir a comprobarlas en persona." }
+      {
+        "prompt": "What does the writer reveal about the hospital trust in the first paragraph?",
+        "options": [
+          "Its improvement had been exaggerated by the media.",
+          "Its results had been achieved by a misleading practice.",
+          "It had invested heavily in its emergency department.",
+          "Its staff had been punished for missing targets."
+        ],
+        "answer": 1,
+        "explanation": "Los pacientes se quedaban en ambulancias fuera para que el reloj no empezara: un método engañoso."
+      },
+      {
+        "prompt": "In the second paragraph, the writer argues that the main problem with targets is that",
+        "options": [
+          "they attract dishonest employees.",
+          "they are usually set too high.",
+          "they encourage people to focus on the figure itself.",
+          "they are designed by people with no practical experience."
+        ],
+        "answer": 2,
+        "explanation": "La gente es ingeniosa para alcanzar el número, no para perseguir el objetivo que representa."
+      },
+      {
+        "prompt": "What is the writer's view of measurement in the third paragraph?",
+        "options": [
+          "It is essential but should not be treated as final.",
+          "It is less reliable than personal experience.",
+          "It should be used only for major decisions.",
+          "It has been largely discredited."
+        ],
+        "answer": 0,
+        "explanation": "«Using figures as a guide rather than a verdict»: necesaria, pero no definitiva."
+      },
+      {
+        "prompt": "According to the fourth paragraph, increasing the number of targets",
+        "options": [
+          "makes it impossible to manipulate them.",
+          "creates its own set of problems.",
+          "is more effective than rotating them.",
+          "has been widely successful."
+        ],
+        "answer": 1,
+        "explanation": "«This tends to produce a different kind of distortion»."
+      },
+      {
+        "prompt": "What does the writer recommend in the final paragraph?",
+        "options": [
+          "Publishing more detailed reports.",
+          "Replacing managers who rely on figures.",
+          "Checking dramatic improvements in person.",
+          "Abolishing targets in public services."
+        ],
+        "answer": 2,
+        "explanation": "Recomienda desconfiar de las mejoras llamativas e ir a comprobarlas en persona."
+      }
     ]
   },
   {
@@ -37,11 +137,843 @@
     "title": "The translator's dilemma",
     "text": "Every translator knows the moment. A sentence that seemed straightforward on first reading turns out, on closer inspection, to contain a word for which the target language has no exact equivalent. It may be a term of endearment, a legal concept or simply a shade of feeling that one culture has troubled to name and another has not. The translator must then choose between fidelity to the letter and fidelity to the spirit, knowing that whichever path is taken, something will be lost.\n\nIt is tempting to regard this as a purely technical problem, to be solved with a sufficiently large dictionary or, these days, a sufficiently powerful machine. But the difficulty runs deeper. Languages do not merely label the same reality in different ways; they carve it up differently. A word that covers a wide territory in one language may correspond to three or four narrower terms in another, each with its own connotations. To translate is therefore not to replace one set of labels with another but to redraw a map.\n\nThis is nowhere more apparent than in legal translation, where the stakes are unusually high. A contract drafted under one legal system and translated for use in another must not only be accurate but must produce the same legal effect. Yet concepts such as 'consideration' in English contract law have no direct counterpart in civil-law jurisdictions, and a literal rendering may be not merely unhelpful but actively misleading. The legal translator, more than most, must understand both systems well enough to know when equivalence is possible and when it is an illusion.\n\nMachine translation has made extraordinary progress in recent years, and for many everyday purposes it is now perfectly adequate. Its weakness lies precisely where human judgement is most needed: in recognising that a sentence is ambiguous, that a term is loaded, or that a perfectly fluent rendering conceals a subtle shift in meaning. Fluency, in this sense, can be more dangerous than clumsiness, because it gives the reader no reason to suspect that anything is amiss.\n\nNone of this is an argument against technology. The best translators already use machines to handle the routine work, freeing themselves to concentrate on the passages that require thought. The danger lies elsewhere: in the assumption, increasingly common among those who commission translations, that the routine work is all there is.",
     "questions": [
-      { "prompt": "In the first paragraph, the writer suggests that when a translator meets a word with no equivalent,", "options": ["a perfect solution can usually be found with effort.", "some loss of meaning is unavoidable.", "fidelity to the letter should be preferred.", "the sentence should be left untranslated."], "answer": 1, "explanation": "«Whichever path is taken, something will be lost»." },
-      { "prompt": "What point does the writer make with the image of 'redrawing a map'?", "options": ["Translation requires geographical knowledge.", "Languages divide up experience in different ways.", "Dictionaries are becoming increasingly detailed.", "Translators often change the meaning of texts."], "answer": 1, "explanation": "Las lenguas no solo etiquetan la misma realidad: la dividen de forma distinta." },
-      { "prompt": "The example of 'consideration' is used to show that", "options": ["English contract law is more complex than other systems.", "a literal translation of a legal term can lead readers astray.", "civil-law jurisdictions lack important legal concepts.", "legal translators should avoid technical vocabulary."], "answer": 1, "explanation": "«A literal rendering may be not merely unhelpful but actively misleading»." },
-      { "prompt": "Why does the writer consider fluency in machine translation potentially dangerous?", "options": ["It encourages translators to work faster.", "It makes errors harder to detect.", "It is rarely achieved in practice.", "It changes the style of the original."], "answer": 1, "explanation": "Una traducción fluida no da motivos para sospechar que algo va mal: oculta los errores." },
-      { "prompt": "What concern does the writer express in the final paragraph?", "options": ["Translators are refusing to use new technology.", "Machines will soon replace human translators entirely.", "Clients may underestimate what translation involves.", "Routine translation work is becoming less accurate."], "answer": 2, "explanation": "Le preocupa que quienes encargan traducciones crean que el trabajo rutinario es todo lo que hay." }
+      {
+        "prompt": "In the first paragraph, the writer suggests that when a translator meets a word with no equivalent,",
+        "options": [
+          "a perfect solution can usually be found with effort.",
+          "some loss of meaning is unavoidable.",
+          "fidelity to the letter should be preferred.",
+          "the sentence should be left untranslated."
+        ],
+        "answer": 1,
+        "explanation": "«Whichever path is taken, something will be lost»."
+      },
+      {
+        "prompt": "What point does the writer make with the image of 'redrawing a map'?",
+        "options": [
+          "Translation requires geographical knowledge.",
+          "Languages divide up experience in different ways.",
+          "Dictionaries are becoming increasingly detailed.",
+          "Translators often change the meaning of texts."
+        ],
+        "answer": 1,
+        "explanation": "Las lenguas no solo etiquetan la misma realidad: la dividen de forma distinta."
+      },
+      {
+        "prompt": "The example of 'consideration' is used to show that",
+        "options": [
+          "English contract law is more complex than other systems.",
+          "a literal translation of a legal term can lead readers astray.",
+          "civil-law jurisdictions lack important legal concepts.",
+          "legal translators should avoid technical vocabulary."
+        ],
+        "answer": 1,
+        "explanation": "«A literal rendering may be not merely unhelpful but actively misleading»."
+      },
+      {
+        "prompt": "Why does the writer consider fluency in machine translation potentially dangerous?",
+        "options": [
+          "It encourages translators to work faster.",
+          "It makes errors harder to detect.",
+          "It is rarely achieved in practice.",
+          "It changes the style of the original."
+        ],
+        "answer": 1,
+        "explanation": "Una traducción fluida no da motivos para sospechar que algo va mal: oculta los errores."
+      },
+      {
+        "prompt": "What concern does the writer express in the final paragraph?",
+        "options": [
+          "Translators are refusing to use new technology.",
+          "Machines will soon replace human translators entirely.",
+          "Clients may underestimate what translation involves.",
+          "Routine translation work is becoming less accurate."
+        ],
+        "answer": 2,
+        "explanation": "Le preocupa que quienes encargan traducciones crean que el trabajo rutinario es todo lo que hay."
+      }
+    ]
+  },
+  {
+    "id": "r-mc-5-0004",
+    "type": "r-mc-5",
+    "level": "B1",
+    "source": "bank",
+    "title": "Learning to drive at fifty",
+    "text": "My children learned to drive as soon as they were seventeen, but I never did. When I was young, we lived in the city, there was a bus every five minutes, and a car seemed like an expensive luxury. Then, three years ago, my husband and I moved to a small village in the countryside. The nearest supermarket is twelve kilometres away and the bus comes twice a day. Suddenly, not being able to drive was a real problem.\n\nI booked my first lesson the week after my fiftieth birthday. I was more nervous than I had ever been before a job interview. My instructor, Dave, was about thirty years younger than me, and I was sure he would think I was silly. In fact, he was wonderfully calm. He told me that some of his best students were older people, because they were more careful than teenagers.\n\nThe first few weeks were hard. I found it difficult to do several things at once – watching the road, changing gear, checking the mirrors – and I stalled the car more times than I can count. Once, I stopped at a green light because I was concentrating so hard on the car behind me. But slowly, things got easier.\n\nI failed my first test because I drove too slowly on a main road. I was very disappointed, but Dave said that being too careful was a much better problem to have than being too confident. Six weeks later, I passed.\n\nNow I drive to the supermarket, to visit friends and even to the coast at weekends. My only regret is that I didn't do it years ago. If you are thinking of learning something new but you feel you are too old, my advice is simple: stop thinking and book the first lesson.",
+    "questions": [
+      {
+        "prompt": "Why didn't the writer learn to drive when she was young?",
+        "options": [
+          "She did not really need a car where she lived.",
+          "Her family could not afford to pay for lessons.",
+          "She was too nervous to have lessons.",
+          "She was too busy with her job."
+        ],
+        "answer": 0,
+        "explanation": "Vivía en la ciudad, con autobuses cada cinco minutos, y el coche le parecía un lujo caro: no lo necesitaba."
+      },
+      {
+        "prompt": "How did the writer feel before her first lesson?",
+        "options": [
+          "Confident because she had watched her children learn.",
+          "Afraid the instructor would not take her seriously.",
+          "Excited about starting something new.",
+          "Worried about how much it would cost."
+        ],
+        "answer": 1,
+        "explanation": "Estaba muy nerviosa y pensaba que el instructor, mucho más joven, la vería como una tonta."
+      },
+      {
+        "prompt": "What did Dave say about older learners?",
+        "options": [
+          "They tend to drive more carefully.",
+          "They usually need more lessons.",
+          "They often learn more slowly than teenagers.",
+          "They find it hard to pass the test first time."
+        ],
+        "answer": 0,
+        "explanation": "Dijo que algunos de sus mejores alumnos eran mayores porque eran más prudentes que los adolescentes."
+      },
+      {
+        "prompt": "Why did the writer fail her first test?",
+        "options": [
+          "She stopped at a green light.",
+          "She forgot to check her mirrors.",
+          "She did not drive fast enough.",
+          "She stalled the car several times."
+        ],
+        "answer": 2,
+        "explanation": "Suspendió por conducir demasiado despacio en una carretera principal. Lo del semáforo verde pasó durante las clases, no en el examen."
+      },
+      {
+        "prompt": "What is the writer's main message?",
+        "options": [
+          "Everyone who lives in the countryside should drive.",
+          "Young instructors are better than older ones.",
+          "Age should not stop people from learning new things.",
+          "It is better to fail a test than to pass it too easily."
+        ],
+        "answer": 2,
+        "explanation": "Su consejo final: si crees que eres demasiado mayor para aprender algo, deja de pensarlo y apúntate a la primera clase."
+      }
+    ]
+  },
+  {
+    "id": "r-mc-5-0005",
+    "type": "r-mc-5",
+    "level": "B1",
+    "source": "bank",
+    "title": "The town that shares its tools",
+    "text": "In the small town of Ashford, there is a library where you can't borrow a single book. Instead, its shelves are full of drills, ladders, sewing machines, tents and even a pressure washer. The Tool Library, as it is called, was started four years ago by a retired engineer called Margaret Hill.\n\n'I had a garage full of tools that I hardly ever used,' she explains. 'At the same time, my neighbours kept buying expensive equipment for jobs that would take them an afternoon. It seemed silly. Most drills are used for only about fifteen minutes in their whole life.'\n\nMargaret asked the town council if she could use an empty shop on the high street. They agreed to let her have it for free for the first year. She put a notice in the local newspaper asking people to give tools they no longer needed, and within a month she had more than three hundred items.\n\nToday, the library has about four hundred members. They pay twenty pounds a year and can borrow up to three items at a time for a week. The library is run entirely by volunteers, many of whom are retired, like Margaret. On Saturday mornings, some of them also give free lessons on basic skills, such as putting up shelves or fixing a bicycle.\n\nNot everything has been easy. In the first year, several items were returned broken, and a few were never returned at all. Now members must show identification when they join, and anyone who damages a tool has to pay for the repair. 'Most people are very honest,' Margaret says. 'But we had to learn to be a bit more organised.'\n\nOther towns have started to show interest, and Margaret has written a short guide to help them. 'You don't need a lot of money,' she says. 'You just need a room, some tools and a few people who want to help.'",
+    "questions": [
+      {
+        "prompt": "Why did Margaret start the Tool Library?",
+        "options": [
+          "She thought it was wasteful for everyone to buy tools they rarely used.",
+          "Her neighbours asked her to lend them her tools.",
+          "The council asked her to find a use for an empty shop.",
+          "She wanted to sell her old tools."
+        ],
+        "answer": 0,
+        "explanation": "Le parecía absurdo que sus vecinos compraran herramientas caras para trabajos de una tarde, cuando un taladro se usa muy poco."
+      },
+      {
+        "prompt": "How did Margaret get the tools for the library?",
+        "options": [
+          "She used only her own tools.",
+          "She bought them with money from the council.",
+          "Local people gave them after reading her notice.",
+          "A local shop gave them to her."
+        ],
+        "answer": 2,
+        "explanation": "Puso un anuncio en el periódico local pidiendo herramientas que la gente ya no necesitara y reunió más de trescientas."
+      },
+      {
+        "prompt": "What can members do?",
+        "options": [
+          "Keep items for as long as they need them.",
+          "Borrow tools without paying anything.",
+          "Borrow any number of items for a week.",
+          "Take free classes on Saturday mornings."
+        ],
+        "answer": 3,
+        "explanation": "Algunos voluntarios dan clases gratuitas los sábados por la mañana. El préstamo es de tres objetos como máximo, una semana, y la cuota es de veinte libras al año."
+      },
+      {
+        "prompt": "What problem did the library have in its first year?",
+        "options": [
+          "Some tools were damaged or not brought back.",
+          "The volunteers did not have enough time.",
+          "The council wanted to charge rent for the shop.",
+          "Not enough people became members."
+        ],
+        "answer": 0,
+        "explanation": "Varias herramientas se devolvieron rotas y algunas nunca se devolvieron."
+      },
+      {
+        "prompt": "What does Margaret say about starting a tool library?",
+        "options": [
+          "It is not as expensive as people think.",
+          "It needs the support of the local council.",
+          "It is best run by retired people.",
+          "It only works in small towns."
+        ],
+        "answer": 0,
+        "explanation": "«You don't need a lot of money»: basta con un local, herramientas y algunos voluntarios."
+      }
+    ]
+  },
+  {
+    "id": "r-mc-5-0006",
+    "type": "r-mc-5",
+    "level": "B2",
+    "source": "bank",
+    "title": "Why I gave up my smartphone",
+    "text": "Last January, I did something that most of my friends considered either brave or slightly mad: I swapped my smartphone for a basic phone that can only make calls and send texts. I'd been feeling for some time that my phone was controlling me rather than the other way round. I would pick it up to check the weather and find myself, forty minutes later, watching videos of people I'd never met renovating houses I'd never visit.\n\nThe first fortnight was genuinely difficult. I hadn't realised how many small tasks I relied on my phone for. I got lost twice without a map, had to ask a stranger for the time of the last train, and missed a friend's birthday drinks because the invitation had been sent through a group chat I could no longer see. More than once I came close to giving up.\n\nBut gradually, something shifted. I started reading on the bus again – real books, with pages. I noticed things on my walk to work that I must have passed hundreds of times without seeing. Conversations with my partner became longer and less interrupted. Most surprisingly, my sleep improved dramatically, which I put down to no longer scrolling in bed until midnight.\n\nI should be honest about the drawbacks, though. Some aspects of modern life now assume you have a smartphone, and I have had to find workarounds. I print boarding passes, keep a paper map in my bag and check my bank account on a laptop. A few friends were initially offended that I'd left the group chats, though most now simply text me separately.\n\nI'm not suggesting everyone should do what I did. For many people, a smartphone is essential for work or family reasons. But I would encourage anyone who feels the way I did to at least try some limits – switching off notifications, perhaps, or leaving the phone in another room in the evenings. You may be surprised by how much time you get back.",
+    "questions": [
+      {
+        "prompt": "Why did the writer decide to give up her smartphone?",
+        "options": [
+          "It had stopped working properly.",
+          "Her friends persuaded her to try it.",
+          "She wanted to save money.",
+          "She felt she was using it in a way she could not control."
+        ],
+        "answer": 3,
+        "explanation": "Sentía que el móvil la controlaba a ella: lo cogía para mirar el tiempo y acababa viendo vídeos durante cuarenta minutos."
+      },
+      {
+        "prompt": "What does the writer say about the first two weeks?",
+        "options": [
+          "She spent most of her time reading.",
+          "She found them easier than she had expected.",
+          "She almost went back to using a smartphone.",
+          "Her friends stopped inviting her out."
+        ],
+        "answer": 2,
+        "explanation": "«More than once I came close to giving up»: estuvo a punto de rendirse varias veces."
+      },
+      {
+        "prompt": "What change surprised the writer most?",
+        "options": [
+          "She began to notice her surroundings.",
+          "She started to sleep much better.",
+          "She talked more with her partner.",
+          "She began reading books again."
+        ],
+        "answer": 1,
+        "explanation": "«Most surprisingly, my sleep improved dramatically»: lo que más le sorprendió fue dormir mucho mejor."
+      },
+      {
+        "prompt": "How have the writer's friends reacted?",
+        "options": [
+          "They have removed her from their social life.",
+          "Some were upset at first but have now adapted.",
+          "They refuse to contact her by text.",
+          "Most of them have followed her example."
+        ],
+        "answer": 1,
+        "explanation": "Algunos se molestaron al principio porque dejó los chats de grupo, pero la mayoría ahora le escriben por separado."
+      },
+      {
+        "prompt": "What does the writer recommend in the final paragraph?",
+        "options": [
+          "That people who feel the same could try reducing their phone use.",
+          "That everyone should give up their smartphone.",
+          "That people should only use phones for work.",
+          "That parents should limit their children's phone use."
+        ],
+        "answer": 0,
+        "explanation": "No pide que todos hagan lo mismo, sino que quien se sienta igual pruebe ciertos límites, como desactivar notificaciones."
+      }
+    ]
+  },
+  {
+    "id": "r-mc-5-0007",
+    "type": "r-mc-5",
+    "level": "B2",
+    "source": "bank",
+    "title": "The rise of the side hustle",
+    "text": "It used to be called moonlighting, and it was often done quietly, without the boss finding out. Today it has a catchier name – the 'side hustle' – and it is something people openly boast about. Surveys suggest that around one in three young adults in Britain now earn money from activities outside their main job, whether that means selling handmade jewellery online, tutoring in the evenings or driving for a delivery app at weekends.\n\nFor some, the motivation is purely financial. With rents rising faster than salaries, a second income can make the difference between saving and simply getting by. But many side hustlers say money is only part of the story. Lucy Brennan, a 29-year-old accountant who runs a small business restoring old furniture, describes it as 'the part of my week that's actually mine'. At work, she explains, she is one person in a large team; at her workshop, every decision is hers.\n\nEmployers are divided on the trend. Some worry that staff with a second job will be tired or distracted, and a few have introduced rules requiring employees to declare any outside work. Others take a more relaxed view, arguing that people who run their own small businesses often bring useful skills – such as marketing or customer service – back into the office.\n\nThere are, however, risks that enthusiastic articles about side hustles tend to overlook. Many people underestimate how much time a second business will take, and burnout is common. Tax is another trap: income from a side business must usually be declared, and some people only discover this when they receive an unexpected bill. Experts recommend keeping careful records from the very beginning.\n\nPerhaps the most telling statistic is this: of those who start a side hustle, only a small minority ever turn it into a full-time business. For most, it remains exactly what the name suggests – something on the side.",
+    "questions": [
+      {
+        "prompt": "What does the writer say about attitudes to second jobs?",
+        "options": [
+          "Young people are embarrassed to have them.",
+          "They are less common than they used to be.",
+          "People are now more open about them than in the past.",
+          "Employers have always encouraged them."
+        ],
+        "answer": 2,
+        "explanation": "Antes se hacía a escondidas («quietly, without the boss finding out»); ahora la gente presume de ello."
+      },
+      {
+        "prompt": "What does Lucy value most about her furniture business?",
+        "options": [
+          "The independence it gives her.",
+          "The extra money it gives her.",
+          "The skills it gives her for her main job.",
+          "The chance to work as part of a team."
+        ],
+        "answer": 0,
+        "explanation": "Lo describe como la parte de la semana que es realmente suya: en el taller todas las decisiones son suyas."
+      },
+      {
+        "prompt": "Why do some employers support side hustles?",
+        "options": [
+          "Staff learn skills that can benefit their main job.",
+          "Staff are less likely to ask for a pay rise.",
+          "Staff become less tired at work.",
+          "Staff are required to declare them."
+        ],
+        "answer": 0,
+        "explanation": "Algunos creen que quienes llevan un pequeño negocio aportan habilidades útiles a la oficina, como marketing o atención al cliente."
+      },
+      {
+        "prompt": "What risk does the writer mention?",
+        "options": [
+          "Competition from larger businesses.",
+          "Being unaware of tax obligations.",
+          "Spending too much money on equipment.",
+          "Losing one's main job."
+        ],
+        "answer": 1,
+        "explanation": "Hay que declarar los ingresos y algunos solo lo descubren al recibir una factura de Hacienda inesperada."
+      },
+      {
+        "prompt": "What is the point of the final paragraph?",
+        "options": [
+          "Side hustles are a waste of time for most people.",
+          "Side hustles should be given a different name.",
+          "Most side hustles eventually become full-time businesses.",
+          "Very few side hustles grow into a person's main work."
+        ],
+        "answer": 3,
+        "explanation": "Solo una pequeña minoría convierte su actividad paralela en un negocio a tiempo completo; para la mayoría sigue siendo algo secundario."
+      }
+    ]
+  },
+  {
+    "id": "r-mc-5-0008",
+    "type": "r-mc-5",
+    "level": "B2",
+    "source": "bank",
+    "title": "Starting out as a trainee lawyer",
+    "text": "Nothing quite prepares you for the first week of a training contract. You arrive with a law degree, a postgraduate qualification and a head full of case law, and then discover that what you are mostly needed for is making sure the right documents are in the right folders. On my second day, I spent six hours checking that the page numbers in a bundle matched the index. I remember wondering whether this was really what I had studied for.\n\nLooking back, I was wrong to see those tasks as beneath me. Checking documents line by line taught me more about how a transaction actually fits together than any lecture had. I learned which clauses tend to cause trouble, how different documents refer to each other, and – crucially – how easily a small error can create a large problem. The partner I worked for liked to say that the junior who spots a mistake in a definition is worth more than the one who can quote three famous cases.\n\nThe hardest adjustment was not the work itself but the culture. At university, if you didn't understand something, you asked. At the firm, I initially felt that asking questions would make me look slow, so I would spend hours trying to work things out on my own. It was only when my supervisor gently pointed out that a two-minute question could have saved me an afternoon that I began to change.\n\nI also had to learn to manage my time across several matters at once. A senior associate would ask me to do something 'when you have a moment', and I would treat it as low priority – only to discover that 'when you have a moment' meant 'by the end of today'. I soon learned to ask for a specific deadline every time.\n\nTwo years on, I still check page numbers occasionally. But I no longer resent it. I now understand that in law, the details are not separate from the real work; very often, they are the real work.",
+    "questions": [
+      {
+        "prompt": "How did the writer feel about her early tasks at the time?",
+        "options": [
+          "She doubted whether they made good use of her education.",
+          "She found them more interesting than her studies.",
+          "She thought they were too difficult for her.",
+          "She was pleased to be given responsibility so early."
+        ],
+        "answer": 0,
+        "explanation": "Se preguntaba si para eso había estudiado: le parecían tareas por debajo de su formación."
+      },
+      {
+        "prompt": "What did the writer learn from checking documents?",
+        "options": [
+          "How minor mistakes can have serious consequences.",
+          "Which partners were easiest to work for.",
+          "How to quote cases accurately.",
+          "How to work faster than other trainees."
+        ],
+        "answer": 0,
+        "explanation": "Aprendió, entre otras cosas, «how easily a small error can create a large problem»."
+      },
+      {
+        "prompt": "Why did the writer avoid asking questions at first?",
+        "options": [
+          "Nobody had time to answer them.",
+          "She preferred to research things alone.",
+          "Her supervisor discouraged it.",
+          "She was afraid of appearing less capable."
+        ],
+        "answer": 3,
+        "explanation": "Pensaba que preguntar la haría parecer lenta, así que intentaba resolverlo todo sola."
+      },
+      {
+        "prompt": "What misunderstanding does the writer describe in the fourth paragraph?",
+        "options": [
+          "She worked on the wrong matter by mistake.",
+          "She asked for deadlines that were too short.",
+          "She missed a meeting with a senior associate.",
+          "She thought some tasks were less urgent than they were."
+        ],
+        "answer": 3,
+        "explanation": "Interpretaba «when you have a moment» como poco prioritario, cuando en realidad significaba «antes de que acabe el día»."
+      },
+      {
+        "prompt": "What is the writer's view now?",
+        "options": [
+          "She would prefer to work in a smaller firm.",
+          "Trainees should not be asked to check page numbers.",
+          "Attention to detail is a central part of legal work.",
+          "Her studies were more useful than she had thought."
+        ],
+        "answer": 2,
+        "explanation": "En derecho los detalles no están separados del trabajo de verdad: muchas veces son el trabajo de verdad."
+      }
+    ]
+  },
+  {
+    "id": "r-mc-5-0009",
+    "type": "r-mc-5",
+    "level": "B2",
+    "source": "bank",
+    "reserved": true,
+    "title": "Saving the high street",
+    "text": "Walk down the main street of almost any town in Britain and you will notice the same thing: empty shops. Some have been empty for years, their windows covered in old posters. The usual explanation is online shopping, and it is certainly part of the story. But according to Ruth Adeyemi, who advises local councils on town centre planning, it is far from the whole picture.\n\n'High streets were in trouble long before the internet,' she says. 'Out-of-town shopping centres with free parking were drawing people away in the 1990s. And many town centres have been badly managed for decades, with landlords leaving properties empty rather than lowering the rent.'\n\nAdeyemi believes the solution is not to try to bring back the high street of the past. 'There simply aren't enough shops to fill all that space any more,' she argues. 'The towns that are doing well have accepted that and found other uses for their centres.' She points to one market town in the Midlands where a former department store now contains a library, a health centre and a small cinema, and footfall in the surrounding streets has risen by a quarter.\n\nHousing is another part of her answer. Converting the upper floors of shops into flats, she says, brings people back into town centres in the evenings, which in turn supports cafés and restaurants. 'A street that empties at half past five is not a community,' she says. 'It's a shopping facility.'\n\nNot everyone agrees. Some independent shopkeepers worry that turning shops into homes will make it harder for new businesses to find premises once the economy improves. Adeyemi accepts there is a balance to be struck. But she is clear that doing nothing is the worst option of all. 'An empty shop doesn't just affect its own street,' she says. 'It tells everyone who walks past that the town is giving up.'",
+    "questions": [
+      {
+        "prompt": "What is Ruth Adeyemi's view of online shopping?",
+        "options": [
+          "It has had little effect on town centres.",
+          "It will eventually help high streets recover.",
+          "It is only one of several causes of the problem.",
+          "It is the main reason high streets are struggling."
+        ],
+        "answer": 2,
+        "explanation": "Es «part of the story» pero «far from the whole picture»: también influyen los centros comerciales y la mala gestión."
+      },
+      {
+        "prompt": "What does Adeyemi say about landlords?",
+        "options": [
+          "They prefer to rent to large chains.",
+          "They have invested too little in their properties.",
+          "They have been unwilling to reduce rents.",
+          "They have sold their properties to councils."
+        ],
+        "answer": 2,
+        "explanation": "Muchos propietarios preferían dejar los locales vacíos antes que bajar el alquiler."
+      },
+      {
+        "prompt": "Why does the writer mention the town in the Midlands?",
+        "options": [
+          "To show how a department store can be saved.",
+          "To show that cinemas are more popular than shops.",
+          "To give an example of a successful new use for a town centre.",
+          "To compare it with towns that are doing badly."
+        ],
+        "answer": 2,
+        "explanation": "Es el ejemplo de un pueblo que ha dado otros usos a su centro (biblioteca, centro de salud, cine) y ha aumentado la afluencia."
+      },
+      {
+        "prompt": "What does Adeyemi mean by 'a shopping facility'?",
+        "options": [
+          "A place where people only go to buy things and then leave.",
+          "A place where shops stay open late.",
+          "A modern shopping centre outside the town.",
+          "A street with too many cafés and restaurants."
+        ],
+        "answer": 0,
+        "explanation": "Una calle que se vacía a las cinco y media no es una comunidad: es solo un lugar al que se va a comprar."
+      },
+      {
+        "prompt": "What concern do some shopkeepers have?",
+        "options": [
+          "Rents will rise if more people live in the centre.",
+          "There may not be enough shops available for future businesses.",
+          "Councils will spend too much money on housing.",
+          "New flats will make the town centre too noisy."
+        ],
+        "answer": 1,
+        "explanation": "Temen que, si los locales se convierten en viviendas, los nuevos negocios no encuentren dónde instalarse cuando mejore la economía."
+      }
+    ]
+  },
+  {
+    "id": "r-mc-5-0010",
+    "type": "r-mc-5",
+    "level": "C1",
+    "source": "bank",
+    "title": "The art of the deal memo",
+    "text": "Every lawyer who has worked on a transaction knows the moment: the commercial terms have been agreed over dinner, the clients are shaking hands, and someone turns to you and says, 'Right, can you just write that up?' The resulting document – variously called a term sheet, heads of terms or deal memo – is often treated as an administrative afterthought. In my experience, it is one of the most consequential pieces of drafting in the entire deal.\n\nThe reason is simple. Once the heads of terms are signed, they acquire a gravitational pull. Although they are usually expressed to be non-binding, both sides will treat any attempt to depart from them as a renegotiation, and renegotiation carries a cost in goodwill. A point that was left vague at this stage – the mechanism for adjusting the price, say, or the scope of the seller's restrictive covenants – will almost certainly be resolved later in favour of whichever party has more leverage at that moment. And leverage tends to shift towards the buyer as the deal progresses and the seller becomes emotionally and financially committed to completion.\n\nFor a seller's lawyer, then, the temptation to keep the heads of terms short and friendly should be resisted. That does not mean turning them into a draft contract; overloading the document risks souring the atmosphere just when trust is most fragile. The skill lies in identifying the handful of issues that are likely to become contentious and pinning them down while the parties' enthusiasm is at its height.\n\nBuyers' lawyers, by contrast, may have reason to prefer a degree of vagueness. A loosely worded price adjustment gives their client room to argue later, once due diligence has revealed weaknesses in the target. Whether that strategy is wise is another matter. A seller who feels ambushed late in the process may simply walk away, and a deal that collapses at the eleventh hour is a poor outcome for everyone – including the lawyers.",
+    "questions": [
+      {
+        "prompt": "What is the writer's main point in the first paragraph?",
+        "options": [
+          "Heads of terms are usually drafted by the clients themselves.",
+          "Lawyers spend too long drafting heads of terms.",
+          "Deal memos should always be written over dinner.",
+          "The importance of heads of terms is often underestimated."
+        ],
+        "answer": 3,
+        "explanation": "Se suelen tratar como un trámite («administrative afterthought»), pero para el autor son de lo más trascendental de toda la operación."
+      },
+      {
+        "prompt": "What does the writer mean by 'gravitational pull'?",
+        "options": [
+          "Heads of terms become legally binding after signature.",
+          "Heads of terms attract the attention of other bidders.",
+          "Signed heads of terms are difficult to move away from in practice.",
+          "Heads of terms make the parties more likely to agree quickly."
+        ],
+        "answer": 2,
+        "explanation": "Aunque no sean vinculantes, apartarse de ellas se percibe como renegociar, lo que tiene un coste: en la práctica cuesta alejarse de lo firmado."
+      },
+      {
+        "prompt": "According to the writer, how does leverage usually change during a deal?",
+        "options": [
+          "It moves in the seller's favour after due diligence.",
+          "It moves in the buyer's favour over time.",
+          "It depends mainly on the lawyers' skill.",
+          "It remains equal if the heads of terms are signed."
+        ],
+        "answer": 1,
+        "explanation": "La capacidad de presión se desplaza hacia el comprador a medida que el vendedor se compromete emocional y económicamente con el cierre."
+      },
+      {
+        "prompt": "What advice does the writer give to sellers' lawyers?",
+        "options": [
+          "Avoid signing heads of terms at all.",
+          "Settle the issues most likely to cause disputes early on.",
+          "Keep the heads of terms as short and friendly as possible.",
+          "Draft the heads of terms as a full contract."
+        ],
+        "answer": 1,
+        "explanation": "La clave es identificar los pocos puntos que probablemente causarán conflicto y fijarlos cuando el entusiasmo es máximo, sin convertir el documento en un contrato."
+      },
+      {
+        "prompt": "What is the writer's attitude to buyers who prefer vague heads of terms?",
+        "options": [
+          "He thinks it makes due diligence unnecessary.",
+          "He thinks the approach may backfire.",
+          "He fully supports their approach.",
+          "He believes it is unethical."
+        ],
+        "answer": 1,
+        "explanation": "«Whether that strategy is wise is another matter»: un vendedor que se siente emboscado puede abandonar la operación, lo que perjudica a todos."
+      }
+    ]
+  },
+  {
+    "id": "r-mc-5-0011",
+    "type": "r-mc-5",
+    "level": "C1",
+    "source": "bank",
+    "title": "In defence of boredom",
+    "text": "There was a time when being bored was simply an unavoidable part of life. Waiting for a bus, sitting in a doctor's surgery, travelling on a long train journey – these were moments when there was nothing to do but stare out of the window or let your mind drift. Today, such moments have all but disappeared. The smartphone has made it possible to fill every spare second with news, messages or entertainment, and most of us take full advantage of that possibility.\n\nAt first glance, this looks like progress. Boredom is unpleasant, after all, and it is hard to argue that we should actively seek it out. Yet a growing number of psychologists believe that we may have lost something valuable. Their argument is not that boredom is enjoyable, but that it is useful. When the mind is under-stimulated, it starts to generate its own material: it wanders, makes unexpected connections and returns to problems that we have set aside. Several studies have found that people who have just completed a deliberately tedious task – copying out numbers from a telephone directory, in one well-known experiment – subsequently perform better on tests of creative thinking.\n\nThere is also a case that boredom serves as a signal. Like hunger or tiredness, it tells us that something in our current situation is not working, prompting us to change direction. If we instantly smother that signal with a stream of distractions, we may never ask the more uncomfortable question of why we feel dissatisfied in the first place.\n\nNone of this means that we should abandon our phones. The researchers themselves are careful not to romanticise boredom, which, when chronic, is associated with depression and risky behaviour. What they propose is something more modest: occasionally allowing ourselves a few minutes of unstructured time, without reaching for a screen, to see what the mind does when it is left to its own devices. The results, they suggest, may be more interesting than we expect.",
+    "questions": [
+      {
+        "prompt": "What change does the writer describe in the first paragraph?",
+        "options": [
+          "Waiting times have become much shorter.",
+          "Technology has eliminated most idle moments.",
+          "People now spend more time travelling.",
+          "People are more easily bored than in the past."
+        ],
+        "answer": 1,
+        "explanation": "El móvil permite llenar cada segundo libre, así que esos momentos de aburrimiento casi han desaparecido."
+      },
+      {
+        "prompt": "What is the psychologists' main argument about boredom?",
+        "options": [
+          "It has benefits even though it is unpleasant.",
+          "It should be avoided whenever possible.",
+          "It is mainly caused by smartphones.",
+          "It is more pleasant than people assume."
+        ],
+        "answer": 0,
+        "explanation": "No dicen que sea agradable, sino útil: la mente poco estimulada divaga y crea conexiones inesperadas."
+      },
+      {
+        "prompt": "Why does the writer mention the telephone directory experiment?",
+        "options": [
+          "To show that people dislike repetitive work.",
+          "To explain how creativity tests are designed.",
+          "To prove that boredom leads to depression.",
+          "To show that dull tasks can boost creativity afterwards."
+        ],
+        "answer": 3,
+        "explanation": "Quienes acababan de hacer una tarea tediosa rindieron después mejor en pruebas de pensamiento creativo."
+      },
+      {
+        "prompt": "In what sense is boredom compared to hunger?",
+        "options": [
+          "Both can be satisfied quickly.",
+          "Both indicate that some change is needed.",
+          "Both become worse over time.",
+          "Both are physical sensations."
+        ],
+        "answer": 1,
+        "explanation": "Como el hambre o el cansancio, el aburrimiento es una señal de que algo no funciona y nos empuja a cambiar."
+      },
+      {
+        "prompt": "What do the researchers recommend?",
+        "options": [
+          "Spending short periods without digital distractions.",
+          "Seeking professional help for chronic boredom.",
+          "Deliberately doing tedious tasks every day.",
+          "Giving up smartphones completely."
+        ],
+        "answer": 0,
+        "explanation": "Proponen algo modesto: dedicar a veces unos minutos sin pantalla para ver qué hace la mente sola. No piden abandonar el móvil."
+      }
+    ]
+  },
+  {
+    "id": "r-mc-5-0012",
+    "type": "r-mc-5",
+    "level": "C1",
+    "source": "bank",
+    "title": "The four-hour meeting",
+    "text": "Anyone who has worked in a large organisation will be familiar with the meeting that should have been an email. Less often discussed is its opposite: the email chain that should have been a meeting. Forty messages into a disagreement about the wording of a single paragraph, positions have hardened, tempers have frayed, and half the people copied in have stopped reading. A fifteen-minute conversation at the start might have resolved the whole thing.\n\nThe problem, according to organisational psychologist Dr Helen Marsh, is not meetings as such but the absence of any clear rule about what they are for. 'Most organisations treat meetings as the default way of doing anything collaborative,' she says. 'So you end up with meetings to share information that could simply be written down, while the genuinely difficult conversations – the ones involving disagreement or judgement – get pushed into email, where they're much harder to have.'\n\nMarsh's proposed rule of thumb is straightforward. Information should be written; decisions should be discussed. A status update, a set of figures or a summary of progress can almost always be circulated in writing and read at the recipient's convenience. But where people need to weigh competing priorities or resolve a conflict, there is no substitute for real-time conversation, in which tone can be read and misunderstandings corrected immediately.\n\nShe is equally critical of what she calls 'meeting creep'. A meeting that begins as a short weekly check-in gradually acquires more attendees and more agenda items until it occupies an entire morning. Because nobody wants to be the person who suggests cancelling it, it carries on long after it has stopped serving any purpose. Her solution is to give every recurring meeting an expiry date, after which it must be actively renewed rather than simply continuing by default.\n\nSceptics point out that such rules are easier to propose than to enforce, especially in hierarchical organisations where senior staff call meetings as they see fit. Marsh accepts this. 'Culture changes from the top,' she says. 'If the chief executive starts cancelling pointless meetings, everyone else will feel permission to do the same.'",
+    "questions": [
+      {
+        "prompt": "What point does the writer make in the first paragraph?",
+        "options": [
+          "Email is the most efficient form of communication.",
+          "Some issues are handled badly by email.",
+          "Most meetings are a waste of time.",
+          "People should copy fewer colleagues into emails."
+        ],
+        "answer": 1,
+        "explanation": "Habla del caso opuesto al típico: la cadena de correos que debería haber sido una reunión, porque un desacuerdo se enquista por email."
+      },
+      {
+        "prompt": "According to Dr Marsh, what is the underlying problem?",
+        "options": [
+          "Staff do not prepare properly for meetings.",
+          "Senior staff avoid difficult conversations.",
+          "There is no clear principle about when meetings should be used.",
+          "Organisations hold too many meetings."
+        ],
+        "answer": 2,
+        "explanation": "El problema no son las reuniones en sí, sino la falta de una regla clara sobre para qué sirven."
+      },
+      {
+        "prompt": "Which of the following would Dr Marsh say should be discussed in a meeting?",
+        "options": [
+          "A choice between two conflicting priorities.",
+          "A monthly sales report.",
+          "A list of new company procedures.",
+          "An update on the progress of a project."
+        ],
+        "answer": 0,
+        "explanation": "La información se escribe; las decisiones se hablan. Sopesar prioridades enfrentadas exige conversación en tiempo real."
+      },
+      {
+        "prompt": "What does Dr Marsh mean by 'meeting creep'?",
+        "options": [
+          "Meetings gradually becoming longer and larger than intended.",
+          "Staff arriving late to meetings.",
+          "Junior staff being excluded from meetings.",
+          "Meetings being held without an agenda."
+        ],
+        "answer": 0,
+        "explanation": "Una reunión breve va sumando asistentes y puntos del orden del día hasta ocupar toda una mañana."
+      },
+      {
+        "prompt": "How does Dr Marsh respond to the sceptics?",
+        "options": [
+          "She suggests that hierarchy is no longer important.",
+          "She admits that her ideas will not work in practice.",
+          "She argues that her rules are easy to enforce.",
+          "She agrees that senior leaders must set an example."
+        ],
+        "answer": 3,
+        "explanation": "Acepta la objeción y dice que la cultura cambia desde arriba: si el director general cancela reuniones inútiles, los demás se sentirán autorizados."
+      }
+    ]
+  },
+  {
+    "id": "r-mc-5-0013",
+    "type": "r-mc-5",
+    "level": "C1",
+    "source": "bank",
+    "reserved": true,
+    "title": "When founders sell",
+    "text": "For many entrepreneurs, selling the company they have spent years building is supposed to be the moment of triumph. The cheque clears, the champagne is opened and the founder, finally free of the pressures of running a business, can do whatever they like. The reality, according to those who have been through it, is often considerably more complicated.\n\nThe first surprise is usually the earn-out. Buyers are understandably reluctant to pay the full price up front for a business whose value depends heavily on its founder, so a substantial portion of the consideration is often deferred and made conditional on the company hitting certain targets over the following two or three years. In theory, this aligns everyone's interests. In practice, the founder now finds themselves running the business under someone else's rules, with financial targets they did not set and decisions they cannot always control. Disputes over earn-outs are among the most common sources of post-acquisition litigation.\n\nThe second surprise is emotional. Founders frequently describe a sense of loss that they had not anticipated, even when the sale has made them wealthy. 'For ten years, the company was my identity,' one told me. 'People asked what I did, and the answer was obvious. Afterwards, I didn't know how to answer the question.' Some go on to start new businesses within months, not always because they have a brilliant new idea but because they cannot bear the absence of one.\n\nAdvisers increasingly encourage founders to think about these issues long before a sale. On the legal side, that means negotiating earn-out provisions that give the founder enough operational autonomy to achieve the targets, and clear protections if the buyer makes changes that undermine them. On the personal side, it means having some idea of what comes next. As one adviser put it, 'The question isn't just what you're selling. It's what you're going to do with yourself on Monday morning.'",
+    "questions": [
+      {
+        "prompt": "What does the writer suggest about the common image of selling a company?",
+        "options": [
+          "It overlooks some of the difficulties involved.",
+          "It is generally accurate.",
+          "It applies mainly to large companies.",
+          "It is promoted by buyers to attract sellers."
+        ],
+        "answer": 0,
+        "explanation": "La imagen del momento triunfal choca con una realidad «considerably more complicated»."
+      },
+      {
+        "prompt": "Why do buyers use earn-outs?",
+        "options": [
+          "Because the company's value may depend on the founder staying involved.",
+          "To delay the transaction until financing is available.",
+          "Because founders prefer to be paid over time.",
+          "To reduce the total price they pay."
+        ],
+        "answer": 0,
+        "explanation": "No quieren pagarlo todo por adelantado cuando el valor depende mucho del fundador, así que una parte se aplaza y se condiciona a objetivos."
+      },
+      {
+        "prompt": "What problem with earn-outs does the writer identify?",
+        "options": [
+          "Founders may lose control over factors that affect their payment.",
+          "They make the sale process take several years.",
+          "Targets are usually set too low.",
+          "Buyers often refuse to pay anything at all."
+        ],
+        "answer": 0,
+        "explanation": "El fundador dirige la empresa con reglas ajenas, objetivos que no fijó y decisiones que no siempre controla."
+      },
+      {
+        "prompt": "Why do some founders start new businesses soon after selling?",
+        "options": [
+          "They need the money.",
+          "They have a better idea than before.",
+          "Their earn-out requires them to.",
+          "They miss having a project that defines them."
+        ],
+        "answer": 3,
+        "explanation": "No siempre por tener una gran idea, sino porque no soportan no tener una: echan de menos esa identidad."
+      },
+      {
+        "prompt": "What does the final quotation suggest?",
+        "options": [
+          "Founders should continue working for the buyer.",
+          "Founders should not sell on a Monday.",
+          "Founders should plan their life after the sale.",
+          "Founders should negotiate a higher price."
+        ],
+        "answer": 2,
+        "explanation": "La pregunta no es solo qué vendes, sino qué harás contigo mismo el lunes por la mañana: hay que pensar en el después."
+      }
+    ]
+  },
+  {
+    "id": "r-mc-5-0014",
+    "type": "r-mc-5",
+    "level": "C2",
+    "source": "bank",
+    "title": "The tyranny of metrics",
+    "text": "It seems self-evident that what gets measured gets managed, and that an organisation which tracks its performance carefully will outperform one that relies on hunches. Few modern managers would dare to question the principle. Yet anyone who has spent time inside a large institution – a hospital, a university, a government department – will have encountered the curious ways in which measurement can corrode the very activity it is designed to improve.\n\nThe mechanism is well understood, if rarely acknowledged. Once a number becomes the basis on which people are rewarded or penalised, their attention shifts from the underlying goal to the number itself. Schools judged on examination results teach to the test; police forces judged on clearance rates reclassify crimes; hospitals judged on waiting times find ingenious ways to stop the clock. None of this necessarily involves dishonesty in the crude sense. It is simply the rational response of intelligent people to the incentives placed in front of them.\n\nMore insidious, perhaps, is the effect on what is not measured. Because metrics favour that which can be counted, they tend to marginalise the aspects of work that resist quantification: the teacher's patience with a struggling pupil, the doctor's time spent explaining a diagnosis, the civil servant's judgement in an unusual case. Professionals who care about these things find themselves performing them in the margins, unrecognised and, in the eyes of the institution, effectively invisible. Some eventually stop.\n\nThe answer is not to abandon measurement, which can expose genuine failures that would otherwise remain hidden. It is to treat numbers as a prompt for judgement rather than a substitute for it. A rising complaint rate should start a conversation, not end one. And those who design metrics would do well to ask, before introducing any new target, not only what behaviour it will encourage, but what it will quietly discourage – for that is where the damage is usually done.",
+    "questions": [
+      {
+        "prompt": "What is the writer's attitude to the principle stated in the first sentence?",
+        "options": [
+          "He thinks it applies only to private companies.",
+          "He believes most managers reject it.",
+          "He considers it partly misleading.",
+          "He accepts it without reservation."
+        ],
+        "answer": 2,
+        "explanation": "Parece evidente, pero el autor muestra cómo la medición puede corroer la actividad que pretende mejorar: lo matiza, no lo acepta sin más."
+      },
+      {
+        "prompt": "How does the writer explain behaviour such as 'teaching to the test'?",
+        "options": [
+          "As evidence of widespread dishonesty.",
+          "As a sensible reaction to the way people are rewarded.",
+          "As a problem limited to the public sector.",
+          "As the result of poor training."
+        ],
+        "answer": 1,
+        "explanation": "No es deshonestidad en sentido burdo, sino «the rational response of intelligent people to the incentives»."
+      },
+      {
+        "prompt": "What does the writer consider 'more insidious'?",
+        "options": [
+          "The pressure placed on senior managers.",
+          "The neglect of valuable work that cannot easily be counted.",
+          "The falsification of data.",
+          "The cost of collecting statistics."
+        ],
+        "answer": 1,
+        "explanation": "Lo más dañino es que lo no medible (paciencia, tiempo explicando, criterio) queda marginado e invisible."
+      },
+      {
+        "prompt": "What does 'Some eventually stop' refer to?",
+        "options": [
+          "Institutions abandoning measurement.",
+          "Patients ceasing to complain.",
+          "Professionals giving up the unrecognised parts of their work.",
+          "Managers ceasing to use targets."
+        ],
+        "answer": 2,
+        "explanation": "Algunos profesionales acaban dejando de hacer esas tareas valiosas pero invisibles para la institución."
+      },
+      {
+        "prompt": "What does the writer recommend to those who design metrics?",
+        "options": [
+          "Considering what a target might inadvertently discourage.",
+          "Measuring only complaint rates.",
+          "Replacing numbers entirely with professional judgement.",
+          "Introducing more targets to cover every activity."
+        ],
+        "answer": 0,
+        "explanation": "Antes de fijar un objetivo hay que preguntarse qué desincentivará en silencio, porque ahí suele estar el daño. No propone abandonar la medición."
+      }
+    ]
+  },
+  {
+    "id": "r-mc-5-0015",
+    "type": "r-mc-5",
+    "level": "C2",
+    "source": "bank",
+    "title": "Translating the untranslatable",
+    "text": "Every few months, an article appears celebrating some 'untranslatable' word from another language: a Portuguese term for wistful longing, a Japanese expression for the beauty of imperfection, a German noun for the pleasure taken in another's misfortune. The tone is invariably one of delighted wonder, as though the existence of such words revealed some profound truth about the people who use them. Translators, on the whole, are less enchanted.\n\nTheir objection is not that these words are easy to render – they often are not – but that the very notion of untranslatability rests on a misconception about what translation involves. No serious translator works word by word. The unit of meaning is the sentence, the paragraph, the text as a whole, and a concept that lacks a single equivalent can nearly always be conveyed through context, paraphrase or a judicious rearrangement of the surrounding material. That English has no single word for the German Schadenfreude has not, after all, prevented English speakers from understanding the feeling perfectly well; indeed, they have simply borrowed the word.\n\nThere is also something faintly condescending in the genre. To suggest that a people possess a particular emotion because they have a word for it – and that others, lacking the word, are somehow strangers to the experience – flatters a romantic image of national character that has little basis in evidence. Languages differ in which distinctions they make obligatory, certainly, and those differences can subtly shape habits of attention. But the leap from 'this language has a word for X' to 'these people feel X more deeply' is one that linguists have long learned to distrust.\n\nWhat genuinely resists translation, translators will tell you, is rarely a single word. It is wordplay, rhythm, the network of associations a phrase carries for native readers, the precise register of a line of dialogue. These difficulties make for less charming articles. They are, however, where the real art of translation lies.",
+    "questions": [
+      {
+        "prompt": "How do translators generally regard articles about 'untranslatable' words?",
+        "options": [
+          "With some scepticism.",
+          "With professional jealousy.",
+          "With enthusiasm.",
+          "With complete indifference."
+        ],
+        "answer": 0,
+        "explanation": "«Translators, on the whole, are less enchanted»: miran estos artículos con escepticismo."
+      },
+      {
+        "prompt": "What misconception do translators identify?",
+        "options": [
+          "That translation is essentially a word-for-word process.",
+          "That languages borrow words from each other.",
+          "That some words are difficult to translate.",
+          "That context is unimportant in translation."
+        ],
+        "answer": 0,
+        "explanation": "La idea de lo intraducible parte de creer que se traduce palabra por palabra, cuando la unidad de sentido es la frase o el texto."
+      },
+      {
+        "prompt": "Why does the writer mention Schadenfreude?",
+        "options": [
+          "To show that German is richer than English.",
+          "To give an example of a word that cannot be understood in English.",
+          "To criticise English speakers for borrowing words.",
+          "To show that a missing word does not mean a missing concept."
+        ],
+        "answer": 3,
+        "explanation": "Que el inglés no tenga una palabra no ha impedido entender perfectamente el sentimiento; de hecho, la han tomado prestada."
+      },
+      {
+        "prompt": "What does the writer find 'faintly condescending'?",
+        "options": [
+          "The borrowing of foreign words into English.",
+          "Translators' attitude towards journalists.",
+          "The assumption that a word reveals how deeply a nation feels something.",
+          "The claim that languages shape attention."
+        ],
+        "answer": 2,
+        "explanation": "Es condescendiente suponer que un pueblo siente algo porque tiene una palabra para ello, y que los demás no lo conocen."
+      },
+      {
+        "prompt": "According to the final paragraph, what is truly difficult to translate?",
+        "options": [
+          "Individual words with no equivalent.",
+          "Names of emotions.",
+          "Technical and legal vocabulary.",
+          "Features such as wordplay, rhythm and register."
+        ],
+        "answer": 3,
+        "explanation": "Lo que realmente se resiste es el juego de palabras, el ritmo, las asociaciones y el registro, no una palabra suelta."
+      }
     ]
   }
 ]

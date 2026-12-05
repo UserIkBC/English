@@ -5,17 +5,53 @@
     "level": "B1",
     "source": "bank",
     "texts": [
-      { "label": "A", "title": "Sophie", "body": "I joined the choir because a friend asked me to, and I was terrified at first because I can't read music. Luckily nobody else could either! We meet on Tuesday evenings in the church hall. The best part for me is the concert at Christmas, when we sing for the residents of the local care home." },
-      { "label": "B", "title": "Daniel", "body": "I've been in the walking group for three years. We go out every Sunday, whatever the weather, and usually walk about fifteen kilometres. I used to have back problems, but they've almost disappeared since I started. I've also made some really good friends, which I didn't expect." },
-      { "label": "C", "title": "Priya", "body": "The book club meets once a month in a café. Each member chooses a book in turn, so I've read lots of things I would never have picked myself. Sometimes the discussions get quite heated, but that's what makes it fun. I only wish we met more often." },
-      { "label": "D", "title": "Mark", "body": "I started volunteering at the animal shelter after I retired. I go three mornings a week to walk the dogs and clean the cages. It's hard work, and you get very attached to the animals, so it's sad when they leave. But it's wonderful when they find a good home." }
+      {
+        "label": "A",
+        "title": "Sophie",
+        "body": "I joined the choir because a friend asked me to, and I was terrified at first because I can't read music. Luckily nobody else could either! We meet on Tuesday evenings in the church hall. The best part for me is the concert at Christmas, when we sing for the residents of the local care home."
+      },
+      {
+        "label": "B",
+        "title": "Daniel",
+        "body": "I've been in the walking group for three years. We go out every Sunday, whatever the weather, and usually walk about fifteen kilometres. I used to have back problems, but they've almost disappeared since I started. I've also made some really good friends, which I didn't expect."
+      },
+      {
+        "label": "C",
+        "title": "Priya",
+        "body": "The book club meets once a month in a café. Each member chooses a book in turn, so I've read lots of things I would never have picked myself. Sometimes the discussions get quite heated, but that's what makes it fun. I only wish we met more often."
+      },
+      {
+        "label": "D",
+        "title": "Mark",
+        "body": "I started volunteering at the animal shelter after I retired. I go three mornings a week to walk the dogs and clean the cages. It's hard work, and you get very attached to the animals, so it's sad when they leave. But it's wonderful when they find a good home."
+      }
     ],
     "prompts": [
-      { "text": "This person's health has improved.", "answer": 1, "explanation": "Daniel: «I used to have back problems, but they've almost disappeared»." },
-      { "text": "This person would like the activity to happen more frequently.", "answer": 2, "explanation": "Priya: «I only wish we met more often»." },
-      { "text": "This person was worried about not having a particular skill.", "answer": 0, "explanation": "Sophie: tenía miedo porque no sabe leer música." },
-      { "text": "This person finds one aspect of the activity emotionally difficult.", "answer": 3, "explanation": "Mark: «it's sad when they leave»." },
-      { "text": "This person was surprised to make friends.", "answer": 1, "explanation": "Daniel: «I've also made some really good friends, which I didn't expect»." }
+      {
+        "text": "This person's health has improved.",
+        "answer": 1,
+        "explanation": "Daniel: «I used to have back problems, but they've almost disappeared»."
+      },
+      {
+        "text": "This person would like the activity to happen more frequently.",
+        "answer": 2,
+        "explanation": "Priya: «I only wish we met more often»."
+      },
+      {
+        "text": "This person was worried about not having a particular skill.",
+        "answer": 0,
+        "explanation": "Sophie: tenía miedo porque no sabe leer música."
+      },
+      {
+        "text": "This person finds one aspect of the activity emotionally difficult.",
+        "answer": 3,
+        "explanation": "Mark: «it's sad when they leave»."
+      },
+      {
+        "text": "This person was surprised to make friends.",
+        "answer": 1,
+        "explanation": "Daniel: «I've also made some really good friends, which I didn't expect»."
+      }
     ]
   },
   {
@@ -24,18 +60,58 @@
     "level": "C1",
     "source": "bank",
     "texts": [
-      { "label": "A", "title": "Commercial litigation", "body": "Litigation suits people who enjoy argument and can cope with uncertainty. Cases can drag on for years, and the outcome often depends on factors outside your control. The work is intensely research-driven in the early stages, but as trial approaches it becomes all-consuming. Junior lawyers should expect to spend a great deal of time reviewing documents, which can be tedious, but there is nothing quite like the adrenaline of a hearing." },
-      { "label": "B", "title": "Mergers and acquisitions", "body": "M&A work is defined by deadlines. A deal can be quiet for weeks and then demand eighteen-hour days as signing approaches. The real skill lies less in knowing the law than in understanding what the client is trying to achieve commercially and anticipating where the other side will push back. Trainees often start with due diligence, which teaches you more about how businesses actually work than any textbook." },
-      { "label": "C", "title": "Banking and finance", "body": "Finance lawyers spend much of their time drafting and negotiating loan documentation, which is highly standardised. That can make the early years feel repetitive, but it also means you quickly become genuinely expert. The hours are more predictable than in some other practice areas, although large refinancings can be just as intense as any acquisition." },
-      { "label": "D", "title": "Employment law", "body": "Employment law is unusual in that it touches people's lives very directly. One day you might be advising a board on restructuring, the next negotiating an exit for a senior executive. Clients range from multinationals to individuals, and the work combines advisory, contentious and transactional elements. It suits lawyers who are interested in people as much as in legal principle." }
+      {
+        "label": "A",
+        "title": "Commercial litigation",
+        "body": "Litigation suits people who enjoy argument and can cope with uncertainty. Cases can drag on for years, and the outcome often depends on factors outside your control. The work is intensely research-driven in the early stages, but as trial approaches it becomes all-consuming. Junior lawyers should expect to spend a great deal of time reviewing documents, which can be tedious, but there is nothing quite like the adrenaline of a hearing."
+      },
+      {
+        "label": "B",
+        "title": "Mergers and acquisitions",
+        "body": "M&A work is defined by deadlines. A deal can be quiet for weeks and then demand eighteen-hour days as signing approaches. The real skill lies less in knowing the law than in understanding what the client is trying to achieve commercially and anticipating where the other side will push back. Trainees often start with due diligence, which teaches you more about how businesses actually work than any textbook."
+      },
+      {
+        "label": "C",
+        "title": "Banking and finance",
+        "body": "Finance lawyers spend much of their time drafting and negotiating loan documentation, which is highly standardised. That can make the early years feel repetitive, but it also means you quickly become genuinely expert. The hours are more predictable than in some other practice areas, although large refinancings can be just as intense as any acquisition."
+      },
+      {
+        "label": "D",
+        "title": "Employment law",
+        "body": "Employment law is unusual in that it touches people's lives very directly. One day you might be advising a board on restructuring, the next negotiating an exit for a senior executive. Clients range from multinationals to individuals, and the work combines advisory, contentious and transactional elements. It suits lawyers who are interested in people as much as in legal principle."
+      }
     ],
     "prompts": [
-      { "text": "The work can involve both large organisations and private individuals as clients.", "answer": 3, "explanation": "D: «Clients range from multinationals to individuals»." },
-      { "text": "Commercial awareness is more important than legal knowledge alone.", "answer": 1, "explanation": "B: «The real skill lies less in knowing the law than in understanding what the client is trying to achieve commercially»." },
-      { "text": "The routine nature of the work helps junior lawyers develop expertise quickly.", "answer": 2, "explanation": "C: la documentación es estandarizada y repetitiva, «but it also means you quickly become genuinely expert»." },
-      { "text": "Lawyers must accept that results are sometimes unpredictable.", "answer": 0, "explanation": "A: «cope with uncertainty… the outcome often depends on factors outside your control»." },
-      { "text": "Working hours are generally easier to plan than in other areas.", "answer": 2, "explanation": "C: «The hours are more predictable than in some other practice areas»." },
-      { "text": "An early task for beginners provides valuable practical insight into business.", "answer": 1, "explanation": "B: la due diligence «teaches you more about how businesses actually work than any textbook»." }
+      {
+        "text": "The work can involve both large organisations and private individuals as clients.",
+        "answer": 3,
+        "explanation": "D: «Clients range from multinationals to individuals»."
+      },
+      {
+        "text": "Commercial awareness is more important than legal knowledge alone.",
+        "answer": 1,
+        "explanation": "B: «The real skill lies less in knowing the law than in understanding what the client is trying to achieve commercially»."
+      },
+      {
+        "text": "The routine nature of the work helps junior lawyers develop expertise quickly.",
+        "answer": 2,
+        "explanation": "C: la documentación es estandarizada y repetitiva, «but it also means you quickly become genuinely expert»."
+      },
+      {
+        "text": "Lawyers must accept that results are sometimes unpredictable.",
+        "answer": 0,
+        "explanation": "A: «cope with uncertainty… the outcome often depends on factors outside your control»."
+      },
+      {
+        "text": "Working hours are generally easier to plan than in other areas.",
+        "answer": 2,
+        "explanation": "C: «The hours are more predictable than in some other practice areas»."
+      },
+      {
+        "text": "An early task for beginners provides valuable practical insight into business.",
+        "answer": 1,
+        "explanation": "B: la due diligence «teaches you more about how businesses actually work than any textbook»."
+      }
     ]
   },
   {
@@ -44,17 +120,775 @@
     "level": "C2",
     "source": "bank",
     "texts": [
-      { "label": "A", "title": "On ambition", "body": "We tend to speak of ambition as if it were a single quality, but it comes in at least two varieties. One is the desire to excel at something for its own sake; the other is the desire to be seen to excel. The first can sustain a lifetime of work. The second is notoriously fragile, since it depends on an audience whose attention is fickle and whose approval can be withdrawn without warning." },
-      { "label": "B", "title": "On failure", "body": "It has become fashionable to celebrate failure as a necessary step on the road to success. There is some truth in this, but the cheerful version overlooks how much failure costs, and who bears that cost. Those with savings, connections and a safety net can afford to fail repeatedly; for others, a single misstep can be decisive. Advice to 'fail fast' is rarely addressed to them." },
-      { "label": "C", "title": "On rest", "body": "The most productive people I know are, without exception, disciplined about doing nothing. They protect their evenings, take proper holidays and refuse to treat exhaustion as a badge of honour. This is not laziness but strategy. Ideas, in my experience, rarely arrive at the desk; they turn up on walks, in the shower or in the half-hour before sleep." },
-      { "label": "D", "title": "On advice", "body": "Most advice is autobiography in disguise. When successful people explain what made them successful, they describe the choices they remember making, not the luck they failed to notice. That does not make their advice worthless, but it should be taken as one person's story rather than a set of instructions. The more confidently it is offered, the more carefully it should be examined." }
+      {
+        "label": "A",
+        "title": "On ambition",
+        "body": "We tend to speak of ambition as if it were a single quality, but it comes in at least two varieties. One is the desire to excel at something for its own sake; the other is the desire to be seen to excel. The first can sustain a lifetime of work. The second is notoriously fragile, since it depends on an audience whose attention is fickle and whose approval can be withdrawn without warning."
+      },
+      {
+        "label": "B",
+        "title": "On failure",
+        "body": "It has become fashionable to celebrate failure as a necessary step on the road to success. There is some truth in this, but the cheerful version overlooks how much failure costs, and who bears that cost. Those with savings, connections and a safety net can afford to fail repeatedly; for others, a single misstep can be decisive. Advice to 'fail fast' is rarely addressed to them."
+      },
+      {
+        "label": "C",
+        "title": "On rest",
+        "body": "The most productive people I know are, without exception, disciplined about doing nothing. They protect their evenings, take proper holidays and refuse to treat exhaustion as a badge of honour. This is not laziness but strategy. Ideas, in my experience, rarely arrive at the desk; they turn up on walks, in the shower or in the half-hour before sleep."
+      },
+      {
+        "label": "D",
+        "title": "On advice",
+        "body": "Most advice is autobiography in disguise. When successful people explain what made them successful, they describe the choices they remember making, not the luck they failed to notice. That does not make their advice worthless, but it should be taken as one person's story rather than a set of instructions. The more confidently it is offered, the more carefully it should be examined."
+      }
     ],
     "prompts": [
-      { "text": "The writer argues that a popular attitude ignores inequality.", "answer": 1, "explanation": "B: celebrar el fracaso ignora quién puede permitírselo." },
-      { "text": "The writer warns against accepting guidance that is delivered with great certainty.", "answer": 3, "explanation": "D: «The more confidently it is offered, the more carefully it should be examined»." },
-      { "text": "The writer distinguishes between a motivation that lasts and one that does not.", "answer": 0, "explanation": "A: una ambición sostiene toda una vida; la otra es frágil." },
-      { "text": "The writer suggests that creative thinking often happens away from work.", "answer": 2, "explanation": "C: las ideas llegan en paseos, en la ducha o antes de dormir." },
-      { "text": "The writer points out that people tend to underestimate the role of chance in their own lives.", "answer": 3, "explanation": "D: describen sus decisiones, «not the luck they failed to notice»." }
+      {
+        "text": "The writer argues that a popular attitude ignores inequality.",
+        "answer": 1,
+        "explanation": "B: celebrar el fracaso ignora quién puede permitírselo."
+      },
+      {
+        "text": "The writer warns against accepting guidance that is delivered with great certainty.",
+        "answer": 3,
+        "explanation": "D: «The more confidently it is offered, the more carefully it should be examined»."
+      },
+      {
+        "text": "The writer distinguishes between a motivation that lasts and one that does not.",
+        "answer": 0,
+        "explanation": "A: una ambición sostiene toda una vida; la otra es frágil."
+      },
+      {
+        "text": "The writer suggests that creative thinking often happens away from work.",
+        "answer": 2,
+        "explanation": "C: las ideas llegan en paseos, en la ducha o antes de dormir."
+      },
+      {
+        "text": "The writer points out that people tend to underestimate the role of chance in their own lives.",
+        "answer": 3,
+        "explanation": "D: describen sus decisiones, «not the luck they failed to notice»."
+      }
+    ]
+  },
+  {
+    "id": "r-multi-match-0004",
+    "type": "r-multi-match",
+    "level": "B1",
+    "source": "bank",
+    "texts": [
+      {
+        "label": "A",
+        "title": "Emma",
+        "body": "I learned to cook when I moved into my first flat. I couldn't afford to eat out, so I bought a cheap cookbook and tried one new recipe every Sunday. Lots of them went wrong! Now I cook for friends every month, and they always ask for my lemon cake."
+      },
+      {
+        "label": "B",
+        "title": "Jack",
+        "body": "My dad was a chef, so I grew up in a kitchen. I used to watch him for hours. I never wanted to cook professionally, though – I work in a bank. But cooking is how I relax after a stressful day. I don't follow recipes; I just use whatever is in the fridge."
+      },
+      {
+        "label": "C",
+        "title": "Priya",
+        "body": "I took a cooking course last year because I was tired of eating ready meals. There were twelve of us in the class, and we've stayed friends. The teacher showed us how to plan meals for the whole week, which has saved me a lot of money."
+      },
+      {
+        "label": "D",
+        "title": "Leo",
+        "body": "I only started cooking after my children were born. My wife works long hours, so I do most of the cooking at home. The kids are very fussy, so it's a challenge! I've found that if they help me prepare the food, they're much more likely to eat it."
+      }
+    ],
+    "prompts": [
+      {
+        "text": "Who cooks without using recipes?",
+        "answer": 1,
+        "explanation": "Jack: «I don't follow recipes; I just use whatever is in the fridge»."
+      },
+      {
+        "text": "Who made new friends through cooking?",
+        "answer": 2,
+        "explanation": "Priya sigue siendo amiga de sus compañeros del curso."
+      },
+      {
+        "text": "Who started cooking because of a lack of money?",
+        "answer": 0,
+        "explanation": "Emma no podía permitirse comer fuera cuando se mudó a su primer piso."
+      },
+      {
+        "text": "Who gets help from family members when cooking?",
+        "answer": 3,
+        "explanation": "Leo deja que sus hijos le ayuden a preparar la comida para que la coman."
+      },
+      {
+        "text": "Who finds cooking a way to reduce stress?",
+        "answer": 1,
+        "explanation": "Para Jack cocinar es su forma de relajarse tras un día estresante."
+      },
+      {
+        "text": "Who has a dish that other people particularly like?",
+        "answer": 0,
+        "explanation": "Los amigos de Emma siempre le piden su tarta de limón."
+      }
+    ]
+  },
+  {
+    "id": "r-multi-match-0005",
+    "type": "r-multi-match",
+    "level": "B1",
+    "source": "bank",
+    "texts": [
+      {
+        "label": "A",
+        "title": "Mountain cabin",
+        "body": "Our cabin is two hours' walk from the nearest road, so you'll need to carry everything you need. There's no electricity, but there's a wood stove for heating and cooking. It sleeps four. The views are amazing, and in summer you can swim in the lake just below the cabin."
+      },
+      {
+        "label": "B",
+        "title": "City apartment",
+        "body": "This modern apartment is in the heart of the old town, just five minutes from the main square and the train station. It has free Wi-Fi, a fully equipped kitchen and a washing machine. It's on the fourth floor and there's no lift, so it's not suitable for people with mobility problems."
+      },
+      {
+        "label": "C",
+        "title": "Farm cottage",
+        "body": "Stay on a working farm and help feed the animals every morning! The cottage has two bedrooms and a large garden where children can play safely. Fresh eggs and milk are included. The nearest village, with a shop and a pub, is a pleasant twenty-minute walk away."
+      },
+      {
+        "label": "D",
+        "title": "Beach house",
+        "body": "This beach house sits right on the sand, with direct access to a quiet bay. It sleeps up to eight people, making it ideal for large families or groups of friends. Bicycles are available free of charge, and there's a barbecue on the terrace. Pets are welcome."
+      }
+    ],
+    "prompts": [
+      {
+        "text": "Which place is good for a group of more than six people?",
+        "answer": 3,
+        "explanation": "La casa de la playa admite hasta ocho personas."
+      },
+      {
+        "text": "Which place cannot be reached by car?",
+        "answer": 0,
+        "explanation": "La cabaña está a dos horas a pie de la carretera más cercana."
+      },
+      {
+        "text": "Which place offers some free food?",
+        "answer": 2,
+        "explanation": "En la casa de campo se incluyen huevos y leche frescos."
+      },
+      {
+        "text": "Which place is close to public transport?",
+        "answer": 1,
+        "explanation": "El apartamento está a cinco minutos de la estación de tren."
+      },
+      {
+        "text": "Which place allows guests to bring their dog?",
+        "answer": 3,
+        "explanation": "En la casa de la playa se admiten mascotas."
+      },
+      {
+        "text": "Which place would be difficult for someone who cannot climb stairs?",
+        "answer": 1,
+        "explanation": "El apartamento está en un cuarto piso sin ascensor."
+      }
+    ]
+  },
+  {
+    "id": "r-multi-match-0006",
+    "type": "r-multi-match",
+    "level": "B2",
+    "source": "bank",
+    "texts": [
+      {
+        "label": "A",
+        "title": "Marta, architect",
+        "body": "I chose architecture because I loved drawing, but I quickly discovered that most of the job is about managing people – clients, builders, planning officers. The creative part is maybe twenty per cent. I don't regret it, but I wish someone had told me that at university. The most satisfying moment is still walking into a finished building I designed."
+      },
+      {
+        "label": "B",
+        "title": "Tom, primary teacher",
+        "body": "Teaching is exhausting in a way that's hard to explain to people outside the profession. You're making hundreds of small decisions every hour. But no other job would give me the moment when a child who's been struggling suddenly understands something. I left an office job to retrain at thirty-five, and it was the best decision I've ever made."
+      },
+      {
+        "label": "C",
+        "title": "Aisha, software developer",
+        "body": "People imagine developers sitting alone with headphones on all day, but I spend a surprising amount of time in meetings and explaining technical problems to non-technical colleagues. The salary is good and I can work from anywhere, which matters a lot to me. The downside is that the technology changes so fast you never stop studying."
+      },
+      {
+        "label": "D",
+        "title": "Ben, paramedic",
+        "body": "The adrenaline is part of what attracted me to the job, I won't deny it. But the reality is that most calls aren't dramatic emergencies – they're elderly people who've fallen, or people who are lonely and don't know who else to call. Those calls taught me more about patience and kindness than any training course."
+      }
+    ],
+    "prompts": [
+      {
+        "text": "Who changed career later in life?",
+        "answer": 1,
+        "explanation": "Tom dejó un trabajo de oficina para reciclarse a los treinta y cinco."
+      },
+      {
+        "text": "Who says their job involves constant learning?",
+        "answer": 2,
+        "explanation": "Aisha: la tecnología cambia tan deprisa que nunca dejas de estudiar."
+      },
+      {
+        "text": "Who feels their training did not prepare them for the reality of the job?",
+        "answer": 0,
+        "explanation": "Marta desearía que alguien le hubiera dicho en la universidad que el trabajo consiste sobre todo en gestionar personas."
+      },
+      {
+        "text": "Who values being able to choose where they work?",
+        "answer": 2,
+        "explanation": "Aisha puede trabajar desde cualquier sitio, algo importante para ella."
+      },
+      {
+        "text": "Who says their work is less exciting than people might expect?",
+        "answer": 3,
+        "explanation": "Ben dice que la mayoría de las llamadas no son emergencias dramáticas."
+      },
+      {
+        "text": "Who mentions the mental effort of constant decision-making?",
+        "answer": 1,
+        "explanation": "Tom toma cientos de pequeñas decisiones cada hora."
+      }
+    ]
+  },
+  {
+    "id": "r-multi-match-0007",
+    "type": "r-multi-match",
+    "level": "B2",
+    "source": "bank",
+    "texts": [
+      {
+        "label": "A",
+        "title": "The Silent Harbour",
+        "body": "This debut thriller starts slowly, and for the first fifty pages I wondered whether I'd bother finishing it. I'm glad I did. Once the detective arrives in the fishing village, the tension builds steadily towards an ending I genuinely didn't see coming. The dialogue is occasionally clumsy, but the plot more than makes up for it."
+      },
+      {
+        "label": "B",
+        "title": "Letters to Nobody",
+        "body": "Told entirely through letters that are never sent, this novel follows a widow rebuilding her life. It's beautifully written, and some passages are almost like poetry. However, very little actually happens, and readers who want a strong storyline may find it frustrating. I loved it, but I can understand why it divides opinion."
+      },
+      {
+        "label": "C",
+        "title": "The Last Summer",
+        "body": "A coming-of-age story set on a Greek island in the 1980s. The descriptions of the landscape are wonderful, and you can almost feel the heat. Unfortunately, the characters never quite came alive for me, and the romance at the centre of the book felt predictable. Pleasant holiday reading, but not much more."
+      },
+      {
+        "label": "D",
+        "title": "Market Forces",
+        "body": "Set in the world of investment banking, this novel is sharp, funny and surprisingly moving. The author clearly knows the industry well, and the details feel authentic. My only criticism is the length: at over six hundred pages, it could easily have lost a hundred without anyone noticing."
+      }
+    ],
+    "prompts": [
+      {
+        "text": "Which reviewer thinks the book is too long?",
+        "answer": 3,
+        "explanation": "Market Forces podría haber perdido cien páginas sin que nadie lo notara."
+      },
+      {
+        "text": "Which reviewer nearly stopped reading?",
+        "answer": 0,
+        "explanation": "Con The Silent Harbour se planteó si merecía la pena acabarlo."
+      },
+      {
+        "text": "Which reviewer recognises that other readers may not share their opinion?",
+        "answer": 1,
+        "explanation": "Letters to Nobody «divides opinion» y la reseñadora entiende por qué."
+      },
+      {
+        "text": "Which reviewer praises the writer's knowledge of a particular world?",
+        "answer": 3,
+        "explanation": "El autor de Market Forces conoce bien la banca de inversión."
+      },
+      {
+        "text": "Which reviewer found the characters unconvincing?",
+        "answer": 2,
+        "explanation": "En The Last Summer los personajes nunca llegan a cobrar vida."
+      },
+      {
+        "text": "Which reviewer was surprised by the ending?",
+        "answer": 0,
+        "explanation": "The Silent Harbour tiene un final que la reseñadora no vio venir."
+      }
+    ]
+  },
+  {
+    "id": "r-multi-match-0008",
+    "type": "r-multi-match",
+    "level": "B2",
+    "source": "bank",
+    "texts": [
+      {
+        "label": "A",
+        "title": "Option A: Grayson & Hale",
+        "body": "A mid-sized firm with a strong reputation in corporate work. Trainees rotate through four departments over two years, including a compulsory six months in litigation. The salary is slightly below the market average, but the firm is known for reasonable working hours and has one of the highest retention rates in the city."
+      },
+      {
+        "label": "B",
+        "title": "Option B: Northgate LLP",
+        "body": "One of the largest international firms, with offices in twenty countries. Trainees can apply for a six-month secondment abroad. The salary is among the highest in the market, but long hours are expected, particularly in the M&A team. Only around sixty per cent of trainees are offered a permanent position on qualifying."
+      },
+      {
+        "label": "C",
+        "title": "Option C: Ferris Legal",
+        "body": "A small firm specialising in employment and commercial disputes. Trainees are given real responsibility from the start, often running their own small cases under supervision. The firm offers a four-day week option after qualification. There is no international work, and opportunities in corporate transactions are limited."
+      },
+      {
+        "label": "D",
+        "title": "Option D: Castell Partners",
+        "body": "A boutique firm focused exclusively on mergers and acquisitions for technology companies. Trainees work directly with partners on high-value deals. The firm pays for an MBA course for selected associates after three years. However, it only takes two trainees a year, and competition for places is intense."
+      }
+    ],
+    "prompts": [
+      {
+        "text": "Which firm offers the chance to work in another country?",
+        "answer": 1,
+        "explanation": "Northgate ofrece un traslado temporal (secondment) de seis meses al extranjero."
+      },
+      {
+        "text": "Which firm requires trainees to spend time in a particular department?",
+        "answer": 0,
+        "explanation": "En Grayson & Hale los seis meses en litigación son obligatorios."
+      },
+      {
+        "text": "Which firm offers further education to some of its lawyers?",
+        "answer": 3,
+        "explanation": "Castell Partners paga un MBA a algunos asociados tras tres años."
+      },
+      {
+        "text": "Which firm is unlikely to suit someone who wants to do transactional work?",
+        "answer": 2,
+        "explanation": "En Ferris Legal las oportunidades en operaciones corporativas son limitadas."
+      },
+      {
+        "text": "Which firm may not keep all its trainees after they qualify?",
+        "answer": 1,
+        "explanation": "En Northgate solo el sesenta por ciento recibe una oferta permanente."
+      },
+      {
+        "text": "Which firm is known for staff staying for a long time?",
+        "answer": 0,
+        "explanation": "Grayson & Hale tiene una de las tasas de retención más altas de la ciudad."
+      }
+    ]
+  },
+  {
+    "id": "r-multi-match-0009",
+    "type": "r-multi-match",
+    "level": "B2",
+    "source": "bank",
+    "reserved": true,
+    "texts": [
+      {
+        "label": "A",
+        "title": "Kim",
+        "body": "I moved to the countryside after twenty years in London. The pace of life is slower, and I've got to know my neighbours in a way I never did in the city. What I hadn't expected was how much I'd depend on the car. There's one bus a day, and if I miss it, I'm stuck."
+      },
+      {
+        "label": "B",
+        "title": "Rafael",
+        "body": "I grew up in a village and couldn't wait to leave. Now I live in the centre of Madrid and love having everything on my doorstep – theatres, restaurants, museums. The flat is tiny and expensive, though, and I sometimes miss being able to see the stars at night."
+      },
+      {
+        "label": "C",
+        "title": "Helen",
+        "body": "We moved to a small town when our children started school. It's a compromise: there's a train to the city, so my husband can commute, but the kids can walk to school safely. Housing is much cheaper too. The only thing missing is a decent cinema."
+      },
+      {
+        "label": "D",
+        "title": "Omar",
+        "body": "I work from home, so I could live anywhere. I chose a seaside town because I wanted to be able to swim every morning. Winters are quiet – half the shops close – and some people find that depressing. Personally, I enjoy having the beach to myself."
+      }
+    ],
+    "prompts": [
+      {
+        "text": "Who chose their home mainly for the benefit of their family?",
+        "answer": 2,
+        "explanation": "Helen se mudó cuando sus hijos empezaron el colegio, para que pudieran ir andando de forma segura."
+      },
+      {
+        "text": "Who misses something about the place where they grew up?",
+        "answer": 1,
+        "explanation": "Rafael echa de menos ver las estrellas, algo propio del pueblo donde creció."
+      },
+      {
+        "text": "Who mentions a problem with transport?",
+        "answer": 0,
+        "explanation": "Kim depende del coche porque solo hay un autobús al día."
+      },
+      {
+        "text": "Who says that their job allows them to live wherever they want?",
+        "answer": 3,
+        "explanation": "Omar trabaja desde casa y podría vivir en cualquier sitio."
+      },
+      {
+        "text": "Who has developed closer relationships with the people around them?",
+        "answer": 0,
+        "explanation": "Kim ha conocido a sus vecinos como nunca en la ciudad."
+      },
+      {
+        "text": "Who enjoys something that other people might dislike?",
+        "answer": 3,
+        "explanation": "A algunos los inviernos tranquilos les deprimen; Omar disfruta de tener la playa para él solo."
+      }
+    ]
+  },
+  {
+    "id": "r-multi-match-0010",
+    "type": "r-multi-match",
+    "level": "C1",
+    "source": "bank",
+    "texts": [
+      {
+        "label": "A",
+        "title": "General counsel, retail group",
+        "body": "What I value most in external lawyers is commercial judgement. I don't need a twenty-page memo setting out every conceivable risk; I need someone who will tell me which risks actually matter and what they would do in my position. The firms that understand our business model are the ones we keep instructing, regardless of price."
+      },
+      {
+        "label": "B",
+        "title": "Head of legal, energy company",
+        "body": "Cost predictability is our biggest concern. We've moved almost entirely to fixed fees for routine work, and we expect firms to absorb the risk if a matter takes longer than planned. Hourly billing still has its place for genuinely unpredictable litigation, but I'm increasingly sceptical of firms that can't quote a price upfront."
+      },
+      {
+        "label": "C",
+        "title": "Legal director, technology start-up",
+        "body": "We're a small team, so responsiveness is everything. If I send a question at nine in the evening before a board meeting, I need an answer by the morning – even a short one. I'd rather work with a smaller firm that treats us as important than a big name where we're the smallest client on someone's list."
+      },
+      {
+        "label": "D",
+        "title": "Company secretary, listed manufacturer",
+        "body": "Continuity matters enormously to us. Our regulatory obligations are complex, and every time a firm changes the associate on our account, we lose weeks while the new person gets up to speed. I've said to several firms that I'd pay more to keep the same team for several years."
+      }
+    ],
+    "prompts": [
+      {
+        "text": "Who would be willing to pay a premium for stability in the people they deal with?",
+        "answer": 3,
+        "explanation": "La secretaria del consejo pagaría más por mantener el mismo equipo durante años."
+      },
+      {
+        "text": "Who prefers advice that is concise and practical?",
+        "answer": 0,
+        "explanation": "El general counsel no quiere memos de veinte páginas, sino saber qué riesgos importan y qué harían."
+      },
+      {
+        "text": "Who expects law firms to bear the financial consequences of delays?",
+        "answer": 1,
+        "explanation": "La empresa energética espera que los despachos asuman el riesgo si un asunto se alarga."
+      },
+      {
+        "text": "Who values being treated as a significant client?",
+        "answer": 2,
+        "explanation": "La start-up prefiere un despacho pequeño que la trate como importante."
+      },
+      {
+        "text": "Who accepts that a traditional billing model is sometimes appropriate?",
+        "answer": 1,
+        "explanation": "Admite que la facturación por horas tiene sentido en litigios impredecibles."
+      },
+      {
+        "text": "Who says price is not the deciding factor in choosing a firm?",
+        "answer": 0,
+        "explanation": "Siguen contratando a quien entiende su negocio «regardless of price»."
+      }
+    ]
+  },
+  {
+    "id": "r-multi-match-0011",
+    "type": "r-multi-match",
+    "level": "C1",
+    "source": "bank",
+    "texts": [
+      {
+        "label": "A",
+        "title": "Psychologist",
+        "body": "The evidence that regular exercise improves mood is now overwhelming, but I'm wary of how it's sometimes presented. Telling someone with clinical depression that they just need to go for a run can feel dismissive. Exercise works best as one part of a broader treatment plan, not as a replacement for professional support."
+      },
+      {
+        "label": "B",
+        "title": "Personal trainer",
+        "body": "The biggest mistake I see is people trying to do too much too soon. They sign up for five sessions a week, get injured or exhausted, and give up within a month. I'd much rather a client did two short sessions a week for a year than an intensive programme for six weeks."
+      },
+      {
+        "label": "C",
+        "title": "Sports scientist",
+        "body": "There's a lot of confusion about the 'best' time to exercise. In reality, the differences between morning and evening training are small for most people. The best time is whatever time you'll actually stick to. Consistency matters far more than any of the details people obsess over."
+      },
+      {
+        "label": "D",
+        "title": "GP",
+        "body": "When I recommend exercise to patients, I try to make it specific. 'Be more active' achieves nothing. 'Walk to the station instead of driving, three days a week' is something people can actually do. I also ask them to find something they enjoy, because people rarely persist with activities they hate."
+      }
+    ],
+    "prompts": [
+      {
+        "text": "Who warns against overambitious beginnings?",
+        "answer": 1,
+        "explanation": "El entrenador ve a gente que hace demasiado demasiado pronto y abandona."
+      },
+      {
+        "text": "Who believes vague advice is ineffective?",
+        "answer": 3,
+        "explanation": "La médica dice que «sé más activo» no sirve de nada; hay que concretar."
+      },
+      {
+        "text": "Who is concerned that exercise may be presented as a complete solution?",
+        "answer": 0,
+        "explanation": "La psicóloga advierte que el ejercicio no sustituye al apoyo profesional."
+      },
+      {
+        "text": "Who suggests that people pay too much attention to minor details?",
+        "answer": 2,
+        "explanation": "El científico dice que la constancia importa más que los detalles que obsesionan a la gente."
+      },
+      {
+        "text": "Who emphasises the importance of enjoyment?",
+        "answer": 3,
+        "explanation": "La médica pide a los pacientes que busquen algo que les guste."
+      },
+      {
+        "text": "Who says that a modest, long-term commitment is better than a short, intense one?",
+        "answer": 1,
+        "explanation": "Prefiere dos sesiones cortas por semana durante un año a un programa intensivo de seis semanas."
+      }
+    ]
+  },
+  {
+    "id": "r-multi-match-0012",
+    "type": "r-multi-match",
+    "level": "C1",
+    "source": "bank",
+    "texts": [
+      {
+        "label": "A",
+        "title": "Share purchase",
+        "body": "In a share purchase, the buyer acquires the company itself, together with its entire history. Every liability – known or unknown – comes with it, which is why buyers rely so heavily on warranties and indemnities. On the other hand, contracts, licences and employees usually remain in place without the need for third-party consents."
+      },
+      {
+        "label": "B",
+        "title": "Asset purchase",
+        "body": "An asset purchase allows the buyer to pick and choose what it acquires, leaving unwanted liabilities behind with the seller. The price of that flexibility is complexity: each asset must be transferred individually, and key contracts may require the counterparty's consent, which can give that counterparty unexpected leverage."
+      },
+      {
+        "label": "C",
+        "title": "Merger",
+        "body": "In a statutory merger, two companies combine and one of them ceases to exist, with all its assets and liabilities passing automatically to the survivor. The procedure is governed by detailed legal requirements, including approval by shareholders and, in many cases, a period during which creditors can object."
+      },
+      {
+        "label": "D",
+        "title": "Joint venture",
+        "body": "A joint venture allows two businesses to pursue a shared project while remaining independent. The most important – and most frequently neglected – part of the agreement is what happens if the relationship breaks down. Deadlock provisions and exit mechanisms are dull to negotiate at the outset, but they are invaluable when things go wrong."
+      }
+    ],
+    "prompts": [
+      {
+        "text": "Which structure lets the buyer avoid taking on certain obligations?",
+        "answer": 1,
+        "explanation": "En la compra de activos el comprador elige qué adquiere y deja atrás los pasivos no deseados."
+      },
+      {
+        "text": "Which structure results in one of the parties disappearing as a legal entity?",
+        "answer": 2,
+        "explanation": "En la fusión una de las sociedades deja de existir."
+      },
+      {
+        "text": "Which structure may give a third party bargaining power?",
+        "answer": 1,
+        "explanation": "Si un contrato clave requiere consentimiento, la contraparte gana capacidad de presión."
+      },
+      {
+        "text": "Which structure includes a mechanism allowing creditors to raise concerns?",
+        "answer": 2,
+        "explanation": "En muchas fusiones hay un plazo de oposición de acreedores."
+      },
+      {
+        "text": "Which structure makes contractual protection for the buyer especially important?",
+        "answer": 0,
+        "explanation": "En la compra de acciones se heredan todos los pasivos, de ahí la importancia de manifestaciones e indemnidades."
+      },
+      {
+        "text": "For which structure is planning for failure particularly important?",
+        "answer": 3,
+        "explanation": "En la joint venture lo más importante es prever qué pasa si la relación se rompe."
+      }
+    ]
+  },
+  {
+    "id": "r-multi-match-0013",
+    "type": "r-multi-match",
+    "level": "C1",
+    "source": "bank",
+    "reserved": true,
+    "texts": [
+      {
+        "label": "A",
+        "title": "Novelist",
+        "body": "I write first thing in the morning, before I've looked at my phone or spoken to anyone. The moment I check my emails, some part of my mind is taken over by other people's priorities. I aim for a thousand words a day, and I stop even if I'm in full flow, because it makes the next morning easier to start."
+      },
+      {
+        "label": "B",
+        "title": "Journalist",
+        "body": "Deadlines are the only thing that gets me writing. Without one, I'll research for weeks and never actually begin. I've accepted that about myself, so I now invent artificial deadlines and tell my editor about them – the embarrassment of missing one is enough to keep me honest."
+      },
+      {
+        "label": "C",
+        "title": "Poet",
+        "body": "I don't believe in writing every day. Some of my best poems came after months of apparently doing nothing, during which I now realise I was absorbing material. Forcing words onto the page when there's nothing there produces work I end up throwing away."
+      },
+      {
+        "label": "D",
+        "title": "Screenwriter",
+        "body": "Collaboration is the part outsiders underestimate. A script passes through so many hands – producers, directors, actors – that you have to let go of the idea that it's 'yours'. The writers who struggle in this industry are often the most talented ones, because they find it hardest to accept other people's changes."
+      }
+    ],
+    "prompts": [
+      {
+        "text": "Who uses outside pressure to motivate themselves?",
+        "answer": 1,
+        "explanation": "El periodista se inventa plazos y se los comunica a su editor."
+      },
+      {
+        "text": "Who deliberately interrupts their work at a productive moment?",
+        "answer": 0,
+        "explanation": "La novelista para aunque esté inspirada, para que le cueste menos empezar al día siguiente."
+      },
+      {
+        "text": "Who believes that periods without writing can be valuable?",
+        "answer": 2,
+        "explanation": "La poeta cree que en los meses sin escribir estaba absorbiendo material."
+      },
+      {
+        "text": "Who says that ability can sometimes be a disadvantage?",
+        "answer": 3,
+        "explanation": "Los guionistas más talentosos son los que peor aceptan los cambios ajenos."
+      },
+      {
+        "text": "Who protects their concentration by avoiding distractions?",
+        "answer": 0,
+        "explanation": "Escribe antes de mirar el móvil o hablar con nadie."
+      },
+      {
+        "text": "Who admits a tendency to delay starting?",
+        "answer": 1,
+        "explanation": "Sin plazo, investiga durante semanas y nunca empieza."
+      }
+    ]
+  },
+  {
+    "id": "r-multi-match-0014",
+    "type": "r-multi-match",
+    "level": "C2",
+    "source": "bank",
+    "texts": [
+      {
+        "label": "A",
+        "title": "Economist",
+        "body": "The case for a shorter working week is often made in terms of productivity, but I find that framing unpersuasive. Productivity gains from reduced hours are real in some sectors and negligible in others. The stronger argument is distributive: if technology allows us to produce the same output with less labour, the question is who captures that dividend – shareholders, or workers in the form of time."
+      },
+      {
+        "label": "B",
+        "title": "Business owner",
+        "body": "We trialled a four-day week eighteen months ago, more out of curiosity than conviction. Output held up better than I'd feared, but the real benefit was one I hadn't anticipated: recruitment. Candidates we'd never have attracted before now approach us, and staff turnover has fallen to almost nothing."
+      },
+      {
+        "label": "C",
+        "title": "Trade union official",
+        "body": "I'm cautious about schemes that compress five days' work into four. For many of our members, longer days simply shift the exhaustion around rather than reducing it. What we're pushing for is a genuine reduction in hours without loss of pay – which is a very different proposition, and one employers are far less keen to discuss."
+      },
+      {
+        "label": "D",
+        "title": "Occupational health researcher",
+        "body": "The health data from trials are encouraging but should be interpreted with care. Participants knew they were part of an experiment, and the novelty alone may have lifted morale. What we really need are longer studies, ideally comparing similar organisations, before drawing firm conclusions about lasting effects."
+      }
+    ],
+    "prompts": [
+      {
+        "text": "Who questions whether the positive results will last?",
+        "answer": 3,
+        "explanation": "La investigadora advierte que la novedad pudo influir y pide estudios más largos antes de sacar conclusiones."
+      },
+      {
+        "text": "Who regards the issue as fundamentally about how gains are shared?",
+        "answer": 0,
+        "explanation": "El economista ve el argumento más fuerte en quién se queda el «dividendo» tecnológico."
+      },
+      {
+        "text": "Who reports an unexpected advantage?",
+        "answer": 1,
+        "explanation": "El empresario no esperaba que la mayor ventaja fuera la contratación."
+      },
+      {
+        "text": "Who distinguishes between two versions of the proposal?",
+        "answer": 2,
+        "explanation": "La sindicalista separa comprimir cinco días en cuatro de reducir horas sin bajar el sueldo."
+      },
+      {
+        "text": "Who suggests that employers are reluctant to engage with a particular idea?",
+        "answer": 2,
+        "explanation": "Los empresarios están mucho menos dispuestos a hablar de reducir horas sin pérdida salarial."
+      },
+      {
+        "text": "Who was initially uncertain about the idea?",
+        "answer": 1,
+        "explanation": "El empresario hizo la prueba más por curiosidad que por convicción."
+      }
+    ]
+  },
+  {
+    "id": "r-multi-match-0015",
+    "type": "r-multi-match",
+    "level": "C2",
+    "source": "bank",
+    "texts": [
+      {
+        "label": "A",
+        "title": "Arbitrator",
+        "body": "Parties choose arbitration for confidentiality and finality, and then, once they lose, they discover how final it really is. Grounds for challenging an award are deliberately narrow. I always tell clients at the outset: you are trading the possibility of appeal for speed and privacy. If that trade troubles you, litigate."
+      },
+      {
+        "label": "B",
+        "title": "Litigator",
+        "body": "There's a romantic notion that arbitration is cheaper than court. In my experience, for large commercial disputes, it frequently isn't. You're paying the tribunal's fees and the venue on top of everything else, and the procedural flexibility that's supposed to save time often leads to longer hearings, not shorter ones."
+      },
+      {
+        "label": "C",
+        "title": "In-house counsel",
+        "body": "For us, the decisive factor is enforcement. We do business in jurisdictions where a domestic court judgment would be very hard to enforce, whereas an arbitral award benefits from an international convention recognised almost everywhere. That consideration outweighs everything else."
+      },
+      {
+        "label": "D",
+        "title": "Mediator",
+        "body": "Both arbitration and litigation are, at bottom, ways of having someone else decide. What's often overlooked is that most commercial relationships are worth preserving, and an adversarial process of either kind tends to destroy them. A few days of structured negotiation can resolve what years of proceedings would only entrench."
+      }
+    ],
+    "prompts": [
+      {
+        "text": "Who challenges a widely held belief about cost?",
+        "answer": 1,
+        "explanation": "El litigador desmonta la idea «romántica» de que el arbitraje es más barato."
+      },
+      {
+        "text": "Who stresses the importance of the ongoing relationship between the parties?",
+        "answer": 3,
+        "explanation": "El mediador recuerda que la mayoría de relaciones comerciales merecen preservarse."
+      },
+      {
+        "text": "Who identifies a single consideration as overriding?",
+        "answer": 2,
+        "explanation": "Para la in-house counsel la ejecutabilidad pesa más que todo lo demás."
+      },
+      {
+        "text": "Who warns that parties may come to regret a feature they originally wanted?",
+        "answer": 0,
+        "explanation": "El árbitro dice que eligen el arbitraje por su carácter definitivo y luego, al perder, descubren lo definitivo que es."
+      },
+      {
+        "text": "Who argues that flexibility can have the opposite of its intended effect?",
+        "answer": 1,
+        "explanation": "La flexibilidad procesal que debería ahorrar tiempo suele alargar las vistas."
+      },
+      {
+        "text": "Who suggests an alternative to both arbitration and court proceedings?",
+        "answer": 3,
+        "explanation": "El mediador propone unos días de negociación estructurada."
+      }
     ]
   }
 ]

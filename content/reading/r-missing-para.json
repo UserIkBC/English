@@ -7,14 +7,20 @@
     "title": "Learning to sail at forty",
     "text": "I had always told myself I would learn to sail one day. Then, on my fortieth birthday, my sister handed me an envelope containing a voucher for a week-long beginners' course on the south coast. There was no longer any excuse.\n\n{{1}}\n\nThe instructor, a calm woman called Ruth, did not seem worried. She spent the first morning on land, explaining the parts of the boat and making us practise knots until we could tie them with our eyes closed.\n\n{{2}}\n\nThat first afternoon on the water was a disaster. I turned the wrong way, the sail swung across and I very nearly fell in. Ruth simply laughed and told me that everyone does that once.\n\n{{3}}\n\nBy Wednesday, something had changed. I had stopped thinking about every movement, and for the first time I actually began to enjoy the feeling of the wind pulling the boat forward.\n\n{{4}}\n\nOn the last day, Ruth let me take the boat out on my own. I was nervous, but I managed to sail across the bay and back without any problems.\n\n{{5}}\n\nI have now bought a small second-hand boat of my own. It needs a lot of work, but I am in no hurry. After all, it took me forty years to get started.",
     "options": [
+      "The weather that week was perfect, with clear skies and a steady breeze, which the instructor said was unusual for the time of year.",
+      "Unfortunately, it happened to me more than once. By the end of the day my arms were aching and I was beginning to wonder whether I had made a mistake.",
       "I arrived on the Sunday evening feeling more nervous than excited. The other five students were all at least ten years younger than me, and two of them had clearly sailed before.",
       "I found this frustrating at the time. I had come to sail, not to sit in a classroom. Later, of course, I understood that she was right.",
-      "Unfortunately, it happened to me more than once. By the end of the day my arms were aching and I was beginning to wonder whether I had made a mistake.",
       "The others noticed it too. 'You look like you know what you're doing,' said one of the younger students, which was the nicest thing anyone had said to me all week.",
-      "When I stepped back onto the jetty, the whole group was waiting for me. It is a small thing, but I don't think I have ever felt so proud.",
-      "The weather that week was perfect, with clear skies and a steady breeze, which the instructor said was unusual for the time of year."
+      "When I stepped back onto the jetty, the whole group was waiting for me. It is a small thing, but I don't think I have ever felt so proud."
     ],
-    "answers": [0, 1, 2, 3, 4],
+    "answers": [
+      2,
+      3,
+      1,
+      4,
+      5
+    ],
     "explanations": [
       "Tras recibir el regalo, el narrador llega al curso. «The other five students» prepara «The instructor… did not seem worried» (no le preocupaba que fuera mayor).",
       "«This» se refiere a la mañana en tierra practicando nudos; «I had come to sail, not to sit in a classroom».",
@@ -31,14 +37,20 @@
     "title": "The memory of trees",
     "text": "For most of the twentieth century, foresters regarded trees as solitary competitors, each struggling against its neighbours for light, water and nutrients. Forests were managed accordingly: weaker specimens were removed so that the strongest could flourish.\n\n{{1}}\n\nThe researcher who did most to change this picture was a Canadian ecologist working in the forests of British Columbia. In the 1990s, she injected trees with traceable forms of carbon and then measured where the carbon ended up.\n\n{{2}}\n\nThe mechanism, it turned out, lay underground. The roots of most trees are colonised by fungi, whose thread-like filaments extend far into the soil and connect one root system to another.\n\n{{3}}\n\nNot all scientists accept this interpretation. Some argue that the evidence for deliberate sharing is weaker than popular accounts suggest, and that the fungi may simply be acting in their own interests.\n\n{{4}}\n\nWhatever the final verdict, the research has already had practical consequences. In several countries, forestry guidelines now recommend leaving older trees standing during harvesting, rather than clearing entire areas.\n\n{{5}}\n\nThat is perhaps the most important lesson of all. A forest, it seems, is less a collection of individuals than a community, and it is in the connections between its members that its strength resides.",
     "options": [
-      "That view has since been challenged by a growing body of research suggesting that, beneath the surface, trees may be far more cooperative than anyone had imagined.",
-      "To her surprise, it did not stay where it had been put. Carbon from large, well-lit trees was turning up in smaller trees growing in the shade, sometimes several metres away.",
-      "Through this network, often described as the 'wood wide web', trees appear able to exchange not only carbon but water, nitrogen and even chemical warning signals when under attack.",
       "These critics do not deny that resources move between trees. Their objection is to the language used to describe it, which they feel attributes intentions to organisms that have none.",
       "The reasoning is simple. Older trees, with their extensive fungal connections, appear to help young seedlings establish themselves, making the whole forest more resilient.",
-      "The fungi themselves are among the oldest organisms on the planet, and some individual networks are thought to cover several square kilometres."
+      "The fungi themselves are among the oldest organisms on the planet, and some individual networks are thought to cover several square kilometres.",
+      "Through this network, often described as the 'wood wide web', trees appear able to exchange not only carbon but water, nitrogen and even chemical warning signals when under attack.",
+      "To her surprise, it did not stay where it had been put. Carbon from large, well-lit trees was turning up in smaller trees growing in the shade, sometimes several metres away.",
+      "That view has since been challenged by a growing body of research suggesting that, beneath the surface, trees may be far more cooperative than anyone had imagined."
     ],
-    "answers": [0, 1, 2, 3, 4],
+    "answers": [
+      5,
+      4,
+      3,
+      0,
+      1
+    ],
     "explanations": [
       "«That view» retoma la idea de los árboles como competidores solitarios y anuncia el cambio de paradigma.",
       "«It did not stay where it had been put» se refiere al carbono inyectado; «her surprise» encaja con «she».",
@@ -55,20 +67,388 @@
     "title": "My first deal",
     "text": "Nothing in law school prepared me for my first acquisition. I had studied contract law, company law and competition law, and I had passed every exam. But on my first morning in the corporate department, the partner handed me a data room password and told me to start the due diligence report by Friday.\n\n{{1}}\n\nThe target was a family-owned manufacturer with around two hundred employees. On paper it was a straightforward deal: the buyer, a private equity fund, wanted the business and the family wanted to retire.\n\n{{2}}\n\nIt was on the Wednesday night, at about eleven o'clock, that I found it. Buried in a supply agreement with the company's largest customer was a change of control clause allowing the customer to terminate if the business was sold.\n\n{{3}}\n\nThe partner was calmer than I expected. She read the clause twice, made a phone call and then told me that this was exactly the kind of thing due diligence was for.\n\n{{4}}\n\nIn the end, the customer agreed to waive its right in exchange for a modest price reduction on its next order. The deal closed six weeks later, and the family held a small party at the factory.\n\n{{5}}\n\nI have worked on dozens of transactions since then, many of them far larger. But I still read every change of control clause twice, and I still think of that Wednesday night.",
     "options": [
-      "I spent most of that first day simply trying to understand how the data room was organised. There were hundreds of folders, many of them with names that meant nothing to me.",
-      "In reality, nothing about it was straightforward. The company had never been audited properly, and its contracts were scattered across three different filing systems.",
+      "The seller's lawyers, for their part, insisted that the clause had never been enforced and that the customer had no interest in walking away.",
       "I read it three times to make sure I had understood it correctly. Then I sat for several minutes wondering whether I should wake the partner or wait until the morning.",
       "Over the following days, the clause became the focus of the negotiation. The buyer's team made it clear that, without the customer's consent, the price would have to come down substantially.",
-      "I was not invited, of course. But the partner forwarded me a photograph of the founder raising a glass, with a short message: 'Your clause.'",
-      "The seller's lawyers, for their part, insisted that the clause had never been enforced and that the customer had no interest in walking away."
+      "I spent most of that first day simply trying to understand how the data room was organised. There were hundreds of folders, many of them with names that meant nothing to me.",
+      "In reality, nothing about it was straightforward. The company had never been audited properly, and its contracts were scattered across three different filing systems.",
+      "I was not invited, of course. But the partner forwarded me a photograph of the founder raising a glass, with a short message: 'Your clause.'"
     ],
-    "answers": [0, 1, 2, 3, 4],
+    "answers": [
+      3,
+      4,
+      1,
+      2,
+      5
+    ],
     "explanations": [
       "Sigue al encargo del lunes: «that first day» y el desconcierto ante la data room.",
       "«In reality, nothing about it was straightforward» contrasta con «On paper it was a straightforward deal».",
       "«I read it three times» reacciona al hallazgo de la cláusula; la duda de despertar a la socia prepara su reacción.",
       "Tras decir que para eso está la due diligence, la cláusula pasa a ser el centro de la negociación.",
       "«I was not invited» sigue a la fiesta de la familia; la foto con «Your clause» cierra la anécdota."
+    ]
+  },
+  {
+    "id": "r-missing-para-0004",
+    "type": "r-missing-para",
+    "level": "B1",
+    "source": "bank",
+    "title": "My grandmother's garden",
+    "text": "When I was a child, I spent every summer at my grandmother's house in the country. The thing I remember most clearly is her garden, which seemed enormous to me then.\n\n{{1}}\n\nEvery morning, she gave me a small job to do. At first it was just collecting the eggs from the chickens, but as I got older she let me help with more important tasks.\n\n{{2}}\n\nI wasn't always a good gardener. One year I pulled up a whole row of young carrots, thinking they were weeds. My grandmother laughed when she saw what I had done.\n\n{{3}}\n\nWhen I was fifteen, my grandmother became too ill to look after the garden herself. For two summers I did most of the work on my own, following the instructions she wrote for me in a little notebook.\n\n{{4}}\n\nShe died when I was eighteen, and the house was sold. I didn't go back for many years.\n\n{{5}}\n\nNow I have a small garden of my own, and I still use her notebook every spring.",
+    "options": [
+      "By the time I was ten, I was planting seeds, watering the tomatoes and picking the beans, and I felt very proud of myself.",
+      "My grandmother had never been interested in gardening until she retired from her job as a teacher.",
+      "It was hard work, but I loved seeing the plants grow, and she was delighted when I brought her the first strawberries.",
+      "Instead of being angry, she showed me how to tell the difference between the plants, and I never made that mistake again.",
+      "It was full of vegetables, fruit trees and flowers of every colour, and my grandmother worked in it from early morning until it got dark.",
+      "When I finally did, I was sad to find that the new owners had covered most of the garden with grass."
+    ],
+    "answers": [
+      4,
+      0,
+      3,
+      2,
+      5
+    ],
+    "explanations": [
+      "Tras decir que lo que más recuerda es el jardín, este párrafo lo describe y presenta a la abuela trabajando en él.",
+      "Continúa la idea de «more important tasks»: con diez años ya plantaba, regaba y recogía.",
+      "Responde a la risa de la abuela por las zanahorias: en vez de enfadarse, le enseñó a distinguir las plantas.",
+      "«It was hard work» se refiere a los dos veranos haciendo el trabajo casi solo; las primeras fresas son para la abuela enferma.",
+      "«When I finally did» retoma «I didn't go back for many years». El párrafo sobrante contradice el texto: la abuela trabajaba el jardín desde siempre."
+    ]
+  },
+  {
+    "id": "r-missing-para-0005",
+    "type": "r-missing-para",
+    "level": "B2",
+    "source": "bank",
+    "title": "Running my first marathon",
+    "text": "I had never been a sporty person. At school I was always the last to be picked for teams, and as an adult my idea of exercise was walking to the shops. So when I told my friends I was going to run a marathon, most of them assumed I was joking.\n\n{{1}}\n\nI started with a beginners' plan that alternated one minute of running with one minute of walking. Even that left me exhausted. But within a few weeks I could run for ten minutes without stopping, and I began to understand why people became addicted to it.\n\n{{2}}\n\nThe injury, when it came, was entirely my own fault. I had read that I needed to build up my distance slowly, but I was impatient and added too many kilometres too quickly. A physiotherapist told me to rest for three weeks.\n\n{{3}}\n\nRace day itself was a blur of noise and colour. For the first twenty kilometres I felt wonderful, and I had to stop myself from running faster than I had planned.\n\n{{4}}\n\nI crossed the finish line in just under five hours, which is slow by most standards. I didn't care. I sat on the grass, wrapped in a foil blanket, and cried.\n\n{{5}}",
+    "options": [
+      "Then, at around thirty-two kilometres, my legs simply stopped cooperating. The last ten kilometres were a mixture of running, walking and quiet bargaining with myself.",
+      "As the weeks went by, my long runs grew to fifteen, then twenty, then twenty-five kilometres, and I felt almost unbreakable.",
+      "People often ask whether I'll do another one. The honest answer is that I don't know – but I do know that I'm no longer someone who thinks she can't.",
+      "Those three weeks were the hardest part of the whole experience. I was convinced I'd lost all my fitness and would have to give up.",
+      "The reason was a bet. A colleague who ran regularly said I'd never manage it, and something in me refused to let that be the last word.",
+      "Many experts recommend running at least three marathons before attempting to set a personal best."
+    ],
+    "answers": [
+      4,
+      1,
+      3,
+      0,
+      2
+    ],
+    "explanations": [
+      "Explica por qué decidió correr un maratón pese a no ser deportista: una apuesta con un compañero.",
+      "Tras empezar a «engancharse», sus tiradas largas crecen hasta sentirse casi invencible, lo que prepara la lesión del párrafo siguiente.",
+      "«Those three weeks» retoma el reposo de tres semanas que le mandó el fisioterapeuta.",
+      "Contrasta con los primeros veinte kilómetros en los que se sentía de maravilla: en el kilómetro 32 las piernas dejan de responder.",
+      "Cierre reflexivo tras la meta. El párrafo sobrante (consejos sobre tres maratones) no encaja con el relato personal."
+    ]
+  },
+  {
+    "id": "r-missing-para-0006",
+    "type": "r-missing-para",
+    "level": "B2",
+    "source": "bank",
+    "title": "Working abroad",
+    "text": "When my company offered me a two-year posting in Singapore, I said yes before I had really thought about it. I was twenty-eight, single and bored with my routine in Manchester. It seemed like the adventure I'd been waiting for.\n\n{{1}}\n\nThe first few months were harder than I had expected. The heat was exhausting, I knew nobody outside the office, and I made a series of small cultural mistakes that left me feeling clumsy and foolish.\n\n{{2}}\n\nThings began to change when a colleague invited me to join her running club. Every Saturday morning we ran along the waterfront at six o'clock, before it got too hot, and then had breakfast together at a food market.\n\n{{3}}\n\nProfessionally, too, the posting was a turning point. Working with clients from across Asia forced me to become more flexible and to listen far more carefully than I had in the UK.\n\n{{4}}\n\nWhen my two years were up, I was offered the chance to stay for another three. I turned it down, which surprised many people.\n\n{{5}}",
+    "options": [
+      "My family were less enthusiastic. My mother, in particular, was convinced that I would be lonely, and as it turned out, she wasn't entirely wrong.",
+      "Through the club I met people from a dozen different countries, and within a few months Singapore had started to feel like home.",
+      "The truth is that I had achieved what I went for. I came home more confident, more curious and with friends I'm still in touch with today.",
+      "On one occasion I handed a business card to a senior client with one hand while checking my phone with the other, and I could see immediately that I'd caused offence.",
+      "Singapore has one of the highest costs of living in the world, particularly when it comes to housing and cars.",
+      "I learned that what works in one market can fail completely in another, and that assuming you understand a client is the quickest way to lose them."
+    ],
+    "answers": [
+      0,
+      3,
+      1,
+      5,
+      2
+    ],
+    "explanations": [
+      "Introduce una reacción distinta (la familia) y anticipa la soledad de los primeros meses.",
+      "Da un ejemplo concreto de los «small cultural mistakes» mencionados antes.",
+      "Continúa la historia del club de running: allí conoció gente y empezó a sentirse en casa.",
+      "Desarrolla cómo trabajar con clientes asiáticos le cambió profesionalmente.",
+      "Explica por qué rechazó quedarse: ya había conseguido lo que buscaba. El párrafo sobrante sobre el coste de vida no conecta con ningún hueco."
+    ]
+  },
+  {
+    "id": "r-missing-para-0007",
+    "type": "r-missing-para",
+    "level": "B2",
+    "source": "bank",
+    "title": "The night shift",
+    "text": "For six years I worked nights as a nurse in a busy city hospital. People often ask how I coped, and the honest answer is that for the first year I didn't.\n\n{{1}}\n\nThe solution, when I eventually found it, was surprisingly simple: I stopped trying to live a daytime life as well. I bought blackout curtains, turned my phone off when I went to bed and told my friends I'd be unavailable until three in the afternoon.\n\n{{2}}\n\nWhat surprised me most about nights was the atmosphere on the ward. With fewer doctors and visitors around, the pace was different, and there was time to talk to patients properly.\n\n{{3}}\n\nOf course, nights could also be frightening. With fewer staff on duty, you had to make decisions quickly and often without anyone senior to ask.\n\n{{4}}\n\nI moved to day shifts three years ago, mainly for the sake of my health. I don't miss the tiredness, but I do sometimes miss those quiet conversations at three in the morning.\n\n{{5}}",
+    "options": [
+      "Some of my most meaningful moments as a nurse happened in the early hours, when patients who couldn't sleep wanted someone to listen to their worries.",
+      "I remember one night when a patient's condition suddenly deteriorated and the doctor on call was in another part of the building. Those ten minutes felt like an hour.",
+      "It felt antisocial at first, but within a month I was sleeping properly for the first time since I'd started, and I had far more energy at work.",
+      "If I could give one piece of advice to a nurse starting nights, it would be this: protect your sleep as if your job depends on it – because it does.",
+      "I was permanently exhausted. I tried to sleep in the mornings, but I kept waking up to answer the door or the phone, and I spent my days off trying to catch up with friends who all worked nine to five.",
+      "Most hospitals now pay nurses significantly more for working at night than during the day."
+    ],
+    "answers": [
+      4,
+      2,
+      0,
+      1,
+      3
+    ],
+    "explanations": [
+      "Detalla por qué el primer año no lo llevó bien: no conseguía dormir y quería mantener una vida diurna.",
+      "Muestra el resultado de la solución (cortinas opacas, móvil apagado): empezó a dormir bien.",
+      "Desarrolla el ambiente distinto y el tiempo para hablar con los pacientes.",
+      "Ejemplo concreto de decisión urgente sin nadie con más experiencia cerca.",
+      "Consejo final que resume su experiencia. El párrafo sobrante sobre el sueldo nocturno no se relaciona con nada del texto."
+    ]
+  },
+  {
+    "id": "r-missing-para-0008",
+    "type": "r-missing-para",
+    "level": "B2",
+    "source": "bank",
+    "title": "Opening a bookshop",
+    "text": "Everyone told us that opening an independent bookshop was a terrible idea. Online retailers could sell books more cheaply, they said, and people were reading less than ever. We opened anyway, in a former bank on the high street, five years ago.\n\n{{1}}\n\nWe knew we couldn't compete on price, so we decided to compete on experience. We put armchairs between the shelves, started a coffee corner and made sure every member of staff had read widely enough to give real recommendations.\n\n{{2}}\n\nThe events programme has been our biggest success. We host author talks, a children's story time on Saturday mornings and three book clubs, one of which has a waiting list.\n\n{{3}}\n\nThat is not to say it has been easy. Our first winter was so quiet that we seriously considered closing, and rising energy bills have been a constant worry.\n\n{{4}}\n\nFive years on, we have three full-time staff and a loyal group of regular customers. We are not rich, but we are still here.\n\n{{5}}",
+    "options": [
+      "It worked better than we had hoped. Customers began to treat the shop as a place to spend an afternoon rather than somewhere to make a quick purchase.",
+      "What saved us was the local community. When word got round that we were struggling, people started buying their gifts from us rather than online, deliberately.",
+      "And perhaps that's the real lesson: a shop can be about more than selling things. Ours has become part of the life of the town.",
+      "The building had been empty for three years before we moved in, and the rent was far higher than we could really afford.",
+      "We had both worked in publishing for years and believed that a bookshop could still succeed if it offered something the internet couldn't.",
+      "These events don't make much money directly, but they bring people through the door, and very few of them leave without buying something."
+    ],
+    "answers": [
+      4,
+      0,
+      5,
+      1,
+      2
+    ],
+    "explanations": [
+      "Explica por qué abrieron pese a las advertencias: experiencia en el sector y confianza en ofrecer algo distinto.",
+      "«It worked» se refiere a la estrategia de competir con la experiencia (sillones, café, recomendaciones).",
+      "«These events» retoma el programa de actividades del párrafo anterior.",
+      "Explica qué les salvó en el mal momento descrito antes. El párrafo del alquiler no encaja aquí: interrumpiría la secuencia problema-solución.",
+      "Conclusión que generaliza la experiencia. El párrafo sobrante (alquiler alto) no conecta con ningún hueco."
+    ]
+  },
+  {
+    "id": "r-missing-para-0009",
+    "type": "r-missing-para",
+    "level": "B2",
+    "source": "bank",
+    "reserved": true,
+    "title": "Volunteering at a food bank",
+    "text": "I started volunteering at our local food bank almost by accident. A friend who helped there had broken her wrist and asked me to cover her Saturday shift. I agreed, expecting to do it once.\n\n{{1}}\n\nThe work itself is simple: sorting donations, checking dates, packing bags and handing them out. What isn't simple is the conversations.\n\n{{2}}\n\nOne of the things that surprised me most was how many of the people we help are in work. I had assumed that food banks were mainly used by people without jobs, but that is far from the case.\n\n{{3}}\n\nVolunteering has also changed the way I think about my own spending. I've become far more aware of how much food I used to waste.\n\n{{4}}\n\nI won't pretend that a food bank is a solution to poverty. Everyone who works there would rather it didn't need to exist.\n\n{{5}}",
+    "options": [
+      "But until it doesn't, I'll be there on Saturday mornings, sorting tins and making tea.",
+      "The food bank is open three days a week and is run by a committee of local churches.",
+      "People often arrive feeling embarrassed, and part of the job is making them feel welcome rather than judged. Sometimes a cup of tea and a chat matters as much as the food.",
+      "That was three years ago. Something about that first morning – the queue outside before we even opened, perhaps, or the quiet dignity of the people waiting – made me come back the following week.",
+      "Many of them are nurses, cleaners or delivery drivers whose wages simply don't cover rising rent and bills, particularly if they have children.",
+      "These days I plan my meals carefully and buy only what I need, and I donate something every time I do my weekly shop."
+    ],
+    "answers": [
+      3,
+      2,
+      4,
+      5,
+      0
+    ],
+    "explanations": [
+      "«That was three years ago» contrasta con «expecting to do it once»: explica por qué volvió.",
+      "Desarrolla «the conversations»: la gente llega avergonzada y hay que acogerla.",
+      "Da ejemplos de las personas con trabajo que usan el banco de alimentos.",
+      "Concreta cómo ha cambiado su forma de gastar y de desperdiciar comida.",
+      "«But until it doesn't (need to exist)» completa la idea del párrafo anterior. El sobrante sobre horarios y comité no encaja en ningún hueco."
+    ]
+  },
+  {
+    "id": "r-missing-para-0010",
+    "type": "r-missing-para",
+    "level": "C1",
+    "source": "bank",
+    "title": "Inside a dawn raid",
+    "text": "I was two years qualified when I attended my first dawn raid. The call came from a client's general counsel at seven in the morning: competition authority officials were in reception, with a warrant to search the premises for evidence of a suspected price-fixing arrangement.\n\n{{1}}\n\nBy the time I arrived, the officials had already begun. My first task was to read the warrant carefully, because its scope determines what they are entitled to examine. Anything outside it, they cannot take – but they are not obliged to point that out.\n\n{{2}}\n\nThe hardest part was managing the employees. People were understandably frightened, and some wanted to be helpful to the point of volunteering opinions about colleagues. Others, more worryingly, wanted to delete emails.\n\n{{3}}\n\nPrivilege was another constant concern. Communications with external lawyers are generally protected, but the boundaries are not always clear, particularly where in-house lawyers have been copied in on commercial discussions.\n\n{{4}}\n\nThe officials left shortly after nine in the evening, taking with them copies of several thousand documents. The investigation itself would last more than two years.\n\n{{5}}",
+    "options": [
+      "We arranged for a lawyer to shadow each team of officials, noting every document they copied and every question they asked, so that we would have a complete record afterwards.",
+      "Competition authorities across Europe have significantly increased the fines they impose for cartel behaviour over the past decade.",
+      "Looking back, what stayed with me was not the drama of the day itself but how much depended on decisions made in the first hour, before anyone had really had time to think.",
+      "We had to make it clear, immediately and in writing, that destroying documents during an investigation would be treated extremely seriously – far more so than whatever conduct was being investigated.",
+      "Every time an official selected a document that we believed was privileged, we had to object on the spot and ask for it to be sealed until the question could be resolved.",
+      "I had been through the firm's training on what to do, but nothing quite prepares you for the reality of standing in a client's office while strangers go through its filing cabinets."
+    ],
+    "answers": [
+      5,
+      0,
+      3,
+      4,
+      2
+    ],
+    "explanations": [
+      "Describe la reacción del abogado ante su primera inspección, antes de llegar a las oficinas.",
+      "Tras leer la orden, la siguiente medida práctica es asignar un abogado a cada equipo de inspectores para dejar constancia de todo.",
+      "Responde a la preocupación de que algunos empleados quisieran borrar correos: destruir documentos es gravísimo.",
+      "Desarrolla el problema del secreto profesional (privilege) con un procedimiento concreto: oponerse y pedir que se precinte el documento.",
+      "Reflexión final tras el cierre de la inspección. El párrafo sobrante sobre las multas europeas es información general que no conecta con el relato."
+    ]
+  },
+  {
+    "id": "r-missing-para-0011",
+    "type": "r-missing-para",
+    "level": "C1",
+    "source": "bank",
+    "title": "Rewilding a farm",
+    "text": "When Tom and Sarah Fielding inherited a struggling dairy farm in the south-west of England, they faced a choice that many farmers of their generation will recognise. They could borrow heavily to modernise, or they could sell up. In the end, they did neither.\n\n{{1}}\n\nThe early years were unnerving. Fields that had been neatly grazed for generations became a tangle of brambles and thorn bushes, and some neighbours made no secret of their disapproval.\n\n{{2}}\n\nThe returning wildlife was the first sign that something was working. Within five years, birdwatchers were recording species that had not been seen in the area for decades, including turtle doves and nightingales.\n\n{{3}}\n\nFinancially, the farm now depends on a mix of income: eco-tourism, a small herd of cattle sold for premium beef, and payments for the carbon stored in its soils and trees.\n\n{{4}}\n\nNot every farm could do the same, and the Fieldings are careful not to present their approach as a universal answer. Britain, they acknowledge, still needs to grow food.\n\n{{5}}",
+    "options": [
+      "It is not a fortune, but it is more stable than the dairy business ever was, and far less dependent on the price of milk set by large supermarkets.",
+      "Instead, they removed most of the fences, sold the dairy herd and let a small number of cattle, pigs and ponies roam freely across the land, allowing nature to take its course.",
+      "'People thought we'd simply given up,' Sarah recalls. 'One farmer told me we were letting good land go to waste, and I could understand why it looked that way.'",
+      "Insects, too, returned in numbers, and with them the bats and birds that feed on them. The scrub that neighbours had found so untidy turned out to be ideal habitat.",
+      "What they do argue is that land which has never been particularly productive might, in some cases, deliver more value to society as habitat than as pasture.",
+      "Dairy farming in Britain has become increasingly concentrated, with the average herd size growing significantly over the past thirty years."
+    ],
+    "answers": [
+      1,
+      2,
+      3,
+      0,
+      4
+    ],
+    "explanations": [
+      "«Instead» explica qué hicieron en lugar de modernizar o vender.",
+      "Ilustra la desaprobación de los vecinos con una cita de Sarah.",
+      "Amplía la vuelta de la fauna y conecta con la maleza «desordenada» de antes.",
+      "Valora la mezcla de ingresos descrita: más estable que la lechería.",
+      "Matiza tras reconocer que no todas las granjas pueden hacerlo. El párrafo sobrante sobre el tamaño de los rebaños no encaja en ningún punto."
+    ]
+  },
+  {
+    "id": "r-missing-para-0012",
+    "type": "r-missing-para",
+    "level": "C1",
+    "source": "bank",
+    "title": "Negotiating across cultures",
+    "text": "Early in my career, I was sent to Tokyo to help close a licensing agreement with a Japanese manufacturer. I had prepared meticulously: I knew the numbers, the precedents and our fallback positions. What I had not prepared for was silence.\n\n{{1}}\n\nIt took me an embarrassingly long time to realise that the silence was not a negotiating tactic, or at least not the kind I was used to. It was simply how the other side processed a proposal before responding.\n\n{{2}}\n\nThe second lesson was about who actually made decisions. I had assumed that the most senior person in the room would have authority to agree terms. In fact, almost nothing was agreed at the table itself.\n\n{{3}}\n\nOnce I understood this, I changed my approach entirely. Rather than pushing for agreement in the meeting, I began sending detailed written proposals in advance, so that they could be discussed internally before we met.\n\n{{4}}\n\nThe agreement was eventually signed four months later than we had planned. My managers in London were frustrated by the delay, but the relationship we built has lasted more than fifteen years.\n\n{{5}}",
+    "options": [
+      "By filling every pause, I had been negotiating against myself – giving away value simply because I found the quiet uncomfortable.",
+      "Japan is one of the world's largest economies and a major exporter of cars and electronic goods.",
+      "Meetings became shorter and far more productive, and our counterparts seemed noticeably more relaxed once they had time to consider our position properly.",
+      "Decisions were reached through a process of internal consultation that happened between meetings, involving people we never met. The meetings themselves largely confirmed what had already been decided.",
+      "If I were advising a young lawyer about to negotiate abroad, I would tell them that patience is not a weakness, and that the fastest deal is not always the best one.",
+      "At our first meeting, I set out our proposal and waited for a response. None came. After about twenty seconds, which felt like an hour, I started offering concessions that nobody had asked for."
+    ],
+    "answers": [
+      5,
+      0,
+      3,
+      2,
+      4
+    ],
+    "explanations": [
+      "Muestra el «silence» anunciado: nadie respondía y él empezó a ceder sin que se lo pidieran.",
+      "Saca la consecuencia de haber malinterpretado el silencio: negociaba contra sí mismo.",
+      "Explica cómo se tomaban realmente las decisiones, ya que casi nada se acordaba en la mesa.",
+      "Resultado del cambio de enfoque (propuestas escritas por adelantado).",
+      "Lección final para un abogado joven. El párrafo sobrante sobre la economía japonesa es información general sin relación con el relato."
+    ]
+  },
+  {
+    "id": "r-missing-para-0013",
+    "type": "r-missing-para",
+    "level": "C1",
+    "source": "bank",
+    "reserved": true,
+    "title": "The comeback of vinyl",
+    "text": "A decade ago, the vinyl record looked like a historical curiosity, kept alive by a handful of collectors and second-hand shops. Today, sales are at their highest level for more than thirty years, and some major supermarkets have started stocking records again.\n\n{{1}}\n\nWhat is striking is who is buying them. The revival is not being driven primarily by older listeners nostalgic for their youth, but by people in their teens and twenties who grew up with streaming.\n\n{{2}}\n\nFor many of these younger buyers, the appeal lies precisely in the inconvenience. Putting on a record requires attention: you have to choose it, take it out of its sleeve and turn it over halfway through.\n\n{{3}}\n\nThe industry has not been slow to respond. Artists now routinely release special editions on coloured vinyl, and some fans buy several versions of the same album.\n\n{{4}}\n\nSceptics argue that the revival is less about music than about objects. Surveys suggest that a significant proportion of people who buy records don't own a turntable at all.\n\n{{5}}",
+    "options": [
+      "The trend has surprised even those within the music industry, many of whom had written the format off entirely after the arrival of the CD and, later, digital downloads.",
+      "Some of them have never owned a CD. Their first experience of buying music as a physical object is a record, which may explain why it carries such appeal.",
+      "For them, a record is something to display and collect rather than to play. Whether that matters, of course, depends on what you think music is for.",
+      "Vinyl records were first introduced in the late 1940s and quickly replaced the older shellac discs.",
+      "In a world of endless, frictionless playlists, that small effort turns listening into a deliberate act rather than background noise.",
+      "This has proved highly profitable, but it has also put pressure on the small number of factories that can still press records, causing long delays for independent musicians."
+    ],
+    "answers": [
+      0,
+      1,
+      4,
+      5,
+      2
+    ],
+    "explanations": [
+      "Comenta lo inesperado del resurgimiento tras los datos de ventas.",
+      "Amplía la idea de los compradores jóvenes que crecieron con el streaming.",
+      "«That small effort» retoma los pasos para poner un disco: escuchar se vuelve un acto deliberado.",
+      "«This» se refiere a las ediciones especiales y sus consecuencias para las fábricas.",
+      "«For them» retoma a quienes compran discos sin tener tocadiscos. El sobrante (historia del vinilo) no encaja en ningún hueco."
+    ]
+  },
+  {
+    "id": "r-missing-para-0014",
+    "type": "r-missing-para",
+    "level": "C2",
+    "source": "bank",
+    "title": "The partner who never wrote anything down",
+    "text": "The senior partner who trained me had a reputation, within the firm and beyond it, for never committing anything to paper that he did not absolutely have to. Junior lawyers found this maddening. Clients, it seemed, found it reassuring.\n\n{{1}}\n\nIt was some months before I understood the method behind it. He was not being secretive for its own sake; he simply held that every document is, sooner or later, read by someone for whom it was not intended.\n\n{{2}}\n\nHe was, nonetheless, an exacting reviewer of other people's drafting. A memo that he returned to you would come back covered in small, precise pencil marks, almost all of them deletions.\n\n{{3}}\n\nI did not always agree with him. There were occasions when his reluctance to write things down left clients unclear about what exactly had been advised, and once or twice that ambiguity caused real difficulty.\n\n{{4}}\n\nHe retired the year I became a partner myself. At his leaving drinks, someone asked him what single piece of advice he would give to the next generation.\n\n{{5}}",
+    "options": [
+      "Emails would be forwarded, memos disclosed in litigation, notes discovered by regulators. The question to ask of any sentence, he said, was not whether it was accurate but how it would sound read aloud in a courtroom by your opponent.",
+      "His view was that most legal writing contained far more than the reader needed, and that every unnecessary sentence was an opportunity to be misunderstood – or, worse, quoted.",
+      "In recent years, many firms have introduced strict policies requiring lawyers to record every piece of advice in writing for regulatory purposes.",
+      "He thought for a moment and said: 'Write less, and mean all of it.' Then he went back to his drink, and to my knowledge never elaborated.",
+      "Advice, after all, is only useful if the client can remember it accurately, and there is a limit to how much of a complex conversation anyone can retain without a written record.",
+      "Where other partners would send a detailed email, he would pick up the phone. Where others produced a memorandum, he would suggest a meeting, and afterwards record its conclusions in two or three carefully chosen sentences."
+    ],
+    "answers": [
+      5,
+      0,
+      1,
+      4,
+      3
+    ],
+    "explanations": [
+      "Concreta su costumbre: teléfono en vez de correo, reunión en vez de memorando y conclusiones muy breves.",
+      "Desarrolla la idea de que todo documento acaba leyéndolo alguien a quien no iba dirigido.",
+      "Explica sus correcciones a lápiz, casi todas supresiones: cada frase innecesaria es un riesgo.",
+      "Justifica la discrepancia del autor: el consejo solo sirve si el cliente lo recuerda con exactitud.",
+      "Responde a la pregunta sobre el consejo para la siguiente generación. El sobrante sobre políticas de registro obligatorio no conecta con la narración."
+    ]
+  },
+  {
+    "id": "r-missing-para-0015",
+    "type": "r-missing-para",
+    "level": "C2",
+    "source": "bank",
+    "title": "On walking",
+    "text": "There is a long tradition of writers who walked – not for exercise, nor to get anywhere in particular, but because walking seemed to them the natural rhythm of thought. Wordsworth is said to have covered tens of thousands of miles on foot in the course of his life, composing as he went.\n\n{{1}}\n\nWhat these walkers seem to have understood, long before psychologists set about testing it, is that the body in motion frees the mind in a way that sitting rarely does.\n\n{{2}}\n\nThere is something about the pace of walking, too, that suits reflection. At three or four miles an hour, the world passes slowly enough to be noticed but quickly enough to prevent the mind from settling into a rut.\n\n{{3}}\n\nModern life has made walking, in this sense, increasingly rare. We walk between car and office, or on a treadmill while watching a screen, but seldom for its own sake.\n\n{{4}}\n\nPerhaps that is why the idea of the long, aimless walk has acquired a faintly subversive air. To walk without purpose is to refuse, for an hour or two, the demand that every moment be productive.\n\n{{5}}",
+    "options": [
+      "A car moves too fast for that, and sitting still allows thought to become circular. The walker occupies a happy middle ground, constantly presented with new material at a speed the mind can absorb.",
+      "Recent experiments appear to bear this out: people asked to generate creative ideas produce considerably more of them while walking than while seated, and the effect persists for some time afterwards.",
+      "And yet, as those earlier walkers knew, it is often in precisely those unproductive hours that the most valuable ideas arrive.",
+      "Walking is also one of the most effective forms of exercise for reducing the risk of heart disease.",
+      "He was far from alone. Rousseau claimed he could only think while walking; Dickens routinely walked twenty miles through London at night; Nietzsche declared that all truly great thoughts are conceived on foot.",
+      "Even when we do walk for pleasure, we tend to fill the time with podcasts or phone calls, as though an unaccompanied mind were a resource left wastefully idle."
+    ],
+    "answers": [
+      4,
+      1,
+      0,
+      5,
+      2
+    ],
+    "explanations": [
+      "«He was far from alone» continúa el ejemplo de Wordsworth con otros escritores caminantes.",
+      "«Bear this out» confirma la intuición de que el cuerpo en movimiento libera la mente.",
+      "Desarrolla por qué el ritmo de la caminata favorece la reflexión, frente al coche o a estar sentado.",
+      "Amplía la idea de que hoy casi nunca caminamos por caminar: incluso entonces llenamos el tiempo.",
+      "Cierra con la paradoja de las horas «improductivas». El sobrante sobre la salud cardiaca contradice el enfoque: el texto dice que no se camina por ejercicio."
     ]
   }
 ]

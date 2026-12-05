@@ -7,11 +7,51 @@
     "title": "A new start",
     "text": "When Lucy moved to Edinburgh for her first job, she didn't know anyone in the city. At first she {{1}} most evenings alone in her flat. Then a colleague suggested she {{2}} a running club that met twice a week near the office. Lucy wasn't very fit, but she decided to {{3}} it a try. The other members were friendly and patient, and nobody seemed to {{4}} that she was always the last to finish. Six months later, she has run her first half marathon and has a whole new {{5}} of friends.",
     "gaps": [
-      { "options": ["spent", "took", "made"], "answer": 0, "explanation": "Con periodos de tiempo se dice «spend time/evenings»." },
-      { "options": ["joined", "entered", "became"], "answer": 0, "explanation": "Uno se une a un club: «join a club». «Enter» se usa para una competición o un lugar." },
-      { "options": ["give", "make", "have"], "answer": 0, "explanation": "La expresión fija es «give something a try» (intentarlo)." },
-      { "options": ["mind", "matter", "worry"], "answer": 0, "explanation": "«Mind that…» = importarle a alguien. «Matter» no lleva a la persona como sujeto y «worry» no encaja con «that» en este sentido." },
-      { "options": ["circle", "round", "ring"], "answer": 0, "explanation": "«A circle of friends» es la colocación habitual para un grupo de amigos." }
+      {
+        "options": [
+          "spent",
+          "took",
+          "made"
+        ],
+        "answer": 0,
+        "explanation": "Con periodos de tiempo se dice «spend time/evenings»."
+      },
+      {
+        "options": [
+          "joined",
+          "entered",
+          "became"
+        ],
+        "answer": 0,
+        "explanation": "Uno se une a un club: «join a club». «Enter» se usa para una competición o un lugar."
+      },
+      {
+        "options": [
+          "give",
+          "make",
+          "have"
+        ],
+        "answer": 0,
+        "explanation": "La expresión fija es «give something a try» (intentarlo)."
+      },
+      {
+        "options": [
+          "mind",
+          "matter",
+          "worry"
+        ],
+        "answer": 0,
+        "explanation": "«Mind that…» = importarle a alguien. «Matter» no lleva a la persona como sujeto y «worry» no encaja con «that» en este sentido."
+      },
+      {
+        "options": [
+          "circle",
+          "round",
+          "ring"
+        ],
+        "answer": 0,
+        "explanation": "«A circle of friends» es la colocación habitual para un grupo de amigos."
+      }
     ]
   },
   {
@@ -22,11 +62,56 @@
     "title": "The cost of convenience",
     "text": "Few inventions have reshaped daily life as profoundly as next-day delivery, yet its environmental cost is only now coming to {{1}}. Each parcel that arrives within twenty-four hours may require a half-empty van to {{2}} a route it would otherwise have combined with others. Retailers, keen to {{3}} their share of an intensely competitive market, have been reluctant to slow things down. Some, however, are beginning to offer customers a modest discount in {{4}} for waiting a few extra days. Early results suggest that, when the trade-off is made explicit, a surprising number of shoppers are perfectly willing to {{5}} their patience for a lower price.",
     "gaps": [
-      { "options": ["light", "view", "sight", "notice"], "answer": 0, "explanation": "«Come to light» = salir a la luz, hacerse conocido." },
-      { "options": ["cover", "spend", "walk", "pass"], "answer": 0, "explanation": "«Cover a route/distance» es la colocación correcta: recorrer." },
-      { "options": ["protect", "shelter", "rescue", "cover"], "answer": 0, "explanation": "«Protect one's market share» es la expresión habitual en contextos empresariales." },
-      { "options": ["return", "place", "turn", "respect"], "answer": 0, "explanation": "«In return for» = a cambio de. «In place of» (en lugar de), «in turn» (a su vez) y «in respect of» (en relación con) no tienen ese sentido." },
-      { "options": ["trade", "swap", "barter", "deal"], "answer": 0, "explanation": "«Trade X for Y» = cambiar algo por otra cosa asumiendo un coste. «Swap» es más informal y no se usa con algo abstracto como la paciencia." }
+      {
+        "options": [
+          "light",
+          "view",
+          "sight",
+          "notice"
+        ],
+        "answer": 0,
+        "explanation": "«Come to light» = salir a la luz, hacerse conocido."
+      },
+      {
+        "options": [
+          "cover",
+          "spend",
+          "walk",
+          "pass"
+        ],
+        "answer": 0,
+        "explanation": "«Cover a route/distance» es la colocación correcta: recorrer."
+      },
+      {
+        "options": [
+          "protect",
+          "shelter",
+          "rescue",
+          "cover"
+        ],
+        "answer": 0,
+        "explanation": "«Protect one's market share» es la expresión habitual en contextos empresariales."
+      },
+      {
+        "options": [
+          "return",
+          "place",
+          "turn",
+          "respect"
+        ],
+        "answer": 0,
+        "explanation": "«In return for» = a cambio de. «In place of» (en lugar de), «in turn» (a su vez) y «in respect of» (en relación con) no tienen ese sentido."
+      },
+      {
+        "options": [
+          "trade",
+          "swap",
+          "barter",
+          "deal"
+        ],
+        "answer": 0,
+        "explanation": "«Trade X for Y» = cambiar algo por otra cosa asumiendo un coste. «Swap» es más informal y no se usa con algo abstracto como la paciencia."
+      }
     ]
   },
   {
@@ -37,11 +122,748 @@
     "title": "On second thoughts",
     "text": "It is often assumed that changing one's mind is a {{1}} of weakness, particularly among those in positions of authority. Politicians who revise their views are routinely accused of performing a U-turn, as though consistency were a virtue in its own {{2}}, regardless of whether the original position was sound. Yet the capacity to {{3}} new evidence and adjust accordingly is arguably the hallmark of a mature mind. Psychologists have found that people who are willing to {{4}} their errors tend to make better decisions over time, precisely because they are not {{5}} to defending choices that no longer serve them.",
     "gaps": [
-      { "options": ["sign", "mark", "signal", "hint"], "answer": 0, "explanation": "«A sign of weakness» es la colocación fija." },
-      { "options": ["right", "way", "sake", "account"], "answer": 0, "explanation": "«In its own right» = por sí mismo, independientemente de otras cosas." },
-      { "options": ["weigh", "measure", "count", "balance"], "answer": 0, "explanation": "«Weigh (up) evidence» = sopesar las pruebas." },
-      { "options": ["own up to", "come up with", "put up with", "face up"], "answer": 0, "explanation": "«Own up to one's errors» = reconocer los propios errores. «Face up» necesitaría «to»." },
-      { "options": ["wedded", "related", "joined", "bound"], "answer": 0, "explanation": "«Be wedded to an idea» = estar aferrado a una idea; es un uso figurado fijo de «wedded»." }
+      {
+        "options": [
+          "sign",
+          "mark",
+          "signal",
+          "hint"
+        ],
+        "answer": 0,
+        "explanation": "«A sign of weakness» es la colocación fija."
+      },
+      {
+        "options": [
+          "right",
+          "way",
+          "sake",
+          "account"
+        ],
+        "answer": 0,
+        "explanation": "«In its own right» = por sí mismo, independientemente de otras cosas."
+      },
+      {
+        "options": [
+          "weigh",
+          "measure",
+          "count",
+          "balance"
+        ],
+        "answer": 0,
+        "explanation": "«Weigh (up) evidence» = sopesar las pruebas."
+      },
+      {
+        "options": [
+          "own up to",
+          "come up with",
+          "put up with",
+          "face up"
+        ],
+        "answer": 0,
+        "explanation": "«Own up to one's errors» = reconocer los propios errores. «Face up» necesitaría «to»."
+      },
+      {
+        "options": [
+          "wedded",
+          "related",
+          "joined",
+          "bound"
+        ],
+        "answer": 0,
+        "explanation": "«Be wedded to an idea» = estar aferrado a una idea; es un uso figurado fijo de «wedded»."
+      }
+    ]
+  },
+  {
+    "id": "r-gap-mc-5-0004",
+    "type": "r-gap-mc-5",
+    "level": "B1",
+    "source": "bank",
+    "title": "A café with a difference",
+    "text": "When Tom opened his café three years ago, he wanted it to be more than just a place to {{1}} a coffee. Every Wednesday evening, he invites local people to come in and {{2}} broken things – lamps, toasters, even bicycles. Volunteers with practical skills show visitors how to fix the items themselves instead of throwing them {{3}}. 'People often think it's not worth repairing something cheap,' Tom says, 'but they're usually surprised by how easy it is.' The evenings have become so popular that Tom now has to {{4}} people to book in advance. He hopes other cafés will soon {{5}} his example.",
+    "gaps": [
+      {
+        "options": [
+          "hold",
+          "grab",
+          "catch"
+        ],
+        "answer": 1,
+        "explanation": "«Grab a coffee» es la expresión informal habitual: tomarse un café rápido."
+      },
+      {
+        "options": [
+          "bring",
+          "fetch",
+          "carry"
+        ],
+        "answer": 0,
+        "explanation": "«Come in and bring…» = venir con algo. «Carry» no lleva la idea de traerlo al lugar y «fetch» es ir a buscar algo y volver."
+      },
+      {
+        "options": [
+          "away",
+          "off",
+          "over"
+        ],
+        "answer": 0,
+        "explanation": "«Throw something away» = tirar algo a la basura. «Throw off» es quitarse algo de encima y «throw over» es abandonar a alguien."
+      },
+      {
+        "options": [
+          "ask",
+          "make",
+          "say"
+        ],
+        "answer": 0,
+        "explanation": "«Ask people to book» = pedir a la gente que reserve. «Make» no admite «to» delante del infinitivo y «say» no admite persona + infinitivo."
+      },
+      {
+        "options": [
+          "take",
+          "copy",
+          "follow"
+        ],
+        "answer": 2,
+        "explanation": "«Follow someone's example» = seguir el ejemplo de alguien."
+      }
+    ]
+  },
+  {
+    "id": "r-gap-mc-5-0005",
+    "type": "r-gap-mc-5",
+    "level": "B1",
+    "source": "bank",
+    "title": "Learning online",
+    "text": "More and more adults are choosing to study online in their free time. One of the main reasons is that online courses allow students to work at their own {{1}}. If you are busy one week, you can simply {{2}} up the following week. Many courses are also cheaper than traditional classes, and some are even free of {{3}}. However, studying alone is not always easy. Without a teacher to remind you, it is easy to {{4}} behind. Experts suggest setting a regular time each week and finding a friend to study with, so that you can {{5}} each other motivated.",
+    "gaps": [
+      {
+        "options": [
+          "speed",
+          "rate",
+          "pace"
+        ],
+        "answer": 2,
+        "explanation": "«At your own pace» = a tu propio ritmo; es una expresión fija."
+      },
+      {
+        "options": [
+          "make",
+          "catch",
+          "keep"
+        ],
+        "answer": 1,
+        "explanation": "«Catch up» = ponerse al día. «Make up» y «keep up» no significan recuperar lo atrasado aquí."
+      },
+      {
+        "options": [
+          "cost",
+          "charge",
+          "price"
+        ],
+        "answer": 1,
+        "explanation": "«Free of charge» = gratis; expresión fija."
+      },
+      {
+        "options": [
+          "go",
+          "drop",
+          "fall"
+        ],
+        "answer": 2,
+        "explanation": "«Fall behind» = quedarse atrasado."
+      },
+      {
+        "options": [
+          "keep",
+          "hold",
+          "make"
+        ],
+        "answer": 0,
+        "explanation": "«Keep someone motivated» = mantener a alguien motivado. «Make each other motivated» no es natural."
+      }
+    ]
+  },
+  {
+    "id": "r-gap-mc-5-0006",
+    "type": "r-gap-mc-5",
+    "level": "B2",
+    "source": "bank",
+    "title": "The four-day week",
+    "text": "A growing number of companies are experimenting with a four-day working week, and the early results are encouraging. In one large trial, most firms reported that productivity had either stayed the same or {{1}} improved. Employees said they felt less stressed and were less likely to {{2}} in sick. Critics, however, argue that the model does not {{3}} to every sector. A hospital or a restaurant, for instance, cannot simply close for an extra day. Supporters {{4}} that the idea is not to stop work but to organise it differently, with staff working in rotation. Whether the four-day week will become the {{5}} rather than the exception remains to be seen.",
+    "gaps": [
+      {
+        "options": [
+          "hardly",
+          "actually",
+          "currently"
+        ],
+        "answer": 1,
+        "explanation": "«Actually improved» = de hecho mejoró; resalta un dato sorprendente. «Hardly» contradice «either… or» y «currently» no encaja con el pasado."
+      },
+      {
+        "options": [
+          "ring",
+          "call",
+          "phone"
+        ],
+        "answer": 1,
+        "explanation": "«Call in sick» = llamar para decir que estás enfermo. Es la colocación fija con «in sick»."
+      },
+      {
+        "options": [
+          "fit",
+          "suit",
+          "apply"
+        ],
+        "answer": 2,
+        "explanation": "«Apply to» = ser aplicable a. «Suit» y «fit» no llevan «to» en este sentido."
+      },
+      {
+        "options": [
+          "deny",
+          "oppose",
+          "counter"
+        ],
+        "answer": 2,
+        "explanation": "«Counter that…» = replicar que. «Oppose» no introduce una oración con «that» y «deny» diría lo contrario de lo que defienden."
+      },
+      {
+        "options": [
+          "standard",
+          "habit",
+          "norm"
+        ],
+        "answer": 2,
+        "explanation": "«Become the norm rather than the exception» es una expresión habitual."
+      }
+    ]
+  },
+  {
+    "id": "r-gap-mc-5-0007",
+    "type": "r-gap-mc-5",
+    "level": "B2",
+    "source": "bank",
+    "title": "Why we procrastinate",
+    "text": "Most of us have put {{1}} an important task at some point, only to regret it later. Psychologists now believe that procrastination has less to do with laziness than with our emotions. When a task makes us feel anxious or bored, we look for something that will {{2}} our mood in the short term, such as checking our phones. The problem is that the relief is only temporary, and the task does not go away. One {{3}} strategy is to break large tasks into smaller steps. Another is simply to commit to working on something for just five minutes; once people have made a {{4}}, they often find it easier to carry {{5}}.",
+    "gaps": [
+      {
+        "options": [
+          "off",
+          "away",
+          "back"
+        ],
+        "answer": 0,
+        "explanation": "«Put off» = posponer. «Put away» es guardar y «put back» es devolver a su sitio (o retrasar una cita, pero no una tarea)."
+      },
+      {
+        "options": [
+          "lift",
+          "rise",
+          "grow"
+        ],
+        "answer": 0,
+        "explanation": "«Lift someone's mood» = levantar el ánimo. «Rise» y «grow» son intransitivos: no pueden llevar «our mood» como objeto."
+      },
+      {
+        "options": [
+          "effective",
+          "efficient",
+          "affective"
+        ],
+        "answer": 0,
+        "explanation": "«Effective strategy» = estrategia eficaz (que funciona). «Efficient» se refiere a ahorrar recursos y «affective» a los afectos."
+      },
+      {
+        "options": [
+          "begin",
+          "beginning",
+          "start"
+        ],
+        "answer": 2,
+        "explanation": "«Make a start» = empezar; expresión fija. No se dice «make a begin» ni «make a beginning» en este sentido cotidiano."
+      },
+      {
+        "options": [
+          "over",
+          "out",
+          "on"
+        ],
+        "answer": 2,
+        "explanation": "«Carry on» = continuar. «Carry out» exigiría un objeto (llevar a cabo algo)."
+      }
+    ]
+  },
+  {
+    "id": "r-gap-mc-5-0008",
+    "type": "r-gap-mc-5",
+    "level": "B2",
+    "source": "bank",
+    "title": "Negotiating a pay rise",
+    "text": "Asking for a pay rise can be daunting, but careful preparation makes a big difference. Before the meeting, find out what people in similar roles are paid so that your request is {{1}} in reality. Make a list of your achievements over the past year, and be ready to {{2}} them with figures wherever possible. During the conversation, try not to {{3}} your request on personal needs, such as rising rent; focus instead on the value you bring to the company. If your manager says no, ask what you would need to do to be {{4}} for a rise in six months' time. Even a refusal can {{5}} the way for a better outcome later.",
+    "gaps": [
+      {
+        "options": [
+          "settled",
+          "grounded",
+          "laid"
+        ],
+        "answer": 1,
+        "explanation": "«Grounded in reality» = realista, con base en la realidad. «Laid» y «settled» no forman esta expresión."
+      },
+      {
+        "options": [
+          "hold",
+          "back",
+          "prop"
+        ],
+        "answer": 1,
+        "explanation": "«Back something up with figures» = respaldar con cifras; aquí «back them» con «with figures». «Hold» y «prop» no tienen ese sentido."
+      },
+      {
+        "options": [
+          "base",
+          "found",
+          "set"
+        ],
+        "answer": 0,
+        "explanation": "«Base a request on something» = basar una petición en algo."
+      },
+      {
+        "options": [
+          "regarded",
+          "thought",
+          "considered"
+        ],
+        "answer": 2,
+        "explanation": "«Be considered for a rise» = ser tenido en cuenta para un aumento. «Regarded» y «thought» no funcionan con «for» en este sentido."
+      },
+      {
+        "options": [
+          "clear",
+          "pave",
+          "open"
+        ],
+        "answer": 1,
+        "explanation": "«Pave the way for» = allanar el camino para; expresión fija."
+      }
+    ]
+  },
+  {
+    "id": "r-gap-mc-5-0009",
+    "type": "r-gap-mc-5",
+    "level": "B2",
+    "source": "bank",
+    "reserved": true,
+    "title": "Fast fashion",
+    "text": "Cheap, trendy clothes have never been easier to buy, but the true cost of fast fashion is {{1}} more apparent. The industry is responsible for a significant share of global water use, and millions of garments end up in landfill after being worn only a {{2}} of times. In response, some consumers are turning to second-hand shops and clothing rental services. Brands, too, are under {{3}} to change, with several launching repair schemes and promising to use more recycled materials. Critics say such measures barely {{4}} the surface of the problem, since the business model still depends on people buying more and more. Real change, they argue, will only come when shoppers {{5}} their habits.",
+    "gaps": [
+      {
+        "options": [
+          "turning",
+          "making",
+          "becoming"
+        ],
+        "answer": 2,
+        "explanation": "«Is becoming more apparent» = se está haciendo más evidente. «Making» exige objeto y «turning more apparent» no es natural."
+      },
+      {
+        "options": [
+          "several",
+          "handful",
+          "few"
+        ],
+        "answer": 1,
+        "explanation": "«A handful of times» = unas pocas veces. «A few of times» y «a several of times» son incorrectos."
+      },
+      {
+        "options": [
+          "pressure",
+          "stress",
+          "force"
+        ],
+        "answer": 0,
+        "explanation": "«Be under pressure to do something» = estar presionado para hacer algo."
+      },
+      {
+        "options": [
+          "scratch",
+          "brush",
+          "touch"
+        ],
+        "answer": 0,
+        "explanation": "«Barely scratch the surface» = apenas abordar lo superficial; expresión fija."
+      },
+      {
+        "options": [
+          "switch",
+          "turn",
+          "change"
+        ],
+        "answer": 2,
+        "explanation": "«Change their habits» = cambiar sus hábitos; «switch» y «turn» no se combinan así con «habits»."
+      }
+    ]
+  },
+  {
+    "id": "r-gap-mc-5-0010",
+    "type": "r-gap-mc-5",
+    "level": "C1",
+    "source": "bank",
+    "title": "The due diligence process",
+    "text": "Before acquiring a company, a buyer will almost always carry out due diligence – a detailed investigation designed to bring to {{1}} any risks that might affect the value of the deal. Lawyers review contracts, litigation and regulatory compliance, while accountants scrutinise the target's financial statements. Issues that {{2}} up at this stage do not necessarily kill a transaction; more often, they are reflected in a reduced price or dealt with through specific {{3}} in the purchase agreement. Sellers, for their part, increasingly commission their own vendor due diligence, hoping to {{4}} potential problems before buyers find them. Either way, a thorough process helps to {{5}} the risk of unpleasant surprises after completion.",
+    "gaps": [
+      {
+        "options": [
+          "attention",
+          "light",
+          "view",
+          "sight"
+        ],
+        "answer": 1,
+        "explanation": "«Bring to light» = sacar a la luz. «Bring to attention» necesitaría «someone's» y «bring to view/sight» no son naturales aquí."
+      },
+      {
+        "options": [
+          "set",
+          "crop",
+          "take",
+          "break"
+        ],
+        "answer": 1,
+        "explanation": "«Crop up» = surgir inesperadamente, muy usado para problemas que aparecen en una due diligence. «Break up», «set up» y «take up» no significan surgir."
+      },
+      {
+        "options": [
+          "warranties",
+          "guarantees",
+          "indemnities",
+          "covenants"
+        ],
+        "answer": 2,
+        "explanation": "Los riesgos concretos detectados en la due diligence se cubren con «specific indemnities» (indemnizaciones específicas). Las «warranties» son manifestaciones generales sobre el estado de la sociedad, no remedios para riesgos ya conocidos."
+      },
+      {
+        "options": [
+          "identify",
+          "realise",
+          "recognise",
+          "notice"
+        ],
+        "answer": 0,
+        "explanation": "«Identify potential problems» = detectar posibles problemas. «Realise» no admite este objeto y «recognise/notice» no transmiten la búsqueda activa."
+      },
+      {
+        "options": [
+          "relieve",
+          "ease",
+          "mitigate",
+          "soften"
+        ],
+        "answer": 2,
+        "explanation": "«Mitigate the risk» = mitigar el riesgo; es la colocación propia del lenguaje jurídico y financiero."
+      }
+    ]
+  },
+  {
+    "id": "r-gap-mc-5-0011",
+    "type": "r-gap-mc-5",
+    "level": "C1",
+    "source": "bank",
+    "title": "The science of sleep",
+    "text": "For decades, sleep was regarded as little more than a period of inactivity, a necessary but unproductive {{1}} in the day. Research has since turned that view on its {{2}}. We now know that the brain is remarkably busy during sleep, consolidating memories and clearing away waste products that {{3}} up during waking hours. Chronic sleep deprivation has been linked to a host of health problems, from obesity to depression. Yet in many workplaces, long hours and little rest are still worn as a {{4}} of honour. Changing that culture may prove harder than {{5}} the science.",
+    "gaps": [
+      {
+        "options": [
+          "interruption",
+          "intervention",
+          "interception",
+          "interference"
+        ],
+        "answer": 0,
+        "explanation": "«An unproductive interruption in the day» = una interrupción de la actividad diaria. «Interference» es injerencia, «intervention» intervención e «interception» interceptación."
+      },
+      {
+        "options": [
+          "back",
+          "side",
+          "end",
+          "head"
+        ],
+        "answer": 3,
+        "explanation": "«Turn something on its head» = dar la vuelta por completo a una idea."
+      },
+      {
+        "options": [
+          "grow",
+          "make",
+          "fill",
+          "build"
+        ],
+        "answer": 3,
+        "explanation": "«Build up» = acumularse. «Fill up» significa llenarse y no admite «waste products» como sujeto en este sentido."
+      },
+      {
+        "options": [
+          "sign",
+          "badge",
+          "medal",
+          "mark"
+        ],
+        "answer": 1,
+        "explanation": "«Wear something as a badge of honour» = presumir de algo como si fuera un mérito; expresión fija."
+      },
+      {
+        "options": [
+          "founding",
+          "basing",
+          "establishing",
+          "grounding"
+        ],
+        "answer": 2,
+        "explanation": "«Establishing the science» = demostrar científicamente. «Founding» se usa con instituciones y «grounding/basing» necesitarían «on» o «in»."
+      }
+    ]
+  },
+  {
+    "id": "r-gap-mc-5-0012",
+    "type": "r-gap-mc-5",
+    "level": "C1",
+    "source": "bank",
+    "title": "Remote leadership",
+    "text": "Managing a team that rarely meets in person requires a different set of skills. Without the informal contact of an office, small misunderstandings can quickly {{1}} into serious conflicts. Effective remote leaders therefore make a point of checking in regularly, not to monitor output but to {{2}} a sense of connection. They also set clear expectations, since ambiguity is far harder to {{3}} out over email than in a face-to-face conversation. Perhaps most importantly, they {{4}} trust in their teams rather than measuring commitment by the number of hours people are online. Those who fail to adapt risk {{5}} their best people to competitors with a more flexible approach.",
+    "gaps": [
+      {
+        "options": [
+          "expand",
+          "increase",
+          "escalate",
+          "raise"
+        ],
+        "answer": 2,
+        "explanation": "«Escalate into» = degenerar, agravarse hasta convertirse en algo. «Increase» y «expand» no llevan «into conflicts» con este sentido y «raise» es transitivo."
+      },
+      {
+        "options": [
+          "nurse",
+          "breed",
+          "rear",
+          "foster"
+        ],
+        "answer": 3,
+        "explanation": "«Foster a sense of connection» = fomentar el sentimiento de cercanía. «Breed» suele usarse con cosas negativas («breed resentment»)."
+      },
+      {
+        "options": [
+          "wear",
+          "carry",
+          "iron",
+          "fill"
+        ],
+        "answer": 2,
+        "explanation": "«Iron out ambiguity» = resolver, limar. «Fill out» es rellenar un formulario, «wear out» desgastar y «carry out» llevar a cabo."
+      },
+      {
+        "options": [
+          "give",
+          "lay",
+          "place",
+          "set"
+        ],
+        "answer": 2,
+        "explanation": "«Place trust in someone» = depositar la confianza en alguien."
+      },
+      {
+        "options": [
+          "dropping",
+          "losing",
+          "missing",
+          "failing"
+        ],
+        "answer": 1,
+        "explanation": "«Risk losing their best people to competitors» = arriesgarse a perder a sus mejores empleados en favor de la competencia."
+      }
+    ]
+  },
+  {
+    "id": "r-gap-mc-5-0013",
+    "type": "r-gap-mc-5",
+    "level": "C1",
+    "source": "bank",
+    "reserved": true,
+    "title": "Shareholder activism",
+    "text": "Activist investors buy significant stakes in listed companies with the aim of forcing changes in strategy or management. Their tactics range from private conversations with the board to very public campaigns designed to {{1}} support from other shareholders. Supporters argue that activists {{2}} complacent boards to account and unlock value that would otherwise be wasted. Critics counter that they focus on short-term gains at the {{3}} of long-term investment, sometimes leaving companies weaker than before. Boards facing an activist campaign are generally advised to {{4}} constructively rather than adopt a defensive stance, as outright hostility tends to {{5}} the activist's argument that management is out of touch.",
+    "gaps": [
+      {
+        "options": [
+          "lift",
+          "herd",
+          "rally",
+          "assemble"
+        ],
+        "answer": 2,
+        "explanation": "«Rally support» = movilizar apoyos. Las demás opciones no se combinan con «support» en este sentido."
+      },
+      {
+        "options": [
+          "hold",
+          "make",
+          "put",
+          "keep"
+        ],
+        "answer": 0,
+        "explanation": "«Hold someone to account» = exigir responsabilidades; expresión fija."
+      },
+      {
+        "options": [
+          "expense",
+          "charge",
+          "fee",
+          "loss"
+        ],
+        "answer": 0,
+        "explanation": "«At the expense of» = a costa de; expresión fija. «At the charge of» y «at the fee of» no existen y «at the loss of» no tiene ese sentido."
+      },
+      {
+        "options": [
+          "commit",
+          "participate",
+          "engage",
+          "involve"
+        ],
+        "answer": 2,
+        "explanation": "«Engage constructively» = implicarse en un diálogo constructivo; muy usado en gobierno corporativo."
+      },
+      {
+        "options": [
+          "reinforce",
+          "confirm",
+          "force",
+          "enforce"
+        ],
+        "answer": 0,
+        "explanation": "«Reinforce the argument» = reforzar el argumento. «Enforce» es hacer cumplir una norma."
+      }
+    ]
+  },
+  {
+    "id": "r-gap-mc-5-0014",
+    "type": "r-gap-mc-5",
+    "level": "C2",
+    "source": "bank",
+    "title": "The myth of the lone genius",
+    "text": "Popular history loves a lone genius: the inventor who, in a single flash of inspiration, changes the {{1}} of human progress. The reality is almost always messier. Most breakthroughs are the culmination of years of incremental work by many people, much of it now {{2}} to obscurity. Edison, for instance, relied on a large team of assistants whose contributions rarely receive a {{3}} mention. The myth persists partly because a single hero makes for a better story, and partly because it {{4}} to our desire to believe that one person can make all the difference. Acknowledging the collective nature of discovery need not {{5}} from individual achievement; it simply puts it in context.",
+    "gaps": [
+      {
+        "options": [
+          "course",
+          "line",
+          "lane",
+          "way"
+        ],
+        "answer": 0,
+        "explanation": "«Change the course of history/progress» = cambiar el rumbo; colocación fija."
+      },
+      {
+        "options": [
+          "consigned",
+          "assigned",
+          "committed",
+          "dispatched"
+        ],
+        "answer": 0,
+        "explanation": "«Consigned to obscurity» = relegado al olvido; colocación fija."
+      },
+      {
+        "options": [
+          "short",
+          "passing",
+          "brief",
+          "quick"
+        ],
+        "answer": 1,
+        "explanation": "«A passing mention» = una mención de pasada; expresión fija."
+      },
+      {
+        "options": [
+          "appeals",
+          "attracts",
+          "tempts",
+          "pleases"
+        ],
+        "answer": 0,
+        "explanation": "«Appeal to our desire» = apelar a nuestro deseo. «Attract», «please» y «tempt» son transitivos y no llevan «to»."
+      },
+      {
+        "options": [
+          "distract",
+          "subtract",
+          "withdraw",
+          "detract"
+        ],
+        "answer": 3,
+        "explanation": "«Detract from» = restar mérito a algo. «Distract from» es desviar la atención y «subtract» se usa en matemáticas."
+      }
+    ]
+  },
+  {
+    "id": "r-gap-mc-5-0015",
+    "type": "r-gap-mc-5",
+    "level": "C2",
+    "source": "bank",
+    "title": "Boilerplate",
+    "text": "Lawyers are often criticised for drafting contracts that run to dozens of pages, much of it standard wording known as boilerplate. To the uninitiated, these clauses can seem little more than legal {{1}}. Yet many exist for good reason, having been refined over decades in response to disputes that {{2}} the courts. A well-drafted entire agreement clause, for example, can prevent a party from relying on informal assurances that were never {{3}} into the written contract. The danger lies not in boilerplate itself but in its {{4}} use: clauses copied from one deal to the next without considering whether they {{5}} the commercial reality of the transaction at hand.",
+    "gaps": [
+      {
+        "options": [
+          "filling",
+          "stuffing",
+          "lining",
+          "padding"
+        ],
+        "answer": 3,
+        "explanation": "«Padding» = relleno innecesario en un texto. «Stuffing» y «filling» se usan en cocina o tapicería."
+      },
+      {
+        "options": [
+          "got",
+          "arrived",
+          "reached",
+          "attained"
+        ],
+        "answer": 2,
+        "explanation": "«Disputes that reached the courts» = litigios que llegaron a los tribunales. «Arrived» exigiría «at»."
+      },
+      {
+        "options": [
+          "comprised",
+          "consisted",
+          "incorporated",
+          "included"
+        ],
+        "answer": 2,
+        "explanation": "En derecho contractual se habla de términos «incorporated into the contract». «Included» iría con «in», «comprised» no lleva «into» y «consisted» exige «of»."
+      },
+      {
+        "options": [
+          "indiscriminate",
+          "indifferent",
+          "insensible",
+          "impartial"
+        ],
+        "answer": 0,
+        "explanation": "«Indiscriminate use» = uso indiscriminado, sin criterio. «Indifferent» es indiferente o mediocre, «impartial» imparcial e «insensible» inconsciente."
+      },
+      {
+        "options": [
+          "respond",
+          "copy",
+          "imitate",
+          "reflect"
+        ],
+        "answer": 3,
+        "explanation": "«Reflect the commercial reality» = ajustarse a la realidad comercial. «Respond» exige «to» y «imitate/copy» no tienen sentido con una realidad."
+      }
     ]
   }
 ]

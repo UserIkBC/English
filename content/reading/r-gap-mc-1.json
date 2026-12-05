@@ -5,7 +5,12 @@
     "level": "B2",
     "source": "bank",
     "sentence": "The negotiations finally {{1}} down when neither side was willing to compromise on price.",
-    "options": ["broke", "fell", "let", "turned"],
+    "options": [
+      "broke",
+      "fell",
+      "let",
+      "turned"
+    ],
     "answer": 0,
     "explanation": "«Break down» es el phrasal verb que se usa cuando unas negociaciones o conversaciones fracasan. «Fall down», «let down» y «turn down» tienen otros significados (caerse, decepcionar, rechazar)."
   },
@@ -15,7 +20,12 @@
     "level": "C1",
     "source": "bank",
     "sentence": "The board's decision to delay the merger came as a complete surprise, {{1}} that the deal had been described as all but certain only a week earlier.",
-    "options": ["given", "despite", "although", "whereas"],
+    "options": [
+      "given",
+      "despite",
+      "although",
+      "whereas"
+    ],
     "answer": 0,
     "explanation": "«Given that» (teniendo en cuenta que) introduce la razón de la sorpresa. «Despite» no va seguido de «that», «although» no encaja delante de «that» y «whereas» expresa contraste entre dos hechos paralelos."
   },
@@ -25,8 +35,195 @@
     "level": "C2",
     "source": "bank",
     "sentence": "Her argument, while superficially persuasive, does not {{1}} up to close scrutiny.",
-    "options": ["resist", "stand", "withstand", "endure"],
+    "options": [
+      "resist",
+      "stand",
+      "withstand",
+      "endure"
+    ],
     "answer": 1,
     "explanation": "La expresión fija es «stand up to scrutiny» (resistir un análisis detallado). «Resist», «withstand» y «endure» tienen un significado parecido, pero no se combinan con «up to»: se diría «withstand scrutiny»."
+  },
+  {
+    "id": "r-gap-mc-1-0004",
+    "type": "r-gap-mc-1",
+    "level": "B1",
+    "source": "bank",
+    "sentence": "If you have any questions about your booking, please don't hesitate to {{1}} in touch with our customer service team.",
+    "options": [
+      "put",
+      "get",
+      "make",
+      "take"
+    ],
+    "answer": 1,
+    "explanation": "La expresión fija es «get in touch (with)» = ponerse en contacto."
+  },
+  {
+    "id": "r-gap-mc-1-0005",
+    "type": "r-gap-mc-1",
+    "level": "B1",
+    "source": "bank",
+    "sentence": "The train was cancelled, so we had no {{1}} but to take a taxi to the airport.",
+    "options": [
+      "way",
+      "decision",
+      "choice",
+      "chance"
+    ],
+    "answer": 2,
+    "explanation": "«Have no choice but to + infinitivo» = no tener más remedio que. «Chance», «decision» y «way» no forman esta expresión."
+  },
+  {
+    "id": "r-gap-mc-1-0006",
+    "type": "r-gap-mc-1",
+    "level": "B2",
+    "source": "bank",
+    "sentence": "The new manager quickly {{1}} a reputation for being fair but demanding.",
+    "options": [
+      "deserved",
+      "obtained",
+      "earned",
+      "achieved"
+    ],
+    "answer": 2,
+    "explanation": "«Earn a reputation for» es la colocación natural: ganarse una reputación. «Achieve» y «deserve» no se combinan así con «reputation for»."
+  },
+  {
+    "id": "r-gap-mc-1-0007",
+    "type": "r-gap-mc-1",
+    "level": "B2",
+    "source": "bank",
+    "sentence": "We'll need to {{1}} the costs carefully before we decide whether to expand into the US market.",
+    "options": [
+      "weigh up",
+      "make up",
+      "bring up",
+      "look up"
+    ],
+    "answer": 0,
+    "explanation": "«Weigh up» = sopesar, evaluar con cuidado. «Look up» es buscar información, «make up» inventar y «bring up» sacar un tema."
+  },
+  {
+    "id": "r-gap-mc-1-0008",
+    "type": "r-gap-mc-1",
+    "level": "B2",
+    "source": "bank",
+    "sentence": "Despite {{1}} several job offers, she decided to stay with the company that had trained her.",
+    "options": [
+      "receive",
+      "receiving",
+      "to receive",
+      "she received"
+    ],
+    "answer": 1,
+    "explanation": "Tras la preposición «despite» va un gerundio o un sustantivo: «despite receiving». «Despite she received» es incorrecto (haría falta «although»)."
+  },
+  {
+    "id": "r-gap-mc-1-0009",
+    "type": "r-gap-mc-1",
+    "level": "B2",
+    "source": "bank",
+    "reserved": true,
+    "sentence": "The project went well over budget, {{1}} came as no surprise to anyone who had seen the original estimates.",
+    "options": [
+      "it",
+      "which",
+      "that",
+      "what"
+    ],
+    "answer": 1,
+    "explanation": "«Which» puede referirse a toda la oración anterior en una relativa explicativa. «That» no se usa tras coma y «it» crearía una coma incorrecta entre dos oraciones (comma splice)."
+  },
+  {
+    "id": "r-gap-mc-1-0010",
+    "type": "r-gap-mc-1",
+    "level": "C1",
+    "source": "bank",
+    "sentence": "The merger is still {{1}} regulatory approval, which is not expected before the spring.",
+    "options": [
+      "subject to",
+      "liable to",
+      "bound to",
+      "prone to"
+    ],
+    "answer": 0,
+    "explanation": "«Subject to approval» = sujeto a aprobación, muy habitual en contextos jurídicos. «Liable to» y «prone to» indican tendencia, y «bound to» certeza."
+  },
+  {
+    "id": "r-gap-mc-1-0011",
+    "type": "r-gap-mc-1",
+    "level": "C1",
+    "source": "bank",
+    "sentence": "Few people realise just how much {{1}} goes into organising an event of this size.",
+    "options": [
+      "background",
+      "basis",
+      "foundation",
+      "groundwork"
+    ],
+    "answer": 3,
+    "explanation": "«Groundwork» = trabajo preparatorio. «Background», «foundation» y «basis» no expresan el esfuerzo de preparación con «goes into»."
+  },
+  {
+    "id": "r-gap-mc-1-0012",
+    "type": "r-gap-mc-1",
+    "level": "C1",
+    "source": "bank",
+    "sentence": "Not until the final figures were published {{1}} the true scale of the losses become clear.",
+    "options": [
+      "did",
+      "would",
+      "was",
+      "had"
+    ],
+    "answer": 0,
+    "explanation": "Con «Not until…» al principio hay inversión: «did + sujeto + infinitivo» («did the true scale… become clear»)."
+  },
+  {
+    "id": "r-gap-mc-1-0013",
+    "type": "r-gap-mc-1",
+    "level": "C1",
+    "source": "bank",
+    "reserved": true,
+    "sentence": "The buyer will be entitled to terminate the agreement {{1}} the seller fails to deliver the goods by the agreed date.",
+    "options": [
+      "in case of",
+      "unless",
+      "so long",
+      "in the event that"
+    ],
+    "answer": 3,
+    "explanation": "«In the event that + oración» = en caso de que, típico de contratos. «In case of» va seguido de sustantivo, «so long» necesita «as» y «unless» invierte el sentido."
+  },
+  {
+    "id": "r-gap-mc-1-0014",
+    "type": "r-gap-mc-1",
+    "level": "C2",
+    "source": "bank",
+    "sentence": "Her argument, while superficially persuasive, does not {{1}} up to close scrutiny.",
+    "options": [
+      "put",
+      "keep",
+      "measure",
+      "stand"
+    ],
+    "answer": 3,
+    "explanation": "«Stand up to scrutiny» = resistir un análisis detallado. «Put up with» es tolerar, «keep up with» seguir el ritmo y «measure up to» significa estar a la altura de un estándar, no resistir un examen."
+  },
+  {
+    "id": "r-gap-mc-1-0015",
+    "type": "r-gap-mc-1",
+    "level": "C2",
+    "source": "bank",
+    "sentence": "The company's chairman was at {{1}} to point out that no laws had been broken.",
+    "options": [
+      "pains",
+      "lengths",
+      "odds",
+      "large"
+    ],
+    "answer": 0,
+    "explanation": "«Be at pains to do something» = esforzarse mucho por dejar algo claro. «Go to great lengths» tiene otra estructura; «at odds» = en desacuerdo y «at large» = en libertad o en general."
   }
 ]

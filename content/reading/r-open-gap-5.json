@@ -7,11 +7,46 @@
     "title": "Working from home",
     "text": "Since the pandemic, millions of office workers have {{1}} given the option of working from home for at least part of the week. For many, the change has been positive: they save time and money on commuting, and {{2}} who have young children find it easier to balance work and family. However, not everyone is convinced. Some managers worry that it is harder to train new staff {{3}} the team is rarely in the same place. Others point out that spontaneous conversations, {{4}} often lead to new ideas, simply don't happen on video calls. The answer, for most companies, seems to lie somewhere in {{5}} middle.",
     "gaps": [
-      { "accepted": ["been"], "explanation": "Pasiva en present perfect: «have been given»." },
-      { "accepted": ["those", "people", "parents", "workers", "employees", "staff"], "explanation": "«Those who…» = aquellos que; es la respuesta más natural. También valen sustantivos como «people» o «parents»." },
-      { "accepted": ["when", "if", "because", "since", "as", "where"], "explanation": "Conjunción que introduce la circunstancia o la causa: «when/if/because/since/as the team is rarely in the same place»." },
-      { "accepted": ["which"], "explanation": "Relativo explicativo (entre comas) referido a cosas: «which». «That» no se usa tras coma." },
-      { "accepted": ["the"], "explanation": "Expresión fija: «somewhere in the middle»." }
+      {
+        "accepted": [
+          "been"
+        ],
+        "explanation": "Pasiva en present perfect: «have been given»."
+      },
+      {
+        "accepted": [
+          "those",
+          "people",
+          "parents",
+          "workers",
+          "employees",
+          "staff"
+        ],
+        "explanation": "«Those who…» = aquellos que; es la respuesta más natural. También valen sustantivos como «people» o «parents»."
+      },
+      {
+        "accepted": [
+          "when",
+          "if",
+          "because",
+          "since",
+          "as",
+          "where"
+        ],
+        "explanation": "Conjunción que introduce la circunstancia o la causa: «when/if/because/since/as the team is rarely in the same place»."
+      },
+      {
+        "accepted": [
+          "which"
+        ],
+        "explanation": "Relativo explicativo (entre comas) referido a cosas: «which». «That» no se usa tras coma."
+      },
+      {
+        "accepted": [
+          "the"
+        ],
+        "explanation": "Expresión fija: «somewhere in the middle»."
+      }
     ]
   },
   {
@@ -22,11 +57,39 @@
     "title": "The art of saying no",
     "text": "Few professional skills are as undervalued as the ability to decline a request gracefully. Junior employees in particular tend to accept every task {{1}} comes their way, fearing that a refusal will be held {{2}} them later. Yet taking on too much is rarely in anyone's interest. Work that is rushed is more likely to contain errors, and colleagues may come to rely on someone who, {{3}} the best will in the world, cannot deliver everything on time. Learning to say no, {{4}} than being a sign of laziness, is often a mark of good judgement. The trick lies not so much in refusing as in explaining {{5}} the refusal serves the team as a whole.",
     "gaps": [
-      { "accepted": ["that", "which"], "explanation": "Relativo especificativo referido a «task»: «that» (o «which»)." },
-      { "accepted": ["against"], "explanation": "«Hold something against someone» = guardar rencor a alguien por algo." },
-      { "accepted": ["with"], "explanation": "Expresión fija: «with the best will in the world» = por mucha voluntad que tenga." },
-      { "accepted": ["rather"], "explanation": "«Rather than» = en lugar de; aquí introduce un contraste." },
-      { "accepted": ["how", "why", "that"], "explanation": "«Explaining how/why the refusal serves the team» introduce una pregunta indirecta; «explaining that…» también es correcto." }
+      {
+        "accepted": [
+          "that",
+          "which"
+        ],
+        "explanation": "Relativo especificativo referido a «task»: «that» (o «which»)."
+      },
+      {
+        "accepted": [
+          "against"
+        ],
+        "explanation": "«Hold something against someone» = guardar rencor a alguien por algo."
+      },
+      {
+        "accepted": [
+          "with"
+        ],
+        "explanation": "Expresión fija: «with the best will in the world» = por mucha voluntad que tenga."
+      },
+      {
+        "accepted": [
+          "rather"
+        ],
+        "explanation": "«Rather than» = en lugar de; aquí introduce un contraste."
+      },
+      {
+        "accepted": [
+          "how",
+          "why",
+          "that"
+        ],
+        "explanation": "«Explaining how/why the refusal serves the team» introduce una pregunta indirecta; «explaining that…» también es correcto."
+      }
     ]
   },
   {
@@ -37,11 +100,570 @@
     "title": "A question of trust",
     "text": "In an age of instant information, it is tempting to assume that trust has become less important. After all, {{1}} would anyone need to rely on the word of an expert when the facts are a few clicks away? Yet the opposite is true. Precisely {{2}} information is so abundant, we depend more than ever on intermediaries to tell us which sources are reliable. {{3}} it not for this filtering, we would be overwhelmed. The danger is that trust, once lost, is notoriously difficult to win back. A single scandal can undo years of patient effort, and {{4}} amount of public apology will be enough to restore an institution's reputation. It is {{5}} wonder, then, that organisations guard their credibility so jealously.",
     "gaps": [
-      { "accepted": ["why"], "explanation": "Pregunta retórica: «why would anyone need to…?» (¿para qué iba nadie a necesitar…?)." },
-      { "accepted": ["because"], "explanation": "«Precisely because…» = precisamente porque." },
-      { "accepted": ["were"], "explanation": "Condicional invertido formal: «Were it not for…» = si no fuera por…" },
-      { "accepted": ["no"], "explanation": "«No amount of…» = ninguna cantidad de…; enfatiza que nada basta." },
-      { "accepted": ["no", "small", "little"], "explanation": "«It is no (small/little) wonder that…» = no es de extrañar que…" }
+      {
+        "accepted": [
+          "why"
+        ],
+        "explanation": "Pregunta retórica: «why would anyone need to…?» (¿para qué iba nadie a necesitar…?)."
+      },
+      {
+        "accepted": [
+          "because"
+        ],
+        "explanation": "«Precisely because…» = precisamente porque."
+      },
+      {
+        "accepted": [
+          "were"
+        ],
+        "explanation": "Condicional invertido formal: «Were it not for…» = si no fuera por…"
+      },
+      {
+        "accepted": [
+          "no"
+        ],
+        "explanation": "«No amount of…» = ninguna cantidad de…; enfatiza que nada basta."
+      },
+      {
+        "accepted": [
+          "no",
+          "small",
+          "little"
+        ],
+        "explanation": "«It is no (small/little) wonder that…» = no es de extrañar que…"
+      }
+    ]
+  },
+  {
+    "id": "r-open-gap-5-0004",
+    "type": "r-open-gap-5",
+    "level": "B1",
+    "source": "bank",
+    "title": "My first job",
+    "text": "I got my first job when I was sixteen, working in a small bakery near my house. I had to get up {{1}} five o'clock every morning, which was hard at first. The owner, Mrs Patel, was very patient with me. She taught me how to make bread and, more importantly, how to talk {{2}} customers. I was paid very little, but I didn't mind {{3}} I was learning so much. I worked there for two years, until I left to go to university. Even now, whenever I smell fresh bread, I think {{4}} those early mornings. It was {{5}} best job I have ever had.",
+    "gaps": [
+      {
+        "accepted": [
+          "at",
+          "before",
+          "around"
+        ],
+        "explanation": "Con horas se usa «at»: «at five o'clock». También son posibles «before» o «around»."
+      },
+      {
+        "accepted": [
+          "to",
+          "with"
+        ],
+        "explanation": "«Talk to/with someone» = hablar con alguien."
+      },
+      {
+        "accepted": [
+          "because",
+          "as",
+          "since"
+        ],
+        "explanation": "Conjunción de causa: no le importaba porque estaba aprendiendo mucho."
+      },
+      {
+        "accepted": [
+          "of",
+          "about"
+        ],
+        "explanation": "«Think of/about something» = pensar en algo."
+      },
+      {
+        "accepted": [
+          "the"
+        ],
+        "explanation": "El superlativo lleva «the»: «the best job»."
+      }
+    ]
+  },
+  {
+    "id": "r-open-gap-5-0005",
+    "type": "r-open-gap-5",
+    "level": "B1",
+    "source": "bank",
+    "title": "City bikes",
+    "text": "Many cities now have bike-sharing schemes, and ours is no exception. The idea is simple: you pick {{1}} a bike from one of the stations around the city and leave it at {{2}} station when you have finished. You pay using an app on your phone, and the first thirty minutes are free. Since the scheme started last year, the number of cars in the city centre has fallen, and the air is cleaner {{3}} it used to be. However, some people complain that there aren't enough bikes in the mornings, {{4}} everyone is going to work. The council has promised to add more bikes {{5}} the end of the year.",
+    "gaps": [
+      {
+        "accepted": [
+          "up"
+        ],
+        "explanation": "«Pick up» = recoger."
+      },
+      {
+        "accepted": [
+          "another",
+          "any"
+        ],
+        "explanation": "Lo dejas en otra estación o en cualquiera: «another station» / «any station»."
+      },
+      {
+        "accepted": [
+          "than"
+        ],
+        "explanation": "Comparativo: «cleaner than it used to be»."
+      },
+      {
+        "accepted": [
+          "when"
+        ],
+        "explanation": "«When» introduce el momento: por las mañanas, cuando todos van a trabajar."
+      },
+      {
+        "accepted": [
+          "by",
+          "before"
+        ],
+        "explanation": "«By the end of the year» = antes de que acabe el año (como muy tarde)."
+      }
+    ]
+  },
+  {
+    "id": "r-open-gap-5-0006",
+    "type": "r-open-gap-5",
+    "level": "B2",
+    "source": "bank",
+    "title": "Learning a language as an adult",
+    "text": "It is often said that children learn languages more easily than adults, but this is only partly true. Children certainly have an advantage {{1}} it comes to pronunciation. Adults, on the other hand, are usually better at understanding grammar rules and can make faster progress in the early stages. What matters most, according to researchers, is not age {{2}} much as the amount of contact with the language. Someone who reads, listens and speaks every day will improve far more quickly than someone {{3}} only attends a weekly class. In other words, it is never too late to start, {{4}} long as you are prepared to make the language part of your daily life. {{5}} the effort, the rewards can be enormous.",
+    "gaps": [
+      {
+        "accepted": [
+          "when"
+        ],
+        "explanation": "«When it comes to» = en lo que se refiere a; expresión fija."
+      },
+      {
+        "accepted": [
+          "so"
+        ],
+        "explanation": "«Not X so much as Y» = no tanto X como Y."
+      },
+      {
+        "accepted": [
+          "who",
+          "that"
+        ],
+        "explanation": "Relativo especificativo referido a persona: «who» o «that»."
+      },
+      {
+        "accepted": [
+          "as",
+          "so"
+        ],
+        "explanation": "«As long as» (o «so long as») = siempre que."
+      },
+      {
+        "accepted": [
+          "despite",
+          "for",
+          "given"
+        ],
+        "explanation": "«Despite the effort» = a pesar del esfuerzo. También «for the effort» (a cambio del esfuerzo) o «given the effort» encajan con el sentido."
+      }
+    ]
+  },
+  {
+    "id": "r-open-gap-5-0007",
+    "type": "r-open-gap-5",
+    "level": "B2",
+    "source": "bank",
+    "title": "The power of naps",
+    "text": "In some countries, a short sleep after lunch is a normal part of the day; in others, it is seen {{1}} a sign of laziness. Yet a growing body of research suggests that a nap of twenty minutes or {{2}} can improve concentration and mood for several hours. The key is to keep it short. If you sleep for too long, you risk entering a deeper stage of sleep, {{3}} can leave you feeling groggy when you wake up. Some companies have even started providing quiet rooms {{4}} employees can rest during the day. Not everyone is convinced, {{5}}: critics argue that workers would be better off simply getting more sleep at night.",
+    "gaps": [
+      {
+        "accepted": [
+          "as"
+        ],
+        "explanation": "«Be seen as» = ser considerado como."
+      },
+      {
+        "accepted": [
+          "so"
+        ],
+        "explanation": "«Twenty minutes or so» = unos veinte minutos."
+      },
+      {
+        "accepted": [
+          "which"
+        ],
+        "explanation": "Relativo explicativo (tras coma) referido a toda la idea anterior: «which»."
+      },
+      {
+        "accepted": [
+          "where",
+          "so"
+        ],
+        "explanation": "«Rooms where employees can rest» = salas donde pueden descansar. También vale «so» (para que)."
+      },
+      {
+        "accepted": [
+          "though",
+          "however"
+        ],
+        "explanation": "«Though» o «however» al final de la oración = sin embargo."
+      }
+    ]
+  },
+  {
+    "id": "r-open-gap-5-0008",
+    "type": "r-open-gap-5",
+    "level": "B2",
+    "source": "bank",
+    "title": "Online reviews",
+    "text": "Before booking a hotel or choosing a restaurant, most of us check what other customers have said online. But how much {{1}} we trust these reviews? Studies suggest that a significant number are fake, written either by businesses praising themselves or by competitors trying to damage their reputation. There are, {{2}}, a few warning signs to look out for. Reviews that are extremely short, very similar to {{3}} other, or all posted on the same day should be treated with caution. It is also worth reading the negative reviews, {{4}} these often give a more balanced picture. Above all, don't base your decision {{5}} a single comment.",
+    "gaps": [
+      {
+        "accepted": [
+          "can",
+          "should",
+          "do"
+        ],
+        "explanation": "Pregunta con modal: «how much can/should we trust…?»."
+      },
+      {
+        "accepted": [
+          "however",
+          "though",
+          "fortunately",
+          "nevertheless"
+        ],
+        "explanation": "Conector entre comas que introduce un contraste: «There are, however, …»."
+      },
+      {
+        "accepted": [
+          "each",
+          "one"
+        ],
+        "explanation": "«Similar to each other / one another» = parecidas entre sí."
+      },
+      {
+        "accepted": [
+          "as",
+          "because",
+          "since"
+        ],
+        "explanation": "Conjunción de causa: porque suelen dar una visión más equilibrada."
+      },
+      {
+        "accepted": [
+          "on",
+          "upon"
+        ],
+        "explanation": "«Base something on» = basar algo en."
+      }
+    ]
+  },
+  {
+    "id": "r-open-gap-5-0009",
+    "type": "r-open-gap-5",
+    "level": "B2",
+    "source": "bank",
+    "reserved": true,
+    "title": "Choosing a career",
+    "text": "Few decisions feel as important as choosing a career, and yet many of us make it with surprisingly little information. School-leavers are often expected to know {{1}} they want to do for the rest of their lives, even though they may have had very little experience of the working world. Careers advisers increasingly recommend trying {{2}} a range of jobs through internships or part-time work before committing to one path. It is also worth remembering that very {{3}} people now stay in the same profession for their entire working lives. Changing direction at thirty or forty is far more common than it once was, and many employers value the variety of experience {{4}} career changers bring. {{5}} other words, the first choice doesn't have to be the final one.",
+    "gaps": [
+      {
+        "accepted": [
+          "what"
+        ],
+        "explanation": "«Know what they want to do» = saber qué quieren hacer."
+      },
+      {
+        "accepted": [
+          "out"
+        ],
+        "explanation": "«Try out» = probar."
+      },
+      {
+        "accepted": [
+          "few"
+        ],
+        "explanation": "«Very few people» = muy poca gente; «people» es contable."
+      },
+      {
+        "accepted": [
+          "that",
+          "which"
+        ],
+        "explanation": "Relativo especificativo con el objeto omitible: «the experience that career changers bring»."
+      },
+      {
+        "accepted": [
+          "in"
+        ],
+        "explanation": "«In other words» = dicho de otro modo."
+      }
+    ]
+  },
+  {
+    "id": "r-open-gap-5-0010",
+    "type": "r-open-gap-5",
+    "level": "C1",
+    "source": "bank",
+    "title": "Letters of intent",
+    "text": "In commercial negotiations, parties often sign a letter of intent long before the final contract is agreed. The document records the main terms of the deal, but it is usually stated to be 'subject {{1}} contract', meaning that neither side is bound to proceed. Problems arise, however, when the parties begin performing the work {{2}} having signed anything more formal. If a dispute later breaks out, the courts may have to decide whether a binding contract came into existence and, if {{3}}, on what terms. Some provisions, such as confidentiality and exclusivity, are commonly made legally binding even though the rest of the letter is {{4}}. Lawyers therefore advise clients to be absolutely clear about which parts are intended to have legal effect, {{5}} as to avoid costly litigation.",
+    "gaps": [
+      {
+        "accepted": [
+          "to"
+        ],
+        "explanation": "«Subject to contract» = sujeto a la firma del contrato definitivo; fórmula fija en negociaciones."
+      },
+      {
+        "accepted": [
+          "without",
+          "before"
+        ],
+        "explanation": "«Without having signed» = sin haber firmado. También «before having signed»."
+      },
+      {
+        "accepted": [
+          "so"
+        ],
+        "explanation": "«If so» = en ese caso, si es así."
+      },
+      {
+        "accepted": [
+          "not"
+        ],
+        "explanation": "Elipsis: «the rest of the letter is not (legally binding)»."
+      },
+      {
+        "accepted": [
+          "so"
+        ],
+        "explanation": "«So as to + infinitivo» = para, con el fin de."
+      }
+    ]
+  },
+  {
+    "id": "r-open-gap-5-0011",
+    "type": "r-open-gap-5",
+    "level": "C1",
+    "source": "bank",
+    "title": "The decline of cash",
+    "text": "In many countries, cash is rapidly disappearing from everyday life. Card and phone payments are quicker, and {{1}} the pandemic many shops stopped accepting coins and notes altogether. Not everyone welcomes the change, however. Older people and those on low incomes are among the groups {{2}} rely most heavily on cash, and they risk being excluded from a society that assumes {{3}} has a smartphone. There are also concerns about privacy, since every digital payment leaves a trace. {{4}} these reasons, some governments have introduced laws requiring businesses to accept cash. Whether such measures can halt the trend, rather than merely slow it {{5}}, remains open to question.",
+    "gaps": [
+      {
+        "accepted": [
+          "during",
+          "since",
+          "after"
+        ],
+        "explanation": "Marca temporal: «during/since/after the pandemic»."
+      },
+      {
+        "accepted": [
+          "that",
+          "who",
+          "which"
+        ],
+        "explanation": "Relativo especificativo referido a «groups»: «that» (también «who» o «which»)."
+      },
+      {
+        "accepted": [
+          "everyone",
+          "everybody"
+        ],
+        "explanation": "Una sociedad que da por hecho que todo el mundo tiene un smartphone."
+      },
+      {
+        "accepted": [
+          "for"
+        ],
+        "explanation": "«For these reasons» = por estas razones."
+      },
+      {
+        "accepted": [
+          "down"
+        ],
+        "explanation": "«Slow something down» = frenar, ralentizar."
+      }
+    ]
+  },
+  {
+    "id": "r-open-gap-5-0012",
+    "type": "r-open-gap-5",
+    "level": "C1",
+    "source": "bank",
+    "title": "Expert witnesses",
+    "text": "In complex commercial disputes, judges frequently rely on expert witnesses to explain technical matters that lie beyond their own knowledge. An expert's duty is owed to the court rather {{1}} to the party paying the fees, and this principle is taken very seriously. An expert who appears to be acting as an advocate for one side is likely to find {{2}} evidence given little weight. In practice, of course, it can be difficult to remain entirely objective {{3}} working closely with one party's legal team for months. To reduce this risk, courts sometimes order the experts on {{4}} sides to meet before trial and produce a joint statement identifying the points on {{5}} they agree and disagree.",
+    "gaps": [
+      {
+        "accepted": [
+          "than"
+        ],
+        "explanation": "«Rather than» = en lugar de."
+      },
+      {
+        "accepted": [
+          "their",
+          "his",
+          "her",
+          "that"
+        ],
+        "explanation": "Determinante posesivo: verá que a su testimonio se le da poco peso."
+      },
+      {
+        "accepted": [
+          "when",
+          "while",
+          "after"
+        ],
+        "explanation": "Conjunción temporal seguida de gerundio: «when/while working closely…»."
+      },
+      {
+        "accepted": [
+          "both",
+          "opposing",
+          "the",
+          "all",
+          "each"
+        ],
+        "explanation": "«The experts on both sides» = los peritos de ambas partes."
+      },
+      {
+        "accepted": [
+          "which"
+        ],
+        "explanation": "Tras preposición, el relativo de cosa es «which»: «the points on which they agree»."
+      }
+    ]
+  },
+  {
+    "id": "r-open-gap-5-0013",
+    "type": "r-open-gap-5",
+    "level": "C1",
+    "source": "bank",
+    "reserved": true,
+    "title": "Urban trees",
+    "text": "Trees are increasingly recognised as essential infrastructure rather than mere decoration. A mature tree can lower the temperature of the street beneath it by several degrees, a benefit {{1}} will become ever more valuable as summers grow hotter. Trees also absorb rainwater, reducing the risk of flooding, and there is growing evidence that they improve mental health. {{2}} all these advantages, many cities have lost a significant proportion of their tree cover in recent decades, often to make way {{3}} new roads and buildings. Planting new trees is only part of the answer, since young saplings take decades to provide the {{4}} benefits as established ones. Protecting existing trees, therefore, is at least as important as planting new ones, if not {{5}} so.",
+    "gaps": [
+      {
+        "accepted": [
+          "that",
+          "which"
+        ],
+        "explanation": "Relativo especificativo referido a «a benefit»."
+      },
+      {
+        "accepted": [
+          "despite",
+          "for"
+        ],
+        "explanation": "«Despite all these advantages» = a pesar de todas estas ventajas. También «for all» (con todas)."
+      },
+      {
+        "accepted": [
+          "for"
+        ],
+        "explanation": "«Make way for» = dejar sitio a."
+      },
+      {
+        "accepted": [
+          "same"
+        ],
+        "explanation": "«The same benefits as» = los mismos beneficios que."
+      },
+      {
+        "accepted": [
+          "more"
+        ],
+        "explanation": "«If not more so» = si no más; expresión fija."
+      }
+    ]
+  },
+  {
+    "id": "r-open-gap-5-0014",
+    "type": "r-open-gap-5",
+    "level": "C2",
+    "source": "bank",
+    "title": "Material adverse change",
+    "text": "Few clauses in an acquisition agreement attract as much negotiation as the material adverse change clause, which allows a buyer to walk away if the target's business deteriorates significantly {{1}} signing and completion. Buyers naturally want the clause drafted as broadly as possible; sellers, {{2}} the other hand, seek to exclude events beyond their control, such as general economic downturns. Courts, for their part, have set a high bar. A buyer {{3}} to rely on the clause must typically show that the change is not only significant but durable, affecting the target's earnings potential over a period measured in years rather than months. {{4}} wonder, then, that successful invocations are rare. In practice, the clause's real value may lie less in its use than in the leverage it provides when the parties come to renegotiate the price, {{5}} they often do in a downturn.",
+    "gaps": [
+      {
+        "accepted": [
+          "between"
+        ],
+        "explanation": "«Between signing and completion» = entre la firma y el cierre."
+      },
+      {
+        "accepted": [
+          "on"
+        ],
+        "explanation": "«On the other hand» = por otro lado."
+      },
+      {
+        "accepted": [
+          "seeking",
+          "wishing",
+          "hoping",
+          "wanting",
+          "attempting",
+          "trying",
+          "intending",
+          "looking"
+        ],
+        "explanation": "Participio que equivale a una relativa: «a buyer seeking to rely» = un comprador que pretende invocar."
+      },
+      {
+        "accepted": [
+          "small",
+          "little",
+          "no"
+        ],
+        "explanation": "«Small wonder» / «little wonder» / «no wonder» = no es de extrañar."
+      },
+      {
+        "accepted": [
+          "as"
+        ],
+        "explanation": "«As they often do» = como suelen hacer."
+      }
+    ]
+  },
+  {
+    "id": "r-open-gap-5-0015",
+    "type": "r-open-gap-5",
+    "level": "C2",
+    "source": "bank",
+    "title": "The attention economy",
+    "text": "It has become something of a cliché to say that, if a product is free, you are the product. Clichés, however, tend to become clichés precisely {{1}} they contain a grain of truth. The business model of most social media platforms depends on capturing as much of our attention as possible, and their designers have become extraordinarily skilled at {{2}} so. Infinite scrolling, notifications and personalised feeds are all engineered to keep us coming {{3}} for more. Critics argue that this amounts to a form of manipulation; defenders reply that no one is forced to use the services. The truth lies somewhere in between: we are free to log off, but {{4}} easily we do so is another matter altogether. {{5}} anything, the debate has only just begun.",
+    "gaps": [
+      {
+        "accepted": [
+          "because"
+        ],
+        "explanation": "«Precisely because» = precisamente porque."
+      },
+      {
+        "accepted": [
+          "doing"
+        ],
+        "explanation": "«Skilled at doing so» = hábiles en hacerlo; tras preposición, gerundio."
+      },
+      {
+        "accepted": [
+          "back"
+        ],
+        "explanation": "«Keep coming back for more» = seguir volviendo a por más."
+      },
+      {
+        "accepted": [
+          "how"
+        ],
+        "explanation": "«How easily we do so» = con qué facilidad lo hacemos."
+      },
+      {
+        "accepted": [
+          "if"
+        ],
+        "explanation": "«If anything» = en todo caso, más bien."
+      }
     ]
   }
 ]

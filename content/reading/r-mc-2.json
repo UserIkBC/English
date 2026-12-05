@@ -7,8 +7,26 @@
     "title": "Volunteer of the month",
     "text": "This month we would like to thank Peter Hall, who has been helping at the community garden every Saturday for the last two years. Peter first came along because his doctor told him to get more exercise, but he soon discovered that he enjoyed the company as much as the gardening. Last spring he organised a vegetable-growing course for local schoolchildren, and more than forty pupils took part. 'Seeing the kids taste a tomato they'd grown themselves was wonderful,' he says. Peter is now planning a similar course for adults.",
     "questions": [
-      { "prompt": "Why did Peter start going to the community garden?", "options": ["He wanted to meet new people.", "He had been advised to be more active.", "He wanted to teach children."], "answer": 1, "explanation": "El texto dice que fue porque su médico le dijo que hiciera más ejercicio." },
-      { "prompt": "What is Peter going to do next?", "options": ["Organise a course for grown-ups.", "Repeat the course for schoolchildren.", "Start growing tomatoes at home."], "answer": 0, "explanation": "«Peter is now planning a similar course for adults»: adultos = «grown-ups»." }
+      {
+        "prompt": "Why did Peter start going to the community garden?",
+        "options": [
+          "He wanted to meet new people.",
+          "He had been advised to be more active.",
+          "He wanted to teach children."
+        ],
+        "answer": 1,
+        "explanation": "El texto dice que fue porque su médico le dijo que hiciera más ejercicio."
+      },
+      {
+        "prompt": "What is Peter going to do next?",
+        "options": [
+          "Organise a course for grown-ups.",
+          "Repeat the course for schoolchildren.",
+          "Start growing tomatoes at home."
+        ],
+        "answer": 0,
+        "explanation": "«Peter is now planning a similar course for adults»: adultos = «grown-ups»."
+      }
     ]
   },
   {
@@ -19,8 +37,28 @@
     "title": "Book review: The Quiet Ledger",
     "text": "On the face of it, a 400-page history of double-entry bookkeeping hardly sounds like a page-turner. Yet Helen Moreau has managed to turn what could have been a dry technical survey into something closer to a detective story. Her central claim – that the humble balance sheet did more to shape modern capitalism than any single invention – is argued with considerable flair, though specialists may feel she occasionally overstates her case. Where the book really excels is in its portraits of the merchants, monks and clerks who refined the system over centuries, most of whom have been entirely forgotten. Moreau's achievement is to restore them to the story without ever losing sight of the bigger picture.",
     "questions": [
-      { "prompt": "What reservation does the reviewer express about the book?", "options": ["It is too long for a general reader.", "Its main argument may be somewhat exaggerated.", "It focuses too much on technical detail.", "It ignores the role of individuals."], "answer": 1, "explanation": "«Specialists may feel she occasionally overstates her case»: exagera a veces su tesis." },
-      { "prompt": "According to the reviewer, the book's greatest strength is", "options": ["its clear explanation of bookkeeping methods.", "its comparison of different economic systems.", "its depiction of people history has overlooked.", "its fast-moving detective plot."], "answer": 2, "explanation": "«Where the book really excels is in its portraits of… [people] who have been entirely forgotten»." }
+      {
+        "prompt": "What reservation does the reviewer express about the book?",
+        "options": [
+          "It is too long for a general reader.",
+          "Its main argument may be somewhat exaggerated.",
+          "It focuses too much on technical detail.",
+          "It ignores the role of individuals."
+        ],
+        "answer": 1,
+        "explanation": "«Specialists may feel she occasionally overstates her case»: exagera a veces su tesis."
+      },
+      {
+        "prompt": "According to the reviewer, the book's greatest strength is",
+        "options": [
+          "its clear explanation of bookkeeping methods.",
+          "its comparison of different economic systems.",
+          "its depiction of people history has overlooked.",
+          "its fast-moving detective plot."
+        ],
+        "answer": 2,
+        "explanation": "«Where the book really excels is in its portraits of… [people] who have been entirely forgotten»."
+      }
     ]
   },
   {
@@ -31,8 +69,390 @@
     "title": "Letter to the editor",
     "text": "Your correspondent's enthusiasm for the proposed riverside development is understandable, but it rests on a curious reading of the council's own figures. The promised four hundred 'affordable' homes are, by the developer's admission, to be priced at eighty per cent of market rents – a level that remains well beyond the reach of most young families in the area. Nor does the plan say anything about schools, surgeries or transport, all of which are already stretched to breaking point. I do not doubt that the scheme will transform the riverside. I merely question whether those who currently live there will be among its beneficiaries.",
     "questions": [
-      { "prompt": "The writer suggests that the newspaper's correspondent", "options": ["has misinterpreted official data.", "has been influenced by the developer.", "is opposed to any new housing.", "has exaggerated the number of homes."], "answer": 0, "explanation": "«It rests on a curious reading of the council's own figures»: interpreta los datos de forma discutible." },
-      { "prompt": "What is the writer's main concern?", "options": ["The development will spoil the riverside.", "Local residents may not benefit from the scheme.", "The new homes will be of poor quality.", "The council's figures are out of date."], "answer": 1, "explanation": "La última frase lo resume: duda de que los residentes actuales se beneficien." }
+      {
+        "prompt": "The writer suggests that the newspaper's correspondent",
+        "options": [
+          "has misinterpreted official data.",
+          "has been influenced by the developer.",
+          "is opposed to any new housing.",
+          "has exaggerated the number of homes."
+        ],
+        "answer": 0,
+        "explanation": "«It rests on a curious reading of the council's own figures»: interpreta los datos de forma discutible."
+      },
+      {
+        "prompt": "What is the writer's main concern?",
+        "options": [
+          "The development will spoil the riverside.",
+          "Local residents may not benefit from the scheme.",
+          "The new homes will be of poor quality.",
+          "The council's figures are out of date."
+        ],
+        "answer": 1,
+        "explanation": "La última frase lo resume: duda de que los residentes actuales se beneficien."
+      }
+    ]
+  },
+  {
+    "id": "r-mc-2-0004",
+    "type": "r-mc-2",
+    "level": "B1",
+    "source": "bank",
+    "title": "New opening hours",
+    "text": "From next Monday, the sports centre will open an hour earlier, at 6 a.m., on weekdays. This follows a survey last month in which many members said they would like to exercise before work. The swimming pool will also open at 6 a.m., but the early sessions will be for lane swimming only, so there will be no children's lessons or water games until 9 a.m. Weekend opening hours will stay the same. If the early opening is not popular, we will look at the times again in three months.",
+    "questions": [
+      {
+        "prompt": "Why is the sports centre changing its opening hours?",
+        "options": [
+          "Members asked to be able to come earlier.",
+          "The swimming pool needs more time for lessons.",
+          "It wants to attract new members."
+        ],
+        "answer": 0,
+        "explanation": "Se cambia tras una encuesta en la que muchos socios dijeron que querían hacer ejercicio antes del trabajo."
+      },
+      {
+        "prompt": "What does the text say about the early swimming sessions?",
+        "options": [
+          "They will be open to children.",
+          "They will only be available at weekends.",
+          "They are for people who want to swim lengths."
+        ],
+        "answer": 2,
+        "explanation": "«Lane swimming only»: solo para nadar largos por calles. No hay actividades infantiles hasta las 9 y el cambio es entre semana."
+      }
+    ]
+  },
+  {
+    "id": "r-mc-2-0005",
+    "type": "r-mc-2",
+    "level": "B1",
+    "source": "bank",
+    "title": "A message from your landlord",
+    "text": "Dear tenants, as some of you know, the lift has been out of order since Tuesday. The engineer came yesterday, but he needs a part which won't arrive until the end of next week. I'm very sorry for the trouble this is causing, especially for those of you on the top floors. If anyone needs help carrying shopping or anything heavy upstairs, please call me and I'll come round or send someone. I'll also reduce everyone's rent for this month to make up for the inconvenience. Best wishes, Martin",
+    "questions": [
+      {
+        "prompt": "Why hasn't the lift been repaired yet?",
+        "options": [
+          "The engineer has not been able to visit.",
+          "The engineer is waiting for something to be delivered.",
+          "Martin cannot afford to pay for the repair."
+        ],
+        "answer": 1,
+        "explanation": "El técnico ya vino, pero necesita una pieza que no llegará hasta finales de la semana que viene."
+      },
+      {
+        "prompt": "What is Martin offering to do?",
+        "options": [
+          "Pay for tenants' shopping to be delivered.",
+          "Charge tenants less this month.",
+          "Let tenants move to a lower floor."
+        ],
+        "answer": 1,
+        "explanation": "Rebajará el alquiler de este mes a todos para compensar las molestias. No ofrece cambiar de piso ni pagar la compra."
+      }
+    ]
+  },
+  {
+    "id": "r-mc-2-0006",
+    "type": "r-mc-2",
+    "level": "B2",
+    "source": "bank",
+    "title": "Book club",
+    "text": "When I set up a book club at work two years ago, I assumed we'd mostly read bestsellers. In fact, the books that have sparked the best discussions have been the ones nobody had heard of. Last month we read a short novel by a little-known Icelandic writer, and the conversation went on for so long that the cleaners had to ask us to leave. I've also noticed that people who rarely speak in meetings are often the most talkative at book club. One colleague told me it was the only time she felt her opinion was genuinely wanted.",
+    "questions": [
+      {
+        "prompt": "What has surprised the writer about the book club?",
+        "options": [
+          "Lesser-known books have led to the liveliest debates.",
+          "Discussions have usually been quite short.",
+          "Members have preferred popular titles."
+        ],
+        "answer": 0,
+        "explanation": "Esperaba leer superventas, pero los libros desconocidos han generado las mejores discusiones."
+      },
+      {
+        "prompt": "What does the writer say about some quieter colleagues?",
+        "options": [
+          "They prefer to listen rather than speak.",
+          "They rarely come to the book club.",
+          "They feel more valued at the book club."
+        ],
+        "answer": 2,
+        "explanation": "Quienes apenas hablan en reuniones participan mucho; una compañera dijo que era el único momento en que sentía que su opinión importaba."
+      }
+    ]
+  },
+  {
+    "id": "r-mc-2-0007",
+    "type": "r-mc-2",
+    "level": "B2",
+    "source": "bank",
+    "title": "Product recall",
+    "text": "We have identified a fault affecting a small number of our CX200 kettles sold between March and June this year. In rare cases, the switch may fail to turn off once the water has boiled. Although no injuries have been reported, we are asking all customers who bought this model during that period to stop using it immediately. You can check whether your kettle is affected by entering the serial number on our website. If it is, we will send you a replacement free of charge, together with a prepaid label so that you can return the faulty one.",
+    "questions": [
+      {
+        "prompt": "What is the problem with some of the kettles?",
+        "options": [
+          "They take too long to boil.",
+          "They may not switch themselves off.",
+          "They have injured several customers."
+        ],
+        "answer": 1,
+        "explanation": "El interruptor puede no apagarse cuando el agua ya ha hervido. Se dice expresamente que no ha habido heridos."
+      },
+      {
+        "prompt": "What should customers with an affected kettle expect?",
+        "options": [
+          "To receive a new kettle at no cost.",
+          "To pay a small fee for a new kettle.",
+          "To take the kettle back to the shop."
+        ],
+        "answer": 0,
+        "explanation": "Recibirán una tetera nueva gratis y una etiqueta prepagada para devolver la defectuosa por correo."
+      }
+    ]
+  },
+  {
+    "id": "r-mc-2-0008",
+    "type": "r-mc-2",
+    "level": "B2",
+    "source": "bank",
+    "title": "Hybrid working policy",
+    "text": "Following the consultation earlier this year, we are introducing a new hybrid working policy from 1 September. All staff will be expected to work from the office on at least two days a week, one of which must be Wednesday, when most team meetings will now take place. Beyond that, the arrangement is up to individual teams to agree. We recognise that some colleagues have caring responsibilities or health conditions that make this difficult, and anyone in that position should speak to HR, who will consider requests for exceptions on a case-by-case basis.",
+    "questions": [
+      {
+        "prompt": "What does the new policy require?",
+        "options": [
+          "Staff may choose to work entirely from home.",
+          "Staff must be in the office on Wednesdays.",
+          "Every team must work in the office on the same two days."
+        ],
+        "answer": 1,
+        "explanation": "Hay que ir al menos dos días, y uno de ellos tiene que ser el miércoles. El resto lo decide cada equipo."
+      },
+      {
+        "prompt": "What should staff who cannot follow the policy do?",
+        "options": [
+          "Contact HR to discuss their situation.",
+          "Agree an exception with their own team.",
+          "Wait until after the consultation."
+        ],
+        "answer": 0,
+        "explanation": "Deben hablar con Recursos Humanos, que estudiará cada caso. La consulta ya se ha hecho."
+      }
+    ]
+  },
+  {
+    "id": "r-mc-2-0009",
+    "type": "r-mc-2",
+    "level": "B2",
+    "source": "bank",
+    "reserved": true,
+    "title": "Restaurant review",
+    "text": "The Olive Tree has been open for barely six weeks, but it's already hard to get a table on a Friday night, and it's easy to see why. The menu is short – just four main courses – but everything we tried was cooked with real care, and the lamb was the best I've eaten in years. If I have one complaint, it's the noise: with hard floors and bare walls, the dining room is so loud that we struggled to hear each other. Prices are reasonable for the quality, though the wine list could do with a few cheaper options.",
+    "questions": [
+      {
+        "prompt": "What does the reviewer think of the food?",
+        "options": [
+          "It is too expensive for what it is.",
+          "There is not enough choice.",
+          "It is of a very high standard."
+        ],
+        "answer": 2,
+        "explanation": "Todo estaba cocinado con mucho cuidado y el cordero fue el mejor en años. Menciona que la carta es corta, pero no lo critica, y los precios le parecen razonables."
+      },
+      {
+        "prompt": "What is the reviewer's main criticism?",
+        "options": [
+          "The dining room is uncomfortably noisy.",
+          "The restaurant is difficult to book.",
+          "The wine is of poor quality."
+        ],
+        "answer": 0,
+        "explanation": "«If I have one complaint, it's the noise»: su única queja real es el ruido. Del vino solo dice que faltan opciones baratas."
+      }
+    ]
+  },
+  {
+    "id": "r-mc-2-0010",
+    "type": "r-mc-2",
+    "level": "C1",
+    "source": "bank",
+    "title": "Partner's note",
+    "text": "A quick word on the Hartley matter. The client has asked whether we can turn the share purchase agreement around by Friday. I've told them it's achievable, but only if they get us the disclosure letter by close of play tomorrow – without it, we're drafting the warranties blind. I'd rather we didn't promise anything more specific until we've seen what comes back. In the meantime, could you make a start on the completion mechanics? Those are largely standard and shouldn't depend on anything the client is likely to tell us.",
+    "questions": [
+      {
+        "prompt": "What has the partner told the client?",
+        "options": [
+          "The Friday deadline cannot be met.",
+          "The deadline can be met if the client provides certain information in time.",
+          "The warranties will be drafted before the disclosure letter arrives."
+        ],
+        "answer": 1,
+        "explanation": "Ha dicho que es posible, pero solo si el cliente envía la carta de revelación (disclosure letter) mañana antes del cierre."
+      },
+      {
+        "prompt": "Why does the partner suggest starting on the completion mechanics?",
+        "options": [
+          "The client has specifically asked for them.",
+          "They are the most urgent part of the agreement.",
+          "They are unlikely to be affected by the client's input."
+        ],
+        "answer": 2,
+        "explanation": "Son bastante estándar y no deberían depender de lo que diga el cliente, así que se pueden avanzar ya."
+      }
+    ]
+  },
+  {
+    "id": "r-mc-2-0011",
+    "type": "r-mc-2",
+    "level": "C1",
+    "source": "bank",
+    "title": "The quiet carriage",
+    "text": "Rail companies introduced quiet carriages with the best of intentions, but anyone who travels regularly will know that they are a source of endless low-level conflict. The rules are vague – is a whispered phone call acceptable? what about a laptop keyboard? – and enforcement is left entirely to passengers, most of whom would sooner endure a stranger's conversation than confront them. The result is that the people most bothered by noise end up quietly seething, while the people causing it are blissfully unaware they have done anything wrong. A clearer set of rules, displayed prominently, would go a long way.",
+    "questions": [
+      {
+        "prompt": "According to the writer, why do problems arise in quiet carriages?",
+        "options": [
+          "Rail staff are too strict about the rules.",
+          "Most passengers ignore the rules deliberately.",
+          "What is allowed is not clearly defined."
+        ],
+        "answer": 2,
+        "explanation": "«The rules are vague»: no está claro qué se permite. Además, quienes hacen ruido ni siquiera saben que hacen algo mal, así que no es deliberado."
+      },
+      {
+        "prompt": "How do most passengers react to noise in quiet carriages?",
+        "options": [
+          "They report it to staff.",
+          "They put up with it in silence.",
+          "They complain to the person making it."
+        ],
+        "answer": 1,
+        "explanation": "La mayoría prefiere aguantar antes que enfrentarse a un desconocido, y acaban «quietly seething» (rabiando en silencio)."
+      }
+    ]
+  },
+  {
+    "id": "r-mc-2-0012",
+    "type": "r-mc-2",
+    "level": "C1",
+    "source": "bank",
+    "title": "Board minutes extract",
+    "text": "The Chair reported that the proposed acquisition of Linfield Ltd had been discussed at length with the company's advisers. While the strategic rationale remained sound, the due diligence had identified a pending tax dispute whose outcome could not be predicted with confidence. After discussion, the Board resolved to proceed with the transaction, provided that the purchase agreement included a specific indemnity covering any liability arising from the dispute. The Finance Director was asked to report back on the likely cost of the indemnity before the next meeting.",
+    "questions": [
+      {
+        "prompt": "What did the Board decide?",
+        "options": [
+          "To abandon the acquisition because of the tax dispute.",
+          "To delay the decision until the next meeting.",
+          "To go ahead with the acquisition on a certain condition."
+        ],
+        "answer": 2,
+        "explanation": "Se acordó seguir adelante siempre que el contrato incluya una indemnidad específica por el litigio fiscal."
+      },
+      {
+        "prompt": "What was the Finance Director asked to do?",
+        "options": [
+          "Repeat the due diligence process.",
+          "Resolve the tax dispute before completion.",
+          "Estimate the financial implications of the indemnity."
+        ],
+        "answer": 2,
+        "explanation": "Debe informar sobre el coste probable de la indemnidad antes de la próxima reunión."
+      }
+    ]
+  },
+  {
+    "id": "r-mc-2-0013",
+    "type": "r-mc-2",
+    "level": "C1",
+    "source": "bank",
+    "reserved": true,
+    "title": "Mentoring",
+    "text": "I was sceptical when my firm assigned me a mentor in my first year. I imagined it would involve awkward monthly coffees and generic advice about 'networking'. What I hadn't anticipated was how useful it would be to have someone senior who had nothing to do with my appraisals. Because my mentor had no say in my career progression, I could admit to mistakes and doubts that I would never have raised with my supervisor. Paradoxically, that made me far better at my job, because problems were dealt with early rather than hidden until they became serious.",
+    "questions": [
+      {
+        "prompt": "What did the writer find most valuable about the mentoring?",
+        "options": [
+          "The regularity of the meetings.",
+          "The mentor's independence from the writer's evaluations.",
+          "The mentor's advice on building contacts."
+        ],
+        "answer": 1,
+        "explanation": "Lo más útil fue tener a alguien veterano sin relación con sus evaluaciones; por eso podía ser sincero. Lo del networking era lo que temía, no lo que valoró."
+      },
+      {
+        "prompt": "Why does the writer describe the result as a paradox?",
+        "options": [
+          "Admitting weaknesses ended up improving the writer's performance.",
+          "The meetings were awkward but still enjoyable.",
+          "The writer's supervisor became more critical as a result."
+        ],
+        "answer": 0,
+        "explanation": "Reconocer errores y dudas, algo que en principio parece una debilidad, le hizo mejor profesional porque los problemas se resolvían a tiempo."
+      }
+    ]
+  },
+  {
+    "id": "r-mc-2-0014",
+    "type": "r-mc-2",
+    "level": "C2",
+    "source": "bank",
+    "title": "On plain English",
+    "text": "The campaign for plain English in legal documents has won most of the arguments and lost a surprising number of the battles. Few lawyers would now defend 'hereinafter' or 'the party of the first part', yet contracts have, if anything, grown longer. The explanation lies less in professional vanity than in risk. Every additional clause is, in effect, a record of some past dispute, and no individual lawyer wants to be the one who omitted the sentence that would have won the case. Plain language is a virtue that the system rewards in theory and penalises in practice.",
+    "questions": [
+      {
+        "prompt": "What does the writer suggest about the plain English campaign?",
+        "options": [
+          "It has convinced lawyers but changed less in practice.",
+          "It has been rejected by most of the legal profession.",
+          "It is responsible for contracts becoming longer."
+        ],
+        "answer": 0,
+        "explanation": "«Won most of the arguments and lost … the battles»: ha convencido en teoría pero ha cambiado poco en la práctica. Los contratos se alargan por miedo al riesgo, no por la campaña."
+      },
+      {
+        "prompt": "According to the writer, why do contracts keep growing?",
+        "options": [
+          "Lawyers fear the consequences of leaving something out.",
+          "Lawyers want to appear more sophisticated.",
+          "Clients demand more detailed protection."
+        ],
+        "answer": 0,
+        "explanation": "La razón es el riesgo, no la vanidad: nadie quiere ser el abogado que omitió la frase que habría ganado el pleito."
+      }
+    ]
+  },
+  {
+    "id": "r-mc-2-0015",
+    "type": "r-mc-2",
+    "level": "C2",
+    "source": "bank",
+    "title": "Nostalgia",
+    "text": "Nostalgia was once classified as a medical condition, a kind of homesickness that could supposedly prove fatal to soldiers far from home. Modern psychologists take a kinder view. Far from trapping us in the past, a moderate dose of nostalgia appears to bolster our sense that life has meaning and continuity, and people who have just been prompted to reminisce report feeling more optimistic about the future, not less. The danger lies not in looking back as such, but in using an idealised past as a yardstick against which the present can only ever fall short.",
+    "questions": [
+      {
+        "prompt": "What does recent research suggest about nostalgia?",
+        "options": [
+          "It can strengthen people's sense of purpose.",
+          "It tends to make people pessimistic.",
+          "It is a form of mild illness."
+        ],
+        "answer": 0,
+        "explanation": "La nostalgia moderada refuerza la sensación de que la vida tiene sentido y continuidad, y aumenta el optimismo. Lo de enfermedad era la visión antigua."
+      },
+      {
+        "prompt": "According to the writer, when does nostalgia become a problem?",
+        "options": [
+          "When the past is used to judge the present unfairly.",
+          "When people think about the past too often.",
+          "When people forget the difficulties of the past."
+        ],
+        "answer": 0,
+        "explanation": "El peligro no es mirar atrás, sino usar un pasado idealizado como vara de medir que el presente nunca puede alcanzar."
+      }
     ]
   }
 ]

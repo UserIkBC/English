@@ -22,10 +22,20 @@ describe("banco de Reading", () => {
     expect(report.wrongType).toEqual([]);
   });
 
-  it("hay al menos 3 ítems por tipo y uno de nivel C1", () => {
+  it("tanda 1: al menos 15 ítems por tipo y todos los niveles B1-C2", () => {
     for (const f of report.files) {
-      expect(f.count, f.type).toBeGreaterThanOrEqual(3);
-      expect(f.levels.C1 ?? 0, f.type).toBeGreaterThanOrEqual(1);
+      expect(f.count, f.type).toBeGreaterThanOrEqual(15);
+      for (const lv of ["B1", "B2", "C1", "C2"] as const) {
+        expect(f.levels[lv] ?? 0, `${f.type} ${lv}`).toBeGreaterThanOrEqual(1);
+      }
+    }
+  });
+
+  it("cada tipo guarda al menos 2 ítems reservados para simulacros", () => {
+    for (const t of READING_TYPES) {
+      const items = getReadingItems(t.id);
+      expect(items.filter((i) => i.reserved).length, t.id).toBeGreaterThanOrEqual(2);
+      expect(items.filter((i) => !i.reserved).length, t.id).toBeGreaterThanOrEqual(12);
     }
   });
 
