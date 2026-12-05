@@ -34,8 +34,10 @@ jobs:
 
       - name: Instalar dependencias y Kokoro
         run: |
-          npm ci
-          npm install --no-save kokoro-js@1.2.1
+          set -o pipefail
+          report() { tail -n 10 "$1" | sed 's/^/::error::/'; exit 1; }
+          npm ci --no-audit --no-fund > npm-ci.log 2>&1 || report npm-ci.log
+          npm install --no-save --no-audit --no-fund --legacy-peer-deps kokoro-js@1.2.1 > npm-kokoro.log 2>&1 || report npm-kokoro.log
           command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
 
       - name: Caché del modelo de voz
@@ -45,7 +47,8 @@ jobs:
           key: kokoro-82m-q8-v1
 
       - name: Generar audio
-        run: npx tsx scripts/generate-audio.ts
+        run: |
+          npx tsx scripts/generate-audio.ts 2>&1 | tee gen.log || { tail -n 10 gen.log | sed 's/^/::error::/'; exit 1; }
 
       - name: Guardar los audios en el repositorio
         run: |
