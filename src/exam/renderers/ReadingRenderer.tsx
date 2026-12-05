@@ -40,6 +40,7 @@ export function ReadingRenderer({ item, response, onChange, result }: Props) {
             </div>
           </div>
           <ChoiceList
+            seed={item.id}
             label="Respuesta"
             options={item.options}
             value={response as number | null}
@@ -55,6 +56,7 @@ export function ReadingRenderer({ item, response, onChange, result }: Props) {
         <>
           <GappedText text={item.sentence} renderGap={(n) => <GapMarker n={n} />} />
           <ChoiceList
+            seed={item.id}
             label="Respuesta"
             options={item.options}
             value={response as number | null}
@@ -74,6 +76,7 @@ export function ReadingRenderer({ item, response, onChange, result }: Props) {
             <div key={i} className={styles.question}>
               <p className={styles.prompt}>Hueco {i + 1}</p>
               <ChoiceList
+                seed={`${item.id}-${i}`}
                 label={`Hueco ${i + 1}`}
                 options={g.options}
                 value={arr[i] ?? null}
@@ -113,6 +116,7 @@ export function ReadingRenderer({ item, response, onChange, result }: Props) {
                 {i + 1}. {q.prompt}
               </p>
               <ChoiceList
+                seed={`${item.id}-${i}`}
                 label={`Pregunta ${i + 1}`}
                 options={q.options}
                 value={arr[i] ?? null}

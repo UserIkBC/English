@@ -8,8 +8,8 @@
     "text": "Since the pandemic, millions of office workers have {{1}} given the option of working from home for at least part of the week. For many, the change has been positive: they save time and money on commuting, and {{2}} who have young children find it easier to balance work and family. However, not everyone is convinced. Some managers worry that it is harder to train new staff {{3}} the team is rarely in the same place. Others point out that spontaneous conversations, {{4}} often lead to new ideas, simply don't happen on video calls. The answer, for most companies, seems to lie somewhere in {{5}} middle.",
     "gaps": [
       { "accepted": ["been"], "explanation": "Pasiva en present perfect: «have been given»." },
-      { "accepted": ["those"], "explanation": "«Those who…» = aquellos que. Se refiere a un grupo de personas." },
-      { "accepted": ["when", "if"], "explanation": "Conjunción que introduce una condición o circunstancia: «when/if the team is rarely in the same place»." },
+      { "accepted": ["those", "people", "parents", "workers", "employees", "staff"], "explanation": "«Those who…» = aquellos que; es la respuesta más natural. También valen sustantivos como «people» o «parents»." },
+      { "accepted": ["when", "if", "because", "since", "as", "where"], "explanation": "Conjunción que introduce la circunstancia o la causa: «when/if/because/since/as the team is rarely in the same place»." },
       { "accepted": ["which"], "explanation": "Relativo explicativo (entre comas) referido a cosas: «which». «That» no se usa tras coma." },
       { "accepted": ["the"], "explanation": "Expresión fija: «somewhere in the middle»." }
     ]
@@ -26,7 +26,7 @@
       { "accepted": ["against"], "explanation": "«Hold something against someone» = guardar rencor a alguien por algo." },
       { "accepted": ["with"], "explanation": "Expresión fija: «with the best will in the world» = por mucha voluntad que tenga." },
       { "accepted": ["rather"], "explanation": "«Rather than» = en lugar de; aquí introduce un contraste." },
-      { "accepted": ["how", "why"], "explanation": "«Explaining how/why the refusal serves the team» introduce una pregunta indirecta." }
+      { "accepted": ["how", "why", "that"], "explanation": "«Explaining how/why the refusal serves the team» introduce una pregunta indirecta; «explaining that…» también es correcto." }
     ]
   },
   {
@@ -35,7 +35,7 @@
     "level": "C2",
     "source": "bank",
     "title": "A question of trust",
-    "text": "In an age of instant information, it is tempting to assume that trust has become less important. After all, {{1}} would anyone need to rely on the word of an expert when the facts are a few clicks away? Yet the opposite is true. Precisely {{2}} information is so abundant, we depend more than ever on intermediaries to tell us which sources are reliable. {{3}} it not for this filtering, we would be overwhelmed. The danger is that trust, once lost, is notoriously difficult to win back. A single scandal can undo years of patient effort, and {{4}} amount of public apology may be enough to restore an institution's reputation. It is {{5}} wonder, then, that organisations guard their credibility so jealously.",
+    "text": "In an age of instant information, it is tempting to assume that trust has become less important. After all, {{1}} would anyone need to rely on the word of an expert when the facts are a few clicks away? Yet the opposite is true. Precisely {{2}} information is so abundant, we depend more than ever on intermediaries to tell us which sources are reliable. {{3}} it not for this filtering, we would be overwhelmed. The danger is that trust, once lost, is notoriously difficult to win back. A single scandal can undo years of patient effort, and {{4}} amount of public apology will be enough to restore an institution's reputation. It is {{5}} wonder, then, that organisations guard their credibility so jealously.",
     "gaps": [
       { "accepted": ["why"], "explanation": "Pregunta retórica: «why would anyone need to…?» (¿para qué iba nadie a necesitar…?)." },
       { "accepted": ["because"], "explanation": "«Precisely because…» = precisamente porque." },

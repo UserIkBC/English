@@ -15,6 +15,7 @@ export function normalizeOpenAnswer(s: string): string {
     .replace(/[‘’ʼ]/g, "'")
     .trim()
     .replace(/[.,;:!?]+$/, "")
+    .trim()
     .replace(/\s+/g, " ")
     .toLowerCase();
 }

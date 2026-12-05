@@ -42,7 +42,13 @@ export function MatchTable({
                 role="radio"
                 aria-checked={value[i] === ti}
                 disabled={graded}
-                className={styles.segBtn}
+                className={[
+                  styles.segBtn,
+                  graded && ti === p.answer && styles.segRight,
+                  graded && ti === value[i] && ti !== p.answer && styles.segWrong,
+                ]
+                  .filter(Boolean)
+                  .join(" ")}
                 onClick={() => {
                   const next = [...value];
                   next[i] = ti;
