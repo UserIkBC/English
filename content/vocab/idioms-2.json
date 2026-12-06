@@ -1,0 +1,2797 @@
+[
+  {
+    "id": "v-idm-bone-of-contention",
+    "term": "bone of contention",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "manzana de la discordia",
+    "definition": "A subject that people keep arguing about.",
+    "examples": [
+      "The price was the main bone of contention.",
+      "Custody became a bone of contention."
+    ],
+    "misuse": {
+      "sentence": "My dog chewed a bone of contention in the garden.",
+      "why": "A bone of contention is a disputed issue, not a dog's bone."
+    },
+    "topics": [
+      "communication",
+      "relationships",
+      "law"
+    ]
+  },
+  {
+    "id": "v-idm-red-herring",
+    "term": "red herring",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "pista falsa, distracción",
+    "definition": "Something that draws attention away from the real issue.",
+    "examples": [
+      "The missing letter was a red herring.",
+      "Don't be distracted by red herrings in the exam."
+    ],
+    "misuse": {
+      "sentence": "We had red herring with potatoes for dinner.",
+      "why": "A red herring is a misleading clue, not a fish dish."
+    },
+    "topics": [
+      "law",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-idm-slippery-slope",
+    "term": "slippery slope",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "pendiente resbaladiza (camino peligroso)",
+    "definition": "A course of action that will lead to worse things.",
+    "examples": [
+      "Bending the rules once is a slippery slope.",
+      "It's a slippery slope from debt to bankruptcy."
+    ],
+    "misuse": {
+      "sentence": "Saving a little each month is a slippery slope to becoming rich.",
+      "why": "A slippery slope leads to bad results, not good ones."
+    },
+    "topics": [
+      "society-politics",
+      "law"
+    ]
+  },
+  {
+    "id": "v-idm-open-a-can-of-worms",
+    "term": "open a can of worms",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "destapar la caja de los truenos",
+    "definition": "To start something that will cause many new problems.",
+    "examples": [
+      "Asking about the accounts opened a can of worms.",
+      "I don't want to open a can of worms."
+    ],
+    "misuse": {
+      "sentence": "Asking that question opened a can of worms and solved all our problems.",
+      "why": "Open a can of worms means create many new problems, not solve them."
+    },
+    "topics": [
+      "work-business",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-idm-storm-in-a-teacup",
+    "term": "storm in a teacup",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "tormenta en un vaso de agua",
+    "definition": "A lot of fuss about something unimportant.",
+    "examples": [
+      "The row was a storm in a teacup.",
+      "Don't worry, it's just a storm in a teacup."
+    ],
+    "misuse": {
+      "sentence": "The hurricane was a storm in a teacup: it destroyed the whole town.",
+      "why": "A storm in a teacup is unimportant; destroying a town is serious."
+    },
+    "topics": [
+      "emotions-character",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-idm-at-the-eleventh-hour",
+    "term": "at the eleventh hour",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "en el último momento",
+    "definition": "At the last possible moment.",
+    "examples": [
+      "The deal was saved at the eleventh hour.",
+      "They settled at the eleventh hour."
+    ],
+    "misuse": {
+      "sentence": "The meeting starts at the eleventh hour, so eleven a.m.",
+      "why": "At the eleventh hour means at the last moment, not at 11 o'clock."
+    },
+    "topics": [
+      "work-business",
+      "law"
+    ]
+  },
+  {
+    "id": "v-idm-bite-the-bullet",
+    "term": "bite the bullet",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "hacer de tripas corazón",
+    "definition": "To accept something unpleasant and do it.",
+    "examples": [
+      "We bit the bullet and cut staff.",
+      "Just bite the bullet and call him."
+    ],
+    "misuse": {
+      "sentence": "The dentist told me to bite the bullet to test my teeth.",
+      "why": "Bite the bullet means face something unpleasant, not literally bite."
+    },
+    "topics": [
+      "emotions-character",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-idm-break-the-ice",
+    "term": "break the ice",
+    "category": "idiom",
+    "level": "B2",
+    "translation": "romper el hielo",
+    "definition": "To make people feel relaxed when they first meet.",
+    "examples": [
+      "A joke helped break the ice.",
+      "Games are a good way to break the ice."
+    ],
+    "misuse": {
+      "sentence": "The awkward silence broke the ice and everyone felt tense.",
+      "why": "Break the ice means make people relax; silence and tension are the opposite."
+    },
+    "topics": [
+      "relationships",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-idm-burn-ones-bridges",
+    "term": "burn one's bridges",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "quemar las naves",
+    "definition": "To do something that makes it impossible to go back.",
+    "examples": [
+      "Don't burn your bridges with your old firm.",
+      "He burned his bridges when he insulted the partner."
+    ],
+    "misuse": {
+      "sentence": "The army burned their bridges to cook dinner.",
+      "why": "Burn your bridges means destroy future options, not cook."
+    },
+    "topics": [
+      "work-business",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-idm-by-the-skin-of-ones-teeth",
+    "term": "by the skin of one's teeth",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "por los pelos",
+    "definition": "Only just; very narrowly.",
+    "examples": [
+      "We caught the train by the skin of our teeth.",
+      "She passed by the skin of her teeth."
+    ],
+    "misuse": {
+      "sentence": "He passed easily by the skin of his teeth with top marks.",
+      "why": "By the skin of your teeth means only just, not easily."
+    },
+    "topics": [
+      "travel-daily-life",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-idm-come-rain-or-shine",
+    "term": "come rain or shine",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "pase lo que pase",
+    "definition": "Whatever happens; in any weather.",
+    "examples": [
+      "He goes running every day, come rain or shine.",
+      "We'll deliver come rain or shine."
+    ],
+    "misuse": {
+      "sentence": "Come rain or shine, the forecast says sunny today.",
+      "why": "The idiom means whatever happens, not a weather forecast."
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-idm-cost-an-arm-and-a-leg",
+    "term": "cost an arm and a leg",
+    "category": "idiom",
+    "level": "B2",
+    "translation": "costar un ojo de la cara",
+    "definition": "To be very expensive.",
+    "examples": [
+      "That watch cost an arm and a leg.",
+      "Lawyers can cost an arm and a leg."
+    ],
+    "misuse": {
+      "sentence": "The bread cost an arm and a leg: only one euro.",
+      "why": "Cost an arm and a leg means very expensive, not cheap."
+    },
+    "topics": [
+      "money"
+    ]
+  },
+  {
+    "id": "v-idm-cut-someone-some-slack",
+    "term": "cut someone some slack",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "ser indulgente con alguien",
+    "definition": "To be less strict with someone.",
+    "examples": [
+      "Cut him some slack, he's new.",
+      "The boss cut me some slack after my illness."
+    ],
+    "misuse": {
+      "sentence": "Cut him some slack and punish him harder.",
+      "why": "Cut someone some slack means be less strict, not harsher."
+    },
+    "topics": [
+      "relationships",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-idm-play-devils-advocate",
+    "term": "play devil's advocate",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "hacer de abogado del diablo",
+    "definition": "To argue the opposite view to test an argument.",
+    "examples": [
+      "Let me play devil's advocate for a moment.",
+      "She often plays devil's advocate in meetings."
+    ],
+    "misuse": {
+      "sentence": "He played devil's advocate in court for a man accused of witchcraft.",
+      "why": "It means argue the other side for discussion, not represent someone."
+    },
+    "topics": [
+      "communication",
+      "law"
+    ]
+  },
+  {
+    "id": "v-idm-dark-horse",
+    "term": "dark horse",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "caballo de Troya; persona que sorprende",
+    "definition": "A person who surprises people with hidden talents.",
+    "examples": [
+      "He's a dark horse, he speaks five languages.",
+      "The new candidate is a dark horse."
+    ],
+    "misuse": {
+      "sentence": "He's a dark horse: everyone knows everything about him.",
+      "why": "A dark horse has hidden talents people don't know about."
+    },
+    "topics": [
+      "relationships",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-idm-draw-the-line",
+    "term": "draw the line",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "marcar el límite",
+    "definition": "To set a limit on what you will accept.",
+    "examples": [
+      "I draw the line at working Sundays.",
+      "We have to draw the line somewhere."
+    ],
+    "misuse": {
+      "sentence": "We draw the line at nothing, so we have very strict limits.",
+      "why": "Drawing the line at nothing means having no limits; it contradicts \"strict limits\"."
+    },
+    "topics": [
+      "relationships",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-idm-easier-said-than-done",
+    "term": "easier said than done",
+    "category": "idiom",
+    "level": "B2",
+    "translation": "más fácil decirlo que hacerlo",
+    "definition": "Harder to do than to talk about.",
+    "examples": [
+      "Saving money is easier said than done.",
+      "Quitting is easier said than done."
+    ],
+    "misuse": {
+      "sentence": "Brushing your teeth is easier said than done, it takes two minutes.",
+      "why": "It's used for difficult things, not easy ones."
+    },
+    "topics": [
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-idm-silver-lining",
+    "term": "silver lining",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "el lado bueno",
+    "definition": "A good aspect of a bad situation.",
+    "examples": [
+      "The silver lining is we have more time.",
+      "Every cloud has a silver lining."
+    ],
+    "misuse": {
+      "sentence": "The silver lining is that we lost everything.",
+      "why": "A silver lining is the good side of a bad situation, not another bad thing."
+    },
+    "topics": [
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-idm-face-the-music",
+    "term": "face the music",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "afrontar las consecuencias",
+    "definition": "To accept punishment for something you did.",
+    "examples": [
+      "He'll have to face the music.",
+      "It's time to face the music."
+    ],
+    "misuse": {
+      "sentence": "We faced the music at the concert from the front row.",
+      "why": "Face the music means accept criticism, not watch a concert."
+    },
+    "topics": [
+      "emotions-character",
+      "law"
+    ]
+  },
+  {
+    "id": "v-idm-fly-off-the-handle",
+    "term": "fly off the handle",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "perder los estribos",
+    "definition": "To suddenly become very angry.",
+    "examples": [
+      "Don't fly off the handle over a typo.",
+      "He tends to fly off the handle."
+    ],
+    "misuse": {
+      "sentence": "He's very calm; he'll fly off the handle quietly and smile.",
+      "why": "Fly off the handle means suddenly get very angry, not stay calm."
+    },
+    "topics": [
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-idm-get-the-hang-of",
+    "term": "get the hang of",
+    "category": "idiom",
+    "level": "B2",
+    "translation": "pillarle el truco a",
+    "definition": "To learn how to do something.",
+    "examples": [
+      "You'll get the hang of it soon.",
+      "I got the hang of the software."
+    ],
+    "misuse": {
+      "sentence": "I got the hang of my coat in the wardrobe.",
+      "why": "Get the hang of means learn, not hang clothes."
+    },
+    "topics": [
+      "work-business",
+      "technology"
+    ]
+  },
+  {
+    "id": "v-idm-get-wind-of",
+    "term": "get wind of",
+    "category": "idiom",
+    "level": "C2",
+    "translation": "enterarse de (algo secreto)",
+    "definition": "To hear about something secret.",
+    "examples": [
+      "The press got wind of the deal.",
+      "If they get wind of it, we're finished."
+    ],
+    "misuse": {
+      "sentence": "We got wind of the storm, it blew our hats away.",
+      "why": "Get wind of means discover secretly, not feel wind."
+    },
+    "topics": [
+      "communication",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-idm-the-benefit-of-the-doubt",
+    "term": "the benefit of the doubt",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "el beneficio de la duda",
+    "definition": "Choosing to believe someone without proof.",
+    "examples": [
+      "Give him the benefit of the doubt.",
+      "The court gave her the benefit of the doubt."
+    ],
+    "misuse": {
+      "sentence": "The benefit of the doubt is a tax-free payment.",
+      "why": "It means trusting someone, not money."
+    },
+    "topics": [
+      "relationships",
+      "law"
+    ]
+  },
+  {
+    "id": "v-idm-back-to-square-one",
+    "term": "back to square one",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "volver a empezar desde cero",
+    "definition": "Back to the beginning after failing.",
+    "examples": [
+      "The deal collapsed, so we're back to square one.",
+      "If the judge refuses, it's back to square one."
+    ],
+    "misuse": {
+      "sentence": "We're back to square one, the first square on the chessboard.",
+      "why": "The idiom means start again, not chess."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-idm-hang-in-the-balance",
+    "term": "hang in the balance",
+    "category": "idiom",
+    "level": "C2",
+    "translation": "estar en el aire",
+    "definition": "To be in a situation where the result is uncertain.",
+    "examples": [
+      "His career hangs in the balance.",
+      "The deal is hanging in the balance."
+    ],
+    "misuse": {
+      "sentence": "The weights hang in the balance on the scales.",
+      "why": "The idiom means uncertain, not literal scales."
+    },
+    "topics": [
+      "work-business",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-idm-the-upper-hand",
+    "term": "the upper hand",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "la ventaja",
+    "definition": "An advantage over someone.",
+    "examples": [
+      "The buyer has the upper hand.",
+      "Who has the upper hand now?"
+    ],
+    "misuse": {
+      "sentence": "Raise the upper hand to vote.",
+      "why": "It means advantage, not a hand you raise."
+    },
+    "topics": [
+      "work-business",
+      "law"
+    ]
+  },
+  {
+    "id": "v-idm-hit-the-nail-on-the-head",
+    "term": "hit the nail on the head",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "dar en el clavo",
+    "definition": "To say something exactly right.",
+    "examples": [
+      "You've hit the nail on the head.",
+      "Her analysis hit the nail on the head."
+    ],
+    "misuse": {
+      "sentence": "The carpenter hit the nail on the head of my thumb.",
+      "why": "The idiom means be exactly right, not hammering."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-idm-in-hot-water",
+    "term": "in hot water",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "en apuros",
+    "definition": "In trouble.",
+    "examples": [
+      "He's in hot water with the regulator.",
+      "You'll be in hot water if you're late."
+    ],
+    "misuse": {
+      "sentence": "I'm in hot water: everything is going perfectly.",
+      "why": "In hot water means in trouble."
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-idm-keep-someone-in-the-dark",
+    "term": "keep someone in the dark",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "mantener a alguien en la ignorancia",
+    "definition": "To not tell someone about something.",
+    "examples": [
+      "They kept investors in the dark.",
+      "Don't keep me in the dark."
+    ],
+    "misuse": {
+      "sentence": "We kept the client in the dark by telling them everything.",
+      "why": "Keeping someone in the dark means not telling them."
+    },
+    "topics": [
+      "communication",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-idm-jump-on-the-bandwagon",
+    "term": "jump on the bandwagon",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "subirse al carro",
+    "definition": "To join something popular for your own benefit.",
+    "examples": [
+      "Everyone jumped on the AI bandwagon.",
+      "Don't just jump on the bandwagon."
+    ],
+    "misuse": {
+      "sentence": "He jumped on the bandwagon and chose the option nobody liked.",
+      "why": "Jumping on the bandwagon means following what is popular."
+    },
+    "topics": [
+      "society-politics",
+      "technology"
+    ]
+  },
+  {
+    "id": "v-idm-keep-ones-head-above-water",
+    "term": "keep one's head above water",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "mantenerse a flote",
+    "definition": "To survive financially or cope.",
+    "examples": [
+      "We're just keeping our heads above water.",
+      "The firm kept its head above water."
+    ],
+    "misuse": {
+      "sentence": "We're keeping our heads above water: we've never been richer.",
+      "why": "It means only just surviving financially, not being rich."
+    },
+    "topics": [
+      "money",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-idm-kill-two-birds-with-one-stone",
+    "term": "kill two birds with one stone",
+    "category": "idiom",
+    "level": "B2",
+    "translation": "matar dos pájaros de un tiro",
+    "definition": "To achieve two things with one action.",
+    "examples": [
+      "I'll kill two birds with one stone and visit the court.",
+      "That would kill two birds with one stone."
+    ],
+    "misuse": {
+      "sentence": "I killed two birds with one stone: I did one task and achieved nothing.",
+      "why": "It means achieving two things with one action."
+    },
+    "topics": [
+      "work-business",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-idm-leave-no-stone-unturned",
+    "term": "leave no stone unturned",
+    "category": "idiom",
+    "level": "C2",
+    "translation": "no dejar piedra sin mover",
+    "definition": "To search very thoroughly.",
+    "examples": [
+      "Police will leave no stone unturned.",
+      "We'll leave no stone unturned in the audit."
+    ],
+    "misuse": {
+      "sentence": "The gardener will leave no stone unturned so the soil looks nice.",
+      "why": "It means search thoroughly, not gardening."
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-idm-let-the-cat-out-of-the-bag",
+    "term": "let the cat out of the bag",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "irse de la lengua",
+    "definition": "To reveal a secret by mistake.",
+    "examples": [
+      "He let the cat out of the bag about the merger.",
+      "Who let the cat out of the bag?"
+    ],
+    "misuse": {
+      "sentence": "Let the cat out of the bag, it needs to go to the vet.",
+      "why": "It means reveal a secret, not free an animal."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-idm-miss-the-boat",
+    "term": "miss the boat",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "perder el tren (la oportunidad)",
+    "definition": "To lose an opportunity.",
+    "examples": [
+      "We missed the boat on that investment.",
+      "Apply now or you'll miss the boat."
+    ],
+    "misuse": {
+      "sentence": "I missed the boat, so I got the best deal of all.",
+      "why": "Missing the boat means losing an opportunity."
+    },
+    "topics": [
+      "work-business",
+      "money"
+    ]
+  },
+  {
+    "id": "v-idm-move-the-goalposts",
+    "term": "move the goalposts",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "cambiar las reglas del juego",
+    "definition": "To change the rules unfairly.",
+    "examples": [
+      "The client keeps moving the goalposts.",
+      "Don't move the goalposts mid-deal."
+    ],
+    "misuse": {
+      "sentence": "The client moved the goalposts by keeping every condition the same.",
+      "why": "Moving the goalposts means changing the conditions."
+    },
+    "topics": [
+      "work-business",
+      "law"
+    ]
+  },
+  {
+    "id": "v-idm-no-strings-attached",
+    "term": "no strings attached",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "sin compromiso, sin condiciones",
+    "definition": "With no conditions.",
+    "examples": [
+      "It's a free trial with no strings attached.",
+      "The grant comes with no strings attached."
+    ],
+    "misuse": {
+      "sentence": "The puppet has no strings attached, so it can't move.",
+      "why": "The idiom means no conditions, not a puppet."
+    },
+    "topics": [
+      "money",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-idm-on-thin-ice",
+    "term": "on thin ice",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "en la cuerda floja",
+    "definition": "In a risky situation.",
+    "examples": [
+      "You're on thin ice with the boss.",
+      "The firm is on thin ice with regulators."
+    ],
+    "misuse": {
+      "sentence": "You're on thin ice with the boss: he thinks you're perfect.",
+      "why": "On thin ice means at risk of getting into trouble."
+    },
+    "topics": [
+      "work-business",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-idm-once-in-a-blue-moon",
+    "term": "once in a blue moon",
+    "category": "idiom",
+    "level": "B2",
+    "translation": "de Pascuas a Ramos",
+    "definition": "Very rarely.",
+    "examples": [
+      "He calls once in a blue moon.",
+      "We eat out once in a blue moon."
+    ],
+    "misuse": {
+      "sentence": "I see him once in a blue moon, every day.",
+      "why": "It means rarely, not every day."
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-idm-pass-the-buck",
+    "term": "pass the buck",
+    "category": "idiom",
+    "level": "C2",
+    "translation": "pasar la pelota (eludir responsabilidad)",
+    "definition": "To make someone else responsible.",
+    "examples": [
+      "Managers kept passing the buck.",
+      "Don't pass the buck to the trainee."
+    ],
+    "misuse": {
+      "sentence": "Pass the buck to the hunter, he shot it.",
+      "why": "The idiom means shift blame, not hunting deer."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-idm-pull-ones-weight",
+    "term": "pull one's weight",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "arrimar el hombro",
+    "definition": "To do your fair share of work.",
+    "examples": [
+      "Everyone must pull their weight.",
+      "He isn't pulling his weight."
+    ],
+    "misuse": {
+      "sentence": "He doesn't pull his weight: he works harder than anyone.",
+      "why": "Not pulling your weight means not doing your share."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-idm-pull-strings",
+    "term": "pull strings",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "mover hilos, tener enchufe",
+    "definition": "To use influence to get something.",
+    "examples": [
+      "She pulled strings to get the job.",
+      "He pulled a few strings at the ministry."
+    ],
+    "misuse": {
+      "sentence": "She pulled strings and got the job with no help from anyone.",
+      "why": "Pulling strings means using influential contacts to help you."
+    },
+    "topics": [
+      "work-business",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-idm-put-all-ones-eggs-in-one-basket",
+    "term": "put all one's eggs in one basket",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "jugárselo todo a una carta",
+    "definition": "To risk everything on one thing.",
+    "examples": [
+      "Don't put all your eggs in one basket.",
+      "The firm put all its eggs in one basket."
+    ],
+    "misuse": {
+      "sentence": "To reduce your risk, put all your eggs in one basket.",
+      "why": "Putting all your eggs in one basket increases risk."
+    },
+    "topics": [
+      "money",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-idm-rock-the-boat",
+    "term": "rock the boat",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "crear problemas, agitar las aguas",
+    "definition": "To cause trouble by challenging a situation.",
+    "examples": [
+      "Don't rock the boat before the deal.",
+      "She's not afraid to rock the boat."
+    ],
+    "misuse": {
+      "sentence": "He never disagrees with anyone because he loves to rock the boat.",
+      "why": "Rocking the boat means causing trouble or challenging things."
+    },
+    "topics": [
+      "work-business",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-idm-rule-of-thumb",
+    "term": "rule of thumb",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "regla general (empírica)",
+    "definition": "A practical way of doing something.",
+    "examples": [
+      "As a rule of thumb, reply within a day.",
+      "A good rule of thumb is to read twice."
+    ],
+    "misuse": {
+      "sentence": "The rule of thumb says your thumb must be clean.",
+      "why": "It means a rough guideline."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-idm-see-eye-to-eye",
+    "term": "see eye to eye",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "estar de acuerdo",
+    "definition": "To agree.",
+    "examples": [
+      "We don't see eye to eye on pay.",
+      "They rarely see eye to eye."
+    ],
+    "misuse": {
+      "sentence": "We see eye to eye because we're the same height.",
+      "why": "It means agree, not height."
+    },
+    "topics": [
+      "relationships",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-idm-sit-on-the-fence",
+    "term": "sit on the fence",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "no mojarse",
+    "definition": "To avoid taking a side.",
+    "examples": [
+      "Stop sitting on the fence and decide.",
+      "The minister sits on the fence."
+    ],
+    "misuse": {
+      "sentence": "He sits on the fence: he always gives strong opinions.",
+      "why": "Sitting on the fence means not taking a side."
+    },
+    "topics": [
+      "society-politics",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-idm-speak-ones-mind",
+    "term": "speak one's mind",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "decir lo que uno piensa",
+    "definition": "To say what you really think.",
+    "examples": [
+      "She always speaks her mind.",
+      "Feel free to speak your mind."
+    ],
+    "misuse": {
+      "sentence": "He spoke his mind in a whisper so nobody heard.",
+      "why": "It means say your opinion openly."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-idm-spill-the-beans",
+    "term": "spill the beans",
+    "category": "idiom",
+    "level": "B2",
+    "translation": "soltarlo todo, irse de la lengua",
+    "definition": "To reveal a secret.",
+    "examples": [
+      "Come on, spill the beans!",
+      "He spilled the beans to the press."
+    ],
+    "misuse": {
+      "sentence": "He spilled the beans and kept the secret.",
+      "why": "Spilling the beans means revealing a secret."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-idm-steal-the-show",
+    "term": "steal the show",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "robar el protagonismo",
+    "definition": "To get the most attention.",
+    "examples": [
+      "The youngest singer will steal the show.",
+      "Her speech steals the show every year."
+    ],
+    "misuse": {
+      "sentence": "The thief tried to steal the show's tickets.",
+      "why": "The idiom means be the best, not theft."
+    },
+    "topics": [
+      "society-politics",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-idm-take-the-bull-by-the-horns",
+    "term": "take the bull by the horns",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "coger el toro por los cuernos",
+    "definition": "To deal with a problem directly.",
+    "examples": [
+      "She took the bull by the horns and called him.",
+      "Take the bull by the horns and ask."
+    ],
+    "misuse": {
+      "sentence": "She took the bull by the horns and avoided the problem for months.",
+      "why": "Taking the bull by the horns means facing a problem directly."
+    },
+    "topics": [
+      "work-business",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-idm-the-tip-of-the-iceberg",
+    "term": "the tip of the iceberg",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "la punta del iceberg",
+    "definition": "A small part of a bigger problem.",
+    "examples": [
+      "These errors are just the tip of the iceberg.",
+      "Fraud is the tip of the iceberg."
+    ],
+    "misuse": {
+      "sentence": "The tip of the iceberg is the whole problem; there's nothing more.",
+      "why": "The tip of the iceberg is only a small visible part of a bigger problem."
+    },
+    "topics": [
+      "society-politics",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-idm-through-thick-and-thin",
+    "term": "through thick and thin",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "en lo bueno y en lo malo",
+    "definition": "In good and bad times.",
+    "examples": [
+      "They stayed together through thick and thin.",
+      "He supported me through thick and thin."
+    ],
+    "misuse": {
+      "sentence": "The pencil drew lines through thick and thin.",
+      "why": "The idiom is about loyalty."
+    },
+    "topics": [
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-idm-throw-in-the-towel",
+    "term": "throw in the towel",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "tirar la toalla",
+    "definition": "To give up.",
+    "examples": [
+      "Don't throw in the towel yet.",
+      "The company threw in the towel."
+    ],
+    "notes": "Same image as Spanish \"tirar la toalla\".",
+    "misuse": {
+      "sentence": "Never give up: throw in the towel and keep going!",
+      "why": "Throwing in the towel means giving up."
+    },
+    "topics": [
+      "emotions-character",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-idm-under-the-weather",
+    "term": "under the weather",
+    "category": "idiom",
+    "level": "B2",
+    "translation": "pachucho, indispuesto",
+    "definition": "A bit ill.",
+    "examples": [
+      "I'm feeling under the weather today.",
+      "He's been under the weather all week."
+    ],
+    "misuse": {
+      "sentence": "We ate outside under the weather.",
+      "why": "It means slightly ill, not outdoors."
+    },
+    "topics": [
+      "health"
+    ]
+  },
+  {
+    "id": "v-idm-weather-the-storm",
+    "term": "weather the storm",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "capear el temporal",
+    "definition": "To survive a difficult period.",
+    "examples": [
+      "The firm weathered the storm.",
+      "We'll weather the storm together."
+    ],
+    "misuse": {
+      "sentence": "The forecaster weathered the storm on the TV map.",
+      "why": "The idiom means survive difficulties."
+    },
+    "topics": [
+      "work-business",
+      "money"
+    ]
+  },
+  {
+    "id": "v-idm-a-whole-new-ball-game",
+    "term": "a whole new ball game",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "otra historia completamente distinta",
+    "definition": "A completely different situation.",
+    "examples": [
+      "Litigation is a whole new ball game.",
+      "Working abroad is a whole new ball game."
+    ],
+    "misuse": {
+      "sentence": "We bought a whole new ball game for the children.",
+      "why": "It means a different situation."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-idm-word-of-mouth",
+    "term": "word of mouth",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "el boca a boca",
+    "definition": "Information passed by people talking.",
+    "examples": [
+      "The restaurant grew by word of mouth.",
+      "Most clients come by word of mouth."
+    ],
+    "misuse": {
+      "sentence": "The dentist checked the word of mouth.",
+      "why": "The idiom means informal recommendation."
+    },
+    "topics": [
+      "work-business",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-idm-add-insult-to-injury",
+    "term": "add insult to injury",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "para colmo, echar sal en la herida",
+    "definition": "To make a bad situation worse.",
+    "examples": [
+      "To add insult to injury, they charged us.",
+      "And to add insult to injury, it rained."
+    ],
+    "misuse": {
+      "sentence": "The nurse added insult to injury with a bandage.",
+      "why": "It means make worse."
+    },
+    "topics": [
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-idm-at-a-crossroads",
+    "term": "at a crossroads",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "en una encrucijada",
+    "definition": "At a point where an important decision must be made.",
+    "examples": [
+      "My career is at a crossroads.",
+      "The country is at a crossroads."
+    ],
+    "misuse": {
+      "sentence": "My career is at a crossroads: everything is clear and decided.",
+      "why": "At a crossroads means facing an important decision."
+    },
+    "topics": [
+      "work-business",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-idm-bark-up-the-wrong-tree",
+    "term": "bark up the wrong tree",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "equivocarse de sospechoso o de enfoque",
+    "definition": "To be looking in the wrong place or blaming the wrong person.",
+    "examples": [
+      "The police are barking up the wrong tree.",
+      "You're barking up the wrong tree with me."
+    ],
+    "misuse": {
+      "sentence": "You're barking up the wrong tree: you've found exactly the right person.",
+      "why": "Barking up the wrong tree means looking in the wrong place."
+    },
+    "topics": [
+      "law",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-idm-above-board",
+    "term": "above board",
+    "category": "idiom",
+    "level": "C2",
+    "translation": "legal, transparente",
+    "definition": "Honest and legal.",
+    "examples": [
+      "The deal was completely above board.",
+      "Keep everything above board."
+    ],
+    "misuse": {
+      "sentence": "Put the vase above board on the shelf.",
+      "why": "It means honest."
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-idm-the-letter-of-the-law",
+    "term": "the letter of the law",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "la letra de la ley",
+    "definition": "The exact words of a law, not its intention.",
+    "examples": [
+      "They followed the letter of the law.",
+      "The letter of the law is not enough."
+    ],
+    "misuse": {
+      "sentence": "The postman delivered the letter of the law.",
+      "why": "It means the strict wording."
+    },
+    "topics": [
+      "law"
+    ]
+  },
+  {
+    "id": "v-idm-smoking-gun",
+    "term": "smoking gun",
+    "category": "idiom",
+    "level": "C2",
+    "translation": "prueba irrefutable",
+    "definition": "Clear evidence of a crime.",
+    "examples": [
+      "The email was the smoking gun.",
+      "Investigators found no smoking gun."
+    ],
+    "misuse": {
+      "sentence": "The smoking gun was a cigarette.",
+      "why": "It means decisive proof."
+    },
+    "topics": [
+      "law"
+    ]
+  },
+  {
+    "id": "v-idm-bend-the-rules",
+    "term": "bend the rules",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "saltarse un poco las normas",
+    "definition": "To break rules a little.",
+    "examples": [
+      "Can you bend the rules just once?",
+      "We can't bend the rules for anyone."
+    ],
+    "misuse": {
+      "sentence": "He bends the rules with a hammer.",
+      "why": "It means to be flexible with rules."
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-idm-take-the-law-into-ones-own-hands",
+    "term": "take the law into one's own hands",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "tomarse la justicia por su mano",
+    "definition": "To punish someone without the legal system.",
+    "examples": [
+      "Villagers took the law into their own hands.",
+      "Don't take the law into your own hands."
+    ],
+    "misuse": {
+      "sentence": "The judge took the law into his own hands and read it.",
+      "why": "It means vigilantism."
+    },
+    "topics": [
+      "law",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-idm-lay-down-the-law",
+    "term": "lay down the law",
+    "category": "idiom",
+    "level": "C2",
+    "translation": "imponer su autoridad",
+    "definition": "To tell people firmly what to do.",
+    "examples": [
+      "Dad laid down the law about phones.",
+      "The new boss laid down the law."
+    ],
+    "misuse": {
+      "sentence": "The parliament laid down the law on the table.",
+      "why": "It means give firm orders."
+    },
+    "topics": [
+      "relationships",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-idm-the-jury-is-still-out",
+    "term": "the jury is still out",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "aún no está claro",
+    "definition": "People haven't decided yet.",
+    "examples": [
+      "The jury is still out on remote work.",
+      "The jury is still out on the new rules."
+    ],
+    "misuse": {
+      "sentence": "The jury is still out of the courtroom having lunch.",
+      "why": "It means undecided."
+    },
+    "topics": [
+      "society-politics",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-idm-fresh-pair-of-eyes",
+    "term": "fresh pair of eyes",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "una mirada nueva",
+    "definition": "Someone new who sees things differently.",
+    "examples": [
+      "We need a fresh pair of eyes on this.",
+      "A fresh pair of eyes caught the error."
+    ],
+    "misuse": {
+      "sentence": "The optician gave me a fresh pair of eyes.",
+      "why": "It means a new reviewer."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-idm-get-a-word-in-edgeways",
+    "term": "get a word in edgeways",
+    "category": "idiom",
+    "level": "C2",
+    "translation": "meter baza",
+    "definition": "To manage to speak when others talk a lot.",
+    "examples": [
+      "I couldn't get a word in edgeways.",
+      "She talks so much nobody gets a word in edgeways."
+    ],
+    "misuse": {
+      "sentence": "He got a word in edgeways on the dictionary page.",
+      "why": "It means manage to speak."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-idm-talk-shop",
+    "term": "talk shop",
+    "category": "idiom",
+    "level": "C2",
+    "translation": "hablar del trabajo",
+    "definition": "To talk about work in social situations.",
+    "examples": [
+      "Let's not talk shop at dinner.",
+      "Lawyers always talk shop."
+    ],
+    "misuse": {
+      "sentence": "Let's talk shop: what are you buying at the supermarket?",
+      "why": "Talking shop means talking about your work, not shopping."
+    },
+    "topics": [
+      "work-business",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-idm-touch-a-nerve",
+    "term": "touch a nerve",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "tocar un punto sensible",
+    "definition": "To upset someone by mentioning a sensitive subject.",
+    "examples": [
+      "The question touched a nerve.",
+      "His comment touched a raw nerve."
+    ],
+    "misuse": {
+      "sentence": "The question touched a nerve, so she answered calmly and happily.",
+      "why": "Touching a nerve means upsetting someone."
+    },
+    "topics": [
+      "emotions-character",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-idm-walk-on-eggshells",
+    "term": "walk on eggshells",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "ir con pies de plomo",
+    "definition": "To be very careful not to upset someone.",
+    "examples": [
+      "We walk on eggshells around him.",
+      "I'm tired of walking on eggshells."
+    ],
+    "misuse": {
+      "sentence": "The chef walked on eggshells in the kitchen.",
+      "why": "It means be careful."
+    },
+    "topics": [
+      "relationships",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-idm-bury-the-hatchet",
+    "term": "bury the hatchet",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "hacer las paces",
+    "definition": "To end a disagreement.",
+    "examples": [
+      "They finally buried the hatchet.",
+      "Let's bury the hatchet."
+    ],
+    "misuse": {
+      "sentence": "They buried the hatchet and started fighting again.",
+      "why": "Burying the hatchet means ending a quarrel."
+    },
+    "topics": [
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-idm-clear-the-air",
+    "term": "clear the air",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "aclarar las cosas",
+    "definition": "To talk openly to remove tension.",
+    "examples": [
+      "We need a meeting to clear the air.",
+      "The talk cleared the air."
+    ],
+    "misuse": {
+      "sentence": "We had a meeting to clear the air and it made the tension worse.",
+      "why": "Clearing the air means removing tension."
+    },
+    "topics": [
+      "relationships",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-idm-go-downhill",
+    "term": "go downhill",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "ir cuesta abajo, empeorar",
+    "definition": "To get worse.",
+    "examples": [
+      "His health went downhill after the accident.",
+      "The service has gone downhill."
+    ],
+    "misuse": {
+      "sentence": "His health is going downhill: he feels better every day.",
+      "why": "Going downhill means getting worse."
+    },
+    "topics": [
+      "health",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-idm-a-far-cry-from",
+    "term": "a far cry from",
+    "category": "idiom",
+    "level": "C2",
+    "translation": "muy distinto de",
+    "definition": "Very different from.",
+    "examples": [
+      "This is a far cry from what we agreed.",
+      "The office is a far cry from our old one."
+    ],
+    "misuse": {
+      "sentence": "There's a far cry from the baby in the next room.",
+      "why": "It means very different."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-idm-jump-the-gun",
+    "term": "jump the gun",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "precipitarse",
+    "definition": "To do something too early.",
+    "examples": [
+      "Let's not jump the gun.",
+      "The press jumped the gun."
+    ],
+    "misuse": {
+      "sentence": "We jumped the gun and waited until everything was ready.",
+      "why": "Jumping the gun means acting too early."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-idm-make-a-mountain-out-of-a-molehill",
+    "term": "make a mountain out of a molehill",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "hacer una montaña de un grano de arena",
+    "definition": "To make a small problem seem big.",
+    "examples": [
+      "Don't make a mountain out of a molehill.",
+      "He makes a mountain out of a molehill."
+    ],
+    "misuse": {
+      "sentence": "The builders made a mountain out of a molehill with sand.",
+      "why": "It means exaggerate."
+    },
+    "topics": [
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-idm-not-ones-cup-of-tea",
+    "term": "not one's cup of tea",
+    "category": "idiom",
+    "level": "B2",
+    "translation": "no ser lo suyo",
+    "definition": "Not something you like.",
+    "examples": [
+      "Opera is not my cup of tea.",
+      "Golf is not his cup of tea."
+    ],
+    "misuse": {
+      "sentence": "This is not my cup of tea, mine has sugar.",
+      "why": "It means not liked."
+    },
+    "topics": [
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-idm-on-the-ball",
+    "term": "on the ball",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "despierto, atento",
+    "definition": "Quick to understand and react.",
+    "examples": [
+      "She's really on the ball.",
+      "You need to be on the ball."
+    ],
+    "misuse": {
+      "sentence": "He's really on the ball: he forgot the meeting again.",
+      "why": "On the ball means alert and quick."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-idm-out-of-the-blue",
+    "term": "out of the blue",
+    "category": "idiom",
+    "level": "B2",
+    "translation": "de repente, sin avisar",
+    "definition": "Unexpectedly.",
+    "examples": [
+      "He called out of the blue.",
+      "The offer came out of the blue."
+    ],
+    "misuse": {
+      "sentence": "He called out of the blue, as he does every evening at seven.",
+      "why": "Out of the blue means unexpectedly."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-idm-over-the-moon",
+    "term": "over the moon",
+    "category": "idiom",
+    "level": "B2",
+    "translation": "encantado, en el séptimo cielo",
+    "definition": "Very happy.",
+    "examples": [
+      "She was over the moon about the job.",
+      "We're over the moon."
+    ],
+    "misuse": {
+      "sentence": "She was over the moon when she failed the exam.",
+      "why": "Over the moon means extremely happy."
+    },
+    "topics": [
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-idm-pay-through-the-nose",
+    "term": "pay through the nose",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "pagar un dineral",
+    "definition": "To pay too much.",
+    "examples": [
+      "We paid through the nose for tickets.",
+      "You'll pay through the nose in summer."
+    ],
+    "misuse": {
+      "sentence": "He paid through the nose because he has a cold.",
+      "why": "It means pay too much."
+    },
+    "topics": [
+      "money"
+    ]
+  },
+  {
+    "id": "v-idm-put-ones-foot-down",
+    "term": "put one's foot down",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "plantarse, imponerse",
+    "definition": "To be firm about something.",
+    "examples": [
+      "I put my foot down about overtime.",
+      "Mum put her foot down."
+    ],
+    "misuse": {
+      "sentence": "She put her foot down and let the kids do whatever they wanted.",
+      "why": "Putting your foot down means being firm."
+    },
+    "topics": [
+      "relationships",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-idm-put-ones-foot-in-it",
+    "term": "put one's foot in it",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "meter la pata",
+    "definition": "To say something embarrassing by mistake.",
+    "examples": [
+      "I put my foot in it by mentioning his ex.",
+      "You really put your foot in it."
+    ],
+    "misuse": {
+      "sentence": "I put my foot in it, the shoe.",
+      "why": "It means make a social mistake."
+    },
+    "topics": [
+      "relationships",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-idm-the-last-straw",
+    "term": "the last straw",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "la gota que colma el vaso",
+    "definition": "The final problem that makes you give up.",
+    "examples": [
+      "That was the last straw.",
+      "The delay was the last straw."
+    ],
+    "misuse": {
+      "sentence": "That was the last straw, so I'll give him another chance.",
+      "why": "The last straw is the final problem that makes you stop accepting things."
+    },
+    "topics": [
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-idm-recipe-for-disaster",
+    "term": "recipe for disaster",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "receta para el desastre",
+    "definition": "Something likely to go badly.",
+    "examples": [
+      "No plan is a recipe for disaster.",
+      "It's a recipe for disaster."
+    ],
+    "misuse": {
+      "sentence": "My grandmother's recipe for disaster is a cake.",
+      "why": "It means something likely to fail."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-idm-ring-a-bell",
+    "term": "ring a bell",
+    "category": "idiom",
+    "level": "B2",
+    "translation": "sonar (de algo)",
+    "definition": "To seem familiar.",
+    "examples": [
+      "His name rings a bell.",
+      "Does this ring a bell?"
+    ],
+    "misuse": {
+      "sentence": "His name rings a bell; I've never heard it before.",
+      "why": "Ringing a bell means sounding familiar."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-idm-sore-point",
+    "term": "sore point",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "tema delicado",
+    "definition": "A subject that upsets someone.",
+    "examples": [
+      "Money is a sore point.",
+      "Don't mention it, it's a sore point."
+    ],
+    "misuse": {
+      "sentence": "I have a sore point on my knee.",
+      "why": "It means sensitive subject."
+    },
+    "topics": [
+      "relationships",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-idm-stick-ones-neck-out",
+    "term": "stick one's neck out",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "arriesgarse",
+    "definition": "To take a risk by saying or doing something.",
+    "examples": [
+      "She always sticks her neck out for her team.",
+      "I'll stick my neck out and say yes."
+    ],
+    "misuse": {
+      "sentence": "He never takes risks; he always sticks his neck out.",
+      "why": "Sticking your neck out means taking a risk."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-idm-take-a-back-seat",
+    "term": "take a back seat",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "pasar a un segundo plano",
+    "definition": "To take a less active role.",
+    "examples": [
+      "I'll take a back seat in this case.",
+      "He's taking a back seat now."
+    ],
+    "misuse": {
+      "sentence": "She'll take a back seat and lead every meeting.",
+      "why": "Taking a back seat means being less involved."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-idm-turn-a-blind-eye",
+    "term": "turn a blind eye",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "hacer la vista gorda",
+    "definition": "To ignore wrongdoing deliberately.",
+    "examples": [
+      "The manager turned a blind eye.",
+      "Don't turn a blind eye to fraud."
+    ],
+    "misuse": {
+      "sentence": "The auditor turned a blind eye and reported every error.",
+      "why": "Turning a blind eye means ignoring wrongdoing."
+    },
+    "topics": [
+      "law",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-idm-up-to-scratch",
+    "term": "up to scratch",
+    "category": "idiom",
+    "level": "C2",
+    "translation": "a la altura",
+    "definition": "Good enough.",
+    "examples": [
+      "The work isn't up to scratch.",
+      "Get it up to scratch."
+    ],
+    "misuse": {
+      "sentence": "The cat is up to scratch the sofa.",
+      "why": "It means satisfactory."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-idm-water-under-the-bridge",
+    "term": "water under the bridge",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "agua pasada",
+    "definition": "Something in the past that doesn't matter anymore.",
+    "examples": [
+      "Our fight is water under the bridge.",
+      "That's water under the bridge."
+    ],
+    "misuse": {
+      "sentence": "It's water under the bridge, I'm still furious about it.",
+      "why": "Water under the bridge means it no longer matters."
+    },
+    "topics": [
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-idm-with-flying-colours",
+    "term": "with flying colours",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "con nota, brillantemente",
+    "definition": "Very successfully.",
+    "examples": [
+      "She passed with flying colours.",
+      "He passed the test with flying colours."
+    ],
+    "misuse": {
+      "sentence": "He failed with flying colours.",
+      "why": "With flying colours is used with success (\"pass with flying colours\")."
+    },
+    "topics": [
+      "work-business",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-idm-white-elephant",
+    "term": "white elephant",
+    "category": "idiom",
+    "level": "C2",
+    "translation": "elefante blanco (proyecto caro e inútil)",
+    "definition": "An expensive and useless thing.",
+    "examples": [
+      "The airport is a white elephant.",
+      "The stadium became a white elephant."
+    ],
+    "misuse": {
+      "sentence": "The new metro line is a white elephant: it's full every day and very profitable.",
+      "why": "A white elephant is expensive and useless."
+    },
+    "topics": [
+      "society-politics",
+      "money"
+    ]
+  },
+  {
+    "id": "v-idm-the-writing-is-on-the-wall",
+    "term": "the writing is on the wall",
+    "category": "idiom",
+    "level": "C2",
+    "translation": "se ve venir el desastre",
+    "definition": "Signs that something bad will happen.",
+    "examples": [
+      "The writing is on the wall for the shop.",
+      "The writing is on the wall for diesel cars."
+    ],
+    "misuse": {
+      "sentence": "The writing is on the wall: our sales have never been better.",
+      "why": "The writing is on the wall means failure is coming."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-idm-cut-ones-losses",
+    "term": "cut one's losses",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "cortar por lo sano",
+    "definition": "To stop doing something failing to avoid more loss.",
+    "examples": [
+      "We should cut our losses and sell.",
+      "He cut his losses."
+    ],
+    "misuse": {
+      "sentence": "Cut your losses into pieces.",
+      "why": "It means stop losing."
+    },
+    "topics": [
+      "money",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-idm-in-the-red",
+    "term": "in the red",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "en números rojos",
+    "definition": "Owing money.",
+    "examples": [
+      "The account is in the red.",
+      "The firm is in the red."
+    ],
+    "misuse": {
+      "sentence": "The company is in the red, with record profits.",
+      "why": "In the red means losing money or in debt."
+    },
+    "topics": [
+      "money"
+    ]
+  },
+  {
+    "id": "v-idm-tighten-ones-belt",
+    "term": "tighten one's belt",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "apretarse el cinturón",
+    "definition": "To spend less money.",
+    "examples": [
+      "We need to tighten our belts.",
+      "Families tightened their belts."
+    ],
+    "misuse": {
+      "sentence": "We won the lottery, so we can tighten our belts and buy a yacht.",
+      "why": "Tightening your belt means spending less."
+    },
+    "topics": [
+      "money"
+    ]
+  },
+  {
+    "id": "v-idm-golden-handshake",
+    "term": "golden handshake",
+    "category": "idiom",
+    "level": "C2",
+    "translation": "indemnización generosa por despido",
+    "definition": "A large payment when someone leaves a job.",
+    "examples": [
+      "The CEO got a golden handshake.",
+      "They offered a golden handshake."
+    ],
+    "misuse": {
+      "sentence": "He got a golden handshake on his first day at work.",
+      "why": "A golden handshake is paid when someone leaves a job."
+    },
+    "topics": [
+      "work-business",
+      "money"
+    ]
+  },
+  {
+    "id": "v-idm-cash-cow",
+    "term": "cash cow",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "vaca lechera (fuente segura de ingresos)",
+    "definition": "A product that makes steady money.",
+    "examples": [
+      "The app is a cash cow.",
+      "The magazine was a cash cow."
+    ],
+    "misuse": {
+      "sentence": "The product is a cash cow; it loses money every month.",
+      "why": "A cash cow makes steady profit."
+    },
+    "topics": [
+      "work-business",
+      "money"
+    ]
+  },
+  {
+    "id": "v-idm-foot-the-bill",
+    "term": "foot the bill",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "pagar la cuenta, correr con los gastos",
+    "definition": "To pay for something.",
+    "examples": [
+      "Who will foot the bill?",
+      "Taxpayers foot the bill."
+    ],
+    "misuse": {
+      "sentence": "He footed the bill to the waiter with his foot.",
+      "why": "It means pay."
+    },
+    "topics": [
+      "money"
+    ]
+  },
+  {
+    "id": "v-idm-ballpark-figure",
+    "term": "ballpark figure",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "cifra aproximada",
+    "definition": "A rough estimate.",
+    "examples": [
+      "Give me a ballpark figure.",
+      "A ballpark figure is fine."
+    ],
+    "misuse": {
+      "sentence": "I need a ballpark figure, accurate to the cent.",
+      "why": "A ballpark figure is a rough estimate."
+    },
+    "topics": [
+      "money",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-idm-the-lions-share",
+    "term": "the lion's share",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "la parte del león",
+    "definition": "The largest part.",
+    "examples": [
+      "He took the lion's share of the profits.",
+      "The lion's share goes to tax."
+    ],
+    "misuse": {
+      "sentence": "He got the lion's share: just 2% of the profits.",
+      "why": "The lion's share is the largest part."
+    },
+    "topics": [
+      "money"
+    ]
+  },
+  {
+    "id": "v-idm-nest-egg",
+    "term": "nest egg",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "ahorros, colchón",
+    "definition": "Money saved for the future.",
+    "examples": [
+      "They have a nice nest egg.",
+      "Don't touch your nest egg."
+    ],
+    "misuse": {
+      "sentence": "Our nest egg is a pile of debts.",
+      "why": "A nest egg is money saved."
+    },
+    "topics": [
+      "money"
+    ]
+  },
+  {
+    "id": "v-idm-on-a-shoestring",
+    "term": "on a shoestring",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "con muy poco presupuesto",
+    "definition": "With very little money.",
+    "examples": [
+      "They started on a shoestring.",
+      "We travelled on a shoestring."
+    ],
+    "misuse": {
+      "sentence": "They made the film on a shoestring with a budget of 200 million.",
+      "why": "On a shoestring means with very little money."
+    },
+    "topics": [
+      "money",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-idm-break-the-bank",
+    "term": "break the bank",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "arruinarse",
+    "definition": "To cost too much.",
+    "examples": [
+      "A coffee won't break the bank.",
+      "Don't break the bank."
+    ],
+    "misuse": {
+      "sentence": "A ten-cent sweet will break the bank.",
+      "why": "Breaking the bank means costing too much."
+    },
+    "topics": [
+      "money"
+    ]
+  },
+  {
+    "id": "v-idm-at-loggerheads",
+    "term": "at loggerheads",
+    "category": "idiom",
+    "level": "C2",
+    "translation": "enfrentados",
+    "definition": "In strong disagreement.",
+    "examples": [
+      "The partners are at loggerheads.",
+      "They've been at loggerheads for years."
+    ],
+    "misuse": {
+      "sentence": "The partners are at loggerheads: they agree on everything.",
+      "why": "At loggerheads means strongly disagreeing."
+    },
+    "topics": [
+      "relationships",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-idm-bad-blood",
+    "term": "bad blood",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "resentimiento, mala sangre",
+    "definition": "Bad feeling between people.",
+    "examples": [
+      "There's bad blood between the brothers.",
+      "Bad blood remained."
+    ],
+    "misuse": {
+      "sentence": "There's bad blood between them; they're best friends.",
+      "why": "Bad blood means hostility."
+    },
+    "topics": [
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-idm-on-the-rocks",
+    "term": "on the rocks",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "en crisis",
+    "definition": "In trouble, likely to fail.",
+    "examples": [
+      "Their marriage is on the rocks.",
+      "The deal is on the rocks."
+    ],
+    "misuse": {
+      "sentence": "Their marriage is on the rocks, so they're celebrating how happy they are.",
+      "why": "On the rocks means in serious trouble."
+    },
+    "topics": [
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-idm-head-over-heels",
+    "term": "head over heels",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "perdidamente enamorado",
+    "definition": "Completely in love.",
+    "examples": [
+      "He's head over heels in love.",
+      "She fell head over heels for him."
+    ],
+    "misuse": {
+      "sentence": "She was head over heels in hate with her boss.",
+      "why": "Head over heels is used for love, not hate."
+    },
+    "topics": [
+      "relationships",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-idm-get-on-like-a-house-on-fire",
+    "term": "get on like a house on fire",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "llevarse de maravilla",
+    "definition": "To like each other very much.",
+    "examples": [
+      "They get on like a house on fire.",
+      "We got on like a house on fire."
+    ],
+    "misuse": {
+      "sentence": "Call the fire brigade, we get on like a house on fire.",
+      "why": "It means get along very well."
+    },
+    "topics": [
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-idm-the-apple-of-ones-eye",
+    "term": "the apple of one's eye",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "la niña de sus ojos",
+    "definition": "Someone you love very much.",
+    "examples": [
+      "She's the apple of his eye.",
+      "The baby is the apple of her eye."
+    ],
+    "misuse": {
+      "sentence": "He had the apple of his eye removed.",
+      "why": "It means a loved person."
+    },
+    "topics": [
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-idm-a-shoulder-to-cry-on",
+    "term": "a shoulder to cry on",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "un hombro en el que llorar",
+    "definition": "Someone who listens to your problems.",
+    "examples": [
+      "She's always a shoulder to cry on.",
+      "I need a shoulder to cry on."
+    ],
+    "misuse": {
+      "sentence": "My shoulder to cry on hurts after the gym.",
+      "why": "It means emotional support."
+    },
+    "topics": [
+      "relationships",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-idm-bite-ones-tongue",
+    "term": "bite one's tongue",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "morderse la lengua",
+    "definition": "To stop yourself from saying something.",
+    "examples": [
+      "I had to bite my tongue.",
+      "Bite your tongue."
+    ],
+    "misuse": {
+      "sentence": "I bit my tongue and told him exactly what I thought.",
+      "why": "Biting your tongue means staying silent."
+    },
+    "topics": [
+      "communication",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-idm-a-chip-on-ones-shoulder",
+    "term": "a chip on one's shoulder",
+    "category": "idiom",
+    "level": "C2",
+    "translation": "resentimiento, complejo",
+    "definition": "A feeling of resentment about being treated unfairly.",
+    "examples": [
+      "He has a chip on his shoulder about his school.",
+      "She has a chip on her shoulder."
+    ],
+    "misuse": {
+      "sentence": "He has a chip on his shoulder: he's relaxed and happy about his past.",
+      "why": "A chip on your shoulder is lasting resentment."
+    },
+    "topics": [
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-idm-at-the-end-of-ones-tether",
+    "term": "at the end of one's tether",
+    "category": "idiom",
+    "level": "C2",
+    "translation": "al límite de la paciencia",
+    "definition": "Unable to cope any more.",
+    "examples": [
+      "I'm at the end of my tether.",
+      "She was at the end of her tether."
+    ],
+    "misuse": {
+      "sentence": "I'm at the end of my tether: I feel calm and patient.",
+      "why": "At the end of your tether means unable to cope any more."
+    },
+    "topics": [
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-idm-down-in-the-dumps",
+    "term": "down in the dumps",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "deprimido, de bajón",
+    "definition": "Sad.",
+    "examples": [
+      "He's down in the dumps.",
+      "I'm a bit down in the dumps."
+    ],
+    "misuse": {
+      "sentence": "He's down in the dumps because he won the lottery.",
+      "why": "Down in the dumps means sad."
+    },
+    "topics": [
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-idm-on-cloud-nine",
+    "term": "on cloud nine",
+    "category": "idiom",
+    "level": "B2",
+    "translation": "en una nube",
+    "definition": "Extremely happy.",
+    "examples": [
+      "I've been on cloud nine all week.",
+      "She's on cloud nine."
+    ],
+    "misuse": {
+      "sentence": "I'm on cloud nine since I lost my job.",
+      "why": "On cloud nine means extremely happy."
+    },
+    "topics": [
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-idm-keep-a-stiff-upper-lip",
+    "term": "keep a stiff upper lip",
+    "category": "idiom",
+    "level": "C2",
+    "translation": "no mostrar las emociones",
+    "definition": "To hide your feelings in difficulty.",
+    "examples": [
+      "He kept a stiff upper lip.",
+      "Keep a stiff upper lip."
+    ],
+    "misuse": {
+      "sentence": "After the dentist I kept a stiff upper lip because of the injection.",
+      "why": "It means hide emotions."
+    },
+    "topics": [
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-idm-as-fit-as-a-fiddle",
+    "term": "as fit as a fiddle",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "sano como una manzana",
+    "definition": "Very healthy.",
+    "examples": [
+      "Grandpa is as fit as a fiddle.",
+      "I feel as fit as a fiddle."
+    ],
+    "misuse": {
+      "sentence": "He's as fit as a fiddle: he's in hospital with flu.",
+      "why": "As fit as a fiddle means very healthy."
+    },
+    "topics": [
+      "health"
+    ]
+  },
+  {
+    "id": "v-idm-on-the-mend",
+    "term": "on the mend",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "recuperándose",
+    "definition": "Getting better after illness.",
+    "examples": [
+      "She's on the mend.",
+      "He's on the mend now."
+    ],
+    "misuse": {
+      "sentence": "He's on the mend: the doctors say he's getting worse.",
+      "why": "On the mend means recovering."
+    },
+    "topics": [
+      "health"
+    ]
+  },
+  {
+    "id": "v-idm-a-clean-bill-of-health",
+    "term": "a clean bill of health",
+    "category": "idiom",
+    "level": "C2",
+    "translation": "el visto bueno (médico o de una inspección)",
+    "definition": "Confirmation that someone is healthy or something is fine.",
+    "examples": [
+      "The doctor gave him a clean bill of health.",
+      "Auditors gave the firm a clean bill of health."
+    ],
+    "misuse": {
+      "sentence": "The restaurant gave me a clean bill of health after dinner.",
+      "why": "It means confirmation of health."
+    },
+    "topics": [
+      "health",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-idm-a-bitter-pill-to-swallow",
+    "term": "a bitter pill to swallow",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "un trago amargo",
+    "definition": "Something unpleasant to accept.",
+    "examples": [
+      "Losing was a bitter pill to swallow.",
+      "It's a bitter pill to swallow."
+    ],
+    "misuse": {
+      "sentence": "Winning the cup was a bitter pill to swallow.",
+      "why": "A bitter pill to swallow is something unpleasant to accept."
+    },
+    "topics": [
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-idm-back-on-ones-feet",
+    "term": "back on one's feet",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "recuperado, de nuevo en pie",
+    "definition": "Recovered.",
+    "examples": [
+      "He's back on his feet.",
+      "We'll get the firm back on its feet."
+    ],
+    "misuse": {
+      "sentence": "He's back on his feet, although he's still in a coma.",
+      "why": "Back on your feet means recovered."
+    },
+    "topics": [
+      "health",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-idm-at-deaths-door",
+    "term": "at death's door",
+    "category": "idiom",
+    "level": "C2",
+    "translation": "a las puertas de la muerte",
+    "definition": "Very ill.",
+    "examples": [
+      "He was at death's door last year.",
+      "She was at death's door."
+    ],
+    "misuse": {
+      "sentence": "We knocked at death's door, the house of Mr Death.",
+      "why": "It means seriously ill."
+    },
+    "topics": [
+      "health"
+    ]
+  },
+  {
+    "id": "v-idm-off-the-beaten-track",
+    "term": "off the beaten track",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "apartado, fuera de las rutas turísticas",
+    "definition": "Far from busy places.",
+    "examples": [
+      "The village is off the beaten track.",
+      "We like hotels off the beaten track."
+    ],
+    "misuse": {
+      "sentence": "The hotel is off the beaten track, right in the busy city centre.",
+      "why": "Off the beaten track means remote and quiet."
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-idm-hit-the-road",
+    "term": "hit the road",
+    "category": "idiom",
+    "level": "B2",
+    "translation": "ponerse en camino",
+    "definition": "To leave on a journey.",
+    "examples": [
+      "Let's hit the road.",
+      "We hit the road at dawn."
+    ],
+    "misuse": {
+      "sentence": "Let's hit the road: I'm staying at home tonight.",
+      "why": "Hitting the road means leaving on a journey."
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-idm-live-out-of-a-suitcase",
+    "term": "live out of a suitcase",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "vivir con la maleta a cuestas",
+    "definition": "To travel a lot without staying long.",
+    "examples": [
+      "I live out of a suitcase for work.",
+      "She lives out of a suitcase."
+    ],
+    "misuse": {
+      "sentence": "I live out of a suitcase: I haven't left my town in ten years.",
+      "why": "Living out of a suitcase means travelling constantly."
+    },
+    "topics": [
+      "travel-daily-life",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-idm-itchy-feet",
+    "term": "itchy feet",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "ganas de viajar",
+    "definition": "A desire to travel or move.",
+    "examples": [
+      "I've got itchy feet again.",
+      "He gets itchy feet every summer."
+    ],
+    "misuse": {
+      "sentence": "I've got itchy feet, so I'll stay at home for years.",
+      "why": "Itchy feet means wanting to travel."
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-idm-a-stones-throw",
+    "term": "a stone's throw",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "a un paso, muy cerca",
+    "definition": "A very short distance.",
+    "examples": [
+      "The hotel is a stone's throw from the beach.",
+      "We live a stone's throw away."
+    ],
+    "misuse": {
+      "sentence": "The beach is a stone's throw away, about two hours by car.",
+      "why": "A stone's throw is a very short distance."
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-idm-in-the-middle-of-nowhere",
+    "term": "in the middle of nowhere",
+    "category": "idiom",
+    "level": "B2",
+    "translation": "en medio de la nada",
+    "definition": "Far from towns.",
+    "examples": [
+      "The house is in the middle of nowhere.",
+      "We broke down in the middle of nowhere."
+    ],
+    "misuse": {
+      "sentence": "I'm in the middle of nowhere, the middle seat.",
+      "why": "It means remote."
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-idm-ahead-of-the-curve",
+    "term": "ahead of the curve",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "adelantado, a la vanguardia",
+    "definition": "More advanced than others.",
+    "examples": [
+      "The firm is ahead of the curve on AI.",
+      "Stay ahead of the curve."
+    ],
+    "misuse": {
+      "sentence": "Our old fax machines keep us ahead of the curve.",
+      "why": "Ahead of the curve means more advanced than others."
+    },
+    "topics": [
+      "technology",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-idm-behind-the-times",
+    "term": "behind the times",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "anticuado",
+    "definition": "Old-fashioned.",
+    "examples": [
+      "The law is behind the times.",
+      "He's a bit behind the times."
+    ],
+    "misuse": {
+      "sentence": "The clock is behind the times by five minutes.",
+      "why": "It means old-fashioned."
+    },
+    "topics": [
+      "technology",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-idm-state-of-the-art",
+    "term": "state of the art",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "de última generación",
+    "definition": "Using the newest technology.",
+    "examples": [
+      "The lab is state of the art.",
+      "Their software is state of the art."
+    ],
+    "misuse": {
+      "sentence": "Our computers from the 1980s are state of the art.",
+      "why": "State of the art means the newest technology."
+    },
+    "topics": [
+      "technology"
+    ]
+  },
+  {
+    "id": "v-idm-pull-the-plug",
+    "term": "pull the plug",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "cancelar, poner fin",
+    "definition": "To stop something.",
+    "examples": [
+      "The bank pulled the plug on the project.",
+      "They'll pull the plug."
+    ],
+    "misuse": {
+      "sentence": "Let's pull the plug on the project and give it more money.",
+      "why": "Pulling the plug means stopping something."
+    },
+    "topics": [
+      "technology",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-idm-reinvent-the-wheel",
+    "term": "reinvent the wheel",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "reinventar la rueda",
+    "definition": "To waste time making something that already exists.",
+    "examples": [
+      "Don't reinvent the wheel.",
+      "We needn't reinvent the wheel."
+    ],
+    "misuse": {
+      "sentence": "Let's reinvent the wheel and use the template we already have.",
+      "why": "Reinventing the wheel means making from scratch what already exists."
+    },
+    "topics": [
+      "technology",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-idm-at-the-cutting-edge",
+    "term": "at the cutting edge",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "a la vanguardia",
+    "definition": "At the most advanced stage.",
+    "examples": [
+      "They're at the cutting edge of research.",
+      "A firm at the cutting edge."
+    ],
+    "misuse": {
+      "sentence": "Our typewriters put us at the cutting edge of technology.",
+      "why": "At the cutting edge means the most advanced."
+    },
+    "topics": [
+      "technology"
+    ]
+  },
+  {
+    "id": "v-idm-get-ones-wires-crossed",
+    "term": "get one's wires crossed",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "malinterpretarse",
+    "definition": "To misunderstand each other.",
+    "examples": [
+      "We got our wires crossed about the date.",
+      "I think we got our wires crossed."
+    ],
+    "misuse": {
+      "sentence": "We got our wires crossed, so we understood each other perfectly.",
+      "why": "Getting your wires crossed means misunderstanding each other."
+    },
+    "topics": [
+      "communication",
+      "technology"
+    ]
+  },
+  {
+    "id": "v-idm-on-the-blink",
+    "term": "on the blink",
+    "category": "idiom",
+    "level": "C2",
+    "translation": "estropeado, fallando",
+    "definition": "Not working properly.",
+    "examples": [
+      "The printer is on the blink.",
+      "The TV's on the blink."
+    ],
+    "misuse": {
+      "sentence": "She's on the blink, she has a twitch.",
+      "why": "It means faulty."
+    },
+    "topics": [
+      "technology"
+    ]
+  },
+  {
+    "id": "v-idm-go-haywire",
+    "term": "go haywire",
+    "category": "idiom",
+    "level": "C2",
+    "translation": "volverse loco, descontrolarse",
+    "definition": "To stop working normally.",
+    "examples": [
+      "The computer went haywire.",
+      "The markets went haywire."
+    ],
+    "misuse": {
+      "sentence": "The farmer went haywire with his hay.",
+      "why": "It means malfunction."
+    },
+    "topics": [
+      "technology"
+    ]
+  }
+]

@@ -26,9 +26,9 @@ describe("vocabulary bank", () => {
     expect(count((e) => e.category === "legal")).toBeGreaterThanOrEqual(190);
     expect(count((e) => e.category === "legal" && ["ma", "contracts", "corporate"].includes(e.legalArea ?? ""))).toBeGreaterThanOrEqual(130);
     expect(count((e) => e.category === "phrasal-verb")).toBeGreaterThanOrEqual(180);
-    expect(count((e) => e.category === "false-friend")).toBeGreaterThanOrEqual(55);
+    expect(count((e) => e.category === "false-friend")).toBeGreaterThanOrEqual(90);
     expect(count((e) => e.category === "collocation")).toBeGreaterThanOrEqual(150);
-    expect(count((e) => e.category === "idiom")).toBeGreaterThanOrEqual(35);
+    expect(count((e) => e.category === "idiom")).toBeGreaterThanOrEqual(90);
     expect(count((e) => e.category === "linking-formal")).toBeGreaterThanOrEqual(25);
     expect(count((e) => e.category === "general-c1")).toBeGreaterThanOrEqual(25);
   });
