@@ -1,1 +1,1088 @@
-[]
+[
+  {
+    "id": "v-ff-actual",
+    "term": "actual",
+    "category": "false-friend",
+    "level": "B2",
+    "translation": "real / verdadero",
+    "definition": "Real or existing in fact, as opposed to what was expected or estimated.",
+    "examples": [
+      "The actual cost was twice the estimate.",
+      "Those were his actual words."
+    ],
+    "notes": "Spanish \"actual\" = current.",
+    "misuse": {
+      "sentence": "The actual government was elected in 2023.",
+      "why": "Actual means real, not current; for \"actual\" in Spanish use \"current\" or \"present\"."
+    }
+  },
+  {
+    "id": "v-ff-eventually",
+    "term": "eventually",
+    "category": "false-friend",
+    "level": "B2",
+    "translation": "finalmente / al final",
+    "definition": "In the end, after a long time or a series of events.",
+    "examples": [
+      "The parties eventually settled after two years.",
+      "He eventually agreed to sign."
+    ],
+    "notes": "Spanish \"eventualmente\" = possibly, occasionally.",
+    "misuse": {
+      "sentence": "Eventually I'll call you, if I have time.",
+      "why": "Eventually means in the end; for \"eventualmente\" (possibly) use \"possibly\" or \"if necessary\"."
+    }
+  },
+  {
+    "id": "v-ff-assist",
+    "term": "assist",
+    "category": "false-friend",
+    "level": "C1",
+    "translation": "ayudar / asistir (a alguien)",
+    "definition": "To help someone do something.",
+    "examples": [
+      "The trainee assisted the partner with the research.",
+      "Can I assist you with the form?"
+    ],
+    "notes": "Spanish \"asistir a\" = attend.",
+    "misuse": {
+      "sentence": "I assisted the conference in Barcelona.",
+      "why": "Assist means help; to be present at an event is \"attend\"."
+    }
+  },
+  {
+    "id": "v-ff-attend",
+    "term": "attend",
+    "category": "false-friend",
+    "level": "B2",
+    "translation": "asistir a (un acto)",
+    "definition": "To be present at an event or place.",
+    "examples": [
+      "Both directors attended the meeting.",
+      "She attends a law course every Tuesday."
+    ],
+    "notes": "Spanish \"atender\" = serve, look after, pay attention.",
+    "misuse": {
+      "sentence": "The shop assistant attended me very kindly.",
+      "why": "Attend means be present at; to serve a customer is \"serve\" or \"help\"; \"attend to\" means deal with."
+    }
+  },
+  {
+    "id": "v-ff-carpet",
+    "term": "carpet",
+    "category": "false-friend",
+    "level": "B2",
+    "translation": "alfombra / moqueta",
+    "definition": "A thick floor covering made of wool or other material.",
+    "examples": [
+      "The new office has grey carpet.",
+      "Don't spill coffee on the carpet."
+    ],
+    "notes": "Spanish \"carpeta\" = folder.",
+    "misuse": {
+      "sentence": "Please put the documents in the blue carpet.",
+      "why": "A carpet covers a floor; a document holder is a \"folder\" or \"file\"."
+    }
+  },
+  {
+    "id": "v-ff-embarrassed",
+    "term": "embarrassed",
+    "category": "false-friend",
+    "level": "B2",
+    "translation": "avergonzado / abochornado",
+    "definition": "Feeling uncomfortable or ashamed, especially in a social situation.",
+    "examples": [
+      "He was embarrassed when he forgot the client's name.",
+      "I felt embarrassed about the mistake."
+    ],
+    "notes": "Spanish \"embarazada\" = pregnant.",
+    "misuse": {
+      "sentence": "My sister is embarrassed and the baby is due in May.",
+      "why": "Embarrassed means ashamed; a woman expecting a baby is \"pregnant\"."
+    }
+  },
+  {
+    "id": "v-ff-library",
+    "term": "library",
+    "category": "false-friend",
+    "level": "B2",
+    "translation": "biblioteca",
+    "definition": "A place where books are kept for people to read or borrow.",
+    "examples": [
+      "The firm's library has every law report since 1900.",
+      "I studied in the university library."
+    ],
+    "notes": "Spanish \"librería\" = bookshop.",
+    "misuse": {
+      "sentence": "I bought a new novel at the library.",
+      "why": "You buy books in a \"bookshop\"; a library lends them."
+    }
+  },
+  {
+    "id": "v-ff-sensible",
+    "term": "sensible",
+    "category": "false-friend",
+    "level": "B2",
+    "translation": "sensato / razonable",
+    "definition": "Having or showing good judgement.",
+    "examples": [
+      "Settling was the sensible decision.",
+      "She gave very sensible advice."
+    ],
+    "notes": "Spanish \"sensible\" = sensitive.",
+    "misuse": {
+      "sentence": "He is very sensible and cries at every film.",
+      "why": "Sensible means reasonable; someone easily moved is \"sensitive\"."
+    }
+  },
+  {
+    "id": "v-ff-sympathetic",
+    "term": "sympathetic",
+    "category": "false-friend",
+    "level": "C1",
+    "translation": "comprensivo / compasivo",
+    "definition": "Showing that you understand and care about someone's problems.",
+    "examples": [
+      "The judge was sympathetic to the claimant's situation.",
+      "My boss was very sympathetic when I was ill."
+    ],
+    "notes": "Spanish \"simpático\" = nice, friendly.",
+    "misuse": {
+      "sentence": "The new associate is very sympathetic; everybody likes him.",
+      "why": "Sympathetic means showing compassion; a pleasant person is \"nice\" or \"likeable\"."
+    }
+  },
+  {
+    "id": "v-ff-realise",
+    "term": "realise",
+    "category": "false-friend",
+    "level": "B2",
+    "translation": "darse cuenta de",
+    "definition": "To become aware of something.",
+    "examples": [
+      "I realised the deadline was the next day.",
+      "Did you realise the clause was missing?"
+    ],
+    "notes": "Spanish \"realizar\" = carry out, hold. US spelling \"realize\".",
+    "misuse": {
+      "sentence": "The firm realised a seminar on tax law.",
+      "why": "Realise means become aware of; to hold an event is \"hold\" or \"organise\"."
+    }
+  },
+  {
+    "id": "v-ff-pretend",
+    "term": "pretend",
+    "category": "false-friend",
+    "level": "B2",
+    "translation": "fingir",
+    "definition": "To behave as if something is true when it is not.",
+    "examples": [
+      "He pretended not to know about the payment.",
+      "Don't pretend you didn't read the email."
+    ],
+    "notes": "Spanish \"pretender\" = intend, try.",
+    "misuse": {
+      "sentence": "I pretend to become a partner in ten years.",
+      "why": "Pretend means fake; to plan or hope is \"intend\" or \"aim\"."
+    }
+  },
+  {
+    "id": "v-ff-record",
+    "term": "record",
+    "category": "false-friend",
+    "level": "B2",
+    "translation": "registro / historial / récord",
+    "definition": "A written or electronic account of facts; or the best performance so far.",
+    "examples": [
+      "Keep a record of every call with the client.",
+      "The company has a clean record."
+    ],
+    "notes": "Spanish \"recordar\" = remember.",
+    "misuse": {
+      "sentence": "I don't record his name; can you tell me?",
+      "why": "Record means keep a written account; to bring to mind is \"remember\"."
+    }
+  },
+  {
+    "id": "v-ff-career",
+    "term": "career",
+    "category": "false-friend",
+    "level": "B2",
+    "translation": "carrera profesional",
+    "definition": "The series of jobs a person has in their working life.",
+    "examples": [
+      "She built her career in arbitration.",
+      "A legal career is demanding."
+    ],
+    "notes": "Spanish \"carrera\" (universitaria) = degree.",
+    "misuse": {
+      "sentence": "I'm studying the career of law at university.",
+      "why": "A career is a professional life; a university course is a \"degree\"."
+    }
+  },
+  {
+    "id": "v-ff-college",
+    "term": "college",
+    "category": "false-friend",
+    "level": "B2",
+    "translation": "universidad / centro de estudios superiores",
+    "definition": "An institution for higher or further education.",
+    "examples": [
+      "He went to college in Boston.",
+      "The College of Law offers evening courses."
+    ],
+    "notes": "Spanish \"colegio\" = school.",
+    "misuse": {
+      "sentence": "My little brother is eight and goes to college every morning.",
+      "why": "College is for adults; a primary or secondary school is \"school\"."
+    }
+  },
+  {
+    "id": "v-ff-commodity",
+    "term": "commodity",
+    "category": "false-friend",
+    "level": "C1",
+    "translation": "materia prima / mercancía",
+    "definition": "A raw material or product that can be bought and sold, such as oil or wheat.",
+    "examples": [
+      "Copper is a commodity traded worldwide.",
+      "Commodity prices fell sharply."
+    ],
+    "notes": "Spanish \"comodidad\" = comfort.",
+    "misuse": {
+      "sentence": "This flat is a real commodity with its big windows.",
+      "why": "A commodity is a tradable product; a comfortable place is \"comfortable\" or has \"comfort\"."
+    }
+  },
+  {
+    "id": "v-ff-compromise",
+    "term": "compromise",
+    "category": "false-friend",
+    "level": "C1",
+    "translation": "término medio / concesión mutua",
+    "definition": "An agreement in which each side gives up part of what it wanted.",
+    "examples": [
+      "The parties reached a compromise on the price.",
+      "A compromise saved the deal."
+    ],
+    "notes": "Spanish \"compromiso\" = commitment, engagement, appointment.",
+    "misuse": {
+      "sentence": "I have a compromise with my client at five o'clock.",
+      "why": "A compromise is a mutual concession; a meeting is an \"appointment\" or \"commitment\"."
+    }
+  },
+  {
+    "id": "v-ff-conductor",
+    "term": "conductor",
+    "category": "false-friend",
+    "level": "C1",
+    "translation": "director de orquesta / revisor",
+    "definition": "A person who directs an orchestra; or who checks tickets on a train or bus.",
+    "examples": [
+      "The conductor checked our tickets.",
+      "The conductor raised his baton."
+    ],
+    "notes": "Spanish \"conductor\" = driver.",
+    "misuse": {
+      "sentence": "The bus conductor parked the bus outside the hotel.",
+      "why": "The person who drives is the \"driver\"; a conductor checks tickets or leads an orchestra."
+    }
+  },
+  {
+    "id": "v-ff-contest",
+    "term": "contest",
+    "category": "false-friend",
+    "level": "C1",
+    "translation": "concurso / impugnar",
+    "definition": "A competition; or (verb) to challenge a decision formally.",
+    "examples": [
+      "The family contested the will.",
+      "She won the writing contest."
+    ],
+    "notes": "Spanish \"contestar\" = answer.",
+    "misuse": {
+      "sentence": "Please contest the phone; it's for you.",
+      "why": "Contest means compete or challenge; to answer is \"answer\" the phone."
+    }
+  },
+  {
+    "id": "v-ff-deception",
+    "term": "deception",
+    "category": "false-friend",
+    "level": "C1",
+    "translation": "engaño",
+    "definition": "The act of making someone believe something that is not true.",
+    "examples": [
+      "He obtained the money by deception.",
+      "The contract was set aside because of deception."
+    ],
+    "notes": "Spanish \"decepción\" = disappointment.",
+    "misuse": {
+      "sentence": "It was a big deception when they didn't offer me the job.",
+      "why": "Deception means trickery; a feeling of let-down is \"disappointment\"."
+    }
+  },
+  {
+    "id": "v-ff-disgust",
+    "term": "disgust",
+    "category": "false-friend",
+    "level": "C1",
+    "translation": "asco / repugnancia",
+    "definition": "A strong feeling of dislike for something unpleasant.",
+    "examples": [
+      "She looked at the photos with disgust.",
+      "The verdict caused public disgust."
+    ],
+    "notes": "Spanish \"disgusto\" = upset, quarrel.",
+    "misuse": {
+      "sentence": "I had a big disgust with my brother yesterday.",
+      "why": "Disgust is revulsion; an argument is a \"row\" or \"quarrel\"."
+    }
+  },
+  {
+    "id": "v-ff-educated",
+    "term": "educated",
+    "category": "false-friend",
+    "level": "B2",
+    "translation": "culto / instruido",
+    "definition": "Having received a good education.",
+    "examples": [
+      "She is a highly educated lawyer.",
+      "An educated guess is better than none."
+    ],
+    "notes": "Spanish \"educado\" = polite.",
+    "misuse": {
+      "sentence": "The child is very educated; he always says thank you.",
+      "why": "Educated refers to schooling; good manners are \"polite\" or \"well-mannered\"."
+    }
+  },
+  {
+    "id": "v-ff-exciting",
+    "term": "exciting",
+    "category": "false-friend",
+    "level": "B2",
+    "translation": "emocionante",
+    "definition": "Making you feel very happy and enthusiastic.",
+    "examples": [
+      "Working on the merger was exciting.",
+      "It's an exciting time for the firm."
+    ],
+    "notes": "Spanish \"excitante\" often has a sexual sense.",
+    "misuse": {
+      "sentence": "That film was very exciting, you know, sexually.",
+      "why": "Exciting means thrilling; for sexual arousal English uses \"arousing\"."
+    }
+  },
+  {
+    "id": "v-ff-fabric",
+    "term": "fabric",
+    "category": "false-friend",
+    "level": "C1",
+    "translation": "tela / tejido",
+    "definition": "Cloth or other material produced by weaving.",
+    "examples": [
+      "The fabric of the chairs is wearing out.",
+      "Silk is a delicate fabric."
+    ],
+    "notes": "Spanish \"fábrica\" = factory.",
+    "misuse": {
+      "sentence": "My father works in a car fabric near Valencia.",
+      "why": "A place that makes goods is a \"factory\"."
+    }
+  },
+  {
+    "id": "v-ff-large",
+    "term": "large",
+    "category": "false-friend",
+    "level": "B2",
+    "translation": "grande",
+    "definition": "Big in size or amount.",
+    "examples": [
+      "The firm has a large office in London.",
+      "A large number of claims were filed."
+    ],
+    "notes": "Spanish \"largo\" = long.",
+    "misuse": {
+      "sentence": "The trial was very large; it lasted three months.",
+      "why": "Large refers to size; for duration use \"long\"."
+    }
+  },
+  {
+    "id": "v-ff-lecture",
+    "term": "lecture",
+    "category": "false-friend",
+    "level": "B2",
+    "translation": "clase magistral / conferencia",
+    "definition": "A formal talk on a subject, especially at university.",
+    "examples": [
+      "The professor gave a lecture on tort law.",
+      "I missed the lecture on Tuesday."
+    ],
+    "notes": "Spanish \"lectura\" = reading.",
+    "misuse": {
+      "sentence": "I love the lecture of novels in the evening.",
+      "why": "A lecture is a talk; the activity of reading is \"reading\"."
+    }
+  },
+  {
+    "id": "v-ff-notice",
+    "term": "notice",
+    "category": "false-friend",
+    "level": "B2",
+    "translation": "aviso / preaviso / darse cuenta",
+    "definition": "A written warning or announcement; or (verb) to see or become aware of something.",
+    "examples": [
+      "The landlord gave three months' notice.",
+      "Did you notice the error in clause 4?"
+    ],
+    "notes": "Spanish \"noticia\" = piece of news.",
+    "misuse": {
+      "sentence": "I watched the notice on TV at nine.",
+      "why": "A notice is a warning or announcement; TV reports are the \"news\"."
+    }
+  },
+  {
+    "id": "v-ff-parents",
+    "term": "parents",
+    "category": "false-friend",
+    "level": "B2",
+    "translation": "padres",
+    "definition": "A person's mother and father.",
+    "examples": [
+      "Her parents are both judges.",
+      "He lives with his parents."
+    ],
+    "notes": "Spanish \"parientes\" = relatives.",
+    "misuse": {
+      "sentence": "All my parents came to the wedding: aunts, uncles and cousins.",
+      "why": "Parents are only mother and father; other family members are \"relatives\"."
+    }
+  },
+  {
+    "id": "v-ff-preservative",
+    "term": "preservative",
+    "category": "false-friend",
+    "level": "C1",
+    "translation": "conservante",
+    "definition": "A substance used to stop food from decaying.",
+    "examples": [
+      "This bread contains no preservatives.",
+      "The label lists the preservatives."
+    ],
+    "notes": "Spanish \"preservativo\" = condom.",
+    "misuse": {
+      "sentence": "Always use a preservative if you want to avoid a pregnancy.",
+      "why": "A preservative keeps food fresh; the contraceptive is a \"condom\"."
+    }
+  },
+  {
+    "id": "v-ff-prevent",
+    "term": "prevent",
+    "category": "false-friend",
+    "level": "B2",
+    "translation": "impedir / evitar",
+    "definition": "To stop something from happening.",
+    "examples": [
+      "The injunction prevented the sale of the shares.",
+      "We must prevent further losses."
+    ],
+    "notes": "Spanish \"prevenir\" = warn (also prevent).",
+    "misuse": {
+      "sentence": "I prevented him that the deadline was Monday.",
+      "why": "Prevent means stop; to give a warning is \"warn\"."
+    }
+  },
+  {
+    "id": "v-ff-quiet",
+    "term": "quiet",
+    "category": "false-friend",
+    "level": "B2",
+    "translation": "tranquilo / silencioso",
+    "definition": "Making little noise; calm.",
+    "examples": [
+      "The library is very quiet.",
+      "Please be quiet during the hearing."
+    ],
+    "notes": "Spanish \"quieto\" = still.",
+    "misuse": {
+      "sentence": "The witness was very quiet and didn't move a muscle.",
+      "why": "Quiet means silent; not moving is \"still\"."
+    }
+  },
+  {
+    "id": "v-ff-relative",
+    "term": "relative",
+    "category": "false-friend",
+    "level": "B2",
+    "translation": "pariente / relativo",
+    "definition": "A member of your family; or (adjective) considered in comparison with something else.",
+    "examples": [
+      "Only relatives may visit him.",
+      "The relative cost of litigation is high."
+    ],
+    "misuse": {
+      "sentence": "The relative of the matter is that we may lose.",
+      "why": "For \"lo relativo a\" use \"regarding\" or \"as regards\"; a relative is a family member."
+    }
+  },
+  {
+    "id": "v-ff-resume",
+    "term": "resume",
+    "category": "false-friend",
+    "level": "C1",
+    "translation": "reanudar",
+    "definition": "To start again after a pause.",
+    "examples": [
+      "The hearing will resume after lunch.",
+      "Talks resumed on Monday."
+    ],
+    "notes": "Spanish \"resumir\" = summarise. Note: a \"résumé\" (US) is a CV.",
+    "misuse": {
+      "sentence": "Can you resume the judgment in two lines?",
+      "why": "Resume means restart; to give the main points is \"summarise\"."
+    }
+  },
+  {
+    "id": "v-ff-rope",
+    "term": "rope",
+    "category": "false-friend",
+    "level": "B2",
+    "translation": "cuerda",
+    "definition": "A thick, strong cord.",
+    "examples": [
+      "The climbers were tied with rope.",
+      "A rope held the boat."
+    ],
+    "notes": "Spanish \"ropa\" = clothes.",
+    "misuse": {
+      "sentence": "I need to wash my rope before the interview.",
+      "why": "Rope is cord; garments are \"clothes\"."
+    }
+  },
+  {
+    "id": "v-ff-success",
+    "term": "success",
+    "category": "false-friend",
+    "level": "B2",
+    "translation": "éxito",
+    "definition": "The achievement of something you wanted.",
+    "examples": [
+      "The merger was a great success.",
+      "Her success in court made her famous."
+    ],
+    "notes": "Spanish \"suceso\" = event, incident.",
+    "misuse": {
+      "sentence": "The success happened at midnight near the station.",
+      "why": "Success is a good result; an incident is an \"event\" or \"incident\"."
+    }
+  },
+  {
+    "id": "v-ff-support",
+    "term": "support",
+    "category": "false-friend",
+    "level": "B2",
+    "translation": "apoyar / respaldar",
+    "definition": "To help or encourage; to hold up.",
+    "examples": [
+      "The board supported the proposal.",
+      "The evidence supports her version."
+    ],
+    "notes": "Spanish \"soportar\" = put up with.",
+    "misuse": {
+      "sentence": "I can't support my neighbour's loud music any more.",
+      "why": "Support means back; to endure is \"stand\" or \"put up with\"."
+    }
+  },
+  {
+    "id": "v-ff-advice",
+    "term": "advice",
+    "category": "false-friend",
+    "level": "B2",
+    "translation": "consejo / asesoramiento",
+    "definition": "An opinion or recommendation about what someone should do.",
+    "examples": [
+      "We need legal advice before signing.",
+      "Her advice was to settle."
+    ],
+    "notes": "Spanish \"aviso\" = notice, warning. \"Advice\" is uncountable.",
+    "misuse": {
+      "sentence": "The bank sent an advice that my card would expire.",
+      "why": "Advice is a recommendation; a notification is a \"notice\" or \"warning\"."
+    }
+  },
+  {
+    "id": "v-ff-argument",
+    "term": "argument",
+    "category": "false-friend",
+    "level": "B2",
+    "translation": "discusión / argumento (razonamiento)",
+    "definition": "A disagreement; or a reason given to support an idea.",
+    "examples": [
+      "The court rejected the claimant's argument.",
+      "They had an argument about money."
+    ],
+    "notes": "Spanish \"argumento\" (de una película) = plot.",
+    "misuse": {
+      "sentence": "The argument of the film is about a lawyer in New York.",
+      "why": "The story of a film is its \"plot\"."
+    }
+  },
+  {
+    "id": "v-ff-casualty",
+    "term": "casualty",
+    "category": "false-friend",
+    "level": "C1",
+    "translation": "víctima / herido",
+    "definition": "A person injured or killed in an accident or war.",
+    "examples": [
+      "There were no casualties in the fire.",
+      "The casualty department was full."
+    ],
+    "notes": "Spanish \"casualidad\" = chance, coincidence.",
+    "misuse": {
+      "sentence": "By casualty, I met my old professor on the train.",
+      "why": "Casualty means a victim; for \"por casualidad\" use \"by chance\"."
+    }
+  },
+  {
+    "id": "v-ff-intend",
+    "term": "intend",
+    "category": "false-friend",
+    "level": "B2",
+    "translation": "tener la intención de",
+    "definition": "To plan to do something.",
+    "examples": [
+      "We intend to appeal.",
+      "The parties intended the clause to be binding."
+    ],
+    "notes": "Spanish \"intentar\" = try.",
+    "misuse": {
+      "sentence": "I intended to open the door, but it was locked.",
+      "why": "Intend means plan; for an attempt use \"tried\"."
+    }
+  },
+  {
+    "id": "v-ff-introduce",
+    "term": "introduce",
+    "category": "false-friend",
+    "level": "B2",
+    "translation": "presentar (a alguien) / introducir (una norma)",
+    "definition": "To present someone to another person; or to bring something into use for the first time.",
+    "examples": [
+      "Let me introduce my colleague.",
+      "The government introduced a new tax."
+    ],
+    "notes": "Spanish \"introducir\" (una tarjeta) = insert.",
+    "misuse": {
+      "sentence": "Introduce your card in the machine.",
+      "why": "You \"insert\" a card into a machine."
+    }
+  },
+  {
+    "id": "v-ff-misery",
+    "term": "misery",
+    "category": "false-friend",
+    "level": "C1",
+    "translation": "sufrimiento / desdicha",
+    "definition": "Great suffering or unhappiness.",
+    "examples": [
+      "The divorce caused years of misery.",
+      "The defendant's misery was obvious."
+    ],
+    "notes": "Spanish \"miseria\" often = poverty.",
+    "misuse": {
+      "sentence": "There is a lot of misery in that poor neighbourhood.",
+      "why": "Misery means unhappiness; lack of money is \"poverty\"."
+    }
+  },
+  {
+    "id": "v-ff-petrol",
+    "term": "petrol",
+    "category": "false-friend",
+    "level": "B2",
+    "translation": "gasolina",
+    "definition": "Fuel for cars (British English).",
+    "examples": [
+      "The car ran out of petrol.",
+      "Petrol prices rose again."
+    ],
+    "notes": "US: \"gas\". Spanish \"petróleo\" = oil.",
+    "misuse": {
+      "sentence": "Spain imports a lot of petrol from the Middle East to make plastics.",
+      "why": "Crude oil is \"oil\" or \"petroleum\"; petrol is the fuel for cars."
+    }
+  },
+  {
+    "id": "v-ff-policy",
+    "term": "policy",
+    "category": "false-friend",
+    "level": "C1",
+    "translation": "política (normas internas) / póliza",
+    "definition": "A set of rules or plan of action adopted by an organisation; or an insurance contract.",
+    "examples": [
+      "The firm has a strict policy on gifts.",
+      "The insurance policy covers fire."
+    ],
+    "notes": "Spanish \"policía\" = police.",
+    "misuse": {
+      "sentence": "The policy arrested the thief.",
+      "why": "The force that arrests people is the \"police\"."
+    }
+  },
+  {
+    "id": "v-ff-regular",
+    "term": "regular",
+    "category": "false-friend",
+    "level": "B2",
+    "translation": "habitual / periódico",
+    "definition": "Happening at fixed intervals or often; usual.",
+    "examples": [
+      "We have regular calls with the client.",
+      "She is a regular visitor."
+    ],
+    "notes": "Spanish \"regular\" = so-so, average.",
+    "misuse": {
+      "sentence": "The exam was regular, not very good and not very bad.",
+      "why": "Regular means usual or periodic; \"so-so\" means average."
+    }
+  },
+  {
+    "id": "v-ff-remove",
+    "term": "remove",
+    "category": "false-friend",
+    "level": "B2",
+    "translation": "quitar / eliminar",
+    "definition": "To take something away.",
+    "examples": [
+      "Please remove clause 9 from the draft.",
+      "The director was removed from office."
+    ],
+    "notes": "Spanish \"remover\" = stir.",
+    "misuse": {
+      "sentence": "Remove the soup so it doesn't burn.",
+      "why": "To mix a liquid is \"stir\"."
+    }
+  },
+  {
+    "id": "v-ff-constipated",
+    "term": "constipated",
+    "category": "false-friend",
+    "level": "B2",
+    "translation": "estreñido",
+    "definition": "Unable to empty the bowels easily.",
+    "examples": [
+      "The medicine made him constipated.",
+      "Being constipated can be painful."
+    ],
+    "notes": "Spanish \"constipado\" = having a cold.",
+    "misuse": {
+      "sentence": "I'm constipated: I have a cold and a runny nose.",
+      "why": "Having a cold is \"have a cold\"; constipated refers to digestion."
+    }
+  },
+  {
+    "id": "v-ff-demand",
+    "term": "demand",
+    "category": "false-friend",
+    "level": "C1",
+    "translation": "exigir / exigencia",
+    "definition": "To ask for something forcefully; or a firm request.",
+    "examples": [
+      "The tenant demanded the return of the deposit.",
+      "The union's demands were rejected."
+    ],
+    "notes": "Spanish \"demandar\" = sue.",
+    "misuse": {
+      "sentence": "We will demand the company in court next month.",
+      "why": "To start a court action is \"sue\" or \"bring a claim against\"."
+    }
+  },
+  {
+    "id": "v-ff-sentence",
+    "term": "sentence",
+    "category": "false-friend",
+    "level": "B2",
+    "translation": "condena (penal) / oración",
+    "definition": "The punishment given by a criminal court; or a group of words.",
+    "examples": [
+      "He received a sentence of five years.",
+      "This sentence is too long."
+    ],
+    "notes": "Spanish \"sentencia\" = judgment.",
+    "misuse": {
+      "sentence": "The civil court gave its sentence in favour of the buyer.",
+      "why": "A court's decision is its \"judgment\"; \"sentence\" is only the criminal punishment."
+    }
+  },
+  {
+    "id": "v-ff-jurisprudence",
+    "term": "jurisprudence",
+    "category": "false-friend",
+    "level": "C2",
+    "translation": "teoría o filosofía del derecho",
+    "definition": "The theory or philosophy of law.",
+    "examples": [
+      "She teaches jurisprudence at Oxford.",
+      "Hart's work is central to modern jurisprudence."
+    ],
+    "notes": "Spanish \"jurisprudencia\" = case law.",
+    "misuse": {
+      "sentence": "According to the Supreme Court's jurisprudence, the clause is void.",
+      "why": "In English, court decisions are \"case law\"; jurisprudence is legal theory."
+    }
+  },
+  {
+    "id": "v-ff-magistrate",
+    "term": "magistrate",
+    "category": "false-friend",
+    "level": "C1",
+    "translation": "juez de paz / magistrado lego (Reino Unido)",
+    "definition": "In England, a lay judge who deals with minor criminal cases.",
+    "examples": [
+      "The case was heard by magistrates.",
+      "Magistrates are usually unpaid volunteers."
+    ],
+    "notes": "Spanish \"magistrado\" = senior judge.",
+    "misuse": {
+      "sentence": "He is a magistrate of the Supreme Court.",
+      "why": "A judge of a higher court is a \"judge\" or \"justice\"."
+    }
+  },
+  {
+    "id": "v-ff-instance",
+    "term": "instance",
+    "category": "false-friend",
+    "level": "C1",
+    "translation": "ejemplo / caso",
+    "definition": "An example or single occurrence of something.",
+    "examples": [
+      "This is an instance of poor drafting.",
+      "For instance, the warranty is uncapped."
+    ],
+    "notes": "Spanish \"instancia\" = application form; also \"court of first instance\" is correct English.",
+    "misuse": {
+      "sentence": "We filed an instance with the town hall.",
+      "why": "An application to an authority is an \"application\" or \"request\"."
+    }
+  },
+  {
+    "id": "v-ff-process",
+    "term": "process",
+    "category": "false-friend",
+    "level": "C1",
+    "translation": "proceso (secuencia) / tramitar",
+    "definition": "A series of actions taken to achieve a result.",
+    "examples": [
+      "The hiring process takes three months.",
+      "The court process can be slow."
+    ],
+    "notes": "Spanish \"proceso (judicial)\" = proceedings, trial.",
+    "misuse": {
+      "sentence": "The process against the minister starts in May.",
+      "why": "A criminal case is a \"trial\" or \"proceedings\"."
+    }
+  },
+  {
+    "id": "v-ff-notary",
+    "term": "notary",
+    "category": "false-friend",
+    "level": "C1",
+    "translation": "notario (con funciones más limitadas en el Reino Unido)",
+    "definition": "An official authorised to witness signatures and certify documents.",
+    "examples": [
+      "The power of attorney was signed before a notary.",
+      "English notaries mainly deal with documents for use abroad."
+    ],
+    "misuse": {
+      "sentence": "In England, the notary drafts the conveyance when you buy a house.",
+      "why": "In England, property transfers are handled by \"solicitors\" or \"conveyancers\"; notaries have a narrow role."
+    }
+  },
+  {
+    "id": "v-ff-lawyer",
+    "term": "lawyer",
+    "category": "false-friend",
+    "level": "B2",
+    "translation": "abogado / jurista",
+    "definition": "A general word for a person qualified to give legal advice and act for clients.",
+    "examples": [
+      "She is a lawyer specialising in M&A.",
+      "The company's lawyers rejected the offer."
+    ],
+    "notes": "In England, lawyers are mainly solicitors and barristers.",
+    "misuse": {
+      "sentence": "My father is a lawyer: he is a judge at the High Court.",
+      "why": "Judges are not usually called lawyers in everyday speech; use \"judge\"."
+    }
+  },
+  {
+    "id": "v-ff-injury",
+    "term": "injury",
+    "category": "false-friend",
+    "level": "B2",
+    "translation": "lesión / herida",
+    "definition": "Physical harm or damage to the body.",
+    "examples": [
+      "He suffered a serious injury at work.",
+      "The claim was for personal injury."
+    ],
+    "notes": "Spanish \"injuria\" = insult, defamation.",
+    "misuse": {
+      "sentence": "Calling him a liar was an injury and he sued for it.",
+      "why": "An insult that harms reputation is \"defamation\" or an \"insult\"."
+    }
+  },
+  {
+    "id": "v-ff-mayor",
+    "term": "mayor",
+    "category": "false-friend",
+    "level": "B2",
+    "translation": "alcalde",
+    "definition": "The elected head of a town or city.",
+    "examples": [
+      "The mayor opened the new courthouse.",
+      "She was elected mayor of Valencia."
+    ],
+    "notes": "Spanish \"mayor\" = older, bigger.",
+    "misuse": {
+      "sentence": "My mayor brother is a judge.",
+      "why": "For age, use \"older\" or \"elder\"."
+    }
+  },
+  {
+    "id": "v-ff-tuna",
+    "term": "tuna",
+    "category": "false-friend",
+    "level": "B2",
+    "translation": "atún",
+    "definition": "A large sea fish eaten as food.",
+    "examples": [
+      "We had tuna for lunch.",
+      "Tuna is often sold in tins."
+    ],
+    "notes": "Spanish \"tuna\" = student music group.",
+    "misuse": {
+      "sentence": "The university tuna sang outside the cathedral.",
+      "why": "A student band is a \"student music group\"; tuna is a fish."
+    }
+  },
+  {
+    "id": "v-ff-sane",
+    "term": "sane",
+    "category": "false-friend",
+    "level": "C1",
+    "translation": "cuerdo (mentalmente)",
+    "definition": "Having a healthy mind; not mad.",
+    "examples": [
+      "No sane person would sign that.",
+      "Was the defendant sane at the time?"
+    ],
+    "notes": "Spanish \"sano\" = healthy.",
+    "misuse": {
+      "sentence": "I eat vegetables because they are very sane.",
+      "why": "For good for your health, use \"healthy\"."
+    }
+  },
+  {
+    "id": "v-ff-recipient",
+    "term": "recipient",
+    "category": "false-friend",
+    "level": "C1",
+    "translation": "destinatario / receptor",
+    "definition": "A person who receives something.",
+    "examples": [
+      "The recipient of the email was the CEO.",
+      "Recipients of the award are named today."
+    ],
+    "notes": "Spanish \"recipiente\" = container.",
+    "misuse": {
+      "sentence": "Put the soup in a large recipient.",
+      "why": "A container is a \"container\" or \"bowl\"."
+    }
+  },
+  {
+    "id": "v-ff-billion",
+    "term": "billion",
+    "category": "false-friend",
+    "level": "B2",
+    "translation": "mil millones",
+    "definition": "A thousand million (1,000,000,000).",
+    "examples": [
+      "The deal was worth two billion euros.",
+      "Over a billion people use the app."
+    ],
+    "notes": "Spanish \"billón\" = trillion.",
+    "misuse": {
+      "sentence": "Spain has about forty-eight billion inhabitants.",
+      "why": "In English a billion is a thousand million; a \"billón\" is a \"trillion\"."
+    }
+  },
+  {
+    "id": "v-ff-exit",
+    "term": "exit",
+    "category": "false-friend",
+    "level": "B2",
+    "translation": "salida",
+    "definition": "A way out of a place; or leaving.",
+    "examples": [
+      "Use the exit at the back.",
+      "The fire exit is on the left."
+    ],
+    "notes": "Spanish \"éxito\" = success.",
+    "misuse": {
+      "sentence": "The deal was a big exit for everyone; we are so happy.",
+      "why": "For a good result use \"success\"; an exit is a way out or an investor's sale."
+    }
+  },
+  {
+    "id": "v-ff-facility",
+    "term": "facility",
+    "category": "false-friend",
+    "level": "C1",
+    "translation": "instalación / línea de crédito / facilidad (de manejo)",
+    "definition": "A building or equipment for a particular purpose; or a loan arrangement.",
+    "examples": [
+      "The company built a new production facility.",
+      "The bank provided a credit facility."
+    ],
+    "notes": "Spanish \"facilidad\" = ease.",
+    "misuse": {
+      "sentence": "The exam was a facility; I passed easily.",
+      "why": "To describe something easy, say \"it was easy\" or \"a piece of cake\"."
+    }
+  },
+  {
+    "id": "v-ff-consistent",
+    "term": "consistent",
+    "category": "false-friend",
+    "level": "C1",
+    "translation": "coherente / constante",
+    "definition": "Always behaving in the same way; or in agreement with something.",
+    "examples": [
+      "Her evidence was consistent with the emails.",
+      "He is a consistent performer."
+    ],
+    "notes": "Spanish \"consistente\" = thick, solid.",
+    "misuse": {
+      "sentence": "This sauce is very consistent; you can stand a spoon in it.",
+      "why": "Thick food is \"thick\" or \"firm\"."
+    }
+  },
+  {
+    "id": "v-ff-destitute",
+    "term": "destitute",
+    "category": "false-friend",
+    "level": "C2",
+    "translation": "indigente / en la miseria",
+    "definition": "Extremely poor, without money, food or a home.",
+    "examples": [
+      "The war left thousands destitute.",
+      "The court helped the destitute tenant."
+    ],
+    "notes": "Spanish \"destituido\" = dismissed from office.",
+    "misuse": {
+      "sentence": "The minister was destitute after the scandal.",
+      "why": "Removed from office is \"dismissed\" or \"removed\"."
+    }
+  }
+]
