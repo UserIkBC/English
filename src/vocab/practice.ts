@@ -151,6 +151,18 @@ export function parsePracticeParams(p: URLSearchParams): Partial<PracticeFilters
   return out;
 }
 
+/**
+ * Filters to open the practice page with. A link that brings filters decides them all
+ * (so "Health" shows every health entry); the remembered session options stay.
+ */
+export function initialFilters(saved: unknown, params: URLSearchParams): PracticeFilters {
+  const stored = sanitizeFilters(saved);
+  const fromUrl = parsePracticeParams(params);
+  if (Object.keys(fromUrl).length === 0) return stored;
+  const { count, modes, includeOwn } = stored;
+  return sanitizeFilters({ ...DEFAULT_FILTERS, count, modes, includeOwn, ...fromUrl });
+}
+
 /** Link to the practice page with the given filters already chosen. */
 export function practiceHref(f: Partial<PracticeFilters>): string {
   const p = new URLSearchParams();

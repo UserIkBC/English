@@ -20,8 +20,8 @@ describe("vocabulary bank", () => {
     expect([...seen].filter(([t, n]) => n > 1 && !ALLOWED_DUPLICATE_TERMS.includes(t))).toEqual([]);
   });
 
-  it("has at least 480 entries", () => {
-    expect(all.length).toBeGreaterThanOrEqual(480);
+  it("has at least 1300 entries", () => {
+    expect(all.length).toBeGreaterThanOrEqual(1300);
   });
 
   it("meets the minimum per category", () => {
@@ -38,8 +38,8 @@ describe("vocabulary bank", () => {
     expect(count((e) => e.category === "word-formation")).toBeGreaterThanOrEqual(90);
   });
 
-  it("leans towards C1-C2 (at least 60%)", () => {
-    expect(count((e) => e.level === "C1" || e.level === "C2") / all.length).toBeGreaterThanOrEqual(0.6);
+  it("leans towards C1-C2 (at least 75%)", () => {
+    expect(count((e) => e.level === "C1" || e.level === "C2") / all.length).toBeGreaterThanOrEqual(0.75);
   });
 
   it("every confusable points to an existing entry", () => {
@@ -52,8 +52,8 @@ describe("vocabulary bank", () => {
     expect(bad.map((e) => e.id)).toEqual([]);
   });
 
-  it("every topic has at least 15 entries", () => {
-    const short = TOPICS.filter((t) => count((e) => (e.topics ?? []).includes(t)) < 15);
+  it("every topic has at least 40 entries", () => {
+    const short = TOPICS.filter((t) => count((e) => (e.topics ?? []).includes(t)) < 40);
     expect(short).toEqual([]);
   });
 

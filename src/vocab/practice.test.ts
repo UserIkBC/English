@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { VocabItem } from "./items";
-import { buildPractice, DEFAULT_FILTERS, matchPractice, parsePracticeParams, practiceFacets, practiceHref, sanitizeFilters, type PracticeFilters } from "./practice";
+import { buildPractice, DEFAULT_FILTERS, initialFilters, matchPractice, parsePracticeParams, practiceFacets, practiceHref, sanitizeFilters, type PracticeFilters } from "./practice";
 
 const it_ = (over: Partial<VocabItem>): VocabItem => ({
   id: "v-x",
@@ -123,6 +123,25 @@ describe("practice URLs", () => {
       levels: ["C1", "C2"],
     });
     expect(parsePracticeParams(new URLSearchParams("area=zz&verb=Get%20up"))).toEqual({});
+  });
+
+  it("a link with filters replaces the remembered filters but keeps the session options", () => {
+    const saved = { ...DEFAULT_FILTERS, categories: ["confusable"], levels: ["B2"], search: "law", deck: "in", count: 30, modes: ["gap"], includeOwn: true };
+    const f2 = initialFilters(saved, new URLSearchParams("topic=health"));
+    expect(f2.topics).toEqual(["health"]);
+    expect(f2.categories).toEqual([]);
+    expect(f2.levels).toEqual([]);
+    expect(f2.search).toBe("");
+    expect(f2.deck).toBe("any");
+    expect(f2.count).toBe(30);
+    expect(f2.modes).toEqual(["gap"]);
+    expect(f2.includeOwn).toBe(true);
+  });
+
+  it("without filters in the URL the remembered filters come back as they were", () => {
+    const saved = { ...DEFAULT_FILTERS, categories: ["idiom"], verb: "get", count: 20 };
+    expect(initialFilters(saved, new URLSearchParams(""))).toEqual(sanitizeFilters(saved));
+    expect(initialFilters(saved, new URLSearchParams("verb=Nope%20x"))).toEqual(sanitizeFilters(saved));
   });
 
   it("practiceHref round-trips through parsePracticeParams", () => {
