@@ -48,6 +48,7 @@ test("vocabulary review opens offline after only visiting the home page", async 
     ["/vocab/review", "Review"],
     ["/vocab/legal", "Legal English"],
     ["/vocab/mine", "Your own words"],
+    ["/vocab/practice", "Practice"],
   ];
   for (const [path, title] of pages) {
     await page.goto(path);

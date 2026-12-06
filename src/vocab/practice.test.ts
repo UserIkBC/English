@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { VocabItem } from "./items";
-import { buildPractice, DEFAULT_FILTERS, matchPractice, practiceFacets, sanitizeFilters, type PracticeFilters } from "./practice";
+import { buildPractice, DEFAULT_FILTERS, matchPractice, parsePracticeParams, practiceFacets, practiceHref, sanitizeFilters, type PracticeFilters } from "./practice";
 
 const it_ = (over: Partial<VocabItem>): VocabItem => ({
   id: "v-x",
@@ -110,5 +110,26 @@ describe("sanitizeFilters", () => {
   it("returns the defaults for garbage", () => {
     expect(sanitizeFilters(null)).toEqual(DEFAULT_FILTERS);
     expect(sanitizeFilters("x")).toEqual(DEFAULT_FILTERS);
+  });
+});
+
+describe("practice URLs", () => {
+  it("parsePracticeParams ignores unknown values", () => {
+    expect(parsePracticeParams(new URLSearchParams("category=nope,idiom&verb=get&level=X1"))).toEqual({ categories: ["idiom"], verb: "get" });
+    expect(parsePracticeParams(new URLSearchParams("topic=money,law&area=ma&particle=up&level=C1,C2"))).toEqual({
+      topics: ["money", "law"],
+      area: "ma",
+      particle: "up",
+      levels: ["C1", "C2"],
+    });
+    expect(parsePracticeParams(new URLSearchParams("area=zz&verb=Get%20up"))).toEqual({});
+  });
+
+  it("practiceHref round-trips through parsePracticeParams", () => {
+    const f2 = { categories: ["phrasal-verb" as const], verb: "get", topics: ["money" as const] };
+    const href = practiceHref(f2);
+    expect(href.startsWith("/vocab/practice?")).toBe(true);
+    expect(parsePracticeParams(new URLSearchParams(href.split("?")[1]))).toEqual(f2);
+    expect(practiceHref({})).toBe("/vocab/practice");
   });
 });

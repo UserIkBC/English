@@ -3,12 +3,14 @@
 import Link from "next/link";
 import { VOCAB_LIMITS } from "@/server/syncSchema";
 import { useState } from "react";
+import { phrasalParts } from "@/content/schema/vocab";
 import { getVocabEntry } from "@/content/vocabData";
 import { Button } from "@/components/ui/Button";
 import { reportError } from "./deck";
 import { AddButton } from "./AddButton";
 import type { VocabItem } from "./items";
 import { CATEGORY_LABEL, LEGAL_AREA_LABEL, LEVEL_LABEL, itemHref } from "./labels";
+import { practiceHref } from "./practice";
 import { useDeck } from "./useDeck";
 import styles from "./vocab.module.css";
 
@@ -81,6 +83,11 @@ export function EntryCard({ item }: { item: VocabItem }) {
 
       <div className={styles.actions}>
         <AddButton itemId={item.id} origin={item.source === "mine" ? "mine" : "bank"} />
+        {item.category === "phrasal-verb" && item.source === "bank" && (
+          <Link href={practiceHref({ categories: ["phrasal-verb"], verb: phrasalParts(item.term).verb })} className={styles.linkButton}>
+            Practise all with <em>{phrasalParts(item.term).verb}</em>
+          </Link>
+        )}
       </div>
       <ReportError itemId={item.id} />
     </article>

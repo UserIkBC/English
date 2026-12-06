@@ -401,3 +401,88 @@
     transition: background-color 0.15s ease;
   }
 }
+
+.practice {
+  display: grid;
+  gap: var(--space-4);
+  max-width: 820px;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.chips .label {
+  width: 100%;
+  margin: 0;
+}
+
+.chips button {
+  min-height: 34px;
+  padding: 0 var(--space-3);
+  font: inherit;
+  font-size: 14px;
+  color: var(--text-2);
+  background: var(--surface);
+  border: 0.5px solid var(--hair);
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.chips button[aria-pressed="true"] {
+  color: var(--on-accent);
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.filterRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--space-3);
+}
+
+.filterRow .levels {
+  margin-bottom: 0;
+}
+
+.check {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.modes {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+  margin: 0;
+  border: 0.5px solid var(--hair);
+  border-radius: var(--radius-card);
+}
+
+.modes legend {
+  padding: 0 6px;
+  font-size: 14px;
+}
+
+.modeGroup {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.modeGroup .label {
+  min-width: 80px;
+  margin: 0;
+}
+
+.matchCount {
+  font-weight: 600;
+}

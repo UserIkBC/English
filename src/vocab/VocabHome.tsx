@@ -3,13 +3,14 @@
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
-import { VOCAB_CATEGORIES } from "@/content/schema/vocab";
+import { TOPICS, VOCAB_CATEGORIES } from "@/content/schema/vocab";
 import { getVocab } from "@/content/vocabData";
 import { GroupedList } from "@/components/ui/GroupedList";
 import { SectionLabel } from "@/components/ui/LargeTitle";
 import { countDue } from "./deck";
 import { itemFromCustom, resolveItems, type VocabItem } from "./items";
-import { CATEGORY_LABEL, itemHref } from "./labels";
+import { CATEGORY_LABEL, itemHref, TOPIC_LABEL } from "./labels";
+import { practiceHref } from "./practice";
 import { useDeck } from "./useDeck";
 import ui from "@/components/ui/ui.module.css";
 import styles from "./vocab.module.css";
@@ -35,6 +36,11 @@ export function VocabHome() {
   const bankCount = useMemo(() => {
     const m = new Map<string, number>();
     for (const e of getVocab()) m.set(e.category, (m.get(e.category) ?? 0) + 1);
+    return m;
+  }, []);
+  const topicCount = useMemo(() => {
+    const m = new Map<string, number>();
+    for (const e of getVocab()) for (const t of e.topics) m.set(t, (m.get(t) ?? 0) + 1);
     return m;
   }, []);
   const deckCount = useMemo(() => {
@@ -88,6 +94,11 @@ export function VocabHome() {
       {query.trim().length >= 2 &&
         (results.length ? <EntryList items={results} /> : <p className={styles.muted}>No matches for “{query.trim()}”.</p>)}
 
+      <SectionLabel>Practice</SectionLabel>
+      <GroupedList>
+        <GroupedList.Row href="/vocab/practice" icon="cards" label="Practice" sub="Pick a type, topic, verb or level and practise freely" />
+      </GroupedList>
+
       <SectionLabel>Categories</SectionLabel>
       <GroupedList>
         {VOCAB_CATEGORIES.map((c) => (
@@ -98,6 +109,13 @@ export function VocabHome() {
             label={CATEGORY_LABEL[c]}
             sub={`${deckCount.get(c) ?? 0} in your deck · ${bankCount.get(c) ?? 0} in the bank`}
           />
+        ))}
+      </GroupedList>
+
+      <SectionLabel>Browse by topic</SectionLabel>
+      <GroupedList>
+        {TOPICS.map((t) => (
+          <GroupedList.Row key={t} href={practiceHref({ topics: [t] })} icon="book" label={TOPIC_LABEL[t]} sub={`${topicCount.get(t) ?? 0} entries`} />
         ))}
       </GroupedList>
 

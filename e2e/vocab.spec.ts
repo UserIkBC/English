@@ -33,3 +33,26 @@ test("add an expression from a story and find it under that story", async ({ pag
   await expect(page.getByRole("heading", { name: "From this story" })).toBeVisible();
   await expect(page.getByRole("link", { name: new RegExp(term, "i") }).first()).toBeVisible();
 });
+
+test("practise the phrasal verbs with get, add the missed ones and keep the filters", async ({ page }) => {
+  await page.goto("/vocab/practice?category=phrasal-verb&verb=get");
+  await expect(page.getByTestId("match-count")).toHaveText(/^[1-9]\d* entr/);
+  await page.getByRole("button", { name: "None" }).click();
+  await page.getByLabel("Meaning (EN → ES)").check();
+  const start = page.getByRole("button", { name: "Start" });
+  await expect(start).toBeEnabled();
+  await start.click();
+  for (let i = 0; i < 50; i++) {
+    if (await page.getByText(/correct of/).isVisible()) break;
+    await page.getByRole("button", { name: "Show answer" }).click();
+    await page.getByRole("button", { name: "Missed it" }).click();
+    await page.getByRole("button", { name: /^(Next|See results)$/ }).click();
+  }
+  await expect(page.getByText(/^0 correct of [1-9]/)).toBeVisible();
+  await page.getByRole("button", { name: "Add all missed to my deck" }).click();
+  await expect(page.getByText("In your deck ✓").first()).toBeVisible();
+
+  await page.goto("/vocab/practice");
+  await expect(page.getByLabel("Verb")).toHaveValue("get");
+  await expect(page.getByRole("group", { name: "Type" }).getByRole("button", { name: "Phrasal verbs" })).toHaveAttribute("aria-pressed", "true");
+});

@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/Button";
 import { SectionLabel } from "@/components/ui/LargeTitle";
 import { addToDeck } from "./deck";
 import { LEGAL_AREA_LABEL, itemHref } from "./labels";
+import { practiceHref } from "./practice";
 import { useDeck } from "./useDeck";
 import ui from "@/components/ui/ui.module.css";
 import styles from "./vocab.module.css";
@@ -65,6 +66,9 @@ export function CategoryView({ category, entries, grouped = false }: { category:
         <Link href={`/vocab/review?category=${category}`} className={ui.button}>
           Review this category
         </Link>
+        <Link href={practiceHref({ categories: [category] })} className={ui.button}>
+          Practise this category
+        </Link>
         <span className={styles.muted}>
           {inCategory} of {entries.length} in your deck
         </span>
@@ -82,6 +86,9 @@ export function CategoryView({ category, entries, grouped = false }: { category:
                 <p style={{ margin: "8px 0 0" }}>
                   <Link href={`/vocab/review?category=legal&area=${area}`} className={styles.linkButton}>
                     Review {LEGAL_AREA_LABEL[area]}
+                  </Link>{" "}
+                  <Link href={practiceHref({ categories: ["legal"], area })} className={styles.linkButton}>
+                    Practise this area
                   </Link>
                 </p>
               </section>

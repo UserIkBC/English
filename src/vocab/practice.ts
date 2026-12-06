@@ -129,3 +129,37 @@ export function buildPractice(matched: VocabItem[], f: PracticeFilters, pool: Vo
     .map(({ item, modes }) => ({ item, question: buildQuestion(item, modes[Math.floor(rng() * modes.length)], pool, rng) }));
   return { steps, skipped };
 }
+
+/** Filters given in the URL (?category=a,b&topic=…&level=…&verb=…&particle=…&area=…); unknown values are dropped. */
+export function parsePracticeParams(p: URLSearchParams): Partial<PracticeFilters> {
+  const list = (k: string) => (p.get(k) ?? "").split(",").filter(Boolean);
+  const s = sanitizeFilters({
+    categories: list("category"),
+    topics: list("topic"),
+    levels: list("level"),
+    verb: p.get("verb"),
+    particle: p.get("particle"),
+    area: p.get("area"),
+  });
+  const out: Partial<PracticeFilters> = {};
+  if (s.categories.length) out.categories = s.categories;
+  if (s.topics.length) out.topics = s.topics;
+  if (s.levels.length) out.levels = s.levels;
+  if (s.verb) out.verb = s.verb;
+  if (s.particle) out.particle = s.particle;
+  if (s.area) out.area = s.area;
+  return out;
+}
+
+/** Link to the practice page with the given filters already chosen. */
+export function practiceHref(f: Partial<PracticeFilters>): string {
+  const p = new URLSearchParams();
+  if (f.categories?.length) p.set("category", f.categories.join(","));
+  if (f.topics?.length) p.set("topic", f.topics.join(","));
+  if (f.levels?.length) p.set("level", f.levels.join(","));
+  if (f.verb) p.set("verb", f.verb);
+  if (f.particle) p.set("particle", f.particle);
+  if (f.area) p.set("area", f.area);
+  const q = p.toString().replace(/%2C/g, ",");
+  return q ? `/vocab/practice?${q}` : "/vocab/practice";
+}
