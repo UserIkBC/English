@@ -1,4 +1,4 @@
-import type { LegalArea, VocabCategory } from "@/content/schema/vocab";
+import type { LegalArea, Topic, VocabCategory } from "@/content/schema/vocab";
 import type { Level } from "./srs";
 
 export const CATEGORY_LABEL: Record<VocabCategory, string> = {
@@ -9,6 +9,22 @@ export const CATEGORY_LABEL: Record<VocabCategory, string> = {
   idiom: "Idioms",
   "linking-formal": "Formal linking words",
   "general-c1": "C1 vocabulary",
+  confusable: "Commonly confused words",
+  "dependent-preposition": "Dependent prepositions",
+  "word-formation": "Word formation",
+};
+
+export const TOPIC_LABEL: Record<Topic, string> = {
+  "work-business": "Work & business",
+  money: "Money & finance",
+  law: "Law",
+  communication: "Communication",
+  "emotions-character": "Emotions & character",
+  relationships: "Relationships",
+  "society-politics": "Society & politics",
+  health: "Health",
+  technology: "Technology",
+  "travel-daily-life": "Travel & daily life",
 };
 
 export const LEGAL_AREA_LABEL: Record<LegalArea, string> = {

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { validateVocab } from "./validate";
+import { ALLOWED_DUPLICATE_TERMS, validateVocab } from "./validate";
 import { getVocab, getVocabEntry } from "./load";
 
 describe("vocabulary bank", () => {
@@ -7,10 +7,14 @@ describe("vocabulary bank", () => {
   const all = getVocab();
   const count = (pred: (e: (typeof all)[number]) => boolean) => all.filter(pred).length;
 
-  it("every entry matches the schema, with unique ids and unique terms per category", () => {
+  it("every entry matches the schema, with unique ids and unique terms across the bank", () => {
     expect(report.errors).toEqual([]);
     expect(report.duplicateIds).toEqual([]);
     expect(report.duplicateTerms).toEqual([]);
+    expect(ALLOWED_DUPLICATE_TERMS).toEqual(["exit"]);
+    const seen = new Map<string, number>();
+    for (const e of all) seen.set(e.term.toLowerCase(), (seen.get(e.term.toLowerCase()) ?? 0) + 1);
+    expect([...seen].filter(([t, n]) => n > 1 && !ALLOWED_DUPLICATE_TERMS.includes(t))).toEqual([]);
   });
 
   it("has at least 480 entries", () => {

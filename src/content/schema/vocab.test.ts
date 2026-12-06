@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { termRegex, vocabEntrySchema } from "./vocab";
+import { phrasalParts, termRegex, vocabEntrySchema } from "./vocab";
 
 const base = {
   id: "v-legal-warranty",
@@ -79,5 +79,65 @@ describe("vocabEntrySchema", () => {
     const rest: Record<string, unknown> = { ...base };
     delete rest.misuse;
     expect(vocabEntrySchema.safeParse(rest).success).toBe(false);
+  });
+});
+
+describe("phrasalParts", () => {
+  it("splits the verb from its particles", () => {
+    expect(phrasalParts("come up with")).toEqual({ verb: "come", particles: ["up", "with"] });
+    expect(phrasalParts("hold someone to account")).toEqual({ verb: "hold", particles: ["to"] });
+    expect(phrasalParts("set aside")).toEqual({ verb: "set", particles: ["aside"] });
+  });
+});
+
+describe("new categories and topics", () => {
+  const pv = {
+    id: "v-pv-test",
+    term: "stem",
+    category: "phrasal-verb",
+    level: "C1",
+    translation: "derivar",
+    definition: "To come from.",
+    examples: ["The problems stem from poor planning."],
+    misuse: { sentence: "The flowers stem in spring.", why: "Wrong meaning." },
+    topics: ["work-business"],
+  };
+  const issues = (x: unknown) => {
+    const r = vocabEntrySchema.safeParse(x);
+    return r.success ? [] : r.error.issues.map((i) => i.message);
+  };
+
+  it("phrasal verbs need a particle", () => {
+    expect(issues(pv)).toContain("phrasal verbs need a particle");
+  });
+
+  it("legal entries need the law topic", () => {
+    expect(issues({ ...base, topics: ["money"] })).toContain("legal entries need the law topic");
+    expect(issues({ ...base, topics: ["law", "money"] })).toEqual([]);
+  });
+
+  it("word-formation entries need root, and only they may have it", () => {
+    const wf = { ...pv, id: "v-wf-test", term: "indecisive", category: "word-formation", examples: ["He was too indecisive to lead."], misuse: { sentence: "The indecisive won.", why: "Adjective, not noun." } };
+    expect(issues(wf)).toContain("word-formation entries need root");
+    expect(issues({ ...wf, root: "decide" })).toEqual([]);
+    expect(issues({ ...pv, term: "stem from", category: "collocation", root: "x" })).toContain("root is only for word-formation");
+  });
+
+  it("confusable entries need confusables", () => {
+    expect(issues({ ...pv, term: "affect", category: "confusable", examples: ["It will affect you."], misuse: { sentence: "The affect was huge.", why: "Effect is the noun." } })).toContain(
+      "confusable entries need confusables",
+    );
+  });
+
+  it("dependent prepositions must end in a preposition", () => {
+    expect(issues({ ...pv, term: "give up", category: "dependent-preposition", examples: ["Never give up."], misuse: { sentence: "Give up the salt.", why: "x" } })).toContain(
+      "must end in a preposition",
+    );
+  });
+
+  it("topics cannot be empty", () => {
+    const ok = { ...pv, term: "stem from", misuse: { sentence: "Flowers stem from the soil.", why: "Wrong meaning." } };
+    expect(issues({ ...ok, topics: ["work-business"] })).toEqual([]);
+    expect(issues({ ...ok, topics: [] }).length).toBeGreaterThan(0);
   });
 });

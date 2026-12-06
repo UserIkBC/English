@@ -105,6 +105,9 @@ export type VocabReport = {
 };
 
 /** Validates content/vocab/*.json (each file an array of entries). */
+/** Terms that may appear in two categories (kept from before terms became unique across the bank). */
+export const ALLOWED_DUPLICATE_TERMS = ["exit"];
+
 export function validateVocab(root = path.join(process.cwd(), "content")): VocabReport {
   const dir = path.join(root, "vocab");
   const report: VocabReport = { count: 0, errors: [], duplicateIds: [], duplicateTerms: [], byCategory: {}, byLevel: {}, byLegalArea: {} };
@@ -132,8 +135,8 @@ export function validateVocab(root = path.join(process.cwd(), "content")): Vocab
       const e = parsed.data;
       if (ids.has(e.id)) report.duplicateIds.push(e.id);
       ids.add(e.id);
-      const key = `${e.category}:${e.term.toLowerCase()}`;
-      if (terms.has(key)) report.duplicateTerms.push(key);
+      const key = e.term.toLowerCase();
+      if (terms.has(key) && !ALLOWED_DUPLICATE_TERMS.includes(key)) report.duplicateTerms.push(`${e.category}:${key}`);
       terms.add(key);
       report.count++;
       report.byCategory[e.category] = (report.byCategory[e.category] ?? 0) + 1;

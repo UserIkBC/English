@@ -20,7 +20,7 @@ const READING_TYPES = [
 ];
 const LISTENING_TYPES = ["l-mc-1", "l-mc-2", "l-mc-5", "l-sentence", "l-match-1", "l-match-2"];
 // Same list as VOCAB_CATEGORIES in src/content/schema/vocab.ts.
-const VOCAB_CATEGORIES = ["legal", "phrasal-verb", "false-friend", "collocation", "idiom", "linking-formal", "general-c1"];
+const VOCAB_CATEGORIES = ["legal", "phrasal-verb", "false-friend", "collocation", "idiom", "linking-formal", "general-c1", "confusable", "dependent-preposition", "word-formation"];
 const SHELL = [
   "/",
   "/exam",

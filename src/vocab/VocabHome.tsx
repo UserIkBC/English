@@ -14,7 +14,7 @@ import { useDeck } from "./useDeck";
 import ui from "@/components/ui/ui.module.css";
 import styles from "./vocab.module.css";
 
-const CATEGORY_ICON = { legal: "scale", "phrasal-verb": "cards", "false-friend": "x", collocation: "notebook", idiom: "info", "linking-formal": "book", "general-c1": "book" } as const;
+const CATEGORY_ICON = { legal: "scale", "phrasal-verb": "cards", "false-friend": "x", collocation: "notebook", idiom: "info", "linking-formal": "book", "general-c1": "book", confusable: "x", "dependent-preposition": "notebook", "word-formation": "book" } as const;
 
 export function VocabHome() {
   const origin = useSearchParams().get("origin") ?? undefined;

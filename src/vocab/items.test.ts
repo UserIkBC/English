@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import type { Story, StoryExpression } from "@/content/schema/story";
 import type { CustomWord } from "./deck";
-import { bankIdForTerm, itemFromCustom, itemFromStory, resolveItems, storyItemId } from "./items";
+import { bankIdForTerm, firstIdByTerm, itemFromCustom, itemFromStory, resolveItems, storyItemId } from "./items";
 
 const expr: StoryExpression = {
   text: "put off",
@@ -50,5 +50,11 @@ describe("vocab items", () => {
     expect(map.has("does-not-exist")).toBe(false);
     expect(map.get("mine-1")?.source).toBe("mine");
     expect(map.get("v-pv-put-off")?.maxLevel).toBe("use");
+  });
+});
+
+describe("firstIdByTerm", () => {
+  it("keeps the first entry when two share a term", () => {
+    expect(firstIdByTerm([{ id: "v-a", term: "Exit" }, { id: "v-b", term: "exit" }]).get("exit")).toBe("v-a");
   });
 });

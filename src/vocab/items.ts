@@ -1,5 +1,5 @@
 import type { Story, StoryExpression, ExpressionType } from "@/content/schema/story";
-import type { LegalArea, VocabCategory, VocabEntry } from "@/content/schema/vocab";
+import type { LegalArea, Topic, VocabCategory, VocabEntry } from "@/content/schema/vocab";
 import { VOCAB_CATEGORIES } from "@/content/schema/vocab";
 import { getVocab, getVocabEntry } from "@/content/vocabData";
 import { addToDeck, type CustomWord } from "./deck";
@@ -19,6 +19,9 @@ export type VocabItem = {
   spanishLaw?: string;
   misuse?: { sentence: string; why: string };
   confusables?: string[];
+  topics?: Topic[];
+  root?: string;
+  family?: string[];
   source: "bank" | "story" | "mine";
   maxLevel: Level;
 };
@@ -40,8 +43,15 @@ export const isStoryItemId = (id: string) => id.startsWith("story:");
 
 let byTerm: Map<string, string> | null = null;
 
+/** Lower-cased term → id of the first entry with that term, in bank order. */
+export function firstIdByTerm(entries: { id: string; term: string }[]): Map<string, string> {
+  const map = new Map<string, string>();
+  for (const e of entries) if (!map.has(e.term.toLowerCase())) map.set(e.term.toLowerCase(), e.id);
+  return map;
+}
+
 export function bankIdForTerm(term: string): string | undefined {
-  byTerm ??= new Map(getVocab().map((e) => [e.term.toLowerCase(), e.id]));
+  byTerm ??= firstIdByTerm(getVocab());
   return byTerm.get(term.trim().toLowerCase());
 }
 
