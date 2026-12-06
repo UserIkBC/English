@@ -1,1 +1,1046 @@
-[]
+[
+  {
+    "id": "v-legal-facility-agreement",
+    "term": "facility agreement",
+    "category": "legal",
+    "level": "C1",
+    "translation": "contrato de financiación / de crédito",
+    "definition": "The contract under which a lender makes a loan or credit line available to a borrower.",
+    "examples": [
+      "The facility agreement allowed the borrower to draw down funds over two years.",
+      "Under the facility agreement, the company must keep its debt below three times earnings."
+    ],
+    "legalArea": "finance",
+    "spanishLaw": "Contrato de préstamo o crédito (arts. 1740 y ss. CC; arts. 311 y ss. CCo para el préstamo mercantil).",
+    "confusables": [
+      "v-legal-covenant"
+    ],
+    "misuse": {
+      "sentence": "The facility agreement says the gym is open until ten.",
+      "why": "A facility agreement is a loan contract, not an agreement about building facilities."
+    }
+  },
+  {
+    "id": "v-legal-covenant",
+    "term": "covenant",
+    "category": "legal",
+    "level": "C2",
+    "translation": "compromiso / obligación contractual (covenant)",
+    "definition": "A promise in a loan or other agreement to do or not to do something, such as keeping certain financial ratios.",
+    "examples": [
+      "The borrower breached a financial covenant when profits fell.",
+      "The loan contains a covenant not to sell key assets."
+    ],
+    "notes": "Compare \"convent\".",
+    "legalArea": "finance",
+    "spanishLaw": "Covenants financieros en préstamos sindicados: su incumplimiento suele ser causa de vencimiento anticipado.",
+    "confusables": [
+      "v-legal-event-of-default"
+    ],
+    "misuse": {
+      "sentence": "The nuns lived in a covenant on the hill.",
+      "why": "A covenant is a binding promise; a religious community lives in a \"convent\"."
+    }
+  },
+  {
+    "id": "v-legal-event-of-default",
+    "term": "event of default",
+    "category": "legal",
+    "level": "C2",
+    "translation": "supuesto de incumplimiento / causa de vencimiento anticipado",
+    "definition": "A circumstance listed in a loan agreement that allows the lender to demand early repayment.",
+    "examples": [
+      "Insolvency proceedings are an event of default under the loan.",
+      "The lender waived the event of default in exchange for a fee."
+    ],
+    "legalArea": "finance",
+    "spanishLaw": "Vencimiento anticipado: admitido si está pactado y es proporcionado; en préstamos hipotecarios a consumidores, art. 24 Ley 5/2019.",
+    "confusables": [
+      "v-legal-acceleration"
+    ],
+    "misuse": {
+      "sentence": "The event of default was a party that nobody came to.",
+      "why": "An event of default is a contractually defined trigger, not a failed social event."
+    }
+  },
+  {
+    "id": "v-legal-acceleration",
+    "term": "acceleration",
+    "category": "legal",
+    "level": "C2",
+    "translation": "vencimiento anticipado",
+    "definition": "The lender's right to make the whole debt immediately due after an event of default.",
+    "examples": [
+      "Following acceleration, the entire loan of €40 million became payable at once.",
+      "The bank sent a notice of acceleration on Friday."
+    ],
+    "legalArea": "finance",
+    "spanishLaw": "Vencimiento anticipado del préstamo (art. 693 LEC para ejecución hipotecaria; art. 24 Ley 5/2019).",
+    "confusables": [
+      "v-legal-event-of-default"
+    ],
+    "misuse": {
+      "sentence": "The acceleration of the car took us to 100 km/h in seven seconds.",
+      "why": "In finance, acceleration means early maturity of a debt, not speed."
+    }
+  },
+  {
+    "id": "v-legal-security-interest",
+    "term": "security interest",
+    "category": "legal",
+    "level": "C2",
+    "translation": "garantía real",
+    "definition": "A right over an asset granted to a creditor to secure payment of a debt.",
+    "examples": [
+      "The bank took a security interest over the company's shares.",
+      "Without a security interest, the lender would rank as an unsecured creditor."
+    ],
+    "legalArea": "finance",
+    "spanishLaw": "Garantías reales: hipoteca, prenda y prenda sin desplazamiento (arts. 1857 y ss. CC; Ley de Hipoteca Mobiliaria y Prenda sin Desplazamiento).",
+    "confusables": [
+      "v-legal-mortgage"
+    ],
+    "misuse": {
+      "sentence": "I have a security interest in cybersecurity, so I read about hackers.",
+      "why": "A security interest is a legal right over property, not a hobby."
+    }
+  },
+  {
+    "id": "v-legal-mortgage",
+    "term": "mortgage",
+    "category": "legal",
+    "level": "B2",
+    "translation": "hipoteca",
+    "definition": "A security interest over land or buildings granted to a lender to secure a loan.",
+    "examples": [
+      "The mortgage was registered at the Land Registry.",
+      "They took out a mortgage to buy the flat."
+    ],
+    "legalArea": "finance",
+    "spanishLaw": "Hipoteca (arts. 1874 y ss. CC; Ley Hipotecaria): constitutiva con la inscripción en el Registro de la Propiedad.",
+    "confusables": [
+      "v-legal-security-interest"
+    ],
+    "misuse": {
+      "sentence": "I paid my mortgage to the landlord on the first of the month.",
+      "why": "A mortgage secures a loan; payment to a landlord is \"rent\"."
+    }
+  },
+  {
+    "id": "v-legal-pledge",
+    "term": "pledge",
+    "category": "legal",
+    "level": "C1",
+    "translation": "prenda",
+    "definition": "A security interest under which a creditor holds an asset, such as shares or goods, until the debt is paid.",
+    "examples": [
+      "The shares were subject to a pledge in favour of the bank.",
+      "The pledge over the bank accounts was released on repayment."
+    ],
+    "legalArea": "finance",
+    "spanishLaw": "Prenda (arts. 1863 y ss. CC); la prenda de participaciones y acciones se documenta en escritura o póliza.",
+    "confusables": [
+      "v-legal-security-interest"
+    ],
+    "misuse": {
+      "sentence": "I made a pledge in the shop and bought new shoes.",
+      "why": "A pledge is a security right or a solemn promise, not a purchase."
+    }
+  },
+  {
+    "id": "v-legal-syndicated-loan",
+    "term": "syndicated loan",
+    "category": "legal",
+    "level": "C2",
+    "translation": "préstamo sindicado",
+    "definition": "A large loan provided by a group of lenders, usually arranged and administered by one or more banks.",
+    "examples": [
+      "The syndicated loan involved fourteen banks from six countries.",
+      "An agent bank manages payments under the syndicated loan."
+    ],
+    "legalArea": "finance",
+    "spanishLaw": "Préstamo sindicado: práctica bancaria; el agente actúa como mandatario de las entidades acreditantes.",
+    "misuse": {
+      "sentence": "The syndicated loan from my friend was twenty euros.",
+      "why": "A syndicated loan is made by several lenders together, not a small personal loan."
+    }
+  },
+  {
+    "id": "v-legal-bond",
+    "term": "bond",
+    "category": "legal",
+    "level": "B2",
+    "translation": "bono / obligación (título de deuda)",
+    "definition": "A tradable debt instrument by which an issuer borrows money from investors and promises to repay it with interest.",
+    "examples": [
+      "The company issued bonds to refinance its bank debt.",
+      "The bond pays a coupon of 4% a year."
+    ],
+    "legalArea": "finance",
+    "spanishLaw": "Obligaciones (arts. 401 y ss. LSC) y valores negociables (Ley 6/2023 de los Mercados de Valores).",
+    "misuse": {
+      "sentence": "We formed a strong bond with the bond during the holiday.",
+      "why": "In finance a bond is a debt security; the other meaning is an emotional connection."
+    }
+  },
+  {
+    "id": "v-legal-interest-rate",
+    "term": "interest rate",
+    "category": "legal",
+    "level": "B2",
+    "translation": "tipo de interés",
+    "definition": "The percentage charged by a lender for the use of money, usually expressed per year.",
+    "examples": [
+      "The interest rate is fixed for the first five years.",
+      "Interest rates rose sharply last year."
+    ],
+    "legalArea": "finance",
+    "spanishLaw": "Interés remuneratorio y control de usura (Ley de Represión de la Usura de 1908).",
+    "misuse": {
+      "sentence": "She has a high interest rate in jazz music.",
+      "why": "An interest rate is a financial percentage; a strong liking is a \"keen interest\"."
+    }
+  },
+  {
+    "id": "v-legal-guarantor",
+    "term": "guarantor",
+    "category": "legal",
+    "level": "C1",
+    "translation": "fiador / avalista",
+    "definition": "A person who promises to pay a debt or perform an obligation if the main debtor fails to do so.",
+    "examples": [
+      "Her father acted as guarantor for the lease.",
+      "The bank called on the guarantor when the company defaulted."
+    ],
+    "legalArea": "finance",
+    "spanishLaw": "Fiador (arts. 1822 y ss. CC); avalista cambiario (art. 35 Ley Cambiaria y del Cheque).",
+    "confusables": [
+      "v-legal-guarantee"
+    ],
+    "misuse": {
+      "sentence": "The guarantor of the TV is two years.",
+      "why": "A guarantor is a person; the promise covering a product is a \"guarantee\" or \"warranty\"."
+    }
+  },
+  {
+    "id": "v-legal-claimant",
+    "term": "claimant",
+    "category": "legal",
+    "level": "C1",
+    "translation": "demandante",
+    "definition": "The person who starts a civil claim in court.",
+    "examples": [
+      "The claimant sought damages of £2 million.",
+      "The claimant's lawyers filed the claim form yesterday."
+    ],
+    "notes": "In England \"claimant\" replaced the older \"plaintiff\", still used in the US.",
+    "legalArea": "litigation-arbitration",
+    "spanishLaw": "Demandante / actor (arts. 399 y ss. LEC).",
+    "confusables": [
+      "v-legal-defendant"
+    ],
+    "misuse": {
+      "sentence": "The claimant at the airport collected his suitcase.",
+      "why": "A claimant brings a legal claim; at the airport you would \"claim\" your baggage."
+    }
+  },
+  {
+    "id": "v-legal-defendant",
+    "term": "defendant",
+    "category": "legal",
+    "level": "B2",
+    "translation": "demandado / acusado",
+    "definition": "The person against whom a civil claim is brought, or who is accused in criminal proceedings.",
+    "examples": [
+      "The defendant denied all the allegations.",
+      "The court ordered the defendant to pay costs."
+    ],
+    "notes": "Compare \"defender\".",
+    "legalArea": "litigation-arbitration",
+    "spanishLaw": "Demandado (proceso civil); acusado o investigado (proceso penal).",
+    "confusables": [
+      "v-legal-claimant"
+    ],
+    "misuse": {
+      "sentence": "The defendant of the football team saved three goals.",
+      "why": "A defendant is a party in a lawsuit; in football you would say \"defender\"."
+    }
+  },
+  {
+    "id": "v-legal-statement-of-claim",
+    "term": "statement of claim",
+    "category": "legal",
+    "level": "C2",
+    "translation": "escrito de demanda",
+    "definition": "The document in which a claimant sets out the facts and legal basis of a claim.",
+    "examples": [
+      "The statement of claim ran to forty pages.",
+      "The defendant has 28 days to respond to the statement of claim."
+    ],
+    "notes": "In England, \"particulars of claim\".",
+    "legalArea": "litigation-arbitration",
+    "spanishLaw": "Demanda (art. 399 LEC).",
+    "misuse": {
+      "sentence": "My statement of claim at the hotel was that the room was too small.",
+      "why": "A statement of claim is a formal pleading, not a complaint to a hotel."
+    }
+  },
+  {
+    "id": "v-legal-pleadings",
+    "term": "pleadings",
+    "category": "legal",
+    "level": "C2",
+    "translation": "escritos de alegaciones",
+    "definition": "The formal written statements in which the parties set out their case before trial.",
+    "examples": [
+      "The pleadings closed in March and disclosure began in April.",
+      "The judge allowed the claimant to amend the pleadings."
+    ],
+    "legalArea": "litigation-arbitration",
+    "spanishLaw": "Escritos de alegaciones: demanda y contestación (arts. 399 y 405 LEC).",
+    "misuse": {
+      "sentence": "Her pleadings to stay out late did not convince her parents.",
+      "why": "Pleadings are formal documents in litigation; desperate requests are \"pleas\"."
+    }
+  },
+  {
+    "id": "v-legal-disclosure",
+    "term": "disclosure",
+    "category": "legal",
+    "level": "C1",
+    "translation": "exhibición de documentos (disclosure)",
+    "definition": "The stage of litigation in which each party must reveal the relevant documents it holds.",
+    "examples": [
+      "Disclosure revealed emails that destroyed the defendant's case.",
+      "The parties argued for months about the scope of disclosure."
+    ],
+    "notes": "In the US, \"discovery\".",
+    "legalArea": "litigation-arbitration",
+    "spanishLaw": "No hay disclosure al estilo anglosajón; existen la exhibición documental (arts. 328 y ss. LEC) y el acceso a fuentes de prueba (arts. 283 bis y ss. LEC).",
+    "misuse": {
+      "sentence": "The disclosure of the new shop was on Monday morning.",
+      "why": "Disclosure is the revealing of information or documents; a new shop has an \"opening\"."
+    }
+  },
+  {
+    "id": "v-legal-witness-statement",
+    "term": "witness statement",
+    "category": "legal",
+    "level": "C1",
+    "translation": "declaración testifical escrita",
+    "definition": "A written signed account of the evidence a witness will give.",
+    "examples": [
+      "The director's witness statement contradicted the emails.",
+      "Witness statements stand as evidence in chief at trial."
+    ],
+    "legalArea": "litigation-arbitration",
+    "spanishLaw": "En España la prueba testifical es oral en el juicio (arts. 360 y ss. LEC); declaraciones escritas sólo en supuestos como el art. 381 LEC.",
+    "misuse": {
+      "sentence": "The witness statement of the wedding was in the newspaper.",
+      "why": "A witness statement is evidence in proceedings, not a wedding announcement."
+    }
+  },
+  {
+    "id": "v-legal-cross-examination",
+    "term": "cross-examination",
+    "category": "legal",
+    "level": "C1",
+    "translation": "interrogatorio por la parte contraria (contrainterrogatorio)",
+    "definition": "The questioning of a witness by the lawyer for the opposing party.",
+    "examples": [
+      "Under cross-examination, the expert admitted he had not visited the site.",
+      "Good cross-examination relies on short, closed questions."
+    ],
+    "legalArea": "litigation-arbitration",
+    "spanishLaw": "Interrogatorio de testigos y partes por la parte contraria (arts. 306 y 370 LEC).",
+    "misuse": {
+      "sentence": "The teacher's cross-examination of the essay found three spelling mistakes.",
+      "why": "Cross-examination is the questioning of a witness at trial, not checking a document."
+    }
+  },
+  {
+    "id": "v-legal-injunction",
+    "term": "injunction",
+    "category": "legal",
+    "level": "C1",
+    "translation": "medida cautelar / requerimiento judicial",
+    "definition": "A court order requiring a person to do, or to stop doing, something.",
+    "examples": [
+      "The court granted an injunction stopping the sale of the shares.",
+      "The company applied for an urgent injunction to protect its trade secrets."
+    ],
+    "notes": "Compare \"junction\".",
+    "legalArea": "litigation-arbitration",
+    "spanishLaw": "Medidas cautelares (arts. 721 y ss. LEC) y acción de cesación.",
+    "misuse": {
+      "sentence": "The injunction of two roads caused a traffic jam.",
+      "why": "An injunction is a court order; where roads meet is a \"junction\"."
+    }
+  },
+  {
+    "id": "v-legal-appeal",
+    "term": "appeal",
+    "category": "legal",
+    "level": "B2",
+    "translation": "recurso (de apelación)",
+    "definition": "An application to a higher court to review and change the decision of a lower court.",
+    "examples": [
+      "The defendant lodged an appeal against the judgment.",
+      "The appeal was dismissed with costs."
+    ],
+    "legalArea": "litigation-arbitration",
+    "spanishLaw": "Recurso de apelación (arts. 455 y ss. LEC) y recursos extraordinarios ante el Tribunal Supremo.",
+    "misuse": {
+      "sentence": "The appeal of the city is its old cathedral.",
+      "why": "In law, an appeal challenges a decision; \"appeal\" meaning attraction is a separate everyday sense."
+    }
+  },
+  {
+    "id": "v-legal-judgment",
+    "term": "judgment",
+    "category": "legal",
+    "level": "B2",
+    "translation": "sentencia",
+    "definition": "The decision of a court at the end of a case.",
+    "examples": [
+      "The judgment was handed down six months after the trial.",
+      "The claimant applied to enforce the judgment in France."
+    ],
+    "notes": "Legal spelling: \"judgment\"; everyday British spelling also allows \"judgement\".",
+    "legalArea": "litigation-arbitration",
+    "spanishLaw": "Sentencia (art. 206 LEC).",
+    "misuse": {
+      "sentence": "In my judgment, the restaurant serves the best pizza.",
+      "why": "Both meanings exist, but in legal English \"judgment\" usually means a court decision; spell it without an \"e\" in legal contexts."
+    }
+  },
+  {
+    "id": "v-legal-costs",
+    "term": "costs",
+    "category": "legal",
+    "level": "C1",
+    "translation": "costas",
+    "definition": "The legal expenses of a case, which the losing party is often ordered to pay to the winner.",
+    "examples": [
+      "The loser was ordered to pay the winner's costs.",
+      "Costs can exceed the amount in dispute."
+    ],
+    "legalArea": "litigation-arbitration",
+    "spanishLaw": "Condena en costas por vencimiento (art. 394 LEC).",
+    "misuse": {
+      "sentence": "The costs of my holiday were higher than expected.",
+      "why": "\"Costs\" in litigation is a technical term for recoverable legal fees, not general expenses."
+    }
+  },
+  {
+    "id": "v-legal-settlement",
+    "term": "settlement",
+    "category": "legal",
+    "level": "B2",
+    "translation": "acuerdo transaccional / transacción",
+    "definition": "An agreement between the parties that ends a dispute without a court decision.",
+    "examples": [
+      "The parties reached a settlement on the morning of the trial.",
+      "The settlement included a confidentiality clause."
+    ],
+    "legalArea": "litigation-arbitration",
+    "spanishLaw": "Contrato de transacción (arts. 1809 y ss. CC); acuerdo homologado judicialmente (art. 19 LEC).",
+    "misuse": {
+      "sentence": "The settlement of birds on the roof woke me up.",
+      "why": "In law, a settlement ends a dispute; a group of homes is also a \"settlement\", but birds \"settle\" or \"land\"."
+    }
+  },
+  {
+    "id": "v-legal-arbitration",
+    "term": "arbitration",
+    "category": "legal",
+    "level": "C1",
+    "translation": "arbitraje",
+    "definition": "A private way of resolving disputes in which the parties agree to be bound by the decision of one or more arbitrators.",
+    "examples": [
+      "The contract required all disputes to go to arbitration in London.",
+      "Arbitration is confidential, unlike court proceedings."
+    ],
+    "legalArea": "litigation-arbitration",
+    "spanishLaw": "Ley 60/2003 de Arbitraje.",
+    "confusables": [
+      "v-legal-arbitral-award"
+    ],
+    "misuse": {
+      "sentence": "Arbitration was used to decide who would wash the dishes.",
+      "why": "Arbitration is a formal binding process, not an informal decision."
+    }
+  },
+  {
+    "id": "v-legal-arbitral-award",
+    "term": "arbitral award",
+    "category": "legal",
+    "level": "C2",
+    "translation": "laudo arbitral",
+    "definition": "The final decision of an arbitral tribunal.",
+    "examples": [
+      "The arbitral award was enforced in Brazil under the New York Convention.",
+      "The losing party tried to annul the arbitral award."
+    ],
+    "legalArea": "litigation-arbitration",
+    "spanishLaw": "Laudo (arts. 37 y ss. Ley de Arbitraje); acción de anulación ante el TSJ (arts. 40-43).",
+    "confusables": [
+      "v-legal-arbitration"
+    ],
+    "misuse": {
+      "sentence": "She won an arbitral award for the best short story.",
+      "why": "An arbitral award is a binding decision in arbitration, not a prize."
+    }
+  },
+  {
+    "id": "v-legal-mediation",
+    "term": "mediation",
+    "category": "legal",
+    "level": "C1",
+    "translation": "mediación",
+    "definition": "A process in which a neutral third party helps the parties negotiate a settlement but cannot impose a decision.",
+    "examples": [
+      "Mediation succeeded after a single day.",
+      "The court encouraged the parties to try mediation first."
+    ],
+    "notes": "Compare \"meditation\".",
+    "legalArea": "litigation-arbitration",
+    "spanishLaw": "Ley 5/2012 de mediación en asuntos civiles y mercantiles; medios adecuados de solución de controversias (Ley Orgánica 1/2025).",
+    "misuse": {
+      "sentence": "The mediation helped me relax before the exam.",
+      "why": "Mediation is a dispute-resolution process; relaxation is \"meditation\"."
+    }
+  },
+  {
+    "id": "v-legal-burden-of-proof",
+    "term": "burden of proof",
+    "category": "legal",
+    "level": "C1",
+    "translation": "carga de la prueba",
+    "definition": "The obligation on a party to prove the facts it relies on.",
+    "examples": [
+      "The burden of proof lies on the claimant.",
+      "In criminal cases the burden of proof is beyond reasonable doubt."
+    ],
+    "legalArea": "litigation-arbitration",
+    "spanishLaw": "Carga de la prueba (art. 217 LEC).",
+    "misuse": {
+      "sentence": "The burden of proof was too heavy for me to carry upstairs.",
+      "why": "A burden of proof is a legal obligation, not a physical weight."
+    }
+  },
+  {
+    "id": "v-legal-limitation-period",
+    "term": "limitation period",
+    "category": "legal",
+    "level": "C1",
+    "translation": "plazo de prescripción",
+    "definition": "The time limit within which a claim must be brought.",
+    "examples": [
+      "The claim failed because the limitation period had expired.",
+      "The limitation period for contract claims in England is six years."
+    ],
+    "legalArea": "litigation-arbitration",
+    "spanishLaw": "Prescripción de acciones personales: cinco años (art. 1964 CC); otros plazos especiales.",
+    "misuse": {
+      "sentence": "The limitation period at the library is three weeks.",
+      "why": "A limitation period is a legal deadline for claims, not a borrowing period."
+    }
+  },
+  {
+    "id": "v-legal-without-prejudice",
+    "term": "without prejudice",
+    "category": "legal",
+    "level": "C2",
+    "translation": "sin perjuicio / sin valor de reconocimiento (comunicaciones confidenciales de negociación)",
+    "definition": "A label on settlement communications showing they cannot be used as evidence of an admission in court.",
+    "examples": [
+      "The offer was marked \"without prejudice\", so the judge never saw it.",
+      "Without prejudice discussions encourage parties to settle."
+    ],
+    "legalArea": "litigation-arbitration",
+    "spanishLaw": "Confidencialidad de comunicaciones entre abogados (art. 5 Código Deontológico de la Abogacía).",
+    "misuse": {
+      "sentence": "I treat all my neighbours without prejudice.",
+      "why": "In legal English, without prejudice is a protection for settlement talks, not a statement about fairness."
+    }
+  },
+  {
+    "id": "v-legal-enforcement",
+    "term": "enforcement",
+    "category": "legal",
+    "level": "C1",
+    "translation": "ejecución",
+    "definition": "The process of making a party comply with a judgment, award or order.",
+    "examples": [
+      "Enforcement of the judgment took another two years.",
+      "The claimant began enforcement proceedings against the bank accounts."
+    ],
+    "notes": "Compare \"reinforcement\".",
+    "legalArea": "litigation-arbitration",
+    "spanishLaw": "Ejecución forzosa (arts. 517 y ss. LEC).",
+    "misuse": {
+      "sentence": "The enforcement of the walls made the building safer.",
+      "why": "Enforcement is about compelling compliance; making walls stronger is \"reinforcement\"."
+    }
+  },
+  {
+    "id": "v-legal-jurisdiction",
+    "term": "jurisdiction",
+    "category": "legal",
+    "level": "C1",
+    "translation": "jurisdicción / competencia judicial",
+    "definition": "The power of a court to hear a case, or the territory where that power applies.",
+    "examples": [
+      "The court declined jurisdiction because the contract chose Paris.",
+      "The defendant challenged the court's jurisdiction."
+    ],
+    "legalArea": "litigation-arbitration",
+    "spanishLaw": "Competencia internacional: Reglamento (UE) 1215/2012 (Bruselas I bis) y arts. 21 y ss. LOPJ.",
+    "misuse": {
+      "sentence": "My jurisdiction for the weekend is cleaning the house.",
+      "why": "Jurisdiction is a court's legal power or territory, not a personal task."
+    }
+  },
+  {
+    "id": "v-legal-insolvency",
+    "term": "insolvency",
+    "category": "legal",
+    "level": "C1",
+    "translation": "insolvencia / concurso",
+    "definition": "The situation of a person or company that cannot pay its debts as they fall due.",
+    "examples": [
+      "The company entered insolvency owing €30 million.",
+      "Insolvency lawyers were called in on Friday."
+    ],
+    "legalArea": "insolvency",
+    "spanishLaw": "Concurso de acreedores (Texto Refundido de la Ley Concursal, RDLeg 1/2020).",
+    "confusables": [
+      "v-legal-bankruptcy"
+    ],
+    "misuse": {
+      "sentence": "The insolvency of the argument was obvious.",
+      "why": "Insolvency is financial inability to pay debts, not a weak argument."
+    }
+  },
+  {
+    "id": "v-legal-bankruptcy",
+    "term": "bankruptcy",
+    "category": "legal",
+    "level": "B2",
+    "translation": "quiebra / concurso (de persona física)",
+    "definition": "Insolvency proceedings, especially for individuals in English law; used more widely in US English.",
+    "examples": [
+      "His bankruptcy cost him his house.",
+      "The airline filed for bankruptcy in New York."
+    ],
+    "notes": "In the UK, companies go into \"insolvency\" or \"liquidation\"; individuals go \"bankrupt\".",
+    "legalArea": "insolvency",
+    "spanishLaw": "Concurso de acreedores; segunda oportunidad para personas físicas (arts. 486 y ss. TRLC).",
+    "confusables": [
+      "v-legal-insolvency"
+    ],
+    "misuse": {
+      "sentence": "The bankruptcy of ideas meant the meeting ended early.",
+      "why": "In law, bankruptcy is a formal insolvency procedure."
+    }
+  },
+  {
+    "id": "v-legal-administration",
+    "term": "administration",
+    "category": "legal",
+    "level": "C2",
+    "translation": "concurso con administración (procedimiento de rescate)",
+    "definition": "A UK insolvency procedure in which an administrator takes control of a company to rescue it or achieve a better result for creditors.",
+    "examples": [
+      "The retailer went into administration after Christmas.",
+      "Administration gives the company a moratorium against creditors."
+    ],
+    "legalArea": "insolvency",
+    "spanishLaw": "Equivale aproximadamente al concurso con nombramiento de administración concursal (arts. 57 y ss. TRLC).",
+    "confusables": [
+      "v-legal-liquidation"
+    ],
+    "misuse": {
+      "sentence": "The administration of the school sent us a letter.",
+      "why": "In insolvency, administration is a formal procedure; otherwise it means management."
+    }
+  },
+  {
+    "id": "v-legal-liquidation",
+    "term": "liquidation",
+    "category": "legal",
+    "level": "C1",
+    "translation": "liquidación",
+    "definition": "The process of closing a company, selling its assets and distributing the proceeds to creditors and then shareholders.",
+    "examples": [
+      "The company was placed into liquidation and its assets sold.",
+      "In liquidation, secured creditors are paid first."
+    ],
+    "legalArea": "insolvency",
+    "spanishLaw": "Liquidación concursal (arts. 406 y ss. TRLC) y liquidación societaria (arts. 371 y ss. LSC).",
+    "confusables": [
+      "v-legal-administration"
+    ],
+    "misuse": {
+      "sentence": "The liquidation of the ice into water happened quickly.",
+      "why": "Liquidation in law ends a company; turning ice into water is \"melting\"."
+    }
+  },
+  {
+    "id": "v-legal-creditor",
+    "term": "creditor",
+    "category": "legal",
+    "level": "B2",
+    "translation": "acreedor",
+    "definition": "A person or company to whom money is owed.",
+    "examples": [
+      "The creditors voted to accept the restructuring plan.",
+      "Unsecured creditors often receive very little."
+    ],
+    "legalArea": "insolvency",
+    "spanishLaw": "Clasificación de créditos: privilegiados, ordinarios y subordinados (arts. 269 y ss. TRLC).",
+    "confusables": [
+      "v-legal-debtor"
+    ],
+    "misuse": {
+      "sentence": "The creditor of the film is shown at the end.",
+      "why": "A creditor is owed money; the names at the end of a film are the \"credits\"."
+    }
+  },
+  {
+    "id": "v-legal-debtor",
+    "term": "debtor",
+    "category": "legal",
+    "level": "B2",
+    "translation": "deudor",
+    "definition": "A person or company that owes money.",
+    "examples": [
+      "The debtor proposed to pay 60 cents in the euro.",
+      "The court gave the debtor two months to propose a plan."
+    ],
+    "legalArea": "insolvency",
+    "spanishLaw": "Deudor concursado (arts. 1-2 TRLC).",
+    "confusables": [
+      "v-legal-creditor"
+    ],
+    "misuse": {
+      "sentence": "The debtor of the hospital treated my broken arm.",
+      "why": "A debtor owes money; the medical professional is a \"doctor\"."
+    }
+  },
+  {
+    "id": "v-legal-wrongful-trading",
+    "term": "wrongful trading",
+    "category": "legal",
+    "level": "C2",
+    "translation": "agravación de la insolvencia (responsabilidad por continuar operando)",
+    "definition": "In UK law, continuing to trade when directors knew or should have known that insolvency was unavoidable.",
+    "examples": [
+      "The liquidator sued the directors for wrongful trading.",
+      "Directors can avoid wrongful trading liability by taking every step to minimise losses."
+    ],
+    "legalArea": "insolvency",
+    "spanishLaw": "Concurso culpable por agravación de la insolvencia (arts. 442 y ss. TRLC) y deber de solicitar el concurso en dos meses (art. 5 TRLC).",
+    "misuse": {
+      "sentence": "The shop was accused of wrongful trading because it sold stale bread.",
+      "why": "Wrongful trading is a specific insolvency-law liability for directors."
+    }
+  },
+  {
+    "id": "v-legal-restructuring-plan",
+    "term": "restructuring plan",
+    "category": "legal",
+    "level": "C2",
+    "translation": "plan de reestructuración",
+    "definition": "A court-approved arrangement that changes a company's debts and obligations to avoid insolvency, sometimes binding dissenting creditors.",
+    "examples": [
+      "The restructuring plan was approved despite the objections of one class of creditors.",
+      "The restructuring plan cut the debt by half."
+    ],
+    "legalArea": "insolvency",
+    "spanishLaw": "Planes de reestructuración (arts. 614 y ss. TRLC, tras la Ley 16/2022), con posibilidad de arrastre (cross-class cram-down).",
+    "misuse": {
+      "sentence": "My restructuring plan for the bedroom includes a new desk.",
+      "why": "A restructuring plan is a formal debt arrangement, not a home makeover."
+    }
+  },
+  {
+    "id": "v-legal-cram-down",
+    "term": "cram-down",
+    "category": "legal",
+    "level": "C2",
+    "translation": "arrastre (cram-down)",
+    "definition": "The imposition of a restructuring plan on a dissenting class of creditors.",
+    "examples": [
+      "The court approved a cram-down of the junior lenders.",
+      "Cram-down is controversial because it overrides creditors' votes."
+    ],
+    "legalArea": "insolvency",
+    "spanishLaw": "Arrastre de clases disidentes (arts. 639 y ss. TRLC).",
+    "confusables": [
+      "v-legal-restructuring-plan"
+    ],
+    "misuse": {
+      "sentence": "I did a cram-down of all my clothes into the suitcase.",
+      "why": "Cram-down is a restructuring term, not about squeezing things together."
+    }
+  },
+  {
+    "id": "v-legal-moratorium",
+    "term": "moratorium",
+    "category": "legal",
+    "level": "C2",
+    "translation": "moratoria / suspensión de ejecuciones",
+    "definition": "A temporary suspension of creditors' rights to enforce their claims.",
+    "examples": [
+      "The moratorium protected the company while it negotiated with lenders.",
+      "A moratorium on evictions was introduced during the crisis."
+    ],
+    "notes": "Compare \"mortuary\".",
+    "legalArea": "insolvency",
+    "spanishLaw": "Comunicación de apertura de negociaciones con acreedores y suspensión de ejecuciones (arts. 585 y ss. TRLC).",
+    "misuse": {
+      "sentence": "There was a moratorium in the hospital where the bodies were kept.",
+      "why": "A moratorium is a legal suspension; the place for bodies is a \"mortuary\"."
+    }
+  },
+  {
+    "id": "v-legal-statute",
+    "term": "statute",
+    "category": "legal",
+    "level": "C1",
+    "translation": "ley (norma con rango de ley)",
+    "definition": "A written law passed by a legislature.",
+    "examples": [
+      "The right is set out in statute, not in case law.",
+      "The court interpreted the statute narrowly."
+    ],
+    "notes": "Compare \"statue\".",
+    "legalArea": "general",
+    "spanishLaw": "Ley formal aprobada por las Cortes Generales o los parlamentos autonómicos.",
+    "confusables": [
+      "v-legal-case-law"
+    ],
+    "misuse": {
+      "sentence": "The statute of the king stands in the main square.",
+      "why": "A statute is a written law; a sculpture is a \"statue\"."
+    }
+  },
+  {
+    "id": "v-legal-case-law",
+    "term": "case law",
+    "category": "legal",
+    "level": "C1",
+    "translation": "jurisprudencia",
+    "definition": "Law developed by the decisions of the courts.",
+    "examples": [
+      "Case law has refined the meaning of \"reasonable endeavours\".",
+      "English contract law is mostly case law."
+    ],
+    "legalArea": "general",
+    "spanishLaw": "Jurisprudencia del Tribunal Supremo como complemento del ordenamiento (art. 1.6 CC).",
+    "confusables": [
+      "v-legal-statute"
+    ],
+    "misuse": {
+      "sentence": "The case law of the suitcase says you can only take one bag.",
+      "why": "Case law is law made by court decisions, not baggage rules."
+    }
+  },
+  {
+    "id": "v-legal-precedent",
+    "term": "precedent",
+    "category": "legal",
+    "level": "C1",
+    "translation": "precedente",
+    "definition": "A previous court decision that is binding or persuasive in later similar cases.",
+    "examples": [
+      "The Supreme Court departed from its own precedent.",
+      "The ruling set an important precedent for online contracts."
+    ],
+    "notes": "Compare \"president\".",
+    "legalArea": "general",
+    "spanishLaw": "El precedente no es vinculante como en el common law, pero la doctrina reiterada del TS tiene valor de jurisprudencia (art. 1.6 CC).",
+    "confusables": [
+      "v-legal-case-law"
+    ],
+    "misuse": {
+      "sentence": "The precedent of the club gave a speech at the dinner.",
+      "why": "A precedent is an earlier decision; the leader of a club is the \"president\"."
+    }
+  },
+  {
+    "id": "v-legal-tort",
+    "term": "tort",
+    "category": "legal",
+    "level": "C2",
+    "translation": "responsabilidad civil extracontractual",
+    "definition": "A civil wrong, other than a breach of contract, for which the law gives a remedy, usually damages.",
+    "examples": [
+      "Negligence is the most common tort.",
+      "The claim was brought in tort, not in contract."
+    ],
+    "legalArea": "general",
+    "spanishLaw": "Responsabilidad extracontractual (art. 1902 CC).",
+    "confusables": [
+      "v-legal-negligence"
+    ],
+    "misuse": {
+      "sentence": "We ate a delicious chocolate tort for dessert.",
+      "why": "A tort is a civil wrong; the cake is a \"torte\" or \"tart\"."
+    }
+  },
+  {
+    "id": "v-legal-negligence",
+    "term": "negligence",
+    "category": "legal",
+    "level": "C1",
+    "translation": "negligencia",
+    "definition": "Failure to take reasonable care, causing loss or injury to someone to whom a duty of care was owed.",
+    "examples": [
+      "The hospital was found liable in negligence.",
+      "Proving negligence requires duty, breach, causation and loss."
+    ],
+    "legalArea": "general",
+    "spanishLaw": "Culpa o negligencia (arts. 1104 y 1902 CC).",
+    "confusables": [
+      "v-legal-tort"
+    ],
+    "misuse": {
+      "sentence": "His negligence with fashion means he always wears the same jumper.",
+      "why": "Legal negligence requires a breach of a duty of care causing loss, not just a lack of interest."
+    }
+  },
+  {
+    "id": "v-legal-liability",
+    "term": "liability",
+    "category": "legal",
+    "level": "C1",
+    "translation": "responsabilidad (legal)",
+    "definition": "Legal responsibility for something, especially for paying damages or debts.",
+    "examples": [
+      "The company accepted liability for the accident.",
+      "Liability under the contract is capped at the price."
+    ],
+    "legalArea": "general",
+    "spanishLaw": "Responsabilidad contractual (art. 1101 CC) y extracontractual (art. 1902 CC).",
+    "misuse": {
+      "sentence": "My liability for chocolate is a real problem.",
+      "why": "Liability is legal responsibility; a strong liking is a \"weakness\" or \"fondness\"."
+    }
+  },
+  {
+    "id": "v-legal-power-of-attorney",
+    "term": "power of attorney",
+    "category": "legal",
+    "level": "C1",
+    "translation": "poder (notarial)",
+    "definition": "A legal document authorising one person to act on behalf of another.",
+    "examples": [
+      "She signed a power of attorney so her lawyer could sell the flat.",
+      "The power of attorney must be notarised and apostilled."
+    ],
+    "legalArea": "general",
+    "spanishLaw": "Poder notarial (arts. 1709 y ss. CC sobre el mandato; Reglamento Notarial).",
+    "misuse": {
+      "sentence": "The power of attorney is the strongest lawyer in the firm.",
+      "why": "A power of attorney is an authorising document, not a person."
+    }
+  },
+  {
+    "id": "v-legal-affidavit",
+    "term": "affidavit",
+    "category": "legal",
+    "level": "C2",
+    "translation": "declaración jurada",
+    "definition": "A written statement of facts sworn on oath before an authorised person.",
+    "examples": [
+      "The witness swore an affidavit confirming the signature.",
+      "An affidavit carries the risk of perjury if it is false."
+    ],
+    "legalArea": "general",
+    "spanishLaw": "Declaración jurada o acta notarial de manifestaciones.",
+    "misuse": {
+      "sentence": "I wrote an affidavit to my friend about the party.",
+      "why": "An affidavit is a sworn legal statement, not a casual letter."
+    }
+  },
+  {
+    "id": "v-legal-plea",
+    "term": "plea",
+    "category": "legal",
+    "level": "C1",
+    "translation": "declaración de culpabilidad o inocencia / alegación",
+    "definition": "A defendant's formal answer to a criminal charge, or an earnest request.",
+    "examples": [
+      "He entered a plea of not guilty.",
+      "The judge accepted a guilty plea in exchange for a lower sentence."
+    ],
+    "legalArea": "general",
+    "spanishLaw": "Conformidad del acusado (arts. 655 y 787 LECrim).",
+    "misuse": {
+      "sentence": "The plea for the trial is next Tuesday.",
+      "why": "A plea is a defendant's answer or a request, not a date or place."
+    }
+  },
+  {
+    "id": "v-legal-acquittal",
+    "term": "acquittal",
+    "category": "legal",
+    "level": "C2",
+    "translation": "absolución",
+    "definition": "A judgment that a defendant is not guilty of the crime charged.",
+    "examples": [
+      "The acquittal was greeted with applause outside the court.",
+      "The prosecution cannot appeal against an acquittal in many systems."
+    ],
+    "legalArea": "general",
+    "spanishLaw": "Sentencia absolutoria (art. 742 LECrim).",
+    "misuse": {
+      "sentence": "The acquittal of my debts to the bank happened last year.",
+      "why": "An acquittal is a finding of not guilty; clearing a debt is \"repayment\" or \"discharge\"."
+    }
+  },
+  {
+    "id": "v-legal-sentencing",
+    "term": "sentencing",
+    "category": "legal",
+    "level": "C2",
+    "translation": "imposición de la pena",
+    "definition": "The stage of a criminal case in which the judge decides the punishment.",
+    "examples": [
+      "Sentencing was adjourned for reports.",
+      "The guidelines on sentencing were updated last year."
+    ],
+    "notes": "False friend: a Spanish \"sentencia\" is usually a \"judgment\", not a \"sentence\".",
+    "legalArea": "general",
+    "spanishLaw": "Determinación de la pena (arts. 61 y ss. CP). Ojo: «sentencia» en general se traduce «judgment».",
+    "confusables": [
+      "v-legal-judgment"
+    ],
+    "misuse": {
+      "sentence": "The sentencing of the book was beautiful.",
+      "why": "Sentencing is about punishment; the structure of a text is its \"sentences\" or \"phrasing\"."
+    }
+  },
+  {
+    "id": "v-legal-bona-fide",
+    "term": "bona fide",
+    "category": "legal",
+    "level": "C2",
+    "translation": "de buena fe / auténtico",
+    "definition": "Genuine and acting in good faith, without intention to deceive.",
+    "examples": [
+      "A bona fide purchaser for value is protected.",
+      "The court accepted that the offer was bona fide."
+    ],
+    "notes": "Latin; pronounced /ˌbəʊnə ˈfaɪdi/.",
+    "legalArea": "general",
+    "spanishLaw": "Buena fe (art. 7 CC); adquirente de buena fe (art. 34 Ley Hipotecaria).",
+    "misuse": {
+      "sentence": "The bona fide of the restaurant is its pizza.",
+      "why": "Bona fide is an adjective meaning genuine; it is not a noun meaning specialty."
+    }
+  }
+]

@@ -1,1 +1,861 @@
-[]
+[
+  {
+    "id": "v-legal-articles-of-association",
+    "term": "articles of association",
+    "category": "legal",
+    "level": "C1",
+    "translation": "estatutos sociales",
+    "definition": "The company's constitutional document setting out its internal rules, such as how shares are transferred and how directors are appointed.",
+    "examples": [
+      "The articles of association require board approval for any transfer of shares.",
+      "We amended the articles of association to create a second class of shares."
+    ],
+    "legalArea": "corporate",
+    "spanishLaw": "Estatutos sociales (arts. 23 y ss. LSC). Se inscriben en el Registro Mercantil y su modificación exige acuerdo de la junta (arts. 285 y ss. LSC).",
+    "confusables": [
+      "v-legal-shareholders-agreement"
+    ],
+    "misuse": {
+      "sentence": "The articles of association of the newspaper were all about football.",
+      "why": "Articles of association are a company's internal rulebook, not newspaper articles."
+    }
+  },
+  {
+    "id": "v-legal-shareholders-agreement",
+    "term": "shareholders' agreement",
+    "category": "legal",
+    "level": "C1",
+    "translation": "pacto de socios / pacto parasocial",
+    "definition": "A private contract between some or all of the shareholders governing their relationship, often adding rights not found in the articles.",
+    "examples": [
+      "The shareholders' agreement gave the investor a veto over new borrowing.",
+      "Unlike the articles, the shareholders' agreement is confidential."
+    ],
+    "legalArea": "corporate",
+    "spanishLaw": "Pacto parasocial (art. 29 LSC): válido entre los firmantes pero no oponible a la sociedad. Su eficacia frente a la sociedad suele reforzarse llevándolo a estatutos.",
+    "confusables": [
+      "v-legal-articles-of-association"
+    ],
+    "misuse": {
+      "sentence": "The shareholders' agreement was that the coffee at the meeting was terrible.",
+      "why": "A shareholders' agreement is a binding contract, not a shared opinion."
+    }
+  },
+  {
+    "id": "v-legal-board-of-directors",
+    "term": "board of directors",
+    "category": "legal",
+    "level": "B2",
+    "translation": "consejo de administración",
+    "definition": "The group of directors who manage the company and take its main decisions.",
+    "examples": [
+      "The board of directors approved the acquisition unanimously.",
+      "She was invited to join the board of directors last year."
+    ],
+    "legalArea": "corporate",
+    "spanishLaw": "Consejo de administración (arts. 242 y ss. LSC). Es una de las formas del órgano de administración, junto al administrador único y los solidarios o mancomunados (art. 210 LSC).",
+    "misuse": {
+      "sentence": "The board of directors was made of oak and seated twelve people.",
+      "why": "The board of directors is a body of people; the table they sit at is a boardroom table."
+    }
+  },
+  {
+    "id": "v-legal-non-executive-director",
+    "term": "non-executive director",
+    "category": "legal",
+    "level": "C1",
+    "translation": "consejero no ejecutivo / independiente",
+    "definition": "A director who sits on the board but is not part of the day-to-day management team, providing independent oversight.",
+    "examples": [
+      "The non-executive director chaired the audit committee.",
+      "Investors asked for two more non-executive directors on the board."
+    ],
+    "legalArea": "corporate",
+    "spanishLaw": "Consejeros externos (dominicales, independientes y otros) frente a ejecutivos (art. 529 duodecies LSC, para sociedades cotizadas).",
+    "misuse": {
+      "sentence": "As a non-executive director, she ran the warehouse every day.",
+      "why": "A non-executive director does not run daily operations; that is the job of executive directors and managers."
+    }
+  },
+  {
+    "id": "v-legal-fiduciary-duty",
+    "term": "fiduciary duty",
+    "category": "legal",
+    "level": "C2",
+    "translation": "deber fiduciario (deber de lealtad)",
+    "definition": "A legal obligation to act in the best interests of another person, such as the duty directors owe to the company.",
+    "examples": [
+      "Directors owe a fiduciary duty to the company, not to individual shareholders.",
+      "Taking the opportunity for himself was a clear breach of fiduciary duty."
+    ],
+    "legalArea": "corporate",
+    "spanishLaw": "Deber de lealtad de los administradores (arts. 227-232 LSC), además del deber de diligencia (art. 225 LSC).",
+    "confusables": [
+      "v-legal-duty-of-care"
+    ],
+    "misuse": {
+      "sentence": "I have a fiduciary duty to finish my homework before dinner.",
+      "why": "A fiduciary duty arises from a legal relationship of trust, not from ordinary personal tasks."
+    }
+  },
+  {
+    "id": "v-legal-duty-of-care",
+    "term": "duty of care",
+    "category": "legal",
+    "level": "C1",
+    "translation": "deber de diligencia",
+    "definition": "The obligation to act with the care, skill and diligence that a reasonable person in the same position would show.",
+    "examples": [
+      "The directors breached their duty of care by ignoring the auditor's warnings.",
+      "A doctor owes a duty of care to every patient."
+    ],
+    "legalArea": "corporate",
+    "spanishLaw": "Deber de diligencia de un ordenado empresario (art. 225 LSC), protegido por la regla del juicio empresarial (business judgment rule, art. 226 LSC).",
+    "confusables": [
+      "v-legal-fiduciary-duty"
+    ],
+    "misuse": {
+      "sentence": "The hotel had a duty of care to serve breakfast until eleven.",
+      "why": "A duty of care is a legal standard of reasonable conduct, not a service promise."
+    }
+  },
+  {
+    "id": "v-legal-conflict-of-interest",
+    "term": "conflict of interest",
+    "category": "legal",
+    "level": "B2",
+    "translation": "conflicto de intereses",
+    "definition": "A situation in which a person's private interests could improperly influence how they perform a duty owed to someone else.",
+    "examples": [
+      "The director declared a conflict of interest and left the room before the vote.",
+      "The firm could not act for both sides because of a conflict of interest."
+    ],
+    "legalArea": "corporate",
+    "spanishLaw": "Deber de evitar situaciones de conflicto de interés (arts. 228 e) y 229 LSC). Para abogados, también el art. 51 del Estatuto General de la Abogacía.",
+    "misuse": {
+      "sentence": "There was a conflict of interest because the two teams were playing at the same time.",
+      "why": "A conflict of interest concerns competing loyalties, not a scheduling clash."
+    }
+  },
+  {
+    "id": "v-legal-quorum",
+    "term": "quorum",
+    "category": "legal",
+    "level": "C1",
+    "translation": "quórum",
+    "definition": "The minimum number of members who must be present for a meeting to take valid decisions.",
+    "examples": [
+      "The meeting was adjourned because no quorum was present.",
+      "Two directors form a quorum under the articles."
+    ],
+    "legalArea": "corporate",
+    "spanishLaw": "Quórum de constitución de la junta en la S.A. (arts. 193-194 LSC); en la S.L. no hay quórum de constitución, sino mayorías de voto (arts. 198-199 LSC).",
+    "misuse": {
+      "sentence": "We ordered a quorum of pizzas for the meeting.",
+      "why": "A quorum is a minimum attendance requirement, not a quantity of anything."
+    }
+  },
+  {
+    "id": "v-legal-general-meeting",
+    "term": "general meeting",
+    "category": "legal",
+    "level": "C1",
+    "translation": "junta general",
+    "definition": "A meeting of a company's shareholders at which they take decisions reserved to them, such as approving the accounts.",
+    "examples": [
+      "The general meeting approved the dividend and re-elected the auditors.",
+      "Notice of the general meeting must be sent at least a month in advance."
+    ],
+    "notes": "An annual general meeting (AGM) is held once a year.",
+    "legalArea": "corporate",
+    "spanishLaw": "Junta general (arts. 159 y ss. LSC): ordinaria (dentro de los seis primeros meses del ejercicio, art. 164) y extraordinaria.",
+    "misuse": {
+      "sentence": "The general meeting with my friends was at the pub on Friday.",
+      "why": "A general meeting is a formal shareholders' meeting, not a casual get-together."
+    }
+  },
+  {
+    "id": "v-legal-ordinary-resolution",
+    "term": "ordinary resolution",
+    "category": "legal",
+    "level": "C1",
+    "translation": "acuerdo por mayoría ordinaria",
+    "definition": "A decision of the shareholders passed by a simple majority of the votes cast.",
+    "examples": [
+      "The directors were re-appointed by ordinary resolution.",
+      "An ordinary resolution is enough to approve the annual accounts."
+    ],
+    "legalArea": "corporate",
+    "spanishLaw": "Mayoría ordinaria (art. 198 LSC en S.L.; art. 201.1 LSC en S.A.).",
+    "confusables": [
+      "v-legal-special-resolution"
+    ],
+    "misuse": {
+      "sentence": "It was an ordinary resolution to go to the gym every Monday.",
+      "why": "An ordinary resolution is a formal vote of shareholders, not a personal promise to yourself."
+    }
+  },
+  {
+    "id": "v-legal-special-resolution",
+    "term": "special resolution",
+    "category": "legal",
+    "level": "C1",
+    "translation": "acuerdo por mayoría reforzada",
+    "definition": "A decision of the shareholders that requires a larger majority, typically for major changes such as amending the articles.",
+    "examples": [
+      "Changing the company's name requires a special resolution.",
+      "The special resolution was passed with 80% of the votes."
+    ],
+    "legalArea": "corporate",
+    "spanishLaw": "Mayorías reforzadas (art. 199 LSC en S.L.; art. 201.2 LSC en S.A.) para modificar estatutos, aumentar o reducir capital, etc.",
+    "confusables": [
+      "v-legal-ordinary-resolution"
+    ],
+    "misuse": {
+      "sentence": "My special resolution for the new year is to learn the piano.",
+      "why": "A special resolution is a shareholder decision with a qualified majority, not a personal plan."
+    }
+  },
+  {
+    "id": "v-legal-proxy",
+    "term": "proxy",
+    "category": "legal",
+    "level": "C1",
+    "translation": "representación / representante (en junta)",
+    "definition": "A person authorised to attend a meeting and vote on behalf of a shareholder, or the document that gives that authority.",
+    "examples": [
+      "Shareholders who cannot attend may appoint a proxy.",
+      "She voted by proxy because she was abroad."
+    ],
+    "legalArea": "corporate",
+    "spanishLaw": "Representación en la junta general (arts. 183-187 LSC).",
+    "misuse": {
+      "sentence": "I used a proxy to open the jar of pickles.",
+      "why": "A proxy is someone authorised to vote for another, not a tool or helper for physical tasks."
+    }
+  },
+  {
+    "id": "v-legal-pre-emption-rights",
+    "term": "pre-emption rights",
+    "category": "legal",
+    "level": "C2",
+    "translation": "derecho de suscripción preferente / adquisición preferente",
+    "definition": "The right of existing shareholders to be offered new shares, or shares being sold, before outsiders.",
+    "examples": [
+      "The investors waived their pre-emption rights so the new fund could come in.",
+      "Pre-emption rights protect shareholders from dilution."
+    ],
+    "legalArea": "corporate",
+    "spanishLaw": "Derecho de suscripción preferente en aumentos de capital (art. 304 LSC) y, en transmisiones de participaciones de S.L., derecho de adquisición preferente (art. 107 LSC).",
+    "misuse": {
+      "sentence": "The pre-emption rights allowed me to choose my seat on the plane first.",
+      "why": "Pre-emption rights concern shares, not general priority or boarding."
+    }
+  },
+  {
+    "id": "v-legal-share-capital",
+    "term": "share capital",
+    "category": "legal",
+    "level": "C1",
+    "translation": "capital social",
+    "definition": "The total nominal value of the shares a company has issued.",
+    "examples": [
+      "The share capital was increased from €3,000 to €100,000.",
+      "A public company needs a minimum share capital."
+    ],
+    "legalArea": "corporate",
+    "spanishLaw": "Capital social: mínimo de 1 euro en la S.L. (con régimen especial, art. 4 LSC tras la Ley 18/2022) y 60.000 euros en la S.A.",
+    "misuse": {
+      "sentence": "My share capital in the friendship is that I always pay for lunch.",
+      "why": "Share capital is a legal and accounting figure for shares issued, not a metaphor for contributions."
+    }
+  },
+  {
+    "id": "v-legal-dividend",
+    "term": "dividend",
+    "category": "legal",
+    "level": "B2",
+    "translation": "dividendo",
+    "definition": "A payment made by a company to its shareholders out of its profits.",
+    "examples": [
+      "The board recommended a final dividend of 12p per share.",
+      "No dividends may be paid unless there are distributable profits."
+    ],
+    "legalArea": "corporate",
+    "spanishLaw": "Distribución de dividendos (art. 273 LSC): sólo con cargo a beneficios o reservas de libre disposición y si el patrimonio neto no queda por debajo del capital.",
+    "confusables": [
+      "v-legal-distributable-reserves"
+    ],
+    "misuse": {
+      "sentence": "My dividend from the gym membership is that I feel healthier.",
+      "why": "In law and finance, a dividend is a distribution of company profits to shareholders."
+    }
+  },
+  {
+    "id": "v-legal-distributable-reserves",
+    "term": "distributable reserves",
+    "category": "legal",
+    "level": "C2",
+    "translation": "reservas de libre disposición",
+    "definition": "The accumulated profits a company may legally use to pay dividends or buy back shares.",
+    "examples": [
+      "The company had no distributable reserves, so the dividend was unlawful.",
+      "Distributable reserves are calculated from the last annual accounts."
+    ],
+    "legalArea": "corporate",
+    "spanishLaw": "Reservas de libre disposición (art. 273 LSC); la reserva legal no es distribuible (art. 274 LSC).",
+    "confusables": [
+      "v-legal-dividend"
+    ],
+    "misuse": {
+      "sentence": "We kept distributable reserves of water in the fridge for the party.",
+      "why": "Distributable reserves are an accounting concept tied to lawful distributions, not physical supplies."
+    }
+  },
+  {
+    "id": "v-legal-subsidiary",
+    "term": "subsidiary",
+    "category": "legal",
+    "level": "B2",
+    "translation": "filial / sociedad dependiente",
+    "definition": "A company controlled by another company, usually because the other company holds most of its shares.",
+    "examples": [
+      "The bank operates in Mexico through a local subsidiary.",
+      "Each subsidiary files its own accounts."
+    ],
+    "legalArea": "corporate",
+    "spanishLaw": "Grupo de sociedades y control (art. 42 CCo, al que remite el art. 18 LSC).",
+    "confusables": [
+      "v-legal-holding-company"
+    ],
+    "misuse": {
+      "sentence": "Tomatoes are a subsidiary of the salad.",
+      "why": "A subsidiary is a company controlled by another, not any part of something."
+    }
+  },
+  {
+    "id": "v-legal-holding-company",
+    "term": "holding company",
+    "category": "legal",
+    "level": "C1",
+    "translation": "sociedad holding / sociedad dominante",
+    "definition": "A company whose main purpose is to own shares in other companies and control them.",
+    "examples": [
+      "The family's assets are held through a holding company in Madrid.",
+      "The holding company has no employees of its own."
+    ],
+    "legalArea": "corporate",
+    "spanishLaw": "Sociedad dominante (art. 42 CCo). En fiscalidad española, régimen de las ETVE (arts. 107-108 LIS).",
+    "confusables": [
+      "v-legal-subsidiary"
+    ],
+    "misuse": {
+      "sentence": "The holding company kept my coat while I was at the concert.",
+      "why": "A holding company holds shares in other companies, not belongings in a cloakroom."
+    }
+  },
+  {
+    "id": "v-legal-piercing-the-corporate-veil",
+    "term": "piercing the corporate veil",
+    "category": "legal",
+    "level": "C2",
+    "translation": "levantamiento del velo societario",
+    "definition": "A court's decision to disregard a company's separate legal personality and hold its shareholders personally liable, usually because the company was used as a sham.",
+    "examples": [
+      "The judge refused to allow piercing the corporate veil because there was no evidence of fraud.",
+      "Claimants often argue for piercing the corporate veil when a company is an empty shell."
+    ],
+    "notes": "Also \"lifting the corporate veil\".",
+    "legalArea": "corporate",
+    "spanishLaw": "Doctrina jurisprudencial del Tribunal Supremo del levantamiento del velo, basada en el abuso de derecho y el fraude de ley (arts. 6.4 y 7 CC).",
+    "confusables": [
+      "v-legal-limited-liability"
+    ],
+    "misuse": {
+      "sentence": "Piercing the corporate veil was part of the wedding ceremony.",
+      "why": "Piercing the corporate veil is a legal doctrine, not a literal act with a veil."
+    }
+  },
+  {
+    "id": "v-legal-limited-liability",
+    "term": "limited liability",
+    "category": "legal",
+    "level": "B2",
+    "translation": "responsabilidad limitada",
+    "definition": "The principle that shareholders are not personally responsible for a company's debts beyond the amount they invested.",
+    "examples": [
+      "Limited liability means the founders' homes are safe if the start-up fails.",
+      "The partnership was converted into a limited liability company."
+    ],
+    "legalArea": "corporate",
+    "spanishLaw": "Los socios no responden personalmente de las deudas sociales (art. 1 LSC).",
+    "confusables": [
+      "v-legal-piercing-the-corporate-veil"
+    ],
+    "misuse": {
+      "sentence": "The shop has limited liability, so it closes early on Sundays.",
+      "why": "Limited liability is about the extent of shareholders' financial exposure, not opening hours."
+    }
+  },
+  {
+    "id": "v-legal-registered-office",
+    "term": "registered office",
+    "category": "legal",
+    "level": "C1",
+    "translation": "domicilio social",
+    "definition": "The official address of a company, recorded in the companies register, where legal documents can be served.",
+    "examples": [
+      "The claim form was served at the company's registered office.",
+      "The registered office moved from Bilbao to Madrid."
+    ],
+    "legalArea": "corporate",
+    "spanishLaw": "Domicilio social (arts. 9-11 LSC); su traslado dentro del territorio nacional puede acordarlo el órgano de administración salvo disposición estatutaria en contra (art. 285.2 LSC).",
+    "misuse": {
+      "sentence": "My registered office is the kitchen table, where I study every night.",
+      "why": "A registered office is a company's official legal address, not a personal workspace."
+    }
+  },
+  {
+    "id": "v-legal-company-secretary",
+    "term": "company secretary",
+    "category": "legal",
+    "level": "C1",
+    "translation": "secretario del consejo / secretario de la sociedad",
+    "definition": "An officer responsible for a company's legal compliance, records and board administration.",
+    "examples": [
+      "The company secretary circulated the board papers a week in advance.",
+      "She qualified as a lawyer and then became company secretary of a listed group."
+    ],
+    "legalArea": "corporate",
+    "spanishLaw": "Secretario del consejo de administración (art. 109 RRM; art. 529 octies LSC para cotizadas).",
+    "misuse": {
+      "sentence": "The company secretary types letters for whoever is in the office.",
+      "why": "A company secretary is a senior officer with legal duties, not simply an administrative assistant."
+    }
+  },
+  {
+    "id": "v-legal-minutes",
+    "term": "minutes",
+    "category": "legal",
+    "level": "B2",
+    "translation": "acta (de una reunión)",
+    "definition": "The official written record of what was discussed and decided at a meeting.",
+    "examples": [
+      "The minutes record that the director abstained.",
+      "Please approve the minutes of the last board meeting."
+    ],
+    "legalArea": "corporate",
+    "spanishLaw": "Acta de la junta (art. 202 LSC) y libro de actas (art. 26 CCo).",
+    "misuse": {
+      "sentence": "The board meeting lasted forty minutes.",
+      "why": "In this sense, \"the minutes\" is the written record, not a unit of time; the context and the article \"the\" usually make it clear."
+    }
+  },
+  {
+    "id": "v-legal-annual-accounts",
+    "term": "annual accounts",
+    "category": "legal",
+    "level": "C1",
+    "translation": "cuentas anuales",
+    "definition": "The financial statements a company must prepare for each financial year, usually including the balance sheet and profit and loss account.",
+    "examples": [
+      "The annual accounts must be filed with the registry within the deadline.",
+      "The auditor refused to sign off the annual accounts."
+    ],
+    "legalArea": "corporate",
+    "spanishLaw": "Cuentas anuales (arts. 253 y ss. LSC): formuladas por el órgano de administración en tres meses, aprobadas por la junta y depositadas en el Registro Mercantil (art. 279 LSC).",
+    "misuse": {
+      "sentence": "My annual accounts show that I read thirty books this year.",
+      "why": "Annual accounts are statutory financial statements, not a personal yearly summary."
+    }
+  },
+  {
+    "id": "v-legal-auditor",
+    "term": "auditor",
+    "category": "legal",
+    "level": "B2",
+    "translation": "auditor (de cuentas)",
+    "definition": "An independent accountant who examines a company's financial statements and reports on whether they give a true and fair view.",
+    "examples": [
+      "The auditor raised concerns about how revenue was recognised.",
+      "The company changed auditors after a long dispute."
+    ],
+    "legalArea": "corporate",
+    "spanishLaw": "Auditoría de cuentas (arts. 263 y ss. LSC; Ley 22/2015 de Auditoría de Cuentas).",
+    "misuse": {
+      "sentence": "The auditor checked whether the students were listening in class.",
+      "why": "An auditor examines financial statements; \"auditor\" in a class sense would be a student who attends without taking credit."
+    }
+  },
+  {
+    "id": "v-legal-ultra-vires",
+    "term": "ultra vires",
+    "category": "legal",
+    "level": "C2",
+    "translation": "ultra vires (fuera de las facultades)",
+    "definition": "Beyond the legal powers of a company, public body or officer.",
+    "examples": [
+      "The council's decision was quashed as ultra vires.",
+      "A contract made ultra vires may still bind the company in some systems."
+    ],
+    "notes": "Latin; pronounced /ˌʌltrə ˈvaɪriːz/.",
+    "legalArea": "corporate",
+    "spanishLaw": "El objeto social no limita frente a terceros de buena fe la representación de los administradores (art. 234 LSC). En Derecho administrativo, actuación fuera de competencia.",
+    "misuse": {
+      "sentence": "Eating the last biscuit was totally ultra vires of me.",
+      "why": "Ultra vires is a precise legal concept about exceeding legal powers, not a jokey word for bad manners."
+    }
+  },
+  {
+    "id": "v-legal-ultimate-beneficial-owner",
+    "term": "ultimate beneficial owner",
+    "category": "legal",
+    "level": "C2",
+    "translation": "titular real",
+    "definition": "The natural person who ultimately owns or controls a company or other entity, directly or indirectly.",
+    "examples": [
+      "The bank refused to open the account until the ultimate beneficial owner was identified.",
+      "Anyone holding over 25% is treated as an ultimate beneficial owner."
+    ],
+    "notes": "Often shortened to UBO.",
+    "legalArea": "corporate",
+    "spanishLaw": "Titular real (art. 4 Ley 10/2010 de prevención del blanqueo de capitales); Registro de Titularidades Reales.",
+    "misuse": {
+      "sentence": "The ultimate beneficial owner of this sandwich is me.",
+      "why": "An ultimate beneficial owner is a concept from anti-money laundering law about corporate control."
+    }
+  },
+  {
+    "id": "v-legal-deadlock",
+    "term": "deadlock",
+    "category": "legal",
+    "level": "C1",
+    "translation": "bloqueo (situación de empate entre socios)",
+    "definition": "A situation in which the shareholders or directors are equally divided and no decision can be taken.",
+    "examples": [
+      "The fifty-fifty joint venture ended in deadlock over the budget.",
+      "The shareholders' agreement contained a deadlock clause with a buy-sell mechanism."
+    ],
+    "legalArea": "corporate",
+    "spanishLaw": "El bloqueo persistente de los órganos sociales es causa legal de disolución (art. 363.1 d) LSC).",
+    "confusables": [
+      "v-legal-casting-vote"
+    ],
+    "misuse": {
+      "sentence": "My door has a deadlock, so I feel safe at night.",
+      "why": "A deadlock in corporate law is a decision-making stalemate; the lock on a door is a different meaning."
+    }
+  },
+  {
+    "id": "v-legal-casting-vote",
+    "term": "casting vote",
+    "category": "legal",
+    "level": "C2",
+    "translation": "voto de calidad",
+    "definition": "An extra vote given to the chair to break a tie.",
+    "examples": [
+      "The chairman used his casting vote to approve the merger.",
+      "Investors often refuse to give the founder a casting vote."
+    ],
+    "legalArea": "corporate",
+    "spanishLaw": "Voto de calidad del presidente del consejo, admitido si lo prevén los estatutos o el reglamento del consejo.",
+    "confusables": [
+      "v-legal-deadlock"
+    ],
+    "misuse": {
+      "sentence": "I cast my casting vote for the new mayor at the polling station.",
+      "why": "A casting vote is a tie-breaker held by the chair, not an ordinary vote in an election."
+    }
+  },
+  {
+    "id": "v-legal-written-resolution",
+    "term": "written resolution",
+    "category": "legal",
+    "level": "C1",
+    "translation": "acuerdo por escrito y sin sesión",
+    "definition": "A decision taken by shareholders or directors by signing a document, without holding a meeting.",
+    "examples": [
+      "The directors approved the loan by written resolution.",
+      "A written resolution saves the cost of calling a meeting."
+    ],
+    "legalArea": "corporate",
+    "spanishLaw": "Votación por escrito y sin sesión en el consejo (art. 248.2 LSC) y en la S.L. según el art. 100 RRM.",
+    "misuse": {
+      "sentence": "My written resolution was to post a letter to my aunt.",
+      "why": "A written resolution is a formal corporate decision taken without a meeting."
+    }
+  },
+  {
+    "id": "v-legal-capital-increase",
+    "term": "capital increase",
+    "category": "legal",
+    "level": "C1",
+    "translation": "aumento de capital",
+    "definition": "An increase in a company's share capital, for example by issuing new shares to investors.",
+    "examples": [
+      "The capital increase was fully subscribed by the new investor.",
+      "A capital increase requires a resolution of the general meeting."
+    ],
+    "legalArea": "corporate",
+    "spanishLaw": "Aumento de capital (arts. 295 y ss. LSC).",
+    "confusables": [
+      "v-legal-share-capital"
+    ],
+    "misuse": {
+      "sentence": "The capital increase in Madrid is caused by more tourists.",
+      "why": "A capital increase refers to a company's share capital, not the growth of a capital city."
+    }
+  },
+  {
+    "id": "v-legal-share-buyback",
+    "term": "share buyback",
+    "category": "legal",
+    "level": "C1",
+    "translation": "adquisición de acciones propias",
+    "definition": "A company's purchase of its own shares from its shareholders.",
+    "examples": [
+      "The share buyback returned €2 billion to investors.",
+      "Share buybacks can only be funded from distributable reserves."
+    ],
+    "legalArea": "corporate",
+    "spanishLaw": "Adquisición derivada de acciones o participaciones propias (arts. 140 y 146 LSC).",
+    "confusables": [
+      "v-legal-treasury-shares"
+    ],
+    "misuse": {
+      "sentence": "I made a share buyback of my brother's football cards.",
+      "why": "A share buyback is a company purchasing its own shares, not a swap of collectibles."
+    }
+  },
+  {
+    "id": "v-legal-treasury-shares",
+    "term": "treasury shares",
+    "category": "legal",
+    "level": "C2",
+    "translation": "autocartera",
+    "definition": "Shares that a company has bought back and holds itself instead of cancelling them.",
+    "examples": [
+      "The treasury shares carry no voting rights.",
+      "The company used its treasury shares to pay employee bonuses."
+    ],
+    "legalArea": "corporate",
+    "spanishLaw": "Autocartera: derechos políticos suspendidos (art. 148 LSC) y límite del 10% en sociedades cotizadas (art. 509 LSC).",
+    "confusables": [
+      "v-legal-share-buyback"
+    ],
+    "misuse": {
+      "sentence": "The treasury shares are kept in the national bank's vault.",
+      "why": "Treasury shares are a company's own repurchased shares, unrelated to a state treasury."
+    }
+  },
+  {
+    "id": "v-legal-preference-shares",
+    "term": "preference shares",
+    "category": "legal",
+    "level": "C1",
+    "translation": "acciones o participaciones privilegiadas (preferentes)",
+    "definition": "Shares that give their holders priority over ordinary shareholders, usually for dividends or on a winding-up.",
+    "examples": [
+      "The investor's preference shares carry a 2x liquidation preference.",
+      "Preference shares usually have limited voting rights."
+    ],
+    "legalArea": "corporate",
+    "spanishLaw": "Participaciones y acciones privilegiadas (art. 95 LSC).",
+    "confusables": [
+      "v-legal-ordinary-shares"
+    ],
+    "misuse": {
+      "sentence": "My preference shares are the ones with pictures of cats.",
+      "why": "Preference shares are a class with priority rights, not shares you happen to like."
+    }
+  },
+  {
+    "id": "v-legal-ordinary-shares",
+    "term": "ordinary shares",
+    "category": "legal",
+    "level": "B2",
+    "translation": "acciones ordinarias",
+    "definition": "The standard class of shares, carrying voting rights and a share in profits after preference shareholders.",
+    "examples": [
+      "The founders hold ordinary shares, while the fund holds preference shares.",
+      "Each of the ordinary shares carries one vote."
+    ],
+    "legalArea": "corporate",
+    "spanishLaw": "Acciones o participaciones ordinarias, que atribuyen los derechos del art. 93 LSC.",
+    "confusables": [
+      "v-legal-preference-shares"
+    ],
+    "misuse": {
+      "sentence": "We sat in the ordinary shares of the stadium.",
+      "why": "Ordinary shares are a class of company shares, not seats."
+    }
+  },
+  {
+    "id": "v-legal-convertible-note",
+    "term": "convertible note",
+    "category": "legal",
+    "level": "C2",
+    "translation": "nota convertible / préstamo convertible",
+    "definition": "A short-term loan, typical in start-ups, that converts into shares at a later financing round.",
+    "examples": [
+      "The angel investor put in €200,000 by way of a convertible note.",
+      "The convertible note converts at a 20% discount."
+    ],
+    "legalArea": "corporate",
+    "spanishLaw": "En España se instrumenta como préstamo convertible o participativo; la conversión exige aumento de capital por compensación de créditos (art. 301 LSC).",
+    "misuse": {
+      "sentence": "I wrote a convertible note to my landlord about the car.",
+      "why": "A convertible note is a financing instrument, not a written message."
+    }
+  },
+  {
+    "id": "v-legal-corporate-governance",
+    "term": "corporate governance",
+    "category": "legal",
+    "level": "C1",
+    "translation": "gobierno corporativo",
+    "definition": "The system of rules, practices and processes by which a company is directed and controlled.",
+    "examples": [
+      "The scandal exposed serious weaknesses in corporate governance.",
+      "Investors increasingly vote on corporate governance issues."
+    ],
+    "legalArea": "corporate",
+    "spanishLaw": "Código de Buen Gobierno de las Sociedades Cotizadas (CNMV) y arts. 529 bis y ss. LSC.",
+    "misuse": {
+      "sentence": "Corporate governance is the political party that governs the country.",
+      "why": "Corporate governance concerns how companies are run, not national government."
+    }
+  },
+  {
+    "id": "v-legal-compliance",
+    "term": "compliance",
+    "category": "legal",
+    "level": "C1",
+    "translation": "cumplimiento normativo (compliance)",
+    "definition": "The function and processes that ensure an organisation follows the laws and rules that apply to it.",
+    "examples": [
+      "The compliance team flagged the payment as suspicious.",
+      "A robust compliance programme can reduce a company's criminal liability."
+    ],
+    "notes": "Compare \"compliment\".",
+    "legalArea": "corporate",
+    "spanishLaw": "Modelos de organización y gestión (compliance penal) que pueden eximir de responsabilidad penal a la persona jurídica (art. 31 bis CP).",
+    "misuse": {
+      "sentence": "Thank you for the compliance about my new haircut.",
+      "why": "Compliance means adherence to rules; a kind remark is a \"compliment\"."
+    }
+  },
+  {
+    "id": "v-legal-whistleblower",
+    "term": "whistleblower",
+    "category": "legal",
+    "level": "C1",
+    "translation": "informante / denunciante (whistleblower)",
+    "definition": "A person who reports wrongdoing inside an organisation to people in authority or to the public.",
+    "examples": [
+      "The whistleblower was protected from dismissal under the new law.",
+      "Companies must provide a secure channel for whistleblowers."
+    ],
+    "legalArea": "corporate",
+    "spanishLaw": "Ley 2/2023 de protección de las personas que informen sobre infracciones normativas (sistema interno de información).",
+    "misuse": {
+      "sentence": "The whistleblower blew the whistle to start the football match.",
+      "why": "A whistleblower reports misconduct; the person with the whistle at a match is the referee."
+    }
+  },
+  {
+    "id": "v-legal-memorandum-of-association",
+    "term": "memorandum of association",
+    "category": "legal",
+    "level": "C2",
+    "translation": "escritura de constitución (memorando de constitución)",
+    "definition": "In some common law systems, the document by which the founders state they wish to form a company and take shares.",
+    "examples": [
+      "The memorandum of association was signed by the two founding shareholders.",
+      "Under UK law, the memorandum of association is now a simple historical snapshot."
+    ],
+    "legalArea": "corporate",
+    "spanishLaw": "Equivale a la escritura de constitución otorgada ante notario (arts. 20-22 LSC).",
+    "confusables": [
+      "v-legal-articles-of-association"
+    ],
+    "misuse": {
+      "sentence": "The memorandum of association reminded us to buy milk.",
+      "why": "A memorandum of association is a formal incorporation document, not a reminder note."
+    }
+  },
+  {
+    "id": "v-legal-listed-company",
+    "term": "listed company",
+    "category": "legal",
+    "level": "C1",
+    "translation": "sociedad cotizada",
+    "definition": "A company whose shares are traded on a stock exchange.",
+    "examples": [
+      "As a listed company, it must publish price-sensitive information immediately.",
+      "The listed company's shares fell 10% on the news."
+    ],
+    "legalArea": "corporate",
+    "spanishLaw": "Sociedades anónimas cotizadas (arts. 495 y ss. LSC).",
+    "misuse": {
+      "sentence": "The listed company is the one at the top of my shopping list.",
+      "why": "A listed company is quoted on a stock exchange, not written on a list."
+    }
+  },
+  {
+    "id": "v-legal-insider-dealing",
+    "term": "insider dealing",
+    "category": "legal",
+    "level": "C2",
+    "translation": "uso de información privilegiada",
+    "definition": "The crime of trading in securities using price-sensitive information that is not public.",
+    "examples": [
+      "The analyst was convicted of insider dealing after buying shares the day before the bid.",
+      "Insider dealing undermines confidence in the market."
+    ],
+    "notes": "Also called \"insider trading\" in the US.",
+    "legalArea": "corporate",
+    "spanishLaw": "Abuso de mercado (Reglamento UE 596/2014) y delito del art. 285 CP.",
+    "misuse": {
+      "sentence": "There was insider dealing at the card game because my cousin saw my hand.",
+      "why": "Insider dealing is a securities offence involving non-public information."
+    }
+  },
+  {
+    "id": "v-legal-directors-and-officers-insurance",
+    "term": "directors' and officers' insurance",
+    "category": "legal",
+    "level": "C2",
+    "translation": "seguro de responsabilidad civil de administradores y directivos (D&O)",
+    "definition": "Insurance that covers directors and senior managers against personal liability for claims arising from their management decisions.",
+    "examples": [
+      "The company bought directors' and officers' insurance before the IPO.",
+      "Directors' and officers' insurance does not usually cover fraud."
+    ],
+    "notes": "Often shortened to D&O insurance.",
+    "legalArea": "corporate",
+    "spanishLaw": "Seguro de responsabilidad civil de administradores (D&O), frecuente para cubrir la responsabilidad de los arts. 236 y ss. LSC.",
+    "misuse": {
+      "sentence": "Directors' and officers' insurance covers the company cars against theft.",
+      "why": "It protects individuals against management liability claims, not property."
+    }
+  },
+  {
+    "id": "v-legal-shadow-director",
+    "term": "shadow director",
+    "category": "legal",
+    "level": "C2",
+    "translation": "administrador de hecho",
+    "definition": "A person who is not formally appointed but on whose instructions the directors are accustomed to act.",
+    "examples": [
+      "The court held that the majority shareholder was a shadow director.",
+      "A shadow director can be liable just like a formally appointed one."
+    ],
+    "legalArea": "corporate",
+    "spanishLaw": "Administrador de hecho (art. 236.3 LSC): responde como si fuera administrador de derecho.",
+    "misuse": {
+      "sentence": "The shadow director stood in the corner of the theatre all night.",
+      "why": "A shadow director is someone who controls the board informally, not a figure in the shadows."
+    }
+  }
+]
