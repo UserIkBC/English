@@ -1,0 +1,55 @@
+import { describe, expect, it } from "vitest";
+import { promptText, textModel } from "@/test/mockModel";
+import type { WritingPrompt } from "@/content/schema/writing";
+import { gradeWriting } from "./gradeWriting";
+
+const essay: WritingPrompt = { id: "w2-x", part: 2, topic: "work", question: "Is remote work better?", instruction: "Write an essay. Write at least 250 words." };
+const valid = JSON.stringify({
+  overall: { scale: 182 },
+  criteria: {
+    content: { score: 4, comment: "a" },
+    communicativeAchievement: { score: 4, comment: "a" },
+    organisation: { score: 3, comment: "a" },
+    language: { score: 4, comment: "a" },
+  },
+  errors: [{ quote: "depends of", correction: "depends on", explanation: "Se dice depend on.", kind: "grammar" }],
+  strengths: ["a"],
+  nextLevel: ["a", "b"],
+});
+const text = "It depends of many things. ".repeat(3);
+
+describe("gradeWriting", () => {
+  it("returns cleaned feedback with the cefr from the scale", async () => {
+    const { model } = textModel([valid]);
+    const fb = await gradeWriting({ model, prompt: essay, text });
+    expect(fb.overall).toEqual({ scale: 182, cefr: "C1" });
+    expect(fb.errors).toHaveLength(1);
+  });
+
+  it("retries once on a malformed answer and then throws", async () => {
+    const ok = textModel(["not json", valid]);
+    await expect(gradeWriting({ model: ok.model, prompt: essay, text })).resolves.toBeTruthy();
+    expect(ok.calls()).toBe(2);
+    const bad = textModel(["nope", "still nope"]);
+    await expect(gradeWriting({ model: bad.model, prompt: essay, text })).rejects.toThrow();
+    expect(bad.calls()).toBe(2);
+  });
+
+  it("calls onRetry before the second attempt and stops if it refuses", async () => {
+    const bad = textModel(["nope", valid]);
+    await expect(gradeWriting({ model: bad.model, prompt: essay, text, onRetry: async () => false })).rejects.toThrow();
+    expect(bad.calls()).toBe(1);
+  });
+
+  it("the grading prompt states the part, its weight, the minimum words and the task, and asks for Spanish explanations", async () => {
+    const { model, prompts } = textModel([valid]);
+    await gradeWriting({ model, prompt: essay, text });
+    const p = promptText(prompts[0]);
+    expect(p).toContain("Part 2");
+    expect(p).toContain("75%");
+    expect(p).toContain("250");
+    expect(p).toContain("Is remote work better?");
+    expect(p).toMatch(/Spanish/);
+    expect(p).toContain(`${text.trim().split(/\s+/).length} words`);
+  });
+});
