@@ -16,7 +16,7 @@ export async function POST(req: Request) {
   if (!parsed.success) return Response.json({ error: "Invalid data" }, { status: 400 });
 
   const userId = session.user.id;
-  const { cards, reviews, custom, reports } = parsed.data;
+  const { cards, reviews, custom, reports, prefs = [] } = parsed.data;
   const client = await pool.connect();
   try {
     await client.query("begin");
@@ -62,6 +62,15 @@ export async function POST(req: Request) {
         [reports.map((r) => r.uid), reports.map(() => userId), reports.map((r) => r.itemId), reports.map((r) => r.comment), reports.map((r) => r.at)],
       );
     }
+    if (prefs.length) {
+      await client.query(
+        `insert into user_pref (user_id, key, data, updated_at)
+         select $1, e->>'key', e, (e->>'updatedAt')::bigint from jsonb_array_elements($2::jsonb) e
+         on conflict (user_id, key) do update set data = excluded.data, updated_at = excluded.updated_at
+         where excluded.updated_at > user_pref.updated_at`,
+        [userId, JSON.stringify(prefs)],
+      );
+    }
     await client.query("commit");
   } catch (e) {
     await client.query("rollback");
@@ -71,14 +80,16 @@ export async function POST(req: Request) {
   }
 
   // The review log is upload-only: returning it would grow every response with every review.
-  const [c, w, p] = await Promise.all([
+  const [c, w, p, u] = await Promise.all([
     pool.query(`select data from vocab_card where user_id = $1`, [userId]),
     pool.query(`select data from vocab_custom where user_id = $1`, [userId]),
     pool.query(`select id as uid, item_id as "itemId", comment, at::float8 as at from content_report where user_id = $1 order by at`, [userId]),
+    pool.query(`select data from user_pref where user_id = $1`, [userId]),
   ]);
   return Response.json({
     cards: c.rows.map((x) => x.data),
     custom: w.rows.map((x) => x.data),
     reports: p.rows,
+    prefs: u.rows.map((x) => x.data),
   });
 }

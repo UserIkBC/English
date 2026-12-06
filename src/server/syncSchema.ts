@@ -78,12 +78,17 @@ const customWord = z.object({
 });
 const contentReport = z.object({ uid: z.string().min(8).max(64), itemId: id, comment: z.string().max(VOCAB_LIMITS.comment), at: ms });
 
+const pref = z
+  .object({ key: z.string().regex(/^[a-zA-Z-]{1,40}$/), value: z.unknown(), updatedAt: ms })
+  .refine((p) => (JSON.stringify(p.value) ?? "").length <= 4000, { message: "pref value too large" });
+
 /** One schema per row, so the client can keep back a row the account would reject. */
-export const vocabRowSchemas = { cards: vocabCard, reviews: vocabReview, custom: customWord, reports: contentReport };
+export const vocabRowSchemas = { cards: vocabCard, reviews: vocabReview, custom: customWord, reports: contentReport, prefs: pref };
 
 export const syncVocabBodySchema = z.object({
   cards: z.array(vocabCard).max(20000),
   reviews: z.array(vocabReview).max(200000),
   custom: z.array(customWord).max(10000),
   reports: z.array(contentReport).max(5000),
+  prefs: z.array(pref).max(20).optional(),
 });

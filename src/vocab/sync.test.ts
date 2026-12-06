@@ -43,6 +43,12 @@ function fakeServer(initial: VocabPayload = empty) {
     }
     for (const r of p.reviews) if (!state.reviews.some((x) => x.uid === r.uid)) state.reviews.push(r);
     for (const r of p.reports) if (!state.reports.some((x) => x.uid === r.uid)) state.reports.push(r);
+    state.prefs ??= [];
+    for (const r of p.prefs ?? []) {
+      const i = state.prefs.findIndex((x) => x.key === r.key);
+      if (i < 0) state.prefs.push(r);
+      else if (r.updatedAt > state.prefs[i].updatedAt) state.prefs[i] = r;
+    }
     const { reviews: _log, ...rest } = structuredClone(state);
     void _log;
     return rest;
@@ -126,5 +132,30 @@ describe("syncVocab", () => {
     expect(r.ok).toBe(false);
     expect(await db.vocabCards.count()).toBe(1);
     expect((await db.vocabCards.get("a"))?.updatedAt).toBe(100);
+  });
+
+  it("a newer remote pref replaces the local one", async () => {
+    const db = (await getDb())!;
+    await db.prefs.put({ key: "practiceFilters", value: { verb: "get" }, updatedAt: 1 });
+    const server = fakeServer({ ...empty, prefs: [{ key: "practiceFilters", value: { verb: "put" }, updatedAt: 9 }] });
+    await syncVocab(server.send);
+    expect((await db.prefs.get("practiceFilters"))?.value).toEqual({ verb: "put" });
+  });
+
+  it("a newer local pref is sent and kept", async () => {
+    const db = (await getDb())!;
+    await db.prefs.put({ key: "practiceFilters", value: { verb: "get" }, updatedAt: 9 });
+    const server = fakeServer({ ...empty, prefs: [{ key: "practiceFilters", value: { verb: "put" }, updatedAt: 1 }] });
+    await syncVocab(server.send);
+    expect(server.sent[0].prefs?.[0].value).toEqual({ verb: "get" });
+    expect((await db.prefs.get("practiceFilters"))?.value).toEqual({ verb: "get" });
+    expect(server.state.prefs?.[0].value).toEqual({ verb: "get" });
+  });
+
+  it("a remote without prefs leaves local prefs alone", async () => {
+    const db = (await getDb())!;
+    await db.prefs.put({ key: "practiceFilters", value: { verb: "get" }, updatedAt: 9 });
+    expect((await syncVocab(async () => ({ cards: [], custom: [], reports: [] }))).ok).toBe(true);
+    expect((await db.prefs.get("practiceFilters"))?.value).toEqual({ verb: "get" });
   });
 });

@@ -1,8 +1,9 @@
 import { getDb } from "@/progress/db";
 import { vocabRowSchemas } from "@/server/syncSchema";
 import { VOCAB_CHANGED, type ContentReport, type CustomWord, type DeckCard, type VocabReview } from "./deck";
+import type { PrefRow } from "./prefs";
 
-export type VocabPayload = { cards: DeckCard[]; reviews: VocabReview[]; custom: CustomWord[]; reports: ContentReport[] };
+export type VocabPayload = { cards: DeckCard[]; reviews: VocabReview[]; custom: CustomWord[]; reports: ContentReport[]; prefs?: PrefRow[] };
 /** The account returns cards, own words and reports; the review log is upload-only. */
 export type VocabRemote = Omit<VocabPayload, "reviews">;
 export type SendVocabFn = (p: VocabPayload) => Promise<VocabRemote>;
@@ -33,11 +34,12 @@ export async function syncVocab(send: SendVocabFn): Promise<{ ok: boolean }> {
   try {
     const db = await getDb();
     if (!db) return { ok: false };
-    const [cards, reviews, custom, reports] = await Promise.all([
+    const [cards, reviews, custom, reports, prefs] = await Promise.all([
       db.vocabCards.toArray(),
       db.vocabReviews.toArray(),
       db.vocabCustom.toArray(),
       db.contentReports.toArray(),
+      db.prefs.toArray(),
     ]);
     const since = reviewsSentAt();
     const outgoing = {
@@ -48,6 +50,7 @@ export async function syncVocab(send: SendVocabFn): Promise<{ ok: boolean }> {
       ),
       custom: valid(custom, vocabRowSchemas.custom),
       reports: valid(reports, vocabRowSchemas.reports),
+      prefs: valid(prefs, vocabRowSchemas.prefs),
     };
     const remote = await send(outgoing);
     if (outgoing.reviews.length) {
@@ -64,12 +67,16 @@ export async function syncVocab(send: SendVocabFn): Promise<{ ok: boolean }> {
     const reportUids = new Set(reports.map((r) => r.uid));
     const newReports = remote.reports.filter((r) => !reportUids.has(r.uid));
 
-    const changed = newerCards.length + newerCustom.length + newReports.length > 0;
+    const localPrefs = new Map(prefs.map((p) => [p.key, p]));
+    const newerPrefs = (remote.prefs ?? []).filter((r) => r.updatedAt > (localPrefs.get(r.key)?.updatedAt ?? -1));
+
+    const changed = newerCards.length + newerCustom.length + newReports.length + newerPrefs.length > 0;
     if (changed) {
-      await db.transaction("rw", [db.vocabCards, db.vocabCustom, db.contentReports], async () => {
+      await db.transaction("rw", [db.vocabCards, db.vocabCustom, db.contentReports, db.prefs], async () => {
         if (newerCards.length) await db.vocabCards.bulkPut(newerCards);
         if (newerCustom.length) await db.vocabCustom.bulkPut(newerCustom);
         if (newReports.length) await db.contentReports.bulkPut(newReports);
+        if (newerPrefs.length) await db.prefs.bulkPut(newerPrefs);
       });
       if (typeof window !== "undefined") window.dispatchEvent(new Event(VOCAB_CHANGED));
     }

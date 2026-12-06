@@ -2,6 +2,7 @@ import Dexie, { type EntityTable } from "dexie";
 import type { Attempt } from "./attempts";
 import type { MockResult } from "./mocks";
 import type { ContentReport, CustomWord, DeckCard, VocabReview } from "@/vocab/deck";
+import type { PrefRow } from "@/vocab/prefs";
 
 export function newUid(): string {
   return globalThis.crypto?.randomUUID?.() ?? `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
@@ -14,6 +15,7 @@ export class EnglishDB extends Dexie {
   vocabReviews!: EntityTable<VocabReview, "uid">;
   vocabCustom!: EntityTable<CustomWord, "id">;
   contentReports!: EntityTable<ContentReport, "uid">;
+  prefs!: EntityTable<PrefRow, "key">;
 
   constructor() {
     super("english");
@@ -38,6 +40,8 @@ export class EnglishDB extends Dexie {
       vocabCustom: "&id",
       contentReports: "&uid",
     });
+    // v5: preferencias sincronizadas con la cuenta (filtros de práctica).
+    this.version(5).stores({ prefs: "&key" });
   }
 }
 

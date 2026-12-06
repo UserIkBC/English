@@ -85,6 +85,17 @@ async function main() {
     create index if not exists content_report_user_idx on content_report (user_id);
   `);
   console.log("Tablas de vocabulario listas");
+
+  await pool.query(`
+    create table if not exists user_pref (
+      user_id text not null references "user"(id) on delete cascade,
+      key text not null,
+      data jsonb not null,
+      updated_at bigint not null,
+      primary key (user_id, key)
+    );
+  `);
+  console.log("Tabla user_pref lista");
   await pool.end();
 }
 
