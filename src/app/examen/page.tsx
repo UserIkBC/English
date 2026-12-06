@@ -20,6 +20,7 @@ export default function ExamenPage() {
       <SectionLabel>Simulacros</SectionLabel>
       <GroupedList>
         <MockRow />
+        <MockRow kind="listening" />
       </GroupedList>
       <SectionLabel>Reading</SectionLabel>
       <ReadingTypeList counts={counts} />

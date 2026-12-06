@@ -1,10 +1,12 @@
 import { getDb, newUid } from "./db";
 
+export type MockKind = "reading" | "listening";
+
 /** Resultado de un simulacro completo. */
 export type MockResult = {
   id?: number;
   uid: string;
-  kind: "reading";
+  kind: MockKind;
   /** Nota orientativa en la Cambridge English Scale. */
   score: number;
   cefr: string;
@@ -38,8 +40,9 @@ export async function getMocks(): Promise<MockResult[]> {
   }
 }
 
-export async function latestMock(): Promise<MockResult | null> {
-  const all = await getMocks();
+/** Último simulacro; con `kind`, el último de ese tipo. */
+export async function latestMock(kind?: MockKind): Promise<MockResult | null> {
+  const all = (await getMocks()).filter((m) => !kind || m.kind === kind);
   return all.length ? all[all.length - 1] : null;
 }
 

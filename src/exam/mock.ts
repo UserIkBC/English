@@ -1,4 +1,6 @@
-import { LEVELS, type Level, type ReadingItem, type ReadingType } from "@/content/schema/reading";
+import { LEVELS, type Level, type ReadingType } from "@/content/schema/reading";
+import type { ExamItem, ExamType } from "@/content/schema/exam";
+import type { ListeningType } from "@/content/schema/listening";
 
 /** Orden de tareas del simulacro: de lo breve a lo largo, como en el examen. Unos 40 minutos. */
 export const MOCK_SEQUENCE: ReadingType[] = [
@@ -16,6 +18,26 @@ export const MOCK_SEQUENCE: ReadingType[] = [
 ];
 
 export const MOCK_MINUTES = 40;
+
+/** Listening: de lo breve a lo largo. Cada audio se puede escuchar dos veces, como en el examen. */
+export const LISTENING_SEQUENCE: ListeningType[] = [
+  "l-mc-1",
+  "l-mc-1",
+  "l-mc-1",
+  "l-mc-2",
+  "l-sentence",
+  "l-mc-2",
+  "l-match-1",
+  "l-mc-5",
+  "l-match-2",
+];
+
+export type MockKind = "reading" | "listening";
+
+export const MOCKS: Record<MockKind, { title: string; sequence: ExamType[]; minutes: number; typeCount: number; maxPlays?: number }> = {
+  reading: { title: "Reading", sequence: MOCK_SEQUENCE, minutes: MOCK_MINUTES, typeCount: 9 },
+  listening: { title: "Listening", sequence: LISTENING_SEQUENCE, minutes: 40, typeCount: 6, maxPlays: 2 },
+};
 export const START_LEVEL: Level = "B2";
 
 /** Adaptativo: con 75 % o más sube un nivel, con 40 % o menos baja uno. */
@@ -30,13 +52,13 @@ export function nextLevel(level: Level, ratio: number): Level {
  * Ítem para una tarea del simulacro. Del nivel pedido: reservado no visto → no visto → cualquiera.
  * Si no queda ninguno, el nivel más cercano (a igual distancia, el inferior). Nunca repite uno ya usado.
  */
-export function pickMockItem(
-  items: ReadingItem[],
-  type: ReadingType,
+export function pickMockItem<T extends ExamItem>(
+  items: T[],
+  type: ExamType,
   level: Level,
   seen: Set<string>,
   used: Set<string>,
-): ReadingItem | null {
+): T | null {
   const pool = items.filter((i) => i.type === type && !used.has(i.id));
   const target = LEVELS.indexOf(level);
   const byDistance = [...LEVELS]
@@ -78,7 +100,13 @@ export function cefrFor(score: number): string {
 }
 
 /** Preguntas habituales por tipo, para puntuar como falladas las tareas que no dio tiempo a hacer. */
-export const TYPE_PARTS: Record<ReadingType, number> = {
+export const TYPE_PARTS: Record<ExamType, number> = {
+  "l-mc-1": 1,
+  "l-mc-2": 2,
+  "l-mc-5": 5,
+  "l-sentence": 5,
+  "l-match-1": 5,
+  "l-match-2": 6,
   "r-short-mc": 1,
   "r-gap-mc-1": 1,
   "r-gap-mc-5": 5,

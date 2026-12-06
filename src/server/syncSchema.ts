@@ -16,7 +16,7 @@ export const syncBodySchema = z.object({ attempts: z.array(attempt).max(20000) }
 
 const mock = z.object({
   uid: z.string().min(8).max(64),
-  kind: z.literal("reading"),
+  kind: z.enum(["reading", "listening"]),
   score: z.number().int().min(82).max(210),
   cefr: z.string().min(2).max(20),
   correct: z.number().int().min(0).max(500),

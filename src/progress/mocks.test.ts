@@ -44,3 +44,17 @@ describe("resultados de simulacros", () => {
     expect(await getMocks()).toHaveLength(1);
   });
 });
+
+describe("simulacros por tipo", () => {
+  afterEach(async () => {
+    await _resetDbForTests();
+  });
+  it("latestMock filtra por Reading o Listening", async () => {
+    const base = { cefr: "C1", correct: 1, total: 2, durationMs: 1 };
+    await recordMock({ ...base, kind: "reading", score: 185, at: 1 });
+    await recordMock({ ...base, kind: "listening", score: 172, at: 2 });
+    expect((await latestMock("reading"))?.score).toBe(185);
+    expect((await latestMock("listening"))?.score).toBe(172);
+    expect((await latestMock())?.score).toBe(172);
+  });
+});

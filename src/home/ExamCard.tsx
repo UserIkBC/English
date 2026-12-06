@@ -35,7 +35,7 @@ export function ExamCard() {
     return (
       <Link href="/examen" className={`${styles.card} ${styles.examCard}`}>
         <p className={styles.kicker} style={{ color: "var(--accent-3)" }}>
-          Linguaskill · último simulacro
+          Linguaskill · último simulacro de {mock.kind === "listening" ? "Listening" : "Reading"}
         </p>
         <p className={styles.bigNumber}>
           {mock.score} <span>{mock.cefr} · nota estimada</span>

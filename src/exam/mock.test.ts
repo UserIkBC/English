@@ -70,3 +70,29 @@ describe("reloj del simulacro", () => {
     expect(formatClock(-5)).toBe("0:00");
   });
 });
+
+describe("simulacro de Listening", () => {
+  it("usa solo tareas de Listening, incluye los 6 tipos y todas tienen nº de preguntas", async () => {
+    const { MOCKS, TYPE_PARTS } = await import("./mock");
+    const seq = MOCKS.listening.sequence;
+    expect(seq.every((t) => t.startsWith("l-"))).toBe(true);
+    expect(new Set(seq).size).toBe(6);
+    for (const t of seq) expect(TYPE_PARTS[t]).toBeGreaterThan(0);
+    expect(MOCKS.listening.maxPlays).toBe(2);
+    expect(MOCKS.reading.sequence).toEqual(MOCK_SEQUENCE);
+  });
+
+  it("el banco real tiene ítems distintos para cada tarea de la secuencia en cualquier nivel", async () => {
+    const { MOCKS } = await import("./mock");
+    const { getListeningItems } = await import("@/content/load");
+    const items = getListeningItems();
+    for (const level of ["B1", "B2", "C1", "C2"] as const) {
+      const used = new Set<string>();
+      for (const t of MOCKS.listening.sequence) {
+        const pick = pickMockItem(items, t, level, new Set(), used);
+        expect(pick?.type).toBe(t);
+        used.add(pick!.id);
+      }
+    }
+  });
+});

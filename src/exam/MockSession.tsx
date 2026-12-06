@@ -2,27 +2,32 @@
 
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { READING_TYPES, type Level, type ReadingItem } from "@/content/schema/reading";
+import { READING_TYPES, type Level } from "@/content/schema/reading";
+import { LISTENING_TYPES } from "@/content/schema/listening";
+import type { ExamItem, ExamType } from "@/content/schema/exam";
 import { getAttempts, recordAttempt } from "@/progress/attempts";
 import { recordMock } from "@/progress/mocks";
 import { Button } from "@/components/ui/Button";
 import { grade, isComplete, type GradeResult, type ReadingResponse } from "./grade";
 import { emptyResponse, missingMessage } from "./PracticeSession";
-import { MOCK_MINUTES, MOCK_SEQUENCE, START_LEVEL, TYPE_PARTS, cefrFor, estimateScore, formatClock, nextLevel, pickMockItem } from "./mock";
-import { ReadingRenderer } from "./renderers/ReadingRenderer";
+import { MOCKS, START_LEVEL, type MockKind, TYPE_PARTS, cefrFor, estimateScore, formatClock, nextLevel, pickMockItem } from "./mock";
+import { ExamRenderer } from "./renderers/ExamRenderer";
 import session from "./PracticeSession.module.css";
 import styles from "./MockSession.module.css";
 
-type Done = { item: ReadingItem; response: ReadingResponse; result: GradeResult };
+type Done = { item: ExamItem; response: ReadingResponse; result: GradeResult };
 type Summary = { score: number; cefr: string; correct: number; total: number; skipped: number; tasks: Done[] };
 
-const typeName = (t: ReadingItem["type"]) => READING_TYPES.find((x) => x.id === t)!.nombre;
+const typeName = (t: ExamType) => [...READING_TYPES, ...LISTENING_TYPES].find((x) => x.id === t)!.nombre;
 
-export function MockSession({ items, minutes = MOCK_MINUTES }: { items: ReadingItem[]; minutes?: number }) {
+export function MockSession({ items, kind = "reading", minutes: minutesProp }: { items: ExamItem[]; kind?: MockKind; minutes?: number }) {
+  const config = MOCKS[kind];
+  const MOCK_SEQUENCE = config.sequence;
+  const minutes = minutesProp ?? config.minutes;
   const [phase, setPhase] = useState<"intro" | "running" | "done">("intro");
   const [index, setIndex] = useState(0);
   const [level, setLevel] = useState<Level>(START_LEVEL);
-  const [item, setItem] = useState<ReadingItem | null>(null);
+  const [item, setItem] = useState<ExamItem | null>(null);
   const [response, setResponse] = useState<ReadingResponse>(null);
   const [error, setError] = useState<string | null>(null);
   const [left, setLeft] = useState(minutes * 60_000);
@@ -30,7 +35,7 @@ export function MockSession({ items, minutes = MOCK_MINUTES }: { items: ReadingI
   const [open, setOpen] = useState<number | null>(null);
 
   // Estado que el reloj necesita leer sin quedarse con valores viejos.
-  const live = useRef({ index: 0, level: START_LEVEL as Level, item: null as ReadingItem | null, response: null as ReadingResponse, done: [] as Done[] });
+  const live = useRef({ index: 0, level: START_LEVEL as Level, item: null as ExamItem | null, response: null as ReadingResponse, done: [] as Done[] });
   const seen = useRef<Set<string>>(new Set());
   const used = useRef<Set<string>>(new Set());
   const startedAt = useRef(0);
@@ -50,7 +55,7 @@ export function MockSession({ items, minutes = MOCK_MINUTES }: { items: ReadingI
       setError(null);
       if (typeof window !== "undefined") window.scrollTo?.({ top: 0 });
     },
-    [items],
+    [items, MOCK_SEQUENCE],
   );
 
   const finish = useCallback(async () => {
@@ -75,8 +80,8 @@ export function MockSession({ items, minutes = MOCK_MINUTES }: { items: ReadingI
     setSummary(s);
     setPhase("done");
     if (typeof window !== "undefined") window.scrollTo?.({ top: 0 });
-    await recordMock({ kind: "reading", score, cefr: s.cefr, correct, total, durationMs: Date.now() - startedAt.current, at: Date.now() });
-  }, []);
+    await recordMock({ kind, score, cefr: s.cefr, correct, total, durationMs: Date.now() - startedAt.current, at: Date.now() });
+  }, [MOCK_SEQUENCE, kind]);
 
   const start = async () => {
     const attempts = await getAttempts();
@@ -127,7 +132,10 @@ export function MockSession({ items, minutes = MOCK_MINUTES }: { items: ReadingI
     return (
       <div className={styles.intro}>
         <ul className={styles.rules}>
-          <li>{MOCK_SEQUENCE.length} tareas de los 9 tipos, en {minutes} minutos.</li>
+          <li>
+            {MOCK_SEQUENCE.length} tareas de los {config.typeCount} tipos, en {minutes} minutos.
+          </li>
+          {config.maxPlays && <li>Cada audio se puede escuchar dos veces, como en el examen. Usa auriculares si puedes.</li>}
           <li>Es adaptativo: si aciertas, las siguientes tareas son más difíciles (hasta C2); si fallas, más fáciles.</li>
           <li>Como en el examen, no verás si aciertas hasta el final y no puedes volver atrás.</li>
           <li>Al acabar tendrás una nota orientativa en la escala de Cambridge: C1 de 180 a 199, C2 de 200 a 210.</li>
@@ -179,7 +187,7 @@ export function MockSession({ items, minutes = MOCK_MINUTES }: { items: ReadingI
               </button>
               {open === i && (
                 <div className={styles.reviewBody}>
-                  <ReadingRenderer item={t.item} response={t.response} onChange={() => {}} result={t.result} />
+                  <ExamRenderer item={t.item} response={t.response} onChange={() => {}} result={t.result} />
                 </div>
               )}
             </li>
@@ -213,8 +221,9 @@ export function MockSession({ items, minutes = MOCK_MINUTES }: { items: ReadingI
       </div>
 
       {item ? (
-        <ReadingRenderer
+        <ExamRenderer
           key={item.id}
+          maxPlays={config.maxPlays}
           item={item}
           response={response}
           onChange={(r) => {
