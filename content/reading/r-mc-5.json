@@ -975,5 +975,245 @@
         "explanation": "Lo que realmente se resiste es el juego de palabras, el ritmo, las asociaciones y el registro, no una palabra suelta."
       }
     ]
+  },
+  {
+    "id": "r-mc-5-0016",
+    "type": "r-mc-5",
+    "level": "C1",
+    "source": "bank",
+    "title": "The four-day week",
+    "text": "When a group of British companies agreed to trial a four-day working week in 2022, few observers expected the experiment to last. The idea was simple: staff would work eighty per cent of their previous hours for one hundred per cent of their pay, on condition that they maintained their output. Sceptics predicted chaos, missed deadlines and frustrated customers.\n\nSix months later, the results surprised even the organisers. Of the sixty-one companies that took part, fifty-six chose to continue with the shorter week, and eighteen made it permanent. Revenue, on average, remained broadly stable. More striking were the effects on staff: rates of burnout fell sharply, sick days dropped by around two-thirds, and far fewer employees left their jobs.\n\nHow did companies manage it? Not, for the most part, by asking people to work faster. Instead, they looked hard at how time was being spent. Meetings were shortened or scrapped altogether. Some firms introduced ‘focus periods’ during which colleagues agreed not to interrupt one another. Others discovered that tasks they had always considered essential could simply be dropped without anyone noticing.\n\nNot everyone is convinced. Critics point out that the companies involved volunteered for the trial and were therefore likely to be enthusiastic, and that most were small office-based businesses. Whether the model could work in a hospital, a factory or a school, where output is harder to compress, is far from clear. There are also concerns that a shorter week can intensify pressure on the days that remain.\n\nNevertheless, the trial has shifted the terms of the debate. A decade ago, the four-day week was dismissed as a utopian fantasy. Today it is discussed in boardrooms as a practical, if not universal, option: less a question of whether it can work than of where, and for whom.",
+    "questions": [
+      {
+        "prompt": "What was the condition of the trial?",
+        "options": [
+          "Staff had to produce the same amount of work.",
+          "Staff had to accept a reduction in pay.",
+          "Companies had to hire more staff."
+        ],
+        "answer": 0,
+        "explanation": "«On condition that they maintained their output»: debían mantener la producción."
+      },
+      {
+        "prompt": "What does the writer find most striking about the results?",
+        "options": [
+          "The large increase in revenue.",
+          "The effects on employees’ health and retention.",
+          "The fact that every company made the change permanent."
+        ],
+        "answer": 1,
+        "explanation": "«More striking were the effects on staff»: menos burnout, menos bajas y menos gente que se iba."
+      },
+      {
+        "prompt": "How did most companies make the shorter week possible?",
+        "options": [
+          "By asking staff to work faster.",
+          "By making the remaining days longer.",
+          "By cutting unnecessary meetings and tasks."
+        ],
+        "answer": 2,
+        "explanation": "Revisaron el uso del tiempo: menos reuniones, periodos sin interrupciones y tareas suprimidas."
+      },
+      {
+        "prompt": "What criticism of the trial is mentioned?",
+        "options": [
+          "The participating companies may not be representative.",
+          "The trial was too short to be meaningful.",
+          "Customers complained about the service."
+        ],
+        "answer": 0,
+        "explanation": "Eran voluntarias, entusiastas y casi todas pequeñas empresas de oficina."
+      },
+      {
+        "prompt": "What does the writer suggest in the final paragraph?",
+        "options": [
+          "The four-day week will soon be universal.",
+          "The debate is now about where and for whom it can work.",
+          "The four-day week is still a fantasy."
+        ],
+        "answer": 1,
+        "explanation": "«Less a question of whether it can work than of where, and for whom.»"
+      }
+    ]
+  },
+  {
+    "id": "r-mc-5-0017",
+    "type": "r-mc-5",
+    "level": "C1",
+    "source": "bank",
+    "title": "Citizen science",
+    "text": "For most of history, scientific research was carried out by a small number of professionals. In recent years, however, millions of ordinary people have begun to contribute to real research projects from their own homes, a phenomenon known as citizen science.\n\nThe range of projects is remarkable. Volunteers count birds in their gardens, classify galaxies from telescope images, transcribe handwritten weather records from old ships’ logs and report sightings of invasive plants. Some tasks require nothing more than a smartphone and a few minutes; others demand weeks of patient attention.\n\nFor scientists, the attraction is obvious. Many research questions involve quantities of data far too large for any team to process alone. A single astronomical survey may produce millions of images; a national butterfly count requires observations from thousands of locations on the same weekend. Volunteers make such studies possible, and at a fraction of the cost.\n\nBut is data collected by amateurs reliable? Early sceptics feared that it would be riddled with errors. In practice, projects have developed clever safeguards: the same image is shown to several volunteers, and only answers on which most of them agree are accepted. Studies comparing volunteer and expert classifications have generally found the differences to be small.\n\nPerhaps the most interesting effect, though, is on the volunteers themselves. Surveys suggest that taking part changes the way people think about science: they come to see it not as a body of facts handed down by experts but as a process of careful observation in which they, too, can play a part. In an age of widespread mistrust in expertise, that may turn out to be citizen science’s most valuable contribution.",
+    "questions": [
+      {
+        "prompt": "According to the second paragraph, citizen science projects…",
+        "options": [
+          "vary greatly in the time and effort they require.",
+          "all require specialist equipment.",
+          "are mostly about astronomy."
+        ],
+        "answer": 0,
+        "explanation": "Algunas tareas solo piden un móvil y unos minutos; otras, semanas de atención."
+      },
+      {
+        "prompt": "Why are volunteers particularly useful to scientists?",
+        "options": [
+          "They have expert knowledge.",
+          "They make it possible to handle very large amounts of data.",
+          "They work faster than professionals."
+        ],
+        "answer": 1,
+        "explanation": "Hay cantidades de datos que ningún equipo podría procesar solo."
+      },
+      {
+        "prompt": "How do projects deal with the risk of errors?",
+        "options": [
+          "Experts check every answer.",
+          "Only volunteers with qualifications are accepted.",
+          "Answers from several volunteers are compared."
+        ],
+        "answer": 2,
+        "explanation": "La misma imagen la ven varios voluntarios y solo se acepta la respuesta mayoritaria."
+      },
+      {
+        "prompt": "What have studies of volunteer data found?",
+        "options": [
+          "It is broadly comparable to experts’ work.",
+          "It is full of mistakes.",
+          "It is more accurate than experts’ work."
+        ],
+        "answer": 0,
+        "explanation": "«The differences [are] small»: las diferencias con los expertos son pequeñas."
+      },
+      {
+        "prompt": "What does the writer consider the most valuable effect of citizen science?",
+        "options": [
+          "Reducing the cost of research.",
+          "Changing how participants understand science.",
+          "Increasing the number of professional scientists."
+        ],
+        "answer": 1,
+        "explanation": "Los participantes ven la ciencia como un proceso del que pueden formar parte, algo valioso en tiempos de desconfianza."
+      }
+    ]
+  },
+  {
+    "id": "r-mc-5-0018",
+    "type": "r-mc-5",
+    "level": "C2",
+    "source": "bank",
+    "title": "The trouble with eyewitnesses",
+    "text": "Few forms of evidence carry as much weight with a jury as a confident eyewitness. To point across a courtroom at the defendant and declare, ‘That’s the man’, is a piece of theatre that no forensic report can easily match. It is also, as decades of research have shown, one of the least reliable forms of evidence there is.\n\nMemory, psychologists now agree, does not work like a video recording. Each time we recall an event, we reconstruct it, and in doing so we are liable to incorporate details we have acquired since: something read in a newspaper, a leading question from a police officer, a face glimpsed in a book of photographs. The witness is not lying. They genuinely remember the altered version, and their confidence in it may actually grow with each retelling.\n\nThe consequences have been grave. Of the wrongful convictions overturned in the United States through DNA evidence, mistaken eyewitness identification played a part in roughly seven out of ten. In many of these cases, the witnesses were not merely sincere but adamant, and juries understandably found them persuasive.\n\nReform has been slow, but it has come. Many police forces now conduct identity parades according to procedures designed to minimise contamination: the officer running the parade does not know which person is the suspect, and witnesses are told that the culprit may not be present at all. Their initial level of confidence is recorded immediately, before any feedback can inflate it.\n\nSome scholars would go further, arguing that juries should routinely be warned about the fallibility of memory. Others caution against overcorrection: eyewitness evidence, for all its flaws, is often the only evidence available, and to treat it as worthless would be to let many guilty people go free. The challenge, as so often in law, is not to choose between trust and suspicion but to calibrate the one against the other.",
+    "questions": [
+      {
+        "prompt": "In the first paragraph, the writer suggests that eyewitness evidence…",
+        "options": [
+          "is more persuasive than it deserves to be.",
+          "is generally more reliable than forensic evidence.",
+          "is rarely used in modern trials."
+        ],
+        "answer": 0,
+        "explanation": "Tiene muchísimo peso ante el jurado y, sin embargo, es de las pruebas menos fiables."
+      },
+      {
+        "prompt": "According to the second paragraph, why do witnesses make mistakes?",
+        "options": [
+          "They often want to help the police.",
+          "Memories are rebuilt and can absorb later information.",
+          "They tend to forget details quickly."
+        ],
+        "answer": 1,
+        "explanation": "Cada recuerdo se reconstruye e incorpora detalles posteriores; el testigo no miente."
+      },
+      {
+        "prompt": "What does the third paragraph show?",
+        "options": [
+          "Juries usually ignore eyewitnesses.",
+          "DNA evidence is unreliable.",
+          "Mistaken identification has contributed to many wrongful convictions."
+        ],
+        "answer": 2,
+        "explanation": "Aparece en unas siete de cada diez condenas erróneas anuladas gracias al ADN."
+      },
+      {
+        "prompt": "Why is a witness’s initial confidence recorded immediately?",
+        "options": [
+          "To prevent it from being inflated later.",
+          "To help the jury reach a quick verdict.",
+          "To allow the police to reject uncertain witnesses."
+        ],
+        "answer": 0,
+        "explanation": "«Before any feedback can inflate it»: para que nada la infle después."
+      },
+      {
+        "prompt": "What is the writer’s view in the final paragraph?",
+        "options": [
+          "Eyewitness evidence should no longer be allowed.",
+          "A balance between trust and suspicion is needed.",
+          "Juries should be told to disbelieve witnesses."
+        ],
+        "answer": 1,
+        "explanation": "No se trata de elegir entre confiar o sospechar, sino de calibrar una cosa frente a la otra."
+      }
+    ]
+  },
+  {
+    "id": "r-mc-5-0019",
+    "type": "r-mc-5",
+    "level": "C2",
+    "source": "bank",
+    "title": "Slow cities",
+    "text": "The Cittaslow movement began in 1999 in the small Italian town of Greve in Chianti, when its mayor, inspired by the Slow Food campaign against fast food, proposed that the same principles might be applied to urban life as a whole. Member towns, of which there are now nearly three hundred across some thirty countries, commit themselves to a list of more than fifty goals: reducing traffic and noise, supporting local producers, protecting traditional crafts and architecture, and generally resisting what the founders called the homogenisation of the world.\n\nIt would be easy to dismiss all this as a pleasant fantasy for prosperous towns with picturesque centres and plenty of tourists, and there is some justice in the charge. Membership is restricted to towns of fewer than fifty thousand inhabitants, and many of those that have joined are precisely the kind of places where a slower pace of life is already a selling point. Critics also note that the label can be used as a marketing tool, attracting visitors whose arrival tends to undermine the very tranquillity that drew them.\n\nYet the movement’s more thoughtful advocates make a subtler argument. Slowness, they insist, is not the same as stagnation. A slow city is not one that refuses change but one that chooses it deliberately, asking of every proposed development not merely whether it is efficient but whether it will improve the lives of those who live there. In this sense, the movement is less about nostalgia than about democratic control over the pace and direction of change.\n\nWhether such ideals can survive contact with economic reality is another matter. Small towns everywhere face declining populations and the closure of shops and services; few can afford to turn away investment, however poorly it fits their character. The most successful members appear to be those that have found ways of making local distinctiveness pay, through food, tourism or crafts, rather than those that have tried to preserve it at any cost.\n\nPerhaps the movement’s lasting contribution will be rhetorical rather than practical. By giving a name to a vague unease about the speed and sameness of modern life, it has made it possible to argue about them. That, in itself, is no small achievement.",
+    "questions": [
+      {
+        "prompt": "What inspired the creation of Cittaslow?",
+        "options": [
+          "A movement concerned with food.",
+          "A protest against mass tourism.",
+          "A government programme for small towns."
+        ],
+        "answer": 0,
+        "explanation": "El alcalde se inspiró en la campaña Slow Food contra la comida rápida."
+      },
+      {
+        "prompt": "Which criticism of the movement does the writer partly accept?",
+        "options": [
+          "It has too many goals to be practical.",
+          "It tends to benefit places that are already attractive and comfortable.",
+          "It has spread to too many countries."
+        ],
+        "answer": 1,
+        "explanation": "«There is some justice in the charge»: muchos miembros ya eran pueblos prósperos y pintorescos."
+      },
+      {
+        "prompt": "According to the movement’s advocates, a slow city…",
+        "options": [
+          "rejects all new development.",
+          "wants to return to the past.",
+          "chooses carefully which changes to accept."
+        ],
+        "answer": 2,
+        "explanation": "No rechaza el cambio: lo elige de forma deliberada."
+      },
+      {
+        "prompt": "Which towns have been most successful, according to the writer?",
+        "options": [
+          "Those that have made their local character economically viable.",
+          "Those that have rejected all outside investment.",
+          "Those with the largest populations."
+        ],
+        "answer": 0,
+        "explanation": "Los que han conseguido que lo local «pague» (comida, turismo, artesanía)."
+      },
+      {
+        "prompt": "What does the writer see as the movement’s main achievement?",
+        "options": [
+          "It has reversed population decline.",
+          "It has given people a way to name and discuss a widespread concern.",
+          "It has stopped globalisation."
+        ],
+        "answer": 1,
+        "explanation": "Ha dado nombre a un malestar difuso y ha permitido debatirlo."
+      }
+    ]
   }
 ]

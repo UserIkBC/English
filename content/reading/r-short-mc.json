@@ -210,5 +210,75 @@
     ],
     "answer": 1,
     "explanation": "Es un aviso legal: la información es orientativa y hay que pedir asesoramiento adaptado al caso antes de actuar (o dejar de actuar) basándose en ella. No garantiza exactitud ni desaconseja actuar en general."
+  },
+  {
+    "id": "r-short-mc-0016",
+    "type": "r-short-mc",
+    "level": "C1",
+    "source": "bank",
+    "text": "Following the recent inspection, we will need access to your flat on Thursday between 9 a.m. and 12 noon to replace the smoke alarms. If this time is inconvenient, please let us know by Tuesday so that we can rearrange; otherwise we will assume it is convenient and use our own key.",
+    "options": [
+      "The landlord will only enter if the tenant is at home.",
+      "The tenant must reply by Tuesday to confirm the appointment.",
+      "The visit will go ahead unless the tenant says otherwise."
+    ],
+    "answer": 2,
+    "explanation": "Si no avisan antes del martes, entrarán con su llave: la visita se hace salvo que el inquilino diga lo contrario. No hace falta confirmar ni estar en casa."
+  },
+  {
+    "id": "r-short-mc-0017",
+    "type": "r-short-mc",
+    "level": "C1",
+    "source": "bank",
+    "text": "Owing to the refurbishment of the third floor, the staff canteen will close at 2 p.m. from Monday until further notice. Hot meals will continue to be served at lunchtime as normal, but those wishing to eat later in the day are advised to use the café in the main lobby.",
+    "options": [
+      "Lunch will no longer be available in the canteen.",
+      "Staff can still get hot food at lunchtime but must go elsewhere later.",
+      "The café in the lobby will only open in the afternoons."
+    ],
+    "answer": 1,
+    "explanation": "La cantina sigue sirviendo comida caliente a mediodía; solo cierra antes, y para comer más tarde hay que ir a la cafetería del vestíbulo."
+  },
+  {
+    "id": "r-short-mc-0018",
+    "type": "r-short-mc",
+    "level": "C2",
+    "source": "bank",
+    "text": "Nothing in this Agreement shall operate to exclude or limit either party’s liability for death or personal injury caused by negligence, or for fraud or fraudulent misrepresentation.",
+    "options": [
+      "Liability for certain serious matters cannot be restricted by this agreement.",
+      "Neither party may be held liable for negligence.",
+      "The agreement applies only in cases of fraud or personal injury."
+    ],
+    "answer": 0,
+    "explanation": "La cláusula dice que el contrato NO puede excluir ni limitar la responsabilidad por muerte, lesiones por negligencia o fraude. «Shall operate to» = tendrá el efecto de."
+  },
+  {
+    "id": "r-short-mc-0019",
+    "type": "r-short-mc",
+    "level": "C2",
+    "source": "bank",
+    "text": "For all its undeniable elegance, the novel never quite earns the emotional weight it so plainly aspires to; one admires the craftsmanship while remaining curiously unmoved.",
+    "options": [
+      "The reviewer found the novel both well written and deeply moving.",
+      "The reviewer felt the novel tried too hard to be elegant.",
+      "The reviewer respected the writing but was not emotionally affected."
+    ],
+    "answer": 2,
+    "explanation": "«For all its elegance» = pese a su elegancia; admira la técnica («craftsmanship») pero se queda «unmoved», sin emocionarse."
+  },
+  {
+    "id": "r-short-mc-0020",
+    "type": "r-short-mc",
+    "level": "C1",
+    "source": "bank",
+    "text": "Hi Sam, just a heads-up: the client has moved tomorrow’s call forward to 9. I’ve already updated the invite, but I won’t be able to join until about quarter past, so could you kick things off and go through the figures? Shout if that’s a problem.",
+    "options": [
+      "Sam needs to start the meeting and present the numbers.",
+      "Sam should update the calendar invitation.",
+      "The call has been postponed until later in the day."
+    ],
+    "answer": 0,
+    "explanation": "«Kick things off» = empezar la reunión; «go through the figures» = repasar las cifras. «Moved forward» significa adelantar, no retrasar; la invitación ya está actualizada."
   }
 ]

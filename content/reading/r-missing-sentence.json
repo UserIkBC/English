@@ -480,5 +480,133 @@
       "Explica por qué la abundancia reduce la satisfacción.",
       "«What it does suggest» completa «None of this implies…». Los distractores contradicen el texto."
     ]
+  },
+  {
+    "id": "r-missing-sentence-0016",
+    "type": "r-missing-sentence",
+    "level": "C1",
+    "source": "bank",
+    "title": "Growing up with two languages",
+    "text": "For much of the twentieth century, parents were warned that raising children with two languages could confuse them. {{1}} Today, that view has been largely abandoned. Researchers have found that bilingual children may take slightly longer to build their vocabulary in each language, but they soon catch up. {{2}} Some studies have even suggested that switching between languages trains the brain to manage attention more effectively. {{3}} More recent and larger studies have produced mixed results, and some researchers now believe the early findings were exaggerated. {{4}} Being able to talk to grandparents, read a wider range of books and feel at home in more than one culture are rewards that no laboratory test can measure. {{5}}",
+    "options": [
+      "However, these claims have become controversial.",
+      "Learning a second language is easiest after the age of twelve.",
+      "For many families, that alone is reason enough.",
+      "It was feared that they would end up speaking neither language properly.",
+      "As a result, most schools now ban other languages in the classroom.",
+      "And when their two vocabularies are counted together, they often know more words than monolingual children.",
+      "Teachers often find bilingual children harder to teach.",
+      "What is beyond dispute, however, is that bilingualism brings social and cultural benefits."
+    ],
+    "answers": [
+      3,
+      5,
+      0,
+      7,
+      2
+    ],
+    "explanations": [
+      "Concreta la advertencia: se temía que no hablaran bien ninguno de los dos idiomas.",
+      "Tras «soon catch up», añade otro dato positivo: sumando ambos vocabularios, saben más palabras.",
+      "«However, these claims…» introduce la polémica que desarrollan los estudios más recientes.",
+      "«What is beyond dispute» contrasta con lo discutido y anuncia los beneficios sociales que siguen.",
+      "Cierra el texto: «that alone» se refiere a esos beneficios que ningún test mide."
+    ]
+  },
+  {
+    "id": "r-missing-sentence-0017",
+    "type": "r-missing-sentence",
+    "level": "C1",
+    "source": "bank",
+    "title": "Urban foxes",
+    "text": "Foxes first began to settle in British cities in the 1930s, as new suburbs spread into the countryside. {{1}} Today, there are thought to be around 150,000 urban foxes in Britain, and in some areas they are more common than in the surrounding farmland. {{2}} Bins, bird tables and compost heaps offer a steady supply of food, and gardens, railway lines and parks provide plenty of places to hide. {{3}} Some residents enjoy watching them and even leave food out for them. Others regard them as a nuisance, complaining about the noise they make at night and the mess they leave behind. {{4}} In fact, studies suggest that foxes rarely pose any danger to people, and attacks are extremely uncommon. {{5}}",
+    "options": [
+      "Foxes are most active in the middle of the day.",
+      "People’s attitudes towards them, however, vary considerably.",
+      "The animals found that the large, quiet gardens of these new homes suited them perfectly.",
+      "As a result, the government has banned people from feeding them.",
+      "Most experts agree that the best approach is simply to learn to live alongside them.",
+      "It is not difficult to understand why cities suit them so well.",
+      "Country foxes are generally larger than their urban relatives.",
+      "Occasional newspaper stories about foxes attacking children have added to these fears."
+    ],
+    "answers": [
+      2,
+      5,
+      1,
+      7,
+      4
+    ],
+    "explanations": [
+      "«These new homes» retoma los nuevos barrios de las afueras de la frase anterior.",
+      "Anuncia las razones (comida y escondites) que se explican justo después.",
+      "Introduce las actitudes distintas: a unos les gustan y a otros les molestan.",
+      "«These fears» recoge las quejas anteriores; «In fact» las desmiente después.",
+      "Conclusión lógica: si apenas son peligrosos, lo mejor es convivir con ellos."
+    ]
+  },
+  {
+    "id": "r-missing-sentence-0018",
+    "type": "r-missing-sentence",
+    "level": "C2",
+    "source": "bank",
+    "title": "The right to be forgotten",
+    "text": "In 2014, the Court of Justice of the European Union ruled that individuals could ask search engines to remove links to information about them that was ‘inadequate, irrelevant or no longer relevant’. {{1}} Within months, the company concerned had received tens of thousands of requests. {{2}} A businessman might want old reports of a failed venture removed; a woman might wish to escape the online shadow of a crime committed against her years before. {{3}} Critics, particularly in the United States, saw the ruling as a threat to freedom of expression and a form of private censorship. {{4}} Nor is the information itself deleted: it remains on the original website and can still be found by other means. {{5}} What it reflects, perhaps, is a growing recognition that in a world where nothing is ever forgotten, the passage of time no longer does the work it once did.",
+    "options": [
+      "Not everyone welcomed the development.",
+      "As a result, newspapers were obliged to delete their archives.",
+      "The right to be forgotten, then, is less radical than its name suggests.",
+      "The case had been brought by a Spanish lawyer who objected that a search for his name still revealed a property auction connected with debts he had long since paid.",
+      "The ruling was later overturned by a national court in Spain.",
+      "Supporters respond that the right is far from absolute: requests must be weighed against the public interest, and many are refused.",
+      "Most of the requests came from politicians hoping to hide their past.",
+      "The motives behind them varied widely."
+    ],
+    "answers": [
+      3,
+      7,
+      0,
+      5,
+      2
+    ],
+    "explanations": [
+      "Explica el origen del caso: un abogado español y una subasta por deudas ya pagadas.",
+      "«Them» = las solicitudes; los ejemplos que siguen muestran motivos muy distintos.",
+      "Anuncia la oposición que se concreta en «Critics…».",
+      "Responde a los críticos; «Nor is the information deleted» añade otro límite.",
+      "«Then» resume: el derecho es menos radical de lo que sugiere su nombre."
+    ]
+  },
+  {
+    "id": "r-missing-sentence-0019",
+    "type": "r-missing-sentence",
+    "level": "C2",
+    "source": "bank",
+    "title": "In defence of boredom",
+    "text": "Boredom has a bad reputation. We associate it with wasted time, restlessness and, in children, mischief. {{1}} Yet a growing body of research suggests that it may serve a useful purpose. {{2}} In one well-known experiment, participants who had first been given a deliberately tedious task, copying numbers from a telephone directory, subsequently came up with more inventive uses for a pair of plastic cups than those who had not. {{3}} The mind, deprived of stimulation, begins to wander, and in wandering it makes connections it would not otherwise have made. {{4}} We reach for our phones at the first hint of tedium, filling every queue and every bus journey with a stream of notifications. {{5}} If the researchers are right, the price of never being bored may be that we rarely have an original thought.",
+    "options": [
+      "Children who are bored at school tend to perform better in exams.",
+      "The trouble is that modern life offers ever fewer opportunities for this to happen.",
+      "Little wonder, then, that most of us go to considerable lengths to avoid it.",
+      "The telephone directory has, of course, long since disappeared from most homes.",
+      "In doing so, we may be depriving ourselves of the very state that once gave rise to our best ideas.",
+      "The explanation offered is that boredom pushes us towards daydreaming.",
+      "Scientists have recently found a reliable cure for boredom.",
+      "Boredom, it seems, may act as a signal that our current activity is unsatisfying, prompting us to seek something more meaningful."
+    ],
+    "answers": [
+      2,
+      7,
+      5,
+      1,
+      4
+    ],
+    "explanations": [
+      "«Little wonder, then»: con tan mala fama, es lógico que lo evitemos.",
+      "Concreta la utilidad anunciada: el aburrimiento como señal para buscar algo mejor.",
+      "Explica el experimento: el aburrimiento lleva a soñar despierto, como desarrolla la frase siguiente.",
+      "«This» = que la mente divague; la vida moderna lo impide, y luego se dan ejemplos (los móviles).",
+      "«In doing so» = al rellenar cada momento con notificaciones."
+    ]
   }
 ]

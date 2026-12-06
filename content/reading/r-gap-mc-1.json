@@ -225,5 +225,80 @@
     ],
     "answer": 0,
     "explanation": "«Be at pains to do something» = esforzarse mucho por dejar algo claro. «Go to great lengths» tiene otra estructura; «at odds» = en desacuerdo y «at large» = en libertad o en general."
+  },
+  {
+    "id": "r-gap-mc-1-0016",
+    "type": "r-gap-mc-1",
+    "level": "C1",
+    "source": "bank",
+    "sentence": "The new regulations will come into {{1}} at the beginning of next year.",
+    "options": [
+      "force",
+      "power",
+      "strength",
+      "rule"
+    ],
+    "answer": 0,
+    "explanation": "«Come into force» = entrar en vigor. Es una colocación fija; las demás palabras no forman esa expresión."
+  },
+  {
+    "id": "r-gap-mc-1-0017",
+    "type": "r-gap-mc-1",
+    "level": "C1",
+    "source": "bank",
+    "sentence": "She had no {{1}} of resigning, despite mounting pressure from the board.",
+    "options": [
+      "aim",
+      "intention",
+      "purpose",
+      "plan"
+    ],
+    "answer": 1,
+    "explanation": "«Have no intention of doing something» = no tener intención de. Con «aim», «purpose» o «plan» no se usa «of + -ing» así."
+  },
+  {
+    "id": "r-gap-mc-1-0018",
+    "type": "r-gap-mc-1",
+    "level": "C2",
+    "source": "bank",
+    "sentence": "The defendant’s account of events was, to put it {{1}}, difficult to reconcile with the evidence.",
+    "options": [
+      "softly",
+      "gently",
+      "mildly",
+      "lightly"
+    ],
+    "answer": 2,
+    "explanation": "«To put it mildly» = por decirlo suavemente, siendo generoso. Es una expresión fija."
+  },
+  {
+    "id": "r-gap-mc-1-0019",
+    "type": "r-gap-mc-1",
+    "level": "C2",
+    "source": "bank",
+    "sentence": "Her latest proposal has, by all {{1}}, been warmly received by investors.",
+    "options": [
+      "means",
+      "accounts",
+      "reports",
+      "sides"
+    ],
+    "answer": 1,
+    "explanation": "«By all accounts» = según dicen todos. «By all means» significa «por supuesto» y no encaja aquí."
+  },
+  {
+    "id": "r-gap-mc-1-0020",
+    "type": "r-gap-mc-1",
+    "level": "C1",
+    "source": "bank",
+    "sentence": "The negotiations broke {{1}} after the two sides failed to agree on a price.",
+    "options": [
+      "out",
+      "away",
+      "down",
+      "apart"
+    ],
+    "answer": 2,
+    "explanation": "«Negotiations break down» = las negociaciones fracasan o se rompen. «Break out» se usa para guerras o incendios."
   }
 ]

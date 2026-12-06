@@ -865,5 +865,305 @@
         "explanation": "«Reflect the commercial reality» = ajustarse a la realidad comercial. «Respond» exige «to» y «imitate/copy» no tienen sentido con una realidad."
       }
     ]
+  },
+  {
+    "id": "r-gap-mc-5-0016",
+    "type": "r-gap-mc-5",
+    "level": "C1",
+    "source": "bank",
+    "title": "Working from home",
+    "text": "When offices closed during the pandemic, many managers {{1}} that productivity would collapse. In fact, the opposite often happened. Freed from long commutes, employees tended to work longer hours, and many companies were {{2}} surprised by the results. However, the picture is not entirely positive. Junior staff in particular {{3}} out on the informal learning that comes from sitting next to experienced colleagues. As a {{4}}, many firms have now settled on a hybrid model, asking staff to come in two or three days a week. Whether this compromise will {{5}} the test of time remains to be seen.",
+    "gaps": [
+      {
+        "options": [
+          "feared",
+          "concerned",
+          "afraid",
+          "anxious"
+        ],
+        "answer": 0,
+        "explanation": "«Fear that…» es un verbo seguido de oración. «Concerned», «afraid» y «anxious» son adjetivos y necesitarían «were»."
+      },
+      {
+        "options": [
+          "happily",
+          "pleasantly",
+          "gladly",
+          "kindly"
+        ],
+        "answer": 1,
+        "explanation": "«Pleasantly surprised» = gratamente sorprendido; es la colocación habitual."
+      },
+      {
+        "options": [
+          "lost",
+          "left",
+          "missed",
+          "cut"
+        ],
+        "answer": 2,
+        "explanation": "«Miss out on something» = perderse algo valioso."
+      },
+      {
+        "options": [
+          "result",
+          "effect",
+          "outcome",
+          "reason"
+        ],
+        "answer": 0,
+        "explanation": "«As a result» = como consecuencia. «As an effect» o «as an outcome» no se usan así."
+      },
+      {
+        "options": [
+          "pass",
+          "bear",
+          "hold",
+          "stand"
+        ],
+        "answer": 3,
+        "explanation": "«Stand the test of time» = resistir el paso del tiempo. Es una expresión fija."
+      }
+    ]
+  },
+  {
+    "id": "r-gap-mc-5-0017",
+    "type": "r-gap-mc-5",
+    "level": "C1",
+    "source": "bank",
+    "title": "The side hustle",
+    "text": "A growing number of young professionals now {{1}} a second source of income alongside their main job. Some sell handmade goods online; others offer services such as tutoring or graphic design. For many, the motivation is financial: with rents rising faster than salaries, an extra few hundred pounds a month can make a real {{2}}. Yet money is not the whole story. Surveys suggest that a side project often gives people a sense of control that their day job {{3}}. There are risks, of course. Working evenings and weekends can quickly {{4}} its toll, and employees should check that their contract does not {{5}} them from taking on outside work.",
+    "gaps": [
+      {
+        "options": [
+          "count",
+          "depend",
+          "rely on",
+          "lean"
+        ],
+        "answer": 2,
+        "explanation": "«Rely on something» = depender de algo. «Count», «depend» y «lean» necesitarían «on» para ir con objeto."
+      },
+      {
+        "options": [
+          "difference",
+          "effect",
+          "influence",
+          "contrast"
+        ],
+        "answer": 0,
+        "explanation": "«Make a (real) difference» = notarse mucho, cambiar las cosas."
+      },
+      {
+        "options": [
+          "misses",
+          "lacks",
+          "needs",
+          "wants"
+        ],
+        "answer": 1,
+        "explanation": "«Lack something» = carecer de algo: el trabajo principal no da esa sensación de control."
+      },
+      {
+        "options": [
+          "have",
+          "make",
+          "take",
+          "put"
+        ],
+        "answer": 2,
+        "explanation": "«Take its toll» = pasar factura."
+      },
+      {
+        "options": [
+          "avoid",
+          "refuse",
+          "deny",
+          "prevent"
+        ],
+        "answer": 3,
+        "explanation": "«Prevent somebody from doing something» = impedir que alguien haga algo."
+      }
+    ]
+  },
+  {
+    "id": "r-gap-mc-5-0018",
+    "type": "r-gap-mc-5",
+    "level": "C2",
+    "source": "bank",
+    "title": "The ethics of nudging",
+    "text": "Governments have become increasingly {{1}} to the idea of ‘nudging’ citizens towards better decisions, automatically enrolling employees in pension schemes, for example, while leaving them free to opt out. Proponents argue that such measures preserve freedom of choice while {{2}} on predictable human tendencies such as inertia. Critics are less convinced. They contend that nudges work precisely because people do not notice them, which {{3}} uncomfortable questions about transparency and consent. A policy that relies on citizens’ inattention, they argue, sits {{4}} with the ideals of democratic government. Defenders counter that every choice is framed somehow, and that the only real question is whether it is framed well or badly. The debate shows little sign of being {{5}} any time soon.",
+    "gaps": [
+      {
+        "options": [
+          "keen",
+          "receptive",
+          "eager",
+          "fond"
+        ],
+        "answer": 1,
+        "explanation": "«Receptive to an idea» = abierto a una idea. «Keen» y «fond» van con «on» y «of»; «eager» va con «to + infinitivo»."
+      },
+      {
+        "options": [
+          "exploiting",
+          "capitalising",
+          "using",
+          "benefiting"
+        ],
+        "answer": 1,
+        "explanation": "«Capitalise on something» = aprovechar algo. Los otros verbos no van con «on» en este sentido."
+      },
+      {
+        "options": [
+          "raises",
+          "rises",
+          "arouses",
+          "lifts"
+        ],
+        "answer": 0,
+        "explanation": "«Raise questions» = plantear preguntas. «Rise» es intransitivo."
+      },
+      {
+        "options": [
+          "unsteadily",
+          "unfairly",
+          "unwillingly",
+          "uneasily"
+        ],
+        "answer": 3,
+        "explanation": "«Sit uneasily with something» = encajar mal, ser difícil de conciliar con algo."
+      },
+      {
+        "options": [
+          "solved",
+          "answered",
+          "resolved",
+          "dissolved"
+        ],
+        "answer": 2,
+        "explanation": "Un debate se «resolve» (se zanja). «Solve» se usa para problemas o acertijos."
+      }
+    ]
+  },
+  {
+    "id": "r-gap-mc-5-0019",
+    "type": "r-gap-mc-5",
+    "level": "C2",
+    "source": "bank",
+    "title": "Expert witnesses",
+    "text": "In complex trials, juries often have to {{1}} sense of highly technical evidence: DNA statistics, accounting irregularities, the behaviour of fire. Expert witnesses are there to help, but their role is a {{2}} one. Their duty is to the court, not to the party that pays them, yet it would be naïve to assume that this distinction always {{3}} true in practice. History offers several sobering examples of experts whose confident testimony later proved to be {{4}} flawed. Since then, courts have tightened the rules, requiring experts to set out the limits of their knowledge and to {{5}} any matter on which opinions might reasonably differ.",
+    "gaps": [
+      {
+        "options": [
+          "make",
+          "get",
+          "take",
+          "find"
+        ],
+        "answer": 0,
+        "explanation": "«Make sense of something» = entender o encontrar sentido a algo."
+      },
+      {
+        "options": [
+          "fragile",
+          "delicate",
+          "tender",
+          "brittle"
+        ],
+        "answer": 1,
+        "explanation": "«A delicate role» = un papel delicado, que exige cuidado. «Fragile» y «brittle» se usan para objetos frágiles."
+      },
+      {
+        "options": [
+          "keeps",
+          "carries",
+          "holds",
+          "bears"
+        ],
+        "answer": 2,
+        "explanation": "«Hold true» = seguir siendo cierto, cumplirse."
+      },
+      {
+        "options": [
+          "highly",
+          "greatly",
+          "strongly",
+          "deeply"
+        ],
+        "answer": 3,
+        "explanation": "«Deeply flawed» = con fallos graves. Es la colocación natural con «flawed»."
+      },
+      {
+        "options": [
+          "flag",
+          "point",
+          "call",
+          "mark"
+        ],
+        "answer": 0,
+        "explanation": "«Flag (up) a matter» = señalar o advertir de una cuestión. «Point» necesitaría «out» o «to»."
+      }
+    ]
+  },
+  {
+    "id": "r-gap-mc-5-0020",
+    "type": "r-gap-mc-5",
+    "level": "C1",
+    "source": "bank",
+    "title": "Learning a language as an adult",
+    "text": "It is often said that children {{1}} up languages effortlessly while adults struggle. There is some truth in this, but the picture is more complicated. Adults actually learn vocabulary and grammar faster than children in the early stages; it is in pronunciation that children tend to have the {{2}}. What adults often lack is not ability but time and exposure. A child is {{3}} in the language for hours every day, whereas an adult learner may manage a couple of lessons a week. Motivation also plays a {{4}} role. Learners who need a language for work or to {{5}} friends with native speakers usually make far faster progress than those who study out of a vague sense of duty.",
+    "gaps": [
+      {
+        "options": [
+          "pick",
+          "take",
+          "catch",
+          "bring"
+        ],
+        "answer": 0,
+        "explanation": "«Pick up a language» = aprender un idioma de forma natural, sin estudiarlo."
+      },
+      {
+        "options": [
+          "advance",
+          "edge",
+          "top",
+          "front"
+        ],
+        "answer": 1,
+        "explanation": "«Have the edge» = tener ventaja."
+      },
+      {
+        "options": [
+          "sunk",
+          "dipped",
+          "immersed",
+          "drowned"
+        ],
+        "answer": 2,
+        "explanation": "«Be immersed in a language» = estar inmerso en un idioma."
+      },
+      {
+        "options": [
+          "crucial",
+          "hard",
+          "strong",
+          "heavy"
+        ],
+        "answer": 0,
+        "explanation": "«Play a crucial role» = desempeñar un papel crucial."
+      },
+      {
+        "options": [
+          "do",
+          "have",
+          "get",
+          "make"
+        ],
+        "answer": 3,
+        "explanation": "«Make friends with somebody» = hacerse amigo de alguien."
+      }
+    ]
   }
 ]

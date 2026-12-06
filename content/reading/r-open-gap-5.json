@@ -665,5 +665,222 @@
         "explanation": "«If anything» = en todo caso, más bien."
       }
     ]
+  },
+  {
+    "id": "r-open-gap-5-0016",
+    "type": "r-open-gap-5",
+    "level": "C1",
+    "source": "bank",
+    "title": "Volunteering",
+    "text": "Volunteering is often presented as something we do for others, {{1}} research suggests that volunteers themselves benefit just as much. People who give up a few hours a week to help in their community tend to report higher levels of wellbeing than those {{2}} do not. One explanation is that volunteering gives people a sense of purpose. Another is social: it brings people into contact with others they would never otherwise have met. {{3}} is more, the benefits seem to be greatest among older people, {{4}} risk of isolation is highest. It is perhaps not surprising, {{5}}, that many doctors now recommend it.",
+    "gaps": [
+      {
+        "accepted": [
+          "but",
+          "yet"
+        ],
+        "explanation": "Contraste: se presenta como algo para los demás, pero los voluntarios también se benefician."
+      },
+      {
+        "accepted": [
+          "who",
+          "that"
+        ],
+        "explanation": "Relativo de persona: «those who do not» = los que no lo hacen."
+      },
+      {
+        "accepted": [
+          "what"
+        ],
+        "explanation": "«What is more» = además, es más."
+      },
+      {
+        "accepted": [
+          "whose"
+        ],
+        "explanation": "Posesivo: las personas mayores, cuyo riesgo de aislamiento es mayor."
+      },
+      {
+        "accepted": [
+          "then",
+          "therefore",
+          "thus"
+        ],
+        "explanation": "«It is not surprising, then, that…» = no sorprende, por tanto, que…"
+      }
+    ]
+  },
+  {
+    "id": "r-open-gap-5-0017",
+    "type": "r-open-gap-5",
+    "level": "C1",
+    "source": "bank",
+    "title": "Sleep",
+    "text": "Most of us know that we should be getting {{1}} least seven hours of sleep a night, yet surveys suggest that a third of adults regularly fall short. The consequences go far beyond feeling tired. Lack of sleep has been linked {{2}} a wide range of health problems, from heart disease to depression. Part of the problem is that we tend to treat sleep as something that can be sacrificed {{3}} we are busy. Experts recommend going to bed at the same time every night and avoiding screens for an hour beforehand. {{4}} simple as these steps may seem, they can make a significant difference to {{5}} well we sleep.",
+    "gaps": [
+      {
+        "accepted": [
+          "at"
+        ],
+        "explanation": "«At least» = como mínimo."
+      },
+      {
+        "accepted": [
+          "to",
+          "with"
+        ],
+        "explanation": "«Be linked to/with something» = estar relacionado con algo."
+      },
+      {
+        "accepted": [
+          "when",
+          "whenever",
+          "if"
+        ],
+        "explanation": "Conjunción temporal o condicional: cuando estamos ocupados."
+      },
+      {
+        "accepted": [
+          "as",
+          "though"
+        ],
+        "explanation": "«As simple as these steps may seem» = por simples que parezcan. La inversión con «as» es concesiva."
+      },
+      {
+        "accepted": [
+          "how"
+        ],
+        "explanation": "«How well we sleep» = lo bien que dormimos."
+      }
+    ]
+  },
+  {
+    "id": "r-open-gap-5-0018",
+    "type": "r-open-gap-5",
+    "level": "C2",
+    "source": "bank",
+    "title": "Precedent",
+    "text": "The doctrine of precedent requires judges to follow the decisions of higher courts in cases {{1}} similar facts. Its virtues are obvious: it promotes consistency and allows people to predict, with some confidence, how the law {{2}} be applied to them. Its drawbacks are less often discussed. A rule that made sense a century ago may no longer reflect the values of society, and yet lower courts remain bound by it {{3}} and until a higher court decides otherwise. Senior judges, for their part, have been understandably reluctant to overrule long-established authorities, {{4}} as to avoid undermining the very certainty the system is designed to provide. The result is a body of law that evolves, but {{5}} slowly.",
+    "gaps": [
+      {
+        "accepted": [
+          "with",
+          "involving"
+        ],
+        "explanation": "«Cases with similar facts» = casos con hechos similares."
+      },
+      {
+        "accepted": [
+          "will",
+          "would"
+        ],
+        "explanation": "Modal de predicción: cómo se les aplicará la ley."
+      },
+      {
+        "accepted": [
+          "unless"
+        ],
+        "explanation": "«Unless and until» = a menos que y hasta que. Es una fórmula fija del lenguaje jurídico."
+      },
+      {
+        "accepted": [
+          "so"
+        ],
+        "explanation": "«So as to avoid» = para evitar."
+      },
+      {
+        "accepted": [
+          "only"
+        ],
+        "explanation": "«But only slowly» = pero solo lentamente."
+      }
+    ]
+  },
+  {
+    "id": "r-open-gap-5-0019",
+    "type": "r-open-gap-5",
+    "level": "C2",
+    "source": "bank",
+    "title": "Lost in translation",
+    "text": "It is sometimes claimed that poetry is what gets lost in translation. {{1}} this may be true of rhyme and rhythm, it underestimates what skilled translators can achieve. The best translations do not attempt to reproduce the original word {{2}} word; rather, they look for equivalents that will produce a similar effect on a new audience. This inevitably involves choices, and {{3}} choice involves loss as well as gain. Some readers find this troubling, insisting that only the original can be trusted. Yet {{4}} it not for translation, most of us would never encounter the great literature of other cultures at all. Far {{5}} being a poor substitute, a good translation is a work of art in its own right.",
+    "gaps": [
+      {
+        "accepted": [
+          "while",
+          "whilst",
+          "although",
+          "though"
+        ],
+        "explanation": "Concesión: aunque esto sea cierto de la rima…"
+      },
+      {
+        "accepted": [
+          "for"
+        ],
+        "explanation": "«Word for word» = palabra por palabra."
+      },
+      {
+        "accepted": [
+          "every",
+          "each"
+        ],
+        "explanation": "«Every choice» = cada elección."
+      },
+      {
+        "accepted": [
+          "were"
+        ],
+        "explanation": "«Were it not for…» = si no fuera por… Es un condicional con inversión."
+      },
+      {
+        "accepted": [
+          "from"
+        ],
+        "explanation": "«Far from being…» = lejos de ser…"
+      }
+    ]
+  },
+  {
+    "id": "r-open-gap-5-0020",
+    "type": "r-open-gap-5",
+    "level": "C1",
+    "source": "bank",
+    "title": "Fast fashion",
+    "text": "Over the past two decades, the price of clothing has fallen dramatically, {{1}} the amount we buy has more than doubled. This is largely due to the rise of fast fashion, a business model based {{2}} producing cheap garments quickly in response to the latest trends. The environmental cost is considerable. The industry is responsible for a significant share of global carbon emissions, and many items are worn only a handful of times before {{3}} thrown away. Some brands have responded by launching recycling schemes, but critics argue these do little to address the underlying problem, {{4}} is simply that we buy too much. Changing that will require a shift in attitudes as {{5}} as in business practices.",
+    "gaps": [
+      {
+        "accepted": [
+          "while",
+          "whilst",
+          "whereas",
+          "and"
+        ],
+        "explanation": "Une dos hechos simultáneos: el precio baja mientras la cantidad sube."
+      },
+      {
+        "accepted": [
+          "on"
+        ],
+        "explanation": "«Based on» = basado en."
+      },
+      {
+        "accepted": [
+          "being"
+        ],
+        "explanation": "Pasiva con gerundio tras preposición: «before being thrown away»."
+      },
+      {
+        "accepted": [
+          "which"
+        ],
+        "explanation": "Relativo explicativo tras coma: el problema, que es que compramos demasiado."
+      },
+      {
+        "accepted": [
+          "well"
+        ],
+        "explanation": "«As well as» = además de, tanto como."
+      }
+    ]
   }
 ]

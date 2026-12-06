@@ -4,7 +4,7 @@
 // - Datos de navegación interna (RSC): nunca se guardan. Sin conexión fallan,
 //   y Next.js recurre entonces a una navegación completa, que sí sale de la caché.
 // - Recursos estáticos (/_next/static, iconos): caché primero y actualización en segundo plano.
-const VERSION = "v6";
+const VERSION = "v7";
 const PAGES = `pages-${VERSION}`;
 const ASSETS = `assets-${VERSION}`;
 const READING_TYPES = [

@@ -454,5 +454,155 @@
         "explanation": "El peligro no es mirar atrás, sino usar un pasado idealizado como vara de medir que el presente nunca puede alcanzar."
       }
     ]
+  },
+  {
+    "id": "r-mc-2-0016",
+    "type": "r-mc-2",
+    "level": "C1",
+    "source": "bank",
+    "title": "Open-plan offices",
+    "text": "When open-plan offices became fashionable, they were promoted as a way of encouraging collaboration: remove the walls, the argument went, and colleagues would talk to each other more. Studies of companies that made the switch have found something rather different. Face-to-face interaction actually fell, sometimes by as much as two-thirds, while email and messaging increased. Exposed to constant noise and observation, employees seem to retreat behind their headphones. None of this means that private offices are the answer, but it does suggest that designers have underestimated our need to control when, and with whom, we interact.",
+    "questions": [
+      {
+        "prompt": "What did studies find after companies moved to open-plan offices?",
+        "options": [
+          "Staff talked face to face less than before.",
+          "Staff collaborated more effectively.",
+          "Staff stopped using email."
+        ],
+        "answer": 0,
+        "explanation": "La interacción cara a cara cayó, a veces hasta dos tercios, y aumentaron el email y la mensajería."
+      },
+      {
+        "prompt": "What is the writer’s conclusion?",
+        "options": [
+          "Companies should return to private offices.",
+          "People need some control over their interactions.",
+          "Headphones should be banned at work."
+        ],
+        "answer": 1,
+        "explanation": "No defiende los despachos privados; dice que se ha subestimado nuestra necesidad de controlar cuándo y con quién interactuamos."
+      }
+    ]
+  },
+  {
+    "id": "r-mc-2-0017",
+    "type": "r-mc-2",
+    "level": "C1",
+    "source": "bank",
+    "title": "Tipping",
+    "text": "In many countries tipping is optional, a way of rewarding good service. In others it has become so routine that it functions as part of the worker’s wage, and failing to leave a tip is regarded as a serious insult. Economists have long pointed out that the link between tipping and service quality is surprisingly weak: customers tip according to habit, mood and even the weather almost as much as according to how well they were served. If the aim is to reward good work, they argue, there may be better ways of doing it.",
+    "questions": [
+      {
+        "prompt": "According to the text, in some countries tips are…",
+        "options": [
+          "always linked to excellent service.",
+          "effectively part of a worker’s pay.",
+          "not allowed in restaurants."
+        ],
+        "answer": 1,
+        "explanation": "«It functions as part of the worker’s wage»: forma parte del sueldo en la práctica."
+      },
+      {
+        "prompt": "What do economists say about tipping?",
+        "options": [
+          "It is not a reliable way of rewarding good service.",
+          "Customers should tip more generously.",
+          "It clearly improves the quality of service."
+        ],
+        "answer": 0,
+        "explanation": "El vínculo entre propina y calidad del servicio es débil: depende del hábito, el humor o el tiempo."
+      }
+    ]
+  },
+  {
+    "id": "r-mc-2-0018",
+    "type": "r-mc-2",
+    "level": "C2",
+    "source": "bank",
+    "title": "Plain language in law",
+    "text": "Lawyers have long been accused of writing in a style designed to exclude the uninitiated, and the charge is not entirely unfair. Yet the defence of traditional legal drafting is not merely self-serving. Many phrases that strike the lay reader as archaic have acquired precise meanings through decades of judicial interpretation; replace them with everyday equivalents and one may inadvertently reopen questions that the courts settled long ago. The plain-language movement, at its best, recognises this. Its target is not technical vocabulary as such, but the needless complexity that surrounds it.",
+    "questions": [
+      {
+        "prompt": "Why does the writer think some traditional legal phrases should be kept?",
+        "options": [
+          "They sound more authoritative to clients.",
+          "The courts have given them a precise meaning over time.",
+          "Lay readers actually prefer them."
+        ],
+        "answer": 1,
+        "explanation": "Han adquirido significados precisos por décadas de interpretación judicial; cambiarlas podría reabrir cuestiones ya resueltas."
+      },
+      {
+        "prompt": "What does the writer say about the plain-language movement?",
+        "options": [
+          "At its best, it targets unnecessary complexity rather than technical terms.",
+          "It aims to remove all technical vocabulary from legal texts.",
+          "It has had no influence on lawyers."
+        ],
+        "answer": 0,
+        "explanation": "«Its target is not technical vocabulary as such, but the needless complexity that surrounds it.»"
+      }
+    ]
+  },
+  {
+    "id": "r-mc-2-0019",
+    "type": "r-mc-2",
+    "level": "C2",
+    "source": "bank",
+    "title": "In praise of failure?",
+    "text": "Business literature has developed something of a fetish for failure. Entrepreneurs are urged to ‘fail fast’, and conference audiences applaud speakers who recount their early bankruptcies as if they were medals. There is a kernel of wisdom here: fear of failure can paralyse, and much can be learnt from mistakes. But the celebration of failure is largely the privilege of those who eventually succeeded. For every founder who tells a heroic story of collapse and recovery, there are many more for whom failure meant debt, stress and a career that never recovered, and they are rarely invited to speak.",
+    "questions": [
+      {
+        "prompt": "What is the writer’s attitude to celebrating failure?",
+        "options": [
+          "Wholly enthusiastic.",
+          "Sceptical, while accepting that it contains some truth.",
+          "Completely dismissive."
+        ],
+        "answer": 1,
+        "explanation": "Reconoce «a kernel of wisdom» (algo de verdad), pero critica que sea un privilegio de quienes triunfaron después."
+      },
+      {
+        "prompt": "What point does the writer make in the last sentence?",
+        "options": [
+          "Most entrepreneurs eventually succeed.",
+          "Conferences should invite more speakers.",
+          "The failure stories we hear come mostly from people who later succeeded."
+        ],
+        "answer": 2,
+        "explanation": "Quienes fracasaron de verdad (deudas, carreras arruinadas) rara vez dan conferencias: hay un sesgo de supervivencia."
+      }
+    ]
+  },
+  {
+    "id": "r-mc-2-0020",
+    "type": "r-mc-2",
+    "level": "C1",
+    "source": "bank",
+    "title": "Libraries",
+    "text": "Public libraries were once mainly places to borrow books. Today, they are increasingly something else: a warm place to work, a source of free internet access, a venue for job clubs and children’s activities. For people without a quiet space at home, they can be a lifeline. Yet many have closed in recent years as councils struggle with tight budgets. Supporters argue that this is a false economy, since the services libraries provide would cost far more to replace elsewhere.",
+    "questions": [
+      {
+        "prompt": "How have libraries changed, according to the text?",
+        "options": [
+          "They now offer a much wider range of services.",
+          "They no longer lend books.",
+          "They mainly serve children."
+        ],
+        "answer": 0,
+        "explanation": "Ahora son sitio de trabajo, acceso a internet, clubes de empleo, actividades infantiles… además de libros."
+      },
+      {
+        "prompt": "What do supporters of libraries believe?",
+        "options": [
+          "Libraries should charge for internet access.",
+          "Closing libraries saves money in the long term.",
+          "Closing libraries may end up costing more."
+        ],
+        "answer": 2,
+        "explanation": "«A false economy» = un falso ahorro: sustituir sus servicios costaría mucho más."
+      }
+    ]
   }
 ]

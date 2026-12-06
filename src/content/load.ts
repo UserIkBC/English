@@ -48,12 +48,16 @@ import stories05 from "../../content/stories/stories-05.json";
 import stories06 from "../../content/stories/stories-06.json";
 import stories07 from "../../content/stories/stories-07.json";
 import stories08 from "../../content/stories/stories-08.json";
+import stories09 from "../../content/stories/stories-09.json";
+import stories10 from "../../content/stories/stories-10.json";
+import stories11 from "../../content/stories/stories-11.json";
+import stories12 from "../../content/stories/stories-12.json";
 
 export type StoryWithMinutes = Story & { minutes: number };
 
 const STORIES: StoryWithMinutes[] = z
   .array(storySchema)
-  .parse([...stories01, ...stories02, ...stories03, ...stories04, ...stories05, ...stories06, ...stories07, ...stories08])
+  .parse([...stories01, ...stories02, ...stories03, ...stories04, ...stories05, ...stories06, ...stories07, ...stories08, ...stories09, ...stories10, ...stories11, ...stories12])
   .map((s) => ({ ...s, minutes: readingMinutes(s.paragraphs) }));
 
 export function getStories(): StoryWithMinutes[] {

@@ -890,5 +890,250 @@
         "explanation": "El mediador propone unos días de negociación estructurada."
       }
     ]
+  },
+  {
+    "id": "r-multi-match-0016",
+    "type": "r-multi-match",
+    "level": "C1",
+    "source": "bank",
+    "texts": [
+      {
+        "label": "A",
+        "title": "Maria",
+        "body": "I spent my gap year working in a café to save money, then travelled through South America for four months. People assume it was one long holiday, but organising everything on my own taught me more about responsibility than school ever did. My only regret is that I didn’t learn more Spanish before I left; I wasted the first few weeks just trying to order food."
+      },
+      {
+        "label": "B",
+        "title": "Tom",
+        "body": "I didn’t really choose a gap year. I didn’t get the grades for the course I wanted, so I resat two exams and worked part-time. At the time it felt like a failure. Looking back, it was the best thing that could have happened. I arrived at university a year older and far more focused than most of my friends."
+      },
+      {
+        "label": "C",
+        "title": "Aisha",
+        "body": "My parents were against the idea. They worried I’d lose the habit of studying and never go back. I understood their concern, but I’d been in education since I was four and I was exhausted. I volunteered at a wildlife centre in Kenya for six months. I did go back, and I changed my degree to biology because of it."
+      },
+      {
+        "label": "D",
+        "title": "Liam",
+        "body": "Honestly, I’d advise people to think carefully. Some of my friends did amazing things, but others just drifted, sleeping late and spending their savings. If you don’t have a plan, a year can disappear very quickly. I went straight to university and I don’t regret it; I travelled during the summer holidays instead."
+      }
+    ],
+    "prompts": [
+      {
+        "text": "Who changed their academic plans as a result of their year out?",
+        "answer": 2,
+        "explanation": "Aisha cambió a Biología por su experiencia en Kenia."
+      },
+      {
+        "text": "Who did not originally intend to take a year out?",
+        "answer": 1,
+        "explanation": "Tom: «I didn’t really choose a gap year»; no sacó la nota."
+      },
+      {
+        "text": "Who warns that a year out can easily be wasted?",
+        "answer": 3,
+        "explanation": "Liam: sin plan, «a year can disappear very quickly»."
+      },
+      {
+        "text": "Who wishes they had prepared better in one respect?",
+        "answer": 0,
+        "explanation": "Maria lamenta no haber aprendido más español antes de irse."
+      },
+      {
+        "text": "Who mentions that their family had doubts?",
+        "answer": 2,
+        "explanation": "Los padres de Aisha temían que no volviera a estudiar."
+      },
+      {
+        "text": "Who felt more motivated than others when starting university?",
+        "answer": 1,
+        "explanation": "Tom llegó «far more focused than most of my friends»."
+      }
+    ]
+  },
+  {
+    "id": "r-multi-match-0017",
+    "type": "r-multi-match",
+    "level": "C1",
+    "source": "bank",
+    "texts": [
+      {
+        "label": "A",
+        "title": "Sophie, architect",
+        "body": "My first mentor was a senior partner who barely spoke to me for six months. Then one day she asked to see my sketchbook, and we spent three hours going through it page by page. She was brutally honest: most of my ideas, she said, were derivative. But she also pointed out the two or three that weren’t, and I’ve built my career on those."
+      },
+      {
+        "label": "B",
+        "title": "Daniel, nurse",
+        "body": "On a hospital ward, mentoring isn’t a formal arrangement; you learn by watching. The best nurse I worked with never lectured anyone. She simply did things properly, every time, even when nobody was looking. I picked up more from observing her for a month than from any training course I’ve attended."
+      },
+      {
+        "label": "C",
+        "title": "Rachel, software engineer",
+        "body": "I’ve had several mentors and, to be honest, the formal schemes companies set up rarely work. You get paired with someone you have nothing in common with, you have a couple of awkward coffees, and it fizzles out. My most useful mentor was a former colleague I chose myself, who I still call when I have a difficult decision to make."
+      },
+      {
+        "label": "D",
+        "title": "Marcus, chef",
+        "body": "Mentoring works both ways. I now train young chefs, and they constantly challenge the way I do things. Sometimes they’re wrong, but sometimes they’ve seen a technique online that’s genuinely better than what I was taught twenty years ago. If you think you’ve got nothing left to learn, you shouldn’t be mentoring anyone."
+      }
+    ],
+    "prompts": [
+      {
+        "text": "Who learnt mainly by example rather than by instruction?",
+        "answer": 1,
+        "explanation": "Daniel aprendió observando a una enfermera que nunca sermoneaba."
+      },
+      {
+        "text": "Who received harsh criticism that turned out to be useful?",
+        "answer": 0,
+        "explanation": "La mentora de Sophie fue «brutally honest», pero le señaló sus mejores ideas."
+      },
+      {
+        "text": "Who is critical of mentoring schemes organised by employers?",
+        "answer": 2,
+        "explanation": "Rachel: los programas formales de las empresas casi nunca funcionan."
+      },
+      {
+        "text": "Who learns from the people they are mentoring?",
+        "answer": 3,
+        "explanation": "Marcus: los jóvenes cocineros a veces conocen técnicas mejores."
+      },
+      {
+        "text": "Who still turns to their mentor for advice?",
+        "answer": 2,
+        "explanation": "Rachel todavía llama a su antiguo compañero ante decisiones difíciles."
+      },
+      {
+        "text": "Who describes an initial period with very little contact?",
+        "answer": 0,
+        "explanation": "La mentora de Sophie apenas le habló durante seis meses."
+      }
+    ]
+  },
+  {
+    "id": "r-multi-match-0018",
+    "type": "r-multi-match",
+    "level": "C2",
+    "source": "bank",
+    "texts": [
+      {
+        "label": "A",
+        "title": "Constitutional lawyer",
+        "body": "The appeal of electing judges is obvious: in a democracy, those who exercise public power should be answerable to the public. But judicial power is of a peculiar kind. A judge’s task is often precisely to protect unpopular minorities against the majority, and it is hard to see how anyone could do that effectively while worrying about re-election."
+      },
+      {
+        "label": "B",
+        "title": "Former judge",
+        "body": "I sat for twenty years in a system of appointment, and I am under no illusion that it was free of politics. Appointments committees have their own biases; they simply operate out of public view. At least an election is honest about the fact that values, not merely technical competence, are at stake."
+      },
+      {
+        "label": "C",
+        "title": "Political scientist",
+        "body": "The empirical evidence from jurisdictions that elect judges is not encouraging. Studies have found that sentences tend to become harsher as elections approach, and that campaign contributions from law firms correlate, at least modestly, with favourable rulings. Whatever the theoretical merits, the practice appears to compromise impartiality."
+      },
+      {
+        "label": "D",
+        "title": "Journalist",
+        "body": "The debate is often framed as a choice between two extremes, but there are intermediate options. Some systems appoint judges but subject them to periodic retention votes; others involve the legislature in confirming appointments. The question is less whether the public should have a voice than how, and at what stage."
+      }
+    ],
+    "prompts": [
+      {
+        "text": "Who refers to research on how elected judges behave?",
+        "answer": 2,
+        "explanation": "El politólogo cita estudios: penas más duras antes de las elecciones."
+      },
+      {
+        "text": "Who argues that the current alternative is less neutral than it appears?",
+        "answer": 1,
+        "explanation": "El exjuez: los comités de nombramiento tienen sus propios sesgos, solo que ocultos."
+      },
+      {
+        "text": "Who suggests the issue is often presented too simplistically?",
+        "answer": 3,
+        "explanation": "El periodista: se plantea como dos extremos, pero hay opciones intermedias."
+      },
+      {
+        "text": "Who stresses the judge’s role in protecting groups without popular support?",
+        "answer": 0,
+        "explanation": "El constitucionalista: proteger a minorías impopulares frente a la mayoría."
+      },
+      {
+        "text": "Who mentions a possible financial influence on decisions?",
+        "answer": 2,
+        "explanation": "Las donaciones de bufetes se correlacionan con sentencias favorables."
+      },
+      {
+        "text": "Who draws on their own professional experience?",
+        "answer": 1,
+        "explanation": "«I sat for twenty years…»: fue juez."
+      },
+      {
+        "text": "Who outlines compromise arrangements?",
+        "answer": 3,
+        "explanation": "Votos periódicos de ratificación o confirmación por el legislativo."
+      }
+    ]
+  },
+  {
+    "id": "r-multi-match-0019",
+    "type": "r-multi-match",
+    "level": "C2",
+    "source": "bank",
+    "texts": [
+      {
+        "label": "A",
+        "title": "Senior partner",
+        "body": "We were early adopters, and I don’t regret it. Document review that used to occupy a team of trainees for weeks is now done in an afternoon. The question that keeps me up at night is a different one: if juniors no longer do that drudgery, how will they acquire the judgment that, frankly, the drudgery used to teach them?"
+      },
+      {
+        "label": "B",
+        "title": "Trainee solicitor",
+        "body": "Everyone talks about AI replacing junior lawyers, but in my experience it has created as much work as it has saved. Every output has to be checked, because the tools are confidently wrong just often enough to be dangerous. I spend less time reading contracts and more time verifying what a machine says they contain."
+      },
+      {
+        "label": "C",
+        "title": "Legal ethicist",
+        "body": "The profession’s obligations haven’t changed: competence, confidentiality, candour to the court. What has changed is how easily they can be breached. Uploading a client’s documents to a third-party tool may compromise confidentiality, and there have already been cases of lawyers citing fictitious authorities generated by software. Ignorance of how the tools work will not be a defence."
+      },
+      {
+        "label": "D",
+        "title": "General counsel",
+        "body": "Frankly, my interest is in the invoice. If a firm is using technology to do in an hour what used to take a week, I expect to see that reflected in what I’m billed. The traditional model of charging by the hour sits very awkwardly with all this, and I suspect it won’t survive the decade."
+      }
+    ],
+    "prompts": [
+      {
+        "text": "Who is concerned about how young lawyers will develop their skills?",
+        "answer": 0,
+        "explanation": "El socio: sin ese trabajo pesado, ¿cómo adquirirán criterio los juniors?"
+      },
+      {
+        "text": "Who predicts a change in how legal services are paid for?",
+        "answer": 3,
+        "explanation": "La directora jurídica cree que la facturación por horas no sobrevivirá."
+      },
+      {
+        "text": "Who warns that not understanding technology could have professional consequences?",
+        "answer": 2,
+        "explanation": "«Ignorance of how the tools work will not be a defence.»"
+      },
+      {
+        "text": "Who says AI has changed the nature of their work rather than reducing it?",
+        "answer": 1,
+        "explanation": "El trainee lee menos contratos, pero verifica más lo que dice la máquina."
+      },
+      {
+        "text": "Who mentions the risk of sharing sensitive information?",
+        "answer": 2,
+        "explanation": "Subir documentos del cliente a herramientas externas puede romper la confidencialidad."
+      },
+      {
+        "text": "Who highlights a dramatic saving of time?",
+        "answer": 0,
+        "explanation": "Semanas de revisión documental ahora se hacen en una tarde."
+      }
+    ]
   }
 ]
