@@ -130,6 +130,15 @@ async function main() {
     create index if not exists vocab_extra_example_user_idx on vocab_extra_example (user_id);
   `);
   console.log("Tablas ai_usage, writing_attempt, ai_chat y vocab_extra_example listas");
+  // Write order assigned by the server: the sync cursor (device clocks can't be trusted for it).
+  await pool.query(`
+    create sequence if not exists sync_seq;
+    alter table writing_attempt add column if not exists seq bigint not null default nextval('sync_seq');
+    alter table ai_chat add column if not exists seq bigint not null default nextval('sync_seq');
+    create index if not exists writing_attempt_seq_idx on writing_attempt (user_id, seq);
+    create index if not exists ai_chat_seq_idx on ai_chat (user_id, seq);
+  `);
+  console.log("Cursor de sincronización (sync_seq) listo");
   await pool.end();
 }
 

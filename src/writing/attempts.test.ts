@@ -4,7 +4,13 @@ import { afterEach, describe, expect, it } from "vitest";
 import { getDb, resetDb } from "@/progress/db";
 import { syncWritingBodySchema } from "@/server/syncSchema";
 import type { WritingFeedback } from "./feedback";
-import { getWritings, saveWriting, setWritingResult, syncWriting, type WritingAttempt } from "./attempts";
+import {
+  getWritings,
+  saveWriting,
+  setWritingResult,
+  syncWriting,
+  type WritingAttempt,
+} from "./attempts";
 
 afterEach(async () => {
   localStorage.clear();
@@ -24,7 +30,15 @@ const fb: WritingFeedback = {
   strengths: ["a"],
   nextLevel: ["a", "b"],
 };
-const base = { part: 2 as const, promptId: "w2-remote-work", text: "Some text here.", words: 3, durationMs: 1000, result: null, at: 100 };
+const base = {
+  part: 2 as const,
+  promptId: "w2-remote-work",
+  text: "Some text here.",
+  words: 3,
+  durationMs: 1000,
+  result: null,
+  at: 100,
+};
 
 /** Keeps rows like the real route: newest updatedAt wins; returns rows newer than `since`. */
 function fakeServer(initial: WritingAttempt[] = []) {
@@ -32,8 +46,17 @@ function fakeServer(initial: WritingAttempt[] = []) {
   const sent: WritingAttempt[][] = [];
   const send = async (local: WritingAttempt[], since: number) => {
     sent.push(structuredClone(local));
-    for (const r of local) if (r.updatedAt > (rows.get(r.uid)?.updatedAt ?? -1)) rows.set(r.uid, r);
-    return [...rows.values()].filter((r) => r.updatedAt > since).sort((a, b) => a.updatedAt - b.updatedAt);
+    for (const r of local)
+      if (r.updatedAt > (rows.get(r.uid)?.updatedAt ?? -1)) rows.set(r.uid, r);
+    {
+      const out = [...rows.values()]
+        .filter((r) => r.updatedAt > since)
+        .sort((a, b) => a.updatedAt - b.updatedAt);
+      return {
+        rows: out,
+        cursor: Math.max(since, ...out.map((r) => r.updatedAt)),
+      };
+    }
   };
   return { rows, sent, send };
 }
@@ -56,14 +79,24 @@ describe("writing attempts", () => {
 
   it("syncs both ways and a graded remote copy replaces an ungraded local one", async () => {
     const uid = await saveWriting(base, 100);
-    const server = fakeServer([{ ...base, uid: "remote-uid-1", updatedAt: 50, at: 50 }]);
+    const server = fakeServer([
+      { ...base, uid: "remote-uid-1", updatedAt: 50, at: 50 },
+    ]);
     expect((await syncWriting(server.send)).ok).toBe(true);
     expect(server.rows.get(uid)).toBeTruthy();
-    expect((await getWritings()).map((w) => w.uid).sort()).toEqual([uid, "remote-uid-1"].sort());
+    expect((await getWritings()).map((w) => w.uid).sort()).toEqual(
+      [uid, "remote-uid-1"].sort(),
+    );
 
-    server.rows.set(uid, { ...server.rows.get(uid)!, result: fb, updatedAt: 300 });
+    server.rows.set(uid, {
+      ...server.rows.get(uid)!,
+      result: fb,
+      updatedAt: 300,
+    });
     await syncWriting(server.send);
-    expect((await getWritings()).find((w) => w.uid === uid)?.result?.overall.scale).toBe(181);
+    expect(
+      (await getWritings()).find((w) => w.uid === uid)?.result?.overall.scale,
+    ).toBe(181);
   });
 
   it("only sends rows changed since the last sync", async () => {
@@ -75,9 +108,21 @@ describe("writing attempts", () => {
   });
 
   it("writing sync rejects a text over 4000 characters", () => {
-    const row = { ...base, uid: "abcdefgh", updatedAt: 1, text: "x".repeat(4001) };
-    expect(syncWritingBodySchema.safeParse({ writings: [row], since: 0 }).success).toBe(false);
-    expect(syncWritingBodySchema.safeParse({ writings: [{ ...row, text: "ok" }], since: 0 }).success).toBe(true);
+    const row = {
+      ...base,
+      uid: "abcdefgh",
+      updatedAt: 1,
+      text: "x".repeat(4001),
+    };
+    expect(
+      syncWritingBodySchema.safeParse({ writings: [row], since: 0 }).success,
+    ).toBe(false);
+    expect(
+      syncWritingBodySchema.safeParse({
+        writings: [{ ...row, text: "ok" }],
+        since: 0,
+      }).success,
+    ).toBe(true);
   });
 
   it("is stored in Dexie v6", async () => {

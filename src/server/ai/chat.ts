@@ -13,14 +13,21 @@ const message = z.looseObject({ id: z.string().max(100), role: z.enum(["user", "
 const userTextTooLong = (m: z.infer<typeof message>) =>
   m.role === "user" && m.parts.some((p) => p.type === "text" && typeof p.text === "string" && p.text.length > MAX_CHAT_TEXT);
 
-/** The body of POST /api/ai/chat. Only the last 20 messages are kept. */
+/** The last `max` messages, starting at a user message (Gemini rejects a history that opens with the model). */
+export function historyWindow<T extends { role: string }>(messages: T[], max = MAX_HISTORY): T[] {
+  const last = messages.slice(-max);
+  const first = last.findIndex((m) => m.role === "user");
+  return first < 0 ? last : last.slice(first);
+}
+
+/** The body of POST /api/ai/chat. Only the last 20 messages are kept, starting with a user message. */
 export const chatRequestSchema = z
   .object({
     messages: z.array(message).min(1).max(400),
     screen: z.string().max(MAX_SCREEN_CHARS).optional(),
   })
   .refine((b) => !b.messages.some(userTextTooLong), { message: "Message too long", path: ["messages"] })
-  .transform((b) => ({ ...b, messages: b.messages.slice(-MAX_HISTORY) as unknown as UIMessage[] }));
+  .transform((b) => ({ ...b, messages: historyWindow(b.messages) as unknown as UIMessage[] }));
 
 /** Streams the assistant's answer. Tools have no execute: tool calls go to the app. */
 export async function runChat(args: { model: LanguageModel; messages: UIMessage[]; screen?: string }) {

@@ -24,9 +24,14 @@ const changed = () => {
 };
 
 /** Saves a writing (graded or not) and returns its uid. */
-export async function saveWriting(a: Omit<WritingAttempt, "uid" | "updatedAt">, now = Date.now()): Promise<string> {
+/**
+ * Saves a writing. With `replace`, the same ungraded attempt is updated instead of adding a copy
+ * (a graded one is never overwritten: a new attempt is made).
+ */
+export async function saveWriting(a: Omit<WritingAttempt, "uid" | "updatedAt">, now = Date.now(), replace?: string): Promise<string> {
   const db = await getDb();
-  const uid = newUid();
+  const old = replace ? await db?.writingAttempts.get(replace) : undefined;
+  const uid = old && old.result === null ? old.uid : newUid();
   if (!db) return uid;
   await db.writingAttempts.put({ ...a, uid, updatedAt: now });
   changed();

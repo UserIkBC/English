@@ -6,7 +6,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { resetDb } from "@/progress/db";
 import { getDeck } from "@/vocab/deck";
 import { AiScreenProvider, useAiScreen } from "./AiScreenContext";
-import { AssistantPanel } from "./AssistantPanel";
+import { AssistantPanel, forServer } from "./AssistantPanel";
 import { getChats } from "./chats";
 import { openAssistant } from "./explain";
 
@@ -80,6 +80,16 @@ afterEach(async () => {
   await Dexie.delete("english");
 });
 
+describe("forServer", () => {
+  it("sends at most 20 messages, starting with a user message", () => {
+    const msgs = Array.from({ length: 21 }, (_, i) => ({ id: `m${i}`, role: i % 2 === 0 ? "user" : "assistant", parts: [{ type: "text", text: `t${i}` }] })) as Parameters<typeof forServer>[0];
+    const out = forServer(msgs);
+    expect(out.length).toBeLessThanOrEqual(20);
+    expect(out[0].role).toBe("user");
+    expect(out.at(-1)!.id).toBe("m20");
+  });
+});
+
 describe("AssistantPanel", () => {
   it("floating button opens a right-side panel with chat list and New chat", async () => {
     mockFetch([() => sse(textReply("Hola"))]);
@@ -146,6 +156,42 @@ describe("AssistantPanel", () => {
     expect(JSON.stringify(chat[1].messages)).toContain("No vocabulary mistakes recorded yet.");
   });
 
+  it("a tool call the server rejected shows I couldn't do that and does not call the model again", async () => {
+    const inputError = (toolName: string): Chunk[] => [
+      { type: "start" },
+      { type: "start-step" },
+      { type: "tool-input-error", toolCallId: `bad-${toolName}`, toolName, input: {}, errorText: "Invalid input" },
+      { type: "finish-step" },
+      { type: "finish" },
+    ];
+    const chat = mockFetch([() => sse(inputError("addToDeck"))]);
+    const user = userEvent.setup();
+    setup();
+    await openAndSend(user, "Add these 100 words");
+    expect(await screen.findByText("I couldn't do that.")).toBeInTheDocument();
+    await new Promise((r) => setTimeout(r, 50));
+    expect(chat).toHaveLength(1);
+
+    vi.unstubAllGlobals();
+    const unknown = mockFetch([() => sse(inputError("deleteEverything"))]);
+    await user.click(screen.getByRole("button", { name: "New chat" }));
+    await user.type(screen.getByLabelText("Message"), "Borra todo");
+    await user.click(screen.getByRole("button", { name: "Send" }));
+    expect(await screen.findByText("I couldn't do that.")).toBeInTheDocument();
+    await new Promise((r) => setTimeout(r, 50));
+    expect(unknown).toHaveLength(1);
+  });
+
+  it("a model that keeps calling getMyProgress gets one automatic follow-up per message", async () => {
+    const chat = mockFetch([() => sse(toolReply("getMyProgress", {}))]);
+    const user = userEvent.setup();
+    setup();
+    await openAndSend(user, "¿Qué fallo más?");
+    await waitFor(() => expect(chat.length).toBeGreaterThanOrEqual(2));
+    await new Promise((r) => setTimeout(r, 100));
+    expect(chat).toHaveLength(2);
+  });
+
   it("a 429 shows the limit message and keeps the typed text", async () => {
     mockFetch([() => Response.json({ error: "Daily AI limit reached — try again tomorrow.", kind: "limit" }, { status: 429 })]);
     const user = userEvent.setup();
@@ -186,6 +232,24 @@ describe("AssistantPanel", () => {
     await waitFor(async () => expect((await getChats()).map((c) => c.title)).toEqual(["Second question", "First question"]));
     const list = screen.getByRole("navigation", { name: "Conversations" });
     await waitFor(() => expect(within(list).getAllByRole("button").map((b) => b.textContent)).toEqual(["Second question", "First question"]));
+  });
+
+  it("closing and reopening the panel keeps the conversation and does not send it again", async () => {
+    const chat = mockFetch([() => sse(textReply("Porque…")), () => sse(textReply("Segunda."))]);
+    const user = userEvent.setup();
+    setup();
+    await act(async () => openAssistant("Explícame este fallo"));
+    expect(await screen.findByText("Porque…")).toBeInTheDocument();
+    await user.click(screen.getByRole("button", { name: "Close" }));
+    expect(screen.queryByRole("complementary", { name: "Assistant" })).toBeNull();
+    await user.click(screen.getByRole("button", { name: "Open assistant" }));
+    expect(screen.getByText("Porque…")).toBeInTheDocument();
+    await user.type(screen.getByLabelText("Message"), "¿Y otro ejemplo?");
+    await user.click(screen.getByRole("button", { name: "Send" }));
+    await screen.findByText("Segunda.");
+    expect(chat).toHaveLength(2);
+    expect(chat[1].messages.map((m) => m.parts.find((p) => p.type === "text")?.text)).toEqual(["Explícame este fallo", "Porque…", "¿Y otro ejemplo?"]);
+    await waitFor(async () => expect((await getChats())[0].messages).toHaveLength(4));
   });
 
   it("openAssistant opens the panel and sends the message", async () => {

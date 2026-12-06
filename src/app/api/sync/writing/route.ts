@@ -5,7 +5,7 @@ import { syncWritingBodySchema } from "@/server/syncSchema";
 
 /**
  * Uploads changed writings (the newest updatedAt wins) and returns the account's writings
- * changed after `since`, oldest first, 50 at a time.
+ * written after the server cursor `since`, in write order, 50 at a time.
  */
 export async function POST(req: Request) {
   const session = await auth.api.getSession({ headers: await headers() });
@@ -20,14 +20,12 @@ export async function POST(req: Request) {
     await pool.query(
       `insert into writing_attempt (id, user_id, part, prompt_id, data, updated_at)
        select e->>'uid', $1, (e->>'part')::int, e->>'promptId', e, (e->>'updatedAt')::bigint from jsonb_array_elements($2::jsonb) e
-       on conflict (id) do update set data = excluded.data, updated_at = excluded.updated_at
+       on conflict (id) do update set data = excluded.data, updated_at = excluded.updated_at, seq = nextval('sync_seq')
        where excluded.updated_at > writing_attempt.updated_at and writing_attempt.user_id = excluded.user_id`,
       [userId, JSON.stringify(writings)],
     );
   }
-  const r = await pool.query(
-    `select data from writing_attempt where user_id = $1 and updated_at > $2 order by updated_at limit 50`,
-    [userId, since],
-  );
-  return Response.json({ writings: r.rows.map((x) => x.data) });
+  const r = await pool.query(`select data, seq from writing_attempt where user_id = $1 and seq > $2 order by seq limit 50`, [userId, since]);
+  const cursor = r.rows.length ? Number(r.rows[r.rows.length - 1].seq) : since;
+  return Response.json({ writings: r.rows.map((x) => x.data), cursor });
 }

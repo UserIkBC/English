@@ -11,7 +11,7 @@ import { handleToolCall, type PendingAction } from "./clientTools";
 import { ConfirmCard } from "./ConfirmCard";
 import { OPEN_ASSISTANT } from "./explain";
 import { QuizCard, type Quiz } from "./QuizCard";
-import { CLIENT_FINISHING_TOOLS, type AiToolName } from "./tools";
+import { AI_TOOLS, CLIENT_FINISHING_TOOLS, type AiToolName } from "./tools";
 import { AI_STATE_MESSAGE, aiUsed, useAiStatus, type AiState } from "./useAiStatus";
 import styles from "./assistant.module.css";
 
@@ -23,16 +23,26 @@ const FAILED = "Couldn't get an answer, try again.";
 type ToolPart = Extract<UIMessage["parts"][number], { toolCallId: string }>;
 const resolved = (p: ToolPart) => p.state === "output-available" || p.state === "output-error";
 
-/** The last 20 messages, without tool calls the user has not answered (a pending Confirm). */
+/** The last 20 messages from a user message on, without tool calls the user has not answered (a pending Confirm). */
 export function forServer(messages: UIMessage[]): UIMessage[] {
-  return messages.slice(-MAX_HISTORY).map((m) => ({ ...m, parts: m.parts.filter((p) => !isToolUIPart(p) || resolved(p)) }));
+  const last = messages.slice(-MAX_HISTORY);
+  const first = Math.max(0, last.findIndex((m) => m.role === "user"));
+  return last.slice(first).map((m) => ({ ...m, parts: m.parts.filter((p) => !isToolUIPart(p) || resolved(p)) }));
 }
 
-/** Only getMyProgress hands its result back to the model; after any other tool the chat waits for the user. */
+/**
+ * Only a successful getMyProgress hands its result back to the model, and only once per message:
+ * after any other tool, a rejected or unknown one, or a second step, the chat waits for the user.
+ */
 export function shouldContinue({ messages }: { messages: UIMessage[] }): boolean {
   if (!lastAssistantMessageIsCompleteWithToolCalls({ messages })) return false;
   const last = messages.at(-1)!;
-  return !last.parts.some((p) => isToolUIPart(p) && CLIENT_FINISHING_TOOLS.includes(getToolName(p) as AiToolName));
+  if (last.parts.filter((p) => p.type === "step-start").length > 1) return false;
+  return last.parts.every((p) => {
+    if (!isToolUIPart(p)) return true;
+    const name = getToolName(p);
+    return p.state === "output-available" && name in AI_TOOLS && !CLIENT_FINISHING_TOOLS.includes(name as AiToolName);
+  });
 }
 
 function errorText(e: Error): string {
@@ -58,7 +68,7 @@ function screenText({ path, summary }: ScreenNow): string {
 function ToolView({ part, pending, onDone }: { part: ToolPart; pending?: PendingAction; onDone: (output: unknown) => void }) {
   const name = getToolName(part as never) as AiToolName;
   const output = (part.state === "output-available" ? part.output : null) as Record<string, unknown> | null;
-  if (output?.error) return <p className={styles.note}>I couldn&apos;t do that.</p>;
+  if (part.state === "output-error" || output?.error) return <p className={styles.note}>I couldn&apos;t do that.</p>;
   switch (name) {
     case "addToDeck":
     case "removeFromDeck":
@@ -235,7 +245,13 @@ function ChatIcon() {
 /** The assistant: a floating button and a right-hand panel with saved conversations. */
 export function AssistantPanel() {
   const ai = useAiStatus();
-  const [open, setOpen] = useState(false);
+  const [open, setOpenState] = useState(false);
+  /** Once opened, the panel stays mounted (only hidden), so closing it never drops or resends a chat. */
+  const [mounted, setMounted] = useState(false);
+  const setOpen = (v: boolean) => {
+    if (v) setMounted(true);
+    setOpenState(v);
+  };
   const [chats, setChats] = useState<AiChat[]>([]);
   /** The open chat; a new one has no id until its view creates it. `n` makes each New chat a fresh view. */
   const [current, setCurrent] = useState<{ id?: string; n: number; messages: UIMessage[]; autoSend?: string }>({ n: 0, messages: [] });
@@ -257,7 +273,8 @@ export function AssistantPanel() {
 
   useEffect(() => {
     const onOpen = (e: Event) => {
-      setOpen(true);
+      setMounted(true);
+      setOpenState(true);
       const message = (e as CustomEvent<{ message?: string }>).detail?.message;
       if (message) setCurrent((c) => ({ n: c.n + 1, messages: [], autoSend: message }));
     };
@@ -270,8 +287,8 @@ export function AssistantPanel() {
       <button type="button" className={styles.fab} aria-label={open ? "Close assistant" : "Open assistant"} aria-expanded={open} onClick={() => setOpen(!open)}>
         <ChatIcon />
       </button>
-      {open && (
-        <aside className={styles.panel} aria-label="Assistant">
+      {mounted && (
+        <aside className={styles.panel} aria-label="Assistant" hidden={!open}>
           <header className={styles.head}>
             <div>
               <h2 className={styles.title}>Assistant</h2>

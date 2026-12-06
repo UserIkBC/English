@@ -1,3 +1,5 @@
+import { APICallError } from "ai";
+import { MockLanguageModelV4 } from "ai/test";
 import { describe, expect, it } from "vitest";
 import { promptText, textModel } from "@/test/mockModel";
 import type { WritingPrompt } from "@/content/schema/writing";
@@ -33,6 +35,18 @@ describe("gradeWriting", () => {
     const bad = textModel(["nope", "still nope"]);
     await expect(gradeWriting({ model: bad.model, prompt: essay, text })).rejects.toThrow();
     expect(bad.calls()).toBe(2);
+  });
+
+  it("a Google error (429) is not retried: only a malformed answer is", async () => {
+    let calls = 0;
+    const model = new MockLanguageModelV4({
+      doGenerate: async () => {
+        calls++;
+        throw new APICallError({ message: "RESOURCE_EXHAUSTED", url: "x", requestBodyValues: {}, statusCode: 429 });
+      },
+    });
+    await expect(gradeWriting({ model, prompt: essay, text })).rejects.toThrow();
+    expect(calls).toBe(1);
   });
 
   it("calls onRetry before the second attempt and stops if it refuses", async () => {

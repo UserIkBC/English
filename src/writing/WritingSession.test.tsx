@@ -125,6 +125,20 @@ describe("WritingSession", () => {
     expect(saved.text).toBe("Some text.");
   });
 
+  it("trying Get feedback again on the same draft updates one attempt instead of adding copies", async () => {
+    mockFetch({ status: 200, body: feedback });
+    Object.defineProperty(navigator, "onLine", { value: false, configurable: true });
+    const user = userEvent.setup();
+    render(<WritingSession part={2} prompts={essays} />);
+    await screen.findByText(/Question [AB]/);
+    fireEvent.change(textarea(), { target: { value: "First try." } });
+    await user.click(screen.getByRole("button", { name: "Get feedback" }));
+    await screen.findByRole("alert");
+    fireEvent.change(textarea(), { target: { value: "First try, edited." } });
+    await user.click(screen.getByRole("button", { name: "Get feedback" }));
+    await waitFor(async () => expect((await getWritings()).map((w) => w.text)).toEqual(["First try, edited."]));
+  });
+
   it("offline the attempt is saved without calling the AI", async () => {
     const calls = mockFetch({ status: 200, body: feedback });
     Object.defineProperty(navigator, "onLine", { value: false, configurable: true });

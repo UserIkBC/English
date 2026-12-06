@@ -275,3 +275,6 @@
 .ko {
   color: var(--accent-2);
 }
+.panel[hidden] {
+  display: none;
+}

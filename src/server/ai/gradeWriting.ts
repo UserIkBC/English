@@ -1,5 +1,5 @@
 import "server-only";
-import { generateText, Output, type LanguageModel } from "ai";
+import { generateText, NoObjectGeneratedError, Output, type LanguageModel } from "ai";
 import { WRITING_PARTS, type WritingPrompt } from "@/content/schema/writing";
 import { cleanFeedback, countWords, writingFeedbackSchema, type WritingFeedback } from "@/writing/feedback";
 
@@ -29,7 +29,7 @@ export function gradingSystem(p: WritingPrompt, words: number): string {
 }
 
 /**
- * Grades a writing with structured output. A malformed answer gets one retry
+ * Grades a writing with structured output. Only a malformed answer gets one retry
  * (if onRetry allows the extra call), then the error is thrown.
  */
 export async function gradeWriting(args: {
@@ -52,7 +52,7 @@ export async function gradeWriting(args: {
   try {
     return await run();
   } catch (e) {
-    if (!(await onRetry())) throw e;
+    if (!NoObjectGeneratedError.isInstance(e) || !(await onRetry())) throw e;
     return run();
   }
 }

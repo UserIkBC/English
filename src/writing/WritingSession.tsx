@@ -20,6 +20,8 @@ export function pickPrompt(prompts: WritingPrompt[], done: Set<string>, rng: () 
 
 const currentKey = (part: WritingPart) => `writing-current:${part}`;
 const draftKey = (part: WritingPart, id: string) => `writing-draft:${part}:${id}`;
+/** The ungraded attempt already saved for this draft, so trying again updates it. */
+const attemptKey = (part: WritingPart, id: string) => `writing-attempt:${part}:${id}`;
 
 function store(key: string, value: string | null) {
   try {
@@ -135,11 +137,17 @@ export function WritingSession({ part, prompts }: { part: WritingPart; prompts: 
     setBusy(true);
     setMessage(null);
     const at = Date.now();
-    const uid = await saveWriting({ part, promptId: prompt.id, text, words, durationMs: startedAt.current ? at - startedAt.current : 0, result: null, at });
+    const uid = await saveWriting(
+      { part, promptId: prompt.id, text, words, durationMs: startedAt.current ? at - startedAt.current : 0, result: null, at },
+      at,
+      load(attemptKey(part, prompt.id)) ?? undefined,
+    );
+    store(attemptKey(part, prompt.id), uid);
     const r = await requestFeedback(prompt.id, text);
     if (r.ok) {
       await setWritingResult(uid, r.feedback);
       store(draftKey(part, prompt.id), null);
+      store(attemptKey(part, prompt.id), null);
       store(currentKey(part), null);
       setResult({ text, feedback: r.feedback });
     } else {

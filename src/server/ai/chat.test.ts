@@ -32,6 +32,13 @@ describe("chat request", () => {
     expect(chatRequestSchema.safeParse({ messages: [user("hi")], screen: "s".repeat(3001) }).success).toBe(false);
   });
 
+  it("the kept history always starts with a user message", () => {
+    const turns = Array.from({ length: 21 }, (_, i): UIMessage => (i % 2 === 0 ? user(`q${i}`, `u${i}`) : { id: `a${i}`, role: "assistant", parts: [{ type: "text", text: `a${i}` }] }));
+    const r = chatRequestSchema.parse({ messages: turns });
+    expect(r.messages[0].role).toBe("user");
+    expect(r.messages.at(-1)!.id).toBe("u20");
+  });
+
   it("keeps only the last 20 messages", () => {
     const many = Array.from({ length: 30 }, (_, i) => user(`m${i}`, `u${i}`));
     const r = chatRequestSchema.parse({ messages: many });
