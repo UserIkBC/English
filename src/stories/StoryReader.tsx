@@ -1,11 +1,14 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { EXPRESSION_TYPE_LABEL, segmentStory, type Story } from "@/content/schema/story";
 import { Button } from "@/components/ui/Button";
 import { ChoiceList } from "@/exam/renderers/ChoiceList";
 import { Feedback } from "@/exam/renderers/Feedback";
 import exam from "@/exam/renderers/exam.module.css";
+import { addStoryExpression, bankIdForTerm, storyItemId } from "@/vocab/items";
+import { useDeck } from "@/vocab/useDeck";
 import { getReadStories, markStoryRead } from "./reads";
 import styles from "./story.module.css";
 
@@ -17,6 +20,11 @@ export function StoryReader({ story }: { story: Story }) {
   const [checked, setChecked] = useState(false);
   const [read, setRead] = useState(false);
   const [progress, setProgress] = useState(0);
+  const { deck, ready } = useDeck();
+  const inDeck = new Set(deck.map((c) => c.itemId));
+  const exprId = (text: string) => bankIdForTerm(text) ?? storyItemId(story.id, text);
+  const allAdded = story.expressions.every((x) => inDeck.has(exprId(x.text)));
+  const [adding, setAdding] = useState(false);
 
   useEffect(() => {
     const onScroll = () => {
@@ -82,6 +90,14 @@ export function StoryReader({ story }: { story: Story }) {
           <p className={styles.cardEs}>{e.translation}</p>
           <p className={styles.cardDef}>{e.definition}</p>
           <p className={styles.cardEx}>{e.example}</p>
+          {ready &&
+            (inDeck.has(exprId(e.text)) ? (
+              <p className={styles.added}>In your vocabulary ✓</p>
+            ) : (
+              <Button variant="primary" onClick={() => void addStoryExpression(story, e)}>
+                Add to vocabulary
+              </Button>
+            ))}
         </div>
       )}
 
@@ -99,6 +115,23 @@ export function StoryReader({ story }: { story: Story }) {
             </li>
           ))}
         </ul>
+        {ready &&
+          (allAdded ? (
+            <p className={styles.added}>
+              All key expressions are in your vocabulary ✓ <Link href={`/vocab?origin=story:${story.id}`}>See them</Link>
+            </p>
+          ) : (
+            <Button
+              disabled={adding}
+              onClick={async () => {
+                setAdding(true);
+                for (const x of story.expressions) await addStoryExpression(story, x);
+                setAdding(false);
+              }}
+            >
+              Add all key expressions
+            </Button>
+          ))}
       </section>
 
       <section className={styles.end} aria-labelledby="comp">

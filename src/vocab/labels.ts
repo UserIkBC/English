@@ -23,5 +23,6 @@ export const LEGAL_AREA_LABEL: Record<LegalArea, string> = {
 
 export const LEVEL_LABEL: Record<Level, string> = { recognise: "Recognise", recall: "Recall", use: "Use" };
 
-/** Item ids can contain ":" (mine:…, story:…): encode them for URLs. */
-export const itemHref = (id: string) => `/vocab/item/${encodeURIComponent(id)}`;
+/** Bank entries have a static page; words stored in the browser (mine:…, story:…) use /vocab/word. */
+export const itemHref = (id: string) =>
+  id.startsWith("mine:") || id.startsWith("story:") ? `/vocab/word?id=${encodeURIComponent(id)}` : `/vocab/item/${id}`;

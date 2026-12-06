@@ -90,7 +90,7 @@ export async function recordReview(
   mode: string,
   correct: boolean,
   max: Level,
-  now: number,
+  now = Date.now(),
 ): Promise<DeckCard> {
   const db = await getDb();
   if (!db) throw new Error("Storage is not available");
@@ -108,6 +108,16 @@ export async function recordReview(
   });
   notify();
   return updated;
+}
+
+/** Soft-deletes one of the user's own words and takes it out of the deck. */
+export async function deleteCustomWord(id: string, now = Date.now()): Promise<void> {
+  const db = await getDb();
+  if (!db) return;
+  const w = await db.vocabCustom.get(id);
+  if (w) await db.vocabCustom.put({ ...w, deletedAt: now, updatedAt: now });
+  await removeFromDeck(id, now);
+  notify();
 }
 
 export async function reportError(itemId: string, comment: string, now = Date.now()): Promise<void> {

@@ -100,7 +100,7 @@ export function ReviewSession({ filter = {}, rng = Math.random }: { filter?: Rev
     if (!step || !result || saving.current) return;
     saving.current = true;
     const correct = result.correct ?? rating !== "again";
-    await recordReview(step.item.id, rating, step.question.mode, correct, step.item.maxLevel, Date.now());
+    await recordReview(step.item.id, rating, step.question.mode, correct, step.item.maxLevel);
     setStats((s) => ({ reviewed: s.reviewed + 1, correct: s.correct + (correct ? 1 : 0) }));
     setResult(null);
     setIndex((i) => i + 1);

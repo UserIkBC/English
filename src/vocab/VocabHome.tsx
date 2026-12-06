@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import { VOCAB_CATEGORIES } from "@/content/schema/vocab";
 import { getVocab } from "@/content/vocabData";
@@ -15,7 +16,8 @@ import styles from "./vocab.module.css";
 
 const CATEGORY_ICON = { legal: "scale", "phrasal-verb": "cards", "false-friend": "x", collocation: "notebook", idiom: "info", "linking-formal": "book", "general-c1": "book" } as const;
 
-export function VocabHome({ origin }: { origin?: string }) {
+export function VocabHome() {
+  const origin = useSearchParams().get("origin") ?? undefined;
   const { deck, custom, ready } = useDeck();
   const [due, setDue] = useState<number | null>(null);
   const [query, setQuery] = useState("");

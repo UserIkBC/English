@@ -11,9 +11,14 @@ export function useDeck(): { deck: DeckCard[]; custom: CustomWord[]; ready: bool
   useEffect(() => {
     let alive = true;
     const load = async () => {
-      const db = await getDb();
-      const [deck, custom] = await Promise.all([getDeck(), db ? db.vocabCustom.toArray() : Promise.resolve([])]);
-      if (alive) setState({ deck, custom, ready: true });
+      try {
+        const db = await getDb();
+        const [deck, custom] = await Promise.all([getDeck(), db ? db.vocabCustom.toArray() : Promise.resolve([])]);
+        if (alive) setState({ deck, custom, ready: true });
+      } catch {
+        // Storage unavailable or closed: keep the last state.
+        if (alive) setState((s) => ({ ...s, ready: true }));
+      }
     };
     void load();
     window.addEventListener(VOCAB_CHANGED, load);

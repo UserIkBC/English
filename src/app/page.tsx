@@ -3,6 +3,7 @@ import { getStories } from "@/content/load";
 import { TodayHeader } from "@/home/TodayHeader";
 import { ExamCard } from "@/home/ExamCard";
 import { StoryOfTheDay } from "@/home/StoryOfTheDay";
+import { VocabRow } from "@/home/VocabRow";
 import styles from "@/home/home.module.css";
 
 export default function TodayPage() {
@@ -17,7 +18,7 @@ export default function TodayPage() {
           <GroupedList>
             <GroupedList.Row href="/exam" icon="check" label="Practise exam" sub="Reading and Listening" />
             <GroupedList.Row href="/read" icon="book" label="Read" sub={`${stories.length} stories with key expressions`} />
-            <GroupedList.Row href="/vocab" icon="cards" label="Vocabulary review" detail="Coming soon" />
+            <VocabRow />
           </GroupedList>
         </div>
       </div>

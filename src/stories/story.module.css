@@ -284,3 +284,9 @@
   margin-bottom: var(--space-4);
   max-width: 680px;
 }
+
+.added {
+  margin: var(--space-3) 0 0;
+  font-size: 14px;
+  color: var(--accent);
+}

@@ -1,4 +1,8 @@
-import { render, screen, within } from "@testing-library/react";
+import "fake-indexeddb/auto";
+import { render, screen, waitFor, within } from "@testing-library/react";
+import Dexie from "dexie";
+import { resetDb } from "@/progress/db";
+import { getDeck } from "@/vocab/deck";
 import userEvent from "@testing-library/user-event";
 import { afterEach, describe, expect, it } from "vitest";
 import type { Story } from "@/content/schema/story";
@@ -25,7 +29,11 @@ const STORY: Story = {
   reflection: "¿Cuándo vale la pena rendirse?",
 };
 
-afterEach(() => localStorage.clear());
+afterEach(async () => {
+  localStorage.clear();
+  await resetDb();
+  await Dexie.delete("english");
+});
 
 describe("StoryReader", () => {
   it("al tocar una expresión clave muestra su ficha y se puede cerrar", async () => {
@@ -57,5 +65,21 @@ describe("StoryReader", () => {
     await u.click(screen.getByRole("button", { name: "Mark as read" }));
     expect(getReadStories().has("s-test")).toBe(true);
     expect(screen.getByText(/Read/)).toBeInTheDocument();
+  });
+
+  it("adds an expression from its card to the vocabulary", async () => {
+    const u = userEvent.setup();
+    render(<StoryReader story={STORY} />);
+    await u.click(screen.getByRole("button", { name: "gave up" }));
+    await u.click(within(screen.getByRole("dialog", { name: "gave up" })).getByRole("button", { name: "Add to vocabulary" }));
+    await waitFor(async () => expect((await getDeck()).map((c) => c.origin)).toEqual(["story:s-test"]));
+    expect(await within(screen.getByRole("dialog")).findByText("In your vocabulary ✓")).toBeInTheDocument();
+  });
+
+  it("adds all key expressions at once", async () => {
+    const u = userEvent.setup();
+    render(<StoryReader story={STORY} />);
+    await u.click(await screen.findByRole("button", { name: "Add all key expressions" }));
+    await waitFor(async () => expect(await getDeck()).toHaveLength(2));
   });
 });
