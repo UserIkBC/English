@@ -21,8 +21,8 @@ export default async function ReadingTypePage({ params }: PageProps<"/exam/readi
       <Link href="/exam" style={{ color: "var(--accent)", fontSize: 15, display: "inline-block", minHeight: 44, lineHeight: "44px" }}>
         ‹ Exam
       </Link>
-      <LargeTitle eyebrow="Reading" title={info.nombre} />
-      <TypeInfo descripcion={info.descripcion} consejo={info.consejo} />
+      <LargeTitle eyebrow="Reading" title={info.name} />
+      <TypeInfo description={info.description} tip={info.tip} />
       <PracticeSession type={parsed.data} items={getReadingItems(parsed.data)} />
     </main>
   );

@@ -7,7 +7,7 @@ const ok = (x: unknown) => listeningItemSchema.safeParse(x).success;
 describe("esquema de Listening", () => {
   it("hay 6 tipos y cada uno tiene nombre, descripción y consejo", () => {
     expect(LISTENING_TYPES).toHaveLength(6);
-    for (const t of LISTENING_TYPES) expect(t.nombre && t.descripcion && t.consejo).toBeTruthy();
+    for (const t of LISTENING_TYPES) expect(t.name && t.description && t.tip).toBeTruthy();
   });
 
   it("acepta un ítem válido de cada tipo", () => {

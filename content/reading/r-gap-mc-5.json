@@ -14,7 +14,7 @@
           "made"
         ],
         "answer": 0,
-        "explanation": "Con periodos de tiempo se dice «spend time/evenings»."
+        "explanation": "With periods of time we say “spend time/evenings”."
       },
       {
         "options": [
@@ -23,7 +23,7 @@
           "became"
         ],
         "answer": 0,
-        "explanation": "Uno se une a un club: «join a club». «Enter» se usa para una competición o un lugar."
+        "explanation": "You “join a club”. “Enter” is used for a competition or a place."
       },
       {
         "options": [
@@ -32,7 +32,7 @@
           "have"
         ],
         "answer": 0,
-        "explanation": "La expresión fija es «give something a try» (intentarlo)."
+        "explanation": "The fixed expression is “give something a try”."
       },
       {
         "options": [
@@ -41,7 +41,7 @@
           "worry"
         ],
         "answer": 0,
-        "explanation": "«Mind that…» = importarle a alguien. «Matter» no lleva a la persona como sujeto y «worry» no encaja con «that» en este sentido."
+        "explanation": "“Mind that…” means be bothered by something. “Matter” does not take the person as its subject, and “worry” does not fit with “that” in this sense."
       },
       {
         "options": [
@@ -50,7 +50,7 @@
           "ring"
         ],
         "answer": 0,
-        "explanation": "«A circle of friends» es la colocación habitual para un grupo de amigos."
+        "explanation": "“A circle of friends” is the usual collocation for a group of friends."
       }
     ]
   },
@@ -70,7 +70,7 @@
           "notice"
         ],
         "answer": 0,
-        "explanation": "«Come to light» = salir a la luz, hacerse conocido."
+        "explanation": "“Come to light” means become known."
       },
       {
         "options": [
@@ -80,7 +80,7 @@
           "pass"
         ],
         "answer": 0,
-        "explanation": "«Cover a route/distance» es la colocación correcta: recorrer."
+        "explanation": "“Cover a route/distance” is the correct collocation for travelling it."
       },
       {
         "options": [
@@ -90,7 +90,7 @@
           "cover"
         ],
         "answer": 0,
-        "explanation": "«Protect one's market share» es la expresión habitual en contextos empresariales."
+        "explanation": "“Protect one's market share” is the usual expression in business contexts."
       },
       {
         "options": [
@@ -100,7 +100,7 @@
           "respect"
         ],
         "answer": 0,
-        "explanation": "«In return for» = a cambio de. «In place of» (en lugar de), «in turn» (a su vez) y «in respect of» (en relación con) no tienen ese sentido."
+        "explanation": "“In return for” means in exchange for. “In place of” (instead of), “in turn” (one after the other) and “in respect of” (concerning) do not carry that meaning."
       },
       {
         "options": [
@@ -110,7 +110,7 @@
           "deal"
         ],
         "answer": 0,
-        "explanation": "«Trade X for Y» = cambiar algo por otra cosa asumiendo un coste. «Swap» es más informal y no se usa con algo abstracto como la paciencia."
+        "explanation": "“Trade X for Y” means give up one thing to get another, at a cost. “Swap” is more informal and is not used with something abstract like patience."
       }
     ]
   },
@@ -130,7 +130,7 @@
           "hint"
         ],
         "answer": 0,
-        "explanation": "«A sign of weakness» es la colocación fija."
+        "explanation": "“A sign of weakness” is the fixed collocation."
       },
       {
         "options": [
@@ -140,7 +140,7 @@
           "account"
         ],
         "answer": 0,
-        "explanation": "«In its own right» = por sí mismo, independientemente de otras cosas."
+        "explanation": "“In its own right” means by itself, independently of other things."
       },
       {
         "options": [
@@ -150,7 +150,7 @@
           "balance"
         ],
         "answer": 0,
-        "explanation": "«Weigh (up) evidence» = sopesar las pruebas."
+        "explanation": "“Weigh (up) evidence” means consider it carefully."
       },
       {
         "options": [
@@ -160,7 +160,7 @@
           "face up"
         ],
         "answer": 0,
-        "explanation": "«Own up to one's errors» = reconocer los propios errores. «Face up» necesitaría «to»."
+        "explanation": "“Own up to one's errors” means admit them. “Face up” would also need “to”."
       },
       {
         "options": [
@@ -170,7 +170,7 @@
           "bound"
         ],
         "answer": 0,
-        "explanation": "«Be wedded to an idea» = estar aferrado a una idea; es un uso figurado fijo de «wedded»."
+        "explanation": "“Be wedded to an idea” means be very attached to it; it is a fixed figurative use of “wedded”."
       }
     ]
   },
@@ -189,7 +189,7 @@
           "catch"
         ],
         "answer": 1,
-        "explanation": "«Grab a coffee» es la expresión informal habitual: tomarse un café rápido."
+        "explanation": "“Grab a coffee” is the usual informal expression for having a quick coffee."
       },
       {
         "options": [
@@ -198,7 +198,7 @@
           "carry"
         ],
         "answer": 0,
-        "explanation": "«Come in and bring…» = venir con algo. «Carry» no lleva la idea de traerlo al lugar y «fetch» es ir a buscar algo y volver."
+        "explanation": "“Come in and bring…” means arrive with something. “Carry” lacks the idea of bringing it to the place, and “fetch” means go and get something and come back."
       },
       {
         "options": [
@@ -207,7 +207,7 @@
           "over"
         ],
         "answer": 0,
-        "explanation": "«Throw something away» = tirar algo a la basura. «Throw off» es quitarse algo de encima y «throw over» es abandonar a alguien."
+        "explanation": "“Throw something away” means put it in the bin. “Throw off” is get rid of something, and “throw over” is leave a partner."
       },
       {
         "options": [
@@ -216,7 +216,7 @@
           "say"
         ],
         "answer": 0,
-        "explanation": "«Ask people to book» = pedir a la gente que reserve. «Make» no admite «to» delante del infinitivo y «say» no admite persona + infinitivo."
+        "explanation": "“Ask people to book” is correct. “Make” does not take “to” before the infinitive, and “say” does not take person + infinitive."
       },
       {
         "options": [
@@ -225,7 +225,7 @@
           "follow"
         ],
         "answer": 2,
-        "explanation": "«Follow someone's example» = seguir el ejemplo de alguien."
+        "explanation": "“Follow someone's example” means do as they did."
       }
     ]
   },
@@ -244,7 +244,7 @@
           "pace"
         ],
         "answer": 2,
-        "explanation": "«At your own pace» = a tu propio ritmo; es una expresión fija."
+        "explanation": "“At your own pace” means at the speed that suits you; it is a fixed expression."
       },
       {
         "options": [
@@ -253,7 +253,7 @@
           "keep"
         ],
         "answer": 1,
-        "explanation": "«Catch up» = ponerse al día. «Make up» y «keep up» no significan recuperar lo atrasado aquí."
+        "explanation": "“Catch up” means get back to the expected level. “Make up” and “keep up” do not mean recovering lost ground here."
       },
       {
         "options": [
@@ -262,7 +262,7 @@
           "price"
         ],
         "answer": 1,
-        "explanation": "«Free of charge» = gratis; expresión fija."
+        "explanation": "“Free of charge” means without cost; it is a fixed expression."
       },
       {
         "options": [
@@ -271,7 +271,7 @@
           "fall"
         ],
         "answer": 2,
-        "explanation": "«Fall behind» = quedarse atrasado."
+        "explanation": "“Fall behind” means fail to keep up with the expected rate."
       },
       {
         "options": [
@@ -280,7 +280,7 @@
           "make"
         ],
         "answer": 0,
-        "explanation": "«Keep someone motivated» = mantener a alguien motivado. «Make each other motivated» no es natural."
+        "explanation": "“Keep someone motivated” is natural. “Make each other motivated” is not."
       }
     ]
   },
@@ -299,7 +299,7 @@
           "currently"
         ],
         "answer": 1,
-        "explanation": "«Actually improved» = de hecho mejoró; resalta un dato sorprendente. «Hardly» contradice «either… or» y «currently» no encaja con el pasado."
+        "explanation": "“Actually improved” highlights a surprising fact. “Hardly” contradicts “either… or”, and “currently” does not fit the past tense."
       },
       {
         "options": [
@@ -308,7 +308,7 @@
           "phone"
         ],
         "answer": 1,
-        "explanation": "«Call in sick» = llamar para decir que estás enfermo. Es la colocación fija con «in sick»."
+        "explanation": "“Call in sick” means phone work to say you are ill. It is the fixed collocation with “in sick”."
       },
       {
         "options": [
@@ -317,7 +317,7 @@
           "apply"
         ],
         "answer": 2,
-        "explanation": "«Apply to» = ser aplicable a. «Suit» y «fit» no llevan «to» en este sentido."
+        "explanation": "“Apply to” means be relevant to. “Suit” and “fit” do not take “to” in this sense."
       },
       {
         "options": [
@@ -326,7 +326,7 @@
           "counter"
         ],
         "answer": 2,
-        "explanation": "«Counter that…» = replicar que. «Oppose» no introduce una oración con «that» y «deny» diría lo contrario de lo que defienden."
+        "explanation": "“Counter that…” means reply with an opposing argument. “Oppose” cannot introduce a “that” clause, and “deny” would say the opposite of what they argue."
       },
       {
         "options": [
@@ -335,7 +335,7 @@
           "norm"
         ],
         "answer": 2,
-        "explanation": "«Become the norm rather than the exception» es una expresión habitual."
+        "explanation": "“Become the norm rather than the exception” is a common expression."
       }
     ]
   },
@@ -354,7 +354,7 @@
           "back"
         ],
         "answer": 0,
-        "explanation": "«Put off» = posponer. «Put away» es guardar y «put back» es devolver a su sitio (o retrasar una cita, pero no una tarea)."
+        "explanation": "“Put off” means postpone. “Put away” is tidy something up, and “put back” is return something to its place (or move an appointment, but not a task)."
       },
       {
         "options": [
@@ -363,7 +363,7 @@
           "grow"
         ],
         "answer": 0,
-        "explanation": "«Lift someone's mood» = levantar el ánimo. «Rise» y «grow» son intransitivos: no pueden llevar «our mood» como objeto."
+        "explanation": "“Lift someone's mood” means cheer them up. “Rise” and “grow” are intransitive: they cannot take “our mood” as an object."
       },
       {
         "options": [
@@ -372,7 +372,7 @@
           "affective"
         ],
         "answer": 0,
-        "explanation": "«Effective strategy» = estrategia eficaz (que funciona). «Efficient» se refiere a ahorrar recursos y «affective» a los afectos."
+        "explanation": "An “effective strategy” is one that works. “Efficient” is about saving resources, and “affective” is about feelings."
       },
       {
         "options": [
@@ -381,7 +381,7 @@
           "start"
         ],
         "answer": 2,
-        "explanation": "«Make a start» = empezar; expresión fija. No se dice «make a begin» ni «make a beginning» en este sentido cotidiano."
+        "explanation": "“Make a start” means begin; it is a fixed expression. We do not say “make a begin”, and “make a beginning” is not used in this everyday sense."
       },
       {
         "options": [
@@ -390,7 +390,7 @@
           "on"
         ],
         "answer": 2,
-        "explanation": "«Carry on» = continuar. «Carry out» exigiría un objeto (llevar a cabo algo)."
+        "explanation": "“Carry on” means continue. “Carry out” would need an object (carry out a task)."
       }
     ]
   },
@@ -409,7 +409,7 @@
           "laid"
         ],
         "answer": 1,
-        "explanation": "«Grounded in reality» = realista, con base en la realidad. «Laid» y «settled» no forman esta expresión."
+        "explanation": "“Grounded in reality” means realistic. “Laid” and “settled” do not form this expression."
       },
       {
         "options": [
@@ -418,7 +418,7 @@
           "prop"
         ],
         "answer": 1,
-        "explanation": "«Back something up with figures» = respaldar con cifras; aquí «back them» con «with figures». «Hold» y «prop» no tienen ese sentido."
+        "explanation": "“Back something up with figures” means support it with numbers; here, “back them” “with figures”. “Hold” and “prop” do not have this meaning."
       },
       {
         "options": [
@@ -427,7 +427,7 @@
           "set"
         ],
         "answer": 0,
-        "explanation": "«Base a request on something» = basar una petición en algo."
+        "explanation": "“Base a request on something” is the correct pattern."
       },
       {
         "options": [
@@ -436,7 +436,7 @@
           "considered"
         ],
         "answer": 2,
-        "explanation": "«Be considered for a rise» = ser tenido en cuenta para un aumento. «Regarded» y «thought» no funcionan con «for» en este sentido."
+        "explanation": "“Be considered for a rise” is correct. “Regarded” and “thought” do not work with “for” in this sense."
       },
       {
         "options": [
@@ -445,7 +445,7 @@
           "open"
         ],
         "answer": 1,
-        "explanation": "«Pave the way for» = allanar el camino para; expresión fija."
+        "explanation": "“Pave the way for” means make something possible later; it is a fixed expression."
       }
     ]
   },
@@ -465,7 +465,7 @@
           "becoming"
         ],
         "answer": 2,
-        "explanation": "«Is becoming more apparent» = se está haciendo más evidente. «Making» exige objeto y «turning more apparent» no es natural."
+        "explanation": "“Is becoming more apparent” means it is getting clearer. “Making” needs an object, and “turning more apparent” is not natural."
       },
       {
         "options": [
@@ -474,7 +474,7 @@
           "few"
         ],
         "answer": 1,
-        "explanation": "«A handful of times» = unas pocas veces. «A few of times» y «a several of times» son incorrectos."
+        "explanation": "“A handful of times” means a few times. “A few of times” and “a several of times” are wrong."
       },
       {
         "options": [
@@ -483,7 +483,7 @@
           "force"
         ],
         "answer": 0,
-        "explanation": "«Be under pressure to do something» = estar presionado para hacer algo."
+        "explanation": "“Be under pressure to do something” is the fixed pattern."
       },
       {
         "options": [
@@ -492,7 +492,7 @@
           "touch"
         ],
         "answer": 0,
-        "explanation": "«Barely scratch the surface» = apenas abordar lo superficial; expresión fija."
+        "explanation": "“Barely scratch the surface” means deal with only a small part of something; it is a fixed expression."
       },
       {
         "options": [
@@ -501,7 +501,7 @@
           "change"
         ],
         "answer": 2,
-        "explanation": "«Change their habits» = cambiar sus hábitos; «switch» y «turn» no se combinan así con «habits»."
+        "explanation": "“Change their habits” is the natural collocation; “switch” and “turn” do not combine like this with “habits”."
       }
     ]
   },
@@ -521,7 +521,7 @@
           "sight"
         ],
         "answer": 1,
-        "explanation": "«Bring to light» = sacar a la luz. «Bring to attention» necesitaría «someone's» y «bring to view/sight» no son naturales aquí."
+        "explanation": "“Bring to light” means reveal. “Bring to attention” would need “someone's”, and “bring to view/sight” are not natural here."
       },
       {
         "options": [
@@ -531,7 +531,7 @@
           "break"
         ],
         "answer": 1,
-        "explanation": "«Crop up» = surgir inesperadamente, muy usado para problemas que aparecen en una due diligence. «Break up», «set up» y «take up» no significan surgir."
+        "explanation": "“Crop up” means appear unexpectedly, often used for problems found in due diligence. “Break up”, “set up” and “take up” do not mean appear."
       },
       {
         "options": [
@@ -541,7 +541,7 @@
           "covenants"
         ],
         "answer": 2,
-        "explanation": "Los riesgos concretos detectados en la due diligence se cubren con «specific indemnities» (indemnizaciones específicas). Las «warranties» son manifestaciones generales sobre el estado de la sociedad, no remedios para riesgos ya conocidos."
+        "explanation": "Specific risks found in due diligence are covered by “specific indemnities”. “Warranties” are general statements about the state of the company, not remedies for risks that are already known."
       },
       {
         "options": [
@@ -551,7 +551,7 @@
           "notice"
         ],
         "answer": 0,
-        "explanation": "«Identify potential problems» = detectar posibles problemas. «Realise» no admite este objeto y «recognise/notice» no transmiten la búsqueda activa."
+        "explanation": "“Identify potential problems” means spot them. “Realise” does not take this object, and “recognise/notice” do not convey an active search."
       },
       {
         "options": [
@@ -561,7 +561,7 @@
           "soften"
         ],
         "answer": 2,
-        "explanation": "«Mitigate the risk» = mitigar el riesgo; es la colocación propia del lenguaje jurídico y financiero."
+        "explanation": "“Mitigate the risk” means reduce it; it is the standard collocation in legal and financial English."
       }
     ]
   },
@@ -581,7 +581,7 @@
           "interference"
         ],
         "answer": 0,
-        "explanation": "«An unproductive interruption in the day» = una interrupción de la actividad diaria. «Interference» es injerencia, «intervention» intervención e «interception» interceptación."
+        "explanation": "“An unproductive interruption in the day” is a break in daily activity. “Interference” is meddling, “intervention” is stepping in, and “interception” is stopping something in transit."
       },
       {
         "options": [
@@ -591,7 +591,7 @@
           "head"
         ],
         "answer": 3,
-        "explanation": "«Turn something on its head» = dar la vuelta por completo a una idea."
+        "explanation": "“Turn something on its head” means reverse an idea completely."
       },
       {
         "options": [
@@ -601,7 +601,7 @@
           "build"
         ],
         "answer": 3,
-        "explanation": "«Build up» = acumularse. «Fill up» significa llenarse y no admite «waste products» como sujeto en este sentido."
+        "explanation": "“Build up” means accumulate. “Fill up” means become full and does not take “waste products” as a subject in this sense."
       },
       {
         "options": [
@@ -611,7 +611,7 @@
           "mark"
         ],
         "answer": 1,
-        "explanation": "«Wear something as a badge of honour» = presumir de algo como si fuera un mérito; expresión fija."
+        "explanation": "“Wear something as a badge of honour” means be proud of it as if it were an achievement; it is a fixed expression."
       },
       {
         "options": [
@@ -621,7 +621,7 @@
           "grounding"
         ],
         "answer": 2,
-        "explanation": "«Establishing the science» = demostrar científicamente. «Founding» se usa con instituciones y «grounding/basing» necesitarían «on» o «in»."
+        "explanation": "“Establishing the science” means proving it scientifically. “Founding” is used for institutions, and “grounding/basing” would need “on” or “in”."
       }
     ]
   },
@@ -641,7 +641,7 @@
           "raise"
         ],
         "answer": 2,
-        "explanation": "«Escalate into» = degenerar, agravarse hasta convertirse en algo. «Increase» y «expand» no llevan «into conflicts» con este sentido y «raise» es transitivo."
+        "explanation": "“Escalate into” means get worse until it becomes something. “Increase” and “expand” do not take “into conflicts” in this sense, and “raise” is transitive."
       },
       {
         "options": [
@@ -651,7 +651,7 @@
           "foster"
         ],
         "answer": 3,
-        "explanation": "«Foster a sense of connection» = fomentar el sentimiento de cercanía. «Breed» suele usarse con cosas negativas («breed resentment»)."
+        "explanation": "“Foster a sense of connection” means encourage it. “Breed” is usually used with negative things (“breed resentment”)."
       },
       {
         "options": [
@@ -661,7 +661,7 @@
           "fill"
         ],
         "answer": 2,
-        "explanation": "«Iron out ambiguity» = resolver, limar. «Fill out» es rellenar un formulario, «wear out» desgastar y «carry out» llevar a cabo."
+        "explanation": "“Iron out ambiguity” means remove it. “Fill out” is complete a form, “wear out” is damage through use, and “carry out” is perform."
       },
       {
         "options": [
@@ -671,7 +671,7 @@
           "set"
         ],
         "answer": 2,
-        "explanation": "«Place trust in someone» = depositar la confianza en alguien."
+        "explanation": "“Place trust in someone” is the fixed collocation."
       },
       {
         "options": [
@@ -681,7 +681,7 @@
           "failing"
         ],
         "answer": 1,
-        "explanation": "«Risk losing their best people to competitors» = arriesgarse a perder a sus mejores empleados en favor de la competencia."
+        "explanation": "“Risk losing their best people to competitors” means the competitors may hire them away."
       }
     ]
   },
@@ -702,7 +702,7 @@
           "assemble"
         ],
         "answer": 2,
-        "explanation": "«Rally support» = movilizar apoyos. Las demás opciones no se combinan con «support» en este sentido."
+        "explanation": "“Rally support” means gather backing. The other options do not combine with “support” in this sense."
       },
       {
         "options": [
@@ -712,7 +712,7 @@
           "keep"
         ],
         "answer": 0,
-        "explanation": "«Hold someone to account» = exigir responsabilidades; expresión fija."
+        "explanation": "“Hold someone to account” means make them answer for their actions; it is a fixed expression."
       },
       {
         "options": [
@@ -722,7 +722,7 @@
           "loss"
         ],
         "answer": 0,
-        "explanation": "«At the expense of» = a costa de; expresión fija. «At the charge of» y «at the fee of» no existen y «at the loss of» no tiene ese sentido."
+        "explanation": "“At the expense of” means at the cost of; it is fixed. “At the charge of” and “at the fee of” do not exist, and “at the loss of” has a different meaning."
       },
       {
         "options": [
@@ -732,7 +732,7 @@
           "involve"
         ],
         "answer": 2,
-        "explanation": "«Engage constructively» = implicarse en un diálogo constructivo; muy usado en gobierno corporativo."
+        "explanation": "“Engage constructively” means take part in a constructive dialogue; it is common in corporate governance."
       },
       {
         "options": [
@@ -742,7 +742,7 @@
           "enforce"
         ],
         "answer": 0,
-        "explanation": "«Reinforce the argument» = reforzar el argumento. «Enforce» es hacer cumplir una norma."
+        "explanation": "“Reinforce the argument” means make it stronger. “Enforce” means make people obey a rule."
       }
     ]
   },
@@ -762,7 +762,7 @@
           "way"
         ],
         "answer": 0,
-        "explanation": "«Change the course of history/progress» = cambiar el rumbo; colocación fija."
+        "explanation": "“Change the course of history/progress” is a fixed collocation."
       },
       {
         "options": [
@@ -772,7 +772,7 @@
           "dispatched"
         ],
         "answer": 0,
-        "explanation": "«Consigned to obscurity» = relegado al olvido; colocación fija."
+        "explanation": "“Consigned to obscurity” means forgotten; it is a fixed collocation."
       },
       {
         "options": [
@@ -782,7 +782,7 @@
           "quick"
         ],
         "answer": 1,
-        "explanation": "«A passing mention» = una mención de pasada; expresión fija."
+        "explanation": "“A passing mention” is a brief reference; it is a fixed expression."
       },
       {
         "options": [
@@ -792,7 +792,7 @@
           "pleases"
         ],
         "answer": 0,
-        "explanation": "«Appeal to our desire» = apelar a nuestro deseo. «Attract», «please» y «tempt» son transitivos y no llevan «to»."
+        "explanation": "“Appeal to our desire” is correct. “Attract”, “please” and “tempt” are transitive and do not take “to”."
       },
       {
         "options": [
@@ -802,7 +802,7 @@
           "detract"
         ],
         "answer": 3,
-        "explanation": "«Detract from» = restar mérito a algo. «Distract from» es desviar la atención y «subtract» se usa en matemáticas."
+        "explanation": "“Detract from” means make something seem less valuable. “Distract from” means take attention away, and “subtract” belongs to maths."
       }
     ]
   },
@@ -822,7 +822,7 @@
           "padding"
         ],
         "answer": 3,
-        "explanation": "«Padding» = relleno innecesario en un texto. «Stuffing» y «filling» se usan en cocina o tapicería."
+        "explanation": "“Padding” is unnecessary material in a text. “Stuffing” and “filling” belong to cooking or upholstery."
       },
       {
         "options": [
@@ -832,7 +832,7 @@
           "attained"
         ],
         "answer": 2,
-        "explanation": "«Disputes that reached the courts» = litigios que llegaron a los tribunales. «Arrived» exigiría «at»."
+        "explanation": "“Disputes that reached the courts” is correct. “Arrived” would need “at”."
       },
       {
         "options": [
@@ -842,7 +842,7 @@
           "included"
         ],
         "answer": 2,
-        "explanation": "En derecho contractual se habla de términos «incorporated into the contract». «Included» iría con «in», «comprised» no lleva «into» y «consisted» exige «of»."
+        "explanation": "In contract law, terms are “incorporated into the contract”. “Included” would take “in”, “comprised” does not take “into”, and “consisted” needs “of”."
       },
       {
         "options": [
@@ -852,7 +852,7 @@
           "impartial"
         ],
         "answer": 0,
-        "explanation": "«Indiscriminate use» = uso indiscriminado, sin criterio. «Indifferent» es indiferente o mediocre, «impartial» imparcial e «insensible» inconsciente."
+        "explanation": "“Indiscriminate use” means use without judgement. “Indifferent” means uninterested or mediocre, “impartial” means fair, and “insensible” means unconscious."
       },
       {
         "options": [
@@ -862,7 +862,7 @@
           "reflect"
         ],
         "answer": 3,
-        "explanation": "«Reflect the commercial reality» = ajustarse a la realidad comercial. «Respond» exige «to» y «imitate/copy» no tienen sentido con una realidad."
+        "explanation": "“Reflect the commercial reality” means match it. “Respond” needs “to”, and “imitate/copy” make no sense with a reality."
       }
     ]
   },
@@ -882,7 +882,7 @@
           "anxious"
         ],
         "answer": 0,
-        "explanation": "«Fear that…» es un verbo seguido de oración. «Concerned», «afraid» y «anxious» son adjetivos y necesitarían «were»."
+        "explanation": "“Fear that…” is a verb followed by a clause. “Concerned”, “afraid” and “anxious” are adjectives and would need “were”."
       },
       {
         "options": [
@@ -892,7 +892,7 @@
           "kindly"
         ],
         "answer": 1,
-        "explanation": "«Pleasantly surprised» = gratamente sorprendido; es la colocación habitual."
+        "explanation": "“Pleasantly surprised” is the usual collocation."
       },
       {
         "options": [
@@ -902,7 +902,7 @@
           "cut"
         ],
         "answer": 2,
-        "explanation": "«Miss out on something» = perderse algo valioso."
+        "explanation": "“Miss out on something” means lose the chance to enjoy something valuable."
       },
       {
         "options": [
@@ -912,7 +912,7 @@
           "reason"
         ],
         "answer": 0,
-        "explanation": "«As a result» = como consecuencia. «As an effect» o «as an outcome» no se usan así."
+        "explanation": "“As a result” means consequently. “As an effect” and “as an outcome” are not used like this."
       },
       {
         "options": [
@@ -922,7 +922,7 @@
           "stand"
         ],
         "answer": 3,
-        "explanation": "«Stand the test of time» = resistir el paso del tiempo. Es una expresión fija."
+        "explanation": "“Stand the test of time” means remain valid for a long time. It is a fixed expression."
       }
     ]
   },
@@ -942,7 +942,7 @@
           "lean"
         ],
         "answer": 2,
-        "explanation": "«Rely on something» = depender de algo. «Count», «depend» y «lean» necesitarían «on» para ir con objeto."
+        "explanation": "“Rely on something” means depend on it. “Count”, “depend” and “lean” would also need “on” to take an object."
       },
       {
         "options": [
@@ -952,7 +952,7 @@
           "contrast"
         ],
         "answer": 0,
-        "explanation": "«Make a (real) difference» = notarse mucho, cambiar las cosas."
+        "explanation": "“Make a (real) difference” means have a clear effect."
       },
       {
         "options": [
@@ -962,7 +962,7 @@
           "wants"
         ],
         "answer": 1,
-        "explanation": "«Lack something» = carecer de algo: el trabajo principal no da esa sensación de control."
+        "explanation": "“Lack something” means not have it: the main job does not give that sense of control."
       },
       {
         "options": [
@@ -972,7 +972,7 @@
           "put"
         ],
         "answer": 2,
-        "explanation": "«Take its toll» = pasar factura."
+        "explanation": "“Take its toll” means cause damage over time."
       },
       {
         "options": [
@@ -982,7 +982,7 @@
           "prevent"
         ],
         "answer": 3,
-        "explanation": "«Prevent somebody from doing something» = impedir que alguien haga algo."
+        "explanation": "“Prevent somebody from doing something” is the fixed pattern."
       }
     ]
   },
@@ -1002,7 +1002,7 @@
           "fond"
         ],
         "answer": 1,
-        "explanation": "«Receptive to an idea» = abierto a una idea. «Keen» y «fond» van con «on» y «of»; «eager» va con «to + infinitivo»."
+        "explanation": "“Receptive to an idea” means open to it. “Keen” and “fond” take “on” and “of”; “eager” takes “to + infinitive”."
       },
       {
         "options": [
@@ -1012,7 +1012,7 @@
           "benefiting"
         ],
         "answer": 1,
-        "explanation": "«Capitalise on something» = aprovechar algo. Los otros verbos no van con «on» en este sentido."
+        "explanation": "“Capitalise on something” means take advantage of it. The other verbs do not take “on” in this sense."
       },
       {
         "options": [
@@ -1022,7 +1022,7 @@
           "lifts"
         ],
         "answer": 0,
-        "explanation": "«Raise questions» = plantear preguntas. «Rise» es intransitivo."
+        "explanation": "“Raise questions” is correct. “Rise” is intransitive."
       },
       {
         "options": [
@@ -1032,7 +1032,7 @@
           "uneasily"
         ],
         "answer": 3,
-        "explanation": "«Sit uneasily with something» = encajar mal, ser difícil de conciliar con algo."
+        "explanation": "“Sit uneasily with something” means be hard to reconcile with it."
       },
       {
         "options": [
@@ -1042,7 +1042,7 @@
           "dissolved"
         ],
         "answer": 2,
-        "explanation": "Un debate se «resolve» (se zanja). «Solve» se usa para problemas o acertijos."
+        "explanation": "A debate is “resolved” (settled). “Solve” is used for problems and puzzles."
       }
     ]
   },
@@ -1062,7 +1062,7 @@
           "find"
         ],
         "answer": 0,
-        "explanation": "«Make sense of something» = entender o encontrar sentido a algo."
+        "explanation": "“Make sense of something” means understand it."
       },
       {
         "options": [
@@ -1072,7 +1072,7 @@
           "brittle"
         ],
         "answer": 1,
-        "explanation": "«A delicate role» = un papel delicado, que exige cuidado. «Fragile» y «brittle» se usan para objetos frágiles."
+        "explanation": "“A delicate role” is one that needs care. “Fragile” and “brittle” describe objects that break easily."
       },
       {
         "options": [
@@ -1082,7 +1082,7 @@
           "bears"
         ],
         "answer": 2,
-        "explanation": "«Hold true» = seguir siendo cierto, cumplirse."
+        "explanation": "“Hold true” means remain true."
       },
       {
         "options": [
@@ -1092,7 +1092,7 @@
           "deeply"
         ],
         "answer": 3,
-        "explanation": "«Deeply flawed» = con fallos graves. Es la colocación natural con «flawed»."
+        "explanation": "“Deeply flawed” means having serious faults. It is the natural collocation with “flawed”."
       },
       {
         "options": [
@@ -1102,7 +1102,7 @@
           "mark"
         ],
         "answer": 0,
-        "explanation": "«Flag (up) a matter» = señalar o advertir de una cuestión. «Point» necesitaría «out» o «to»."
+        "explanation": "“Flag (up) a matter” means draw attention to it. “Point” would need “out” or “to”."
       }
     ]
   },
@@ -1122,7 +1122,7 @@
           "bring"
         ],
         "answer": 0,
-        "explanation": "«Pick up a language» = aprender un idioma de forma natural, sin estudiarlo."
+        "explanation": "“Pick up a language” means learn it naturally, without formal study."
       },
       {
         "options": [
@@ -1132,7 +1132,7 @@
           "front"
         ],
         "answer": 1,
-        "explanation": "«Have the edge» = tener ventaja."
+        "explanation": "“Have the edge” means have an advantage."
       },
       {
         "options": [
@@ -1142,7 +1142,7 @@
           "drowned"
         ],
         "answer": 2,
-        "explanation": "«Be immersed in a language» = estar inmerso en un idioma."
+        "explanation": "“Be immersed in a language” means be surrounded by it."
       },
       {
         "options": [
@@ -1152,7 +1152,7 @@
           "heavy"
         ],
         "answer": 0,
-        "explanation": "«Play a crucial role» = desempeñar un papel crucial."
+        "explanation": "“Play a crucial role” is the fixed collocation."
       },
       {
         "options": [
@@ -1162,7 +1162,7 @@
           "make"
         ],
         "answer": 3,
-        "explanation": "«Make friends with somebody» = hacerse amigo de alguien."
+        "explanation": "“Make friends with somebody” is the fixed expression."
       }
     ]
   }

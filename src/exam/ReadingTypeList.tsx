@@ -32,7 +32,7 @@ export function ReadingTypeList({ counts, kind = "reading" }: { counts: Record<s
           <li key={t.id}>
             <Link href={`/exam/${kind}/${t.id}`} className={styles.card}>
               <span className={styles.part}>Part {i + 1}</span>
-              <span className={styles.name}>{t.nombre}</span>
+              <span className={styles.name}>{t.name}</span>
               <span className={styles.sub}>{sub}</span>
               <span className={styles.track} aria-hidden="true">
                 <span className={styles.fill} style={{ width: `${total ? (done / total) * 100 : 0}%` }} />

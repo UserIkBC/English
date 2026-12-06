@@ -12,7 +12,7 @@
       "turned"
     ],
     "answer": 0,
-    "explanation": "«Break down» es el phrasal verb que se usa cuando unas negociaciones o conversaciones fracasan. «Fall down», «let down» y «turn down» tienen otros significados (caerse, decepcionar, rechazar)."
+    "explanation": "“Break down” is the phrasal verb used when negotiations or talks fail. “Fall down”, “let down” and “turn down” mean something else (collapse, disappoint, reject)."
   },
   {
     "id": "r-gap-mc-1-0002",
@@ -27,7 +27,7 @@
       "whereas"
     ],
     "answer": 0,
-    "explanation": "«Given that» (teniendo en cuenta que) introduce la razón de la sorpresa. «Despite» no va seguido de «that», «although» no encaja delante de «that» y «whereas» expresa contraste entre dos hechos paralelos."
+    "explanation": "“Given that” (considering that) introduces the reason for the surprise. “Despite” is not followed by “that”, “although” does not fit before “that”, and “whereas” contrasts two parallel facts."
   },
   {
     "id": "r-gap-mc-1-0003",
@@ -42,7 +42,7 @@
       "endure"
     ],
     "answer": 1,
-    "explanation": "La expresión fija es «stand up to scrutiny» (resistir un análisis detallado). «Resist», «withstand» y «endure» tienen un significado parecido, pero no se combinan con «up to»: se diría «withstand scrutiny»."
+    "explanation": "The fixed expression is “stand up to scrutiny” (survive close examination). “Resist”, “withstand” and “endure” are similar in meaning but do not combine with “up to”: you would say “withstand scrutiny”."
   },
   {
     "id": "r-gap-mc-1-0004",
@@ -57,7 +57,7 @@
       "take"
     ],
     "answer": 1,
-    "explanation": "La expresión fija es «get in touch (with)» = ponerse en contacto."
+    "explanation": "The fixed expression is “get in touch (with)”, meaning contact someone."
   },
   {
     "id": "r-gap-mc-1-0005",
@@ -72,7 +72,7 @@
       "chance"
     ],
     "answer": 2,
-    "explanation": "«Have no choice but to + infinitivo» = no tener más remedio que. «Chance», «decision» y «way» no forman esta expresión."
+    "explanation": "“Have no choice but to + infinitive” means you are forced to do something. “Chance”, “decision” and “way” do not form this expression."
   },
   {
     "id": "r-gap-mc-1-0006",
@@ -87,7 +87,7 @@
       "achieved"
     ],
     "answer": 2,
-    "explanation": "«Earn a reputation for» es la colocación natural: ganarse una reputación. «Achieve» y «deserve» no se combinan así con «reputation for»."
+    "explanation": "“Earn a reputation for” is the natural collocation. “Achieve” and “deserve” do not combine like this with “reputation for”."
   },
   {
     "id": "r-gap-mc-1-0007",
@@ -102,7 +102,7 @@
       "look up"
     ],
     "answer": 0,
-    "explanation": "«Weigh up» = sopesar, evaluar con cuidado. «Look up» es buscar información, «make up» inventar y «bring up» sacar un tema."
+    "explanation": "“Weigh up” means consider carefully. “Look up” is to search for information, “make up” to invent and “bring up” to raise a topic."
   },
   {
     "id": "r-gap-mc-1-0008",
@@ -117,7 +117,7 @@
       "she received"
     ],
     "answer": 1,
-    "explanation": "Tras la preposición «despite» va un gerundio o un sustantivo: «despite receiving». «Despite she received» es incorrecto (haría falta «although»)."
+    "explanation": "After the preposition “despite” you need a gerund or a noun: “despite receiving”. “Despite she received” is wrong (that would need “although”)."
   },
   {
     "id": "r-gap-mc-1-0009",
@@ -133,7 +133,7 @@
       "what"
     ],
     "answer": 1,
-    "explanation": "«Which» puede referirse a toda la oración anterior en una relativa explicativa. «That» no se usa tras coma y «it» crearía una coma incorrecta entre dos oraciones (comma splice)."
+    "explanation": "In a non-defining relative clause, “which” can refer to the whole previous clause. “That” is not used after a comma, and “it” would create a comma splice between two sentences."
   },
   {
     "id": "r-gap-mc-1-0010",
@@ -148,7 +148,7 @@
       "prone to"
     ],
     "answer": 0,
-    "explanation": "«Subject to approval» = sujeto a aprobación, muy habitual en contextos jurídicos. «Liable to» y «prone to» indican tendencia, y «bound to» certeza."
+    "explanation": "“Subject to approval” is very common in legal contexts. “Liable to” and “prone to” express a tendency, and “bound to” expresses certainty."
   },
   {
     "id": "r-gap-mc-1-0011",
@@ -163,7 +163,7 @@
       "groundwork"
     ],
     "answer": 3,
-    "explanation": "«Groundwork» = trabajo preparatorio. «Background», «foundation» y «basis» no expresan el esfuerzo de preparación con «goes into»."
+    "explanation": "“Groundwork” is the preparatory work behind something. “Background”, “foundation” and “basis” do not express the effort of preparation with “goes into”."
   },
   {
     "id": "r-gap-mc-1-0012",
@@ -178,7 +178,7 @@
       "had"
     ],
     "answer": 0,
-    "explanation": "Con «Not until…» al principio hay inversión: «did + sujeto + infinitivo» («did the true scale… become clear»)."
+    "explanation": "When a sentence starts with “Not until…”, the main clause is inverted: “did + subject + infinitive” (“did the true scale… become clear”)."
   },
   {
     "id": "r-gap-mc-1-0013",
@@ -194,7 +194,7 @@
       "in the event that"
     ],
     "answer": 3,
-    "explanation": "«In the event that + oración» = en caso de que, típico de contratos. «In case of» va seguido de sustantivo, «so long» necesita «as» y «unless» invierte el sentido."
+    "explanation": "“In the event that + clause” means “if this happens”, typical of contracts. “In case of” is followed by a noun, “so long” needs “as”, and “unless” reverses the meaning."
   },
   {
     "id": "r-gap-mc-1-0014",
@@ -209,7 +209,7 @@
       "stand"
     ],
     "answer": 3,
-    "explanation": "«Stand up to scrutiny» = resistir un análisis detallado. «Put up with» es tolerar, «keep up with» seguir el ritmo y «measure up to» significa estar a la altura de un estándar, no resistir un examen."
+    "explanation": "“Stand up to scrutiny” means survive close examination. “Put up with” is tolerate, “keep up with” is stay at the same pace, and “measure up to” means reach a standard, not survive an examination."
   },
   {
     "id": "r-gap-mc-1-0015",
@@ -224,7 +224,7 @@
       "large"
     ],
     "answer": 0,
-    "explanation": "«Be at pains to do something» = esforzarse mucho por dejar algo claro. «Go to great lengths» tiene otra estructura; «at odds» = en desacuerdo y «at large» = en libertad o en general."
+    "explanation": "“Be at pains to do something” means try very hard to make something clear. “Go to great lengths” has a different structure; “at odds” means in disagreement, and “at large” means free or in general."
   },
   {
     "id": "r-gap-mc-1-0016",
@@ -239,7 +239,7 @@
       "rule"
     ],
     "answer": 0,
-    "explanation": "«Come into force» = entrar en vigor. Es una colocación fija; las demás palabras no forman esa expresión."
+    "explanation": "“Come into force” means start to apply legally. It is a fixed collocation; the other words do not form this expression."
   },
   {
     "id": "r-gap-mc-1-0017",
@@ -254,7 +254,7 @@
       "plan"
     ],
     "answer": 1,
-    "explanation": "«Have no intention of doing something» = no tener intención de. Con «aim», «purpose» o «plan» no se usa «of + -ing» así."
+    "explanation": "“Have no intention of doing something” means not plan to do it at all. “Aim”, “purpose” and “plan” are not used with “of + -ing” in this way."
   },
   {
     "id": "r-gap-mc-1-0018",
@@ -269,7 +269,7 @@
       "lightly"
     ],
     "answer": 2,
-    "explanation": "«To put it mildly» = por decirlo suavemente, siendo generoso. Es una expresión fija."
+    "explanation": "“To put it mildly” means “to say the least”, being generous. It is a fixed expression."
   },
   {
     "id": "r-gap-mc-1-0019",
@@ -284,7 +284,7 @@
       "sides"
     ],
     "answer": 1,
-    "explanation": "«By all accounts» = según dicen todos. «By all means» significa «por supuesto» y no encaja aquí."
+    "explanation": "“By all accounts” means “according to what everyone says”. “By all means” means “of course” and does not fit here."
   },
   {
     "id": "r-gap-mc-1-0020",
@@ -299,6 +299,6 @@
       "apart"
     ],
     "answer": 2,
-    "explanation": "«Negotiations break down» = las negociaciones fracasan o se rompen. «Break out» se usa para guerras o incendios."
+    "explanation": "“Negotiations break down” means they fail or collapse. “Break out” is used for wars or fires."
   }
 ]

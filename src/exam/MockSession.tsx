@@ -18,7 +18,7 @@ import styles from "./MockSession.module.css";
 type Done = { item: ExamItem; response: ReadingResponse; result: GradeResult };
 type Summary = { score: number; cefr: string; correct: number; total: number; skipped: number; tasks: Done[] };
 
-const typeName = (t: ExamType) => [...READING_TYPES, ...LISTENING_TYPES].find((x) => x.id === t)!.nombre;
+const typeName = (t: ExamType) => [...READING_TYPES, ...LISTENING_TYPES].find((x) => x.id === t)!.name;
 
 export function MockSession({ items, kind = "reading", minutes: minutesProp }: { items: ExamItem[]; kind?: MockKind; minutes?: number }) {
   const config = MOCKS[kind];

@@ -1,6 +1,6 @@
 import { Icon } from "@/components/ui/Icon";
 
-export function TypeInfo({ descripcion, consejo }: { descripcion: string; consejo: string }) {
+export function TypeInfo({ description, tip }: { description: string; tip: string }) {
   return (
     <details
       style={{
@@ -16,9 +16,9 @@ export function TypeInfo({ descripcion, consejo }: { descripcion: string; consej
         <Icon name="info" size={18} />
         About this task
       </summary>
-      <p style={{ margin: "var(--space-3) 0 var(--space-2)", color: "var(--text)" }}>{descripcion}</p>
+      <p style={{ margin: "var(--space-3) 0 var(--space-2)", color: "var(--text)" }}>{description}</p>
       <p style={{ margin: 0, color: "var(--text-2)" }}>
-        <strong style={{ fontWeight: 500 }}>Tip:</strong> {consejo}
+        <strong style={{ fontWeight: 500 }}>Tip:</strong> {tip}
       </p>
     </details>
   );

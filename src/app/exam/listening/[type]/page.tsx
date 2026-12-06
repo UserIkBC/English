@@ -21,8 +21,8 @@ export default async function ListeningTypePage({ params }: PageProps<"/exam/lis
       <Link href="/exam" style={{ color: "var(--accent)", fontSize: 15, display: "inline-block", minHeight: 44, lineHeight: "44px" }}>
         ‹ Exam
       </Link>
-      <LargeTitle eyebrow="Listening" title={info.nombre} />
-      <TypeInfo descripcion={info.descripcion} consejo={info.consejo} />
+      <LargeTitle eyebrow="Listening" title={info.name} />
+      <TypeInfo description={info.description} tip={info.tip} />
       <PracticeSession type={parsed.data} items={getListeningItems(parsed.data)} />
     </main>
   );

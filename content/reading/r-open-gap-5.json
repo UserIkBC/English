@@ -11,7 +11,7 @@
         "accepted": [
           "been"
         ],
-        "explanation": "Pasiva en present perfect: «have been given»."
+        "explanation": "Present perfect passive: “have been given”."
       },
       {
         "accepted": [
@@ -22,7 +22,7 @@
           "employees",
           "staff"
         ],
-        "explanation": "«Those who…» = aquellos que; es la respuesta más natural. También valen sustantivos como «people» o «parents»."
+        "explanation": "“Those who…” is the most natural answer. Nouns such as “people” or “parents” are also possible."
       },
       {
         "accepted": [
@@ -33,19 +33,19 @@
           "as",
           "where"
         ],
-        "explanation": "Conjunción que introduce la circunstancia o la causa: «when/if/because/since/as the team is rarely in the same place»."
+        "explanation": "A conjunction introducing the circumstance or reason: “when/if/because/since/as the team is rarely in the same place”."
       },
       {
         "accepted": [
           "which"
         ],
-        "explanation": "Relativo explicativo (entre comas) referido a cosas: «which». «That» no se usa tras coma."
+        "explanation": "A non-defining relative clause (between commas) about things needs “which”. “That” is not used after a comma."
       },
       {
         "accepted": [
           "the"
         ],
-        "explanation": "Expresión fija: «somewhere in the middle»."
+        "explanation": "Fixed expression: “somewhere in the middle”."
       }
     ]
   },
@@ -62,25 +62,25 @@
           "that",
           "which"
         ],
-        "explanation": "Relativo especificativo referido a «task»: «that» (o «which»)."
+        "explanation": "A defining relative clause about “task”: “that” (or “which”)."
       },
       {
         "accepted": [
           "against"
         ],
-        "explanation": "«Hold something against someone» = guardar rencor a alguien por algo."
+        "explanation": "“Hold something against someone” means blame or resent them for it."
       },
       {
         "accepted": [
           "with"
         ],
-        "explanation": "Expresión fija: «with the best will in the world» = por mucha voluntad que tenga."
+        "explanation": "Fixed expression: “with the best will in the world” means however hard you try."
       },
       {
         "accepted": [
           "rather"
         ],
-        "explanation": "«Rather than» = en lugar de; aquí introduce un contraste."
+        "explanation": "“Rather than” means instead of; here it introduces a contrast."
       },
       {
         "accepted": [
@@ -88,7 +88,7 @@
           "why",
           "that"
         ],
-        "explanation": "«Explaining how/why the refusal serves the team» introduce una pregunta indirecta; «explaining that…» también es correcto."
+        "explanation": "“Explaining how/why the refusal serves the team” introduces an indirect question; “explaining that…” is also correct."
       }
     ]
   },
@@ -104,25 +104,25 @@
         "accepted": [
           "why"
         ],
-        "explanation": "Pregunta retórica: «why would anyone need to…?» (¿para qué iba nadie a necesitar…?)."
+        "explanation": "A rhetorical question: “why would anyone need to…?”"
       },
       {
         "accepted": [
           "because"
         ],
-        "explanation": "«Precisely because…» = precisamente porque."
+        "explanation": "“Precisely because…” stresses the exact reason."
       },
       {
         "accepted": [
           "were"
         ],
-        "explanation": "Condicional invertido formal: «Were it not for…» = si no fuera por…"
+        "explanation": "Formal inverted conditional: “Were it not for…” means “if it were not for…”."
       },
       {
         "accepted": [
           "no"
         ],
-        "explanation": "«No amount of…» = ninguna cantidad de…; enfatiza que nada basta."
+        "explanation": "“No amount of…” stresses that nothing is enough."
       },
       {
         "accepted": [
@@ -130,7 +130,7 @@
           "small",
           "little"
         ],
-        "explanation": "«It is no (small/little) wonder that…» = no es de extrañar que…"
+        "explanation": "“It is no (small/little) wonder that…” means it is not surprising that…"
       }
     ]
   },
@@ -148,14 +148,14 @@
           "before",
           "around"
         ],
-        "explanation": "Con horas se usa «at»: «at five o'clock». También son posibles «before» o «around»."
+        "explanation": "With clock times we use “at”: “at five o'clock”. “Before” or “around” are also possible."
       },
       {
         "accepted": [
           "to",
           "with"
         ],
-        "explanation": "«Talk to/with someone» = hablar con alguien."
+        "explanation": "“Talk to/with someone” is the correct pattern."
       },
       {
         "accepted": [
@@ -163,20 +163,20 @@
           "as",
           "since"
         ],
-        "explanation": "Conjunción de causa: no le importaba porque estaba aprendiendo mucho."
+        "explanation": "A conjunction of reason: they did not mind because they were learning a lot."
       },
       {
         "accepted": [
           "of",
           "about"
         ],
-        "explanation": "«Think of/about something» = pensar en algo."
+        "explanation": "“Think of/about something” is the correct pattern."
       },
       {
         "accepted": [
           "the"
         ],
-        "explanation": "El superlativo lleva «the»: «the best job»."
+        "explanation": "A superlative takes “the”: “the best job”."
       }
     ]
   },
@@ -192,33 +192,33 @@
         "accepted": [
           "up"
         ],
-        "explanation": "«Pick up» = recoger."
+        "explanation": "“Pick up” means collect."
       },
       {
         "accepted": [
           "another",
           "any"
         ],
-        "explanation": "Lo dejas en otra estación o en cualquiera: «another station» / «any station»."
+        "explanation": "You leave it at a different station or at any one: “another station” / “any station”."
       },
       {
         "accepted": [
           "than"
         ],
-        "explanation": "Comparativo: «cleaner than it used to be»."
+        "explanation": "Comparative: “cleaner than it used to be”."
       },
       {
         "accepted": [
           "when"
         ],
-        "explanation": "«When» introduce el momento: por las mañanas, cuando todos van a trabajar."
+        "explanation": "“When” introduces the time: in the mornings, when everyone goes to work."
       },
       {
         "accepted": [
           "by",
           "before"
         ],
-        "explanation": "«By the end of the year» = antes de que acabe el año (como muy tarde)."
+        "explanation": "“By the end of the year” means no later than the end of the year."
       }
     ]
   },
@@ -234,27 +234,27 @@
         "accepted": [
           "when"
         ],
-        "explanation": "«When it comes to» = en lo que se refiere a; expresión fija."
+        "explanation": "“When it comes to” means as far as something is concerned; it is a fixed expression."
       },
       {
         "accepted": [
           "so"
         ],
-        "explanation": "«Not X so much as Y» = no tanto X como Y."
+        "explanation": "“Not X so much as Y” means it is more Y than X."
       },
       {
         "accepted": [
           "who",
           "that"
         ],
-        "explanation": "Relativo especificativo referido a persona: «who» o «that»."
+        "explanation": "A defining relative clause about a person: “who” or “that”."
       },
       {
         "accepted": [
           "as",
           "so"
         ],
-        "explanation": "«As long as» (o «so long as») = siempre que."
+        "explanation": "“As long as” (or “so long as”) means on condition that."
       },
       {
         "accepted": [
@@ -262,7 +262,7 @@
           "for",
           "given"
         ],
-        "explanation": "«Despite the effort» = a pesar del esfuerzo. También «for the effort» (a cambio del esfuerzo) o «given the effort» encajan con el sentido."
+        "explanation": "“Despite the effort” fits the meaning; “for the effort” (in return for it) or “given the effort” also work."
       }
     ]
   },
@@ -278,33 +278,33 @@
         "accepted": [
           "as"
         ],
-        "explanation": "«Be seen as» = ser considerado como."
+        "explanation": "“Be seen as” means be regarded as."
       },
       {
         "accepted": [
           "so"
         ],
-        "explanation": "«Twenty minutes or so» = unos veinte minutos."
+        "explanation": "“Twenty minutes or so” means about twenty minutes."
       },
       {
         "accepted": [
           "which"
         ],
-        "explanation": "Relativo explicativo (tras coma) referido a toda la idea anterior: «which»."
+        "explanation": "A non-defining relative clause (after a comma) referring to the whole previous idea: “which”."
       },
       {
         "accepted": [
           "where",
           "so"
         ],
-        "explanation": "«Rooms where employees can rest» = salas donde pueden descansar. También vale «so» (para que)."
+        "explanation": "“Rooms where employees can rest” is correct. “So” (so that) also works."
       },
       {
         "accepted": [
           "though",
           "however"
         ],
-        "explanation": "«Though» o «however» al final de la oración = sin embargo."
+        "explanation": "“Though” or “however” at the end of a sentence signals a contrast."
       }
     ]
   },
@@ -322,7 +322,7 @@
           "should",
           "do"
         ],
-        "explanation": "Pregunta con modal: «how much can/should we trust…?»."
+        "explanation": "A question with a modal: “how much can/should we trust…?”"
       },
       {
         "accepted": [
@@ -331,14 +331,14 @@
           "fortunately",
           "nevertheless"
         ],
-        "explanation": "Conector entre comas que introduce un contraste: «There are, however, …»."
+        "explanation": "A linker between commas introducing a contrast: “There are, however, …”."
       },
       {
         "accepted": [
           "each",
           "one"
         ],
-        "explanation": "«Similar to each other / one another» = parecidas entre sí."
+        "explanation": "“Similar to each other / one another” is the correct pattern."
       },
       {
         "accepted": [
@@ -346,14 +346,14 @@
           "because",
           "since"
         ],
-        "explanation": "Conjunción de causa: porque suelen dar una visión más equilibrada."
+        "explanation": "A conjunction of reason: because they tend to give a more balanced view."
       },
       {
         "accepted": [
           "on",
           "upon"
         ],
-        "explanation": "«Base something on» = basar algo en."
+        "explanation": "“Base something on” is the correct pattern."
       }
     ]
   },
@@ -370,32 +370,32 @@
         "accepted": [
           "what"
         ],
-        "explanation": "«Know what they want to do» = saber qué quieren hacer."
+        "explanation": "“Know what they want to do” is an indirect question."
       },
       {
         "accepted": [
           "out"
         ],
-        "explanation": "«Try out» = probar."
+        "explanation": "“Try out” means test something to see if you like it."
       },
       {
         "accepted": [
           "few"
         ],
-        "explanation": "«Very few people» = muy poca gente; «people» es contable."
+        "explanation": "“Very few people”: “people” is countable, so “few”, not “little”."
       },
       {
         "accepted": [
           "that",
           "which"
         ],
-        "explanation": "Relativo especificativo con el objeto omitible: «the experience that career changers bring»."
+        "explanation": "A defining relative clause whose object can be left out: “the experience that career changers bring”."
       },
       {
         "accepted": [
           "in"
         ],
-        "explanation": "«In other words» = dicho de otro modo."
+        "explanation": "“In other words” introduces a rephrasing."
       }
     ]
   },
@@ -411,32 +411,32 @@
         "accepted": [
           "to"
         ],
-        "explanation": "«Subject to contract» = sujeto a la firma del contrato definitivo; fórmula fija en negociaciones."
+        "explanation": "“Subject to contract” means not binding until the final contract is signed; it is a fixed formula in negotiations."
       },
       {
         "accepted": [
           "without",
           "before"
         ],
-        "explanation": "«Without having signed» = sin haber firmado. También «before having signed»."
+        "explanation": "“Without having signed” is correct; “before having signed” also works."
       },
       {
         "accepted": [
           "so"
         ],
-        "explanation": "«If so» = en ese caso, si es así."
+        "explanation": "“If so” means if that is the case."
       },
       {
         "accepted": [
           "not"
         ],
-        "explanation": "Elipsis: «the rest of the letter is not (legally binding)»."
+        "explanation": "Ellipsis: “the rest of the letter is not (legally binding)”."
       },
       {
         "accepted": [
           "so"
         ],
-        "explanation": "«So as to + infinitivo» = para, con el fin de."
+        "explanation": "“So as to + infinitive” means in order to."
       }
     ]
   },
@@ -454,7 +454,7 @@
           "since",
           "after"
         ],
-        "explanation": "Marca temporal: «during/since/after the pandemic»."
+        "explanation": "A time marker: “during/since/after the pandemic”."
       },
       {
         "accepted": [
@@ -462,26 +462,26 @@
           "who",
           "which"
         ],
-        "explanation": "Relativo especificativo referido a «groups»: «that» (también «who» o «which»)."
+        "explanation": "A defining relative clause about “groups”: “that” (“who” or “which” also work)."
       },
       {
         "accepted": [
           "everyone",
           "everybody"
         ],
-        "explanation": "Una sociedad que da por hecho que todo el mundo tiene un smartphone."
+        "explanation": "A society that takes it for granted that everyone has a smartphone."
       },
       {
         "accepted": [
           "for"
         ],
-        "explanation": "«For these reasons» = por estas razones."
+        "explanation": "“For these reasons” introduces the conclusion."
       },
       {
         "accepted": [
           "down"
         ],
-        "explanation": "«Slow something down» = frenar, ralentizar."
+        "explanation": "“Slow something down” means make it go more slowly."
       }
     ]
   },
@@ -497,7 +497,7 @@
         "accepted": [
           "than"
         ],
-        "explanation": "«Rather than» = en lugar de."
+        "explanation": "“Rather than” means instead of."
       },
       {
         "accepted": [
@@ -506,7 +506,7 @@
           "her",
           "that"
         ],
-        "explanation": "Determinante posesivo: verá que a su testimonio se le da poco peso."
+        "explanation": "A possessive determiner: they will find that little weight is given to their evidence."
       },
       {
         "accepted": [
@@ -514,7 +514,7 @@
           "while",
           "after"
         ],
-        "explanation": "Conjunción temporal seguida de gerundio: «when/while working closely…»."
+        "explanation": "A time conjunction followed by a gerund: “when/while working closely…”."
       },
       {
         "accepted": [
@@ -524,13 +524,13 @@
           "all",
           "each"
         ],
-        "explanation": "«The experts on both sides» = los peritos de ambas partes."
+        "explanation": "“The experts on both sides” means each party's expert witnesses."
       },
       {
         "accepted": [
           "which"
         ],
-        "explanation": "Tras preposición, el relativo de cosa es «which»: «the points on which they agree»."
+        "explanation": "After a preposition, the relative pronoun for things is “which”: “the points on which they agree”."
       }
     ]
   },
@@ -548,32 +548,32 @@
           "that",
           "which"
         ],
-        "explanation": "Relativo especificativo referido a «a benefit»."
+        "explanation": "A defining relative clause about “a benefit”."
       },
       {
         "accepted": [
           "despite",
           "for"
         ],
-        "explanation": "«Despite all these advantages» = a pesar de todas estas ventajas. También «for all» (con todas)."
+        "explanation": "“Despite all these advantages” introduces a contrast; “for all” also works."
       },
       {
         "accepted": [
           "for"
         ],
-        "explanation": "«Make way for» = dejar sitio a."
+        "explanation": "“Make way for” means leave room for something new."
       },
       {
         "accepted": [
           "same"
         ],
-        "explanation": "«The same benefits as» = los mismos beneficios que."
+        "explanation": "“The same benefits as” is the correct comparison."
       },
       {
         "accepted": [
           "more"
         ],
-        "explanation": "«If not more so» = si no más; expresión fija."
+        "explanation": "“If not more so” means possibly even more; it is a fixed expression."
       }
     ]
   },
@@ -589,13 +589,13 @@
         "accepted": [
           "between"
         ],
-        "explanation": "«Between signing and completion» = entre la firma y el cierre."
+        "explanation": "“Between signing and completion” is the period from signature to closing."
       },
       {
         "accepted": [
           "on"
         ],
-        "explanation": "«On the other hand» = por otro lado."
+        "explanation": "“On the other hand” introduces the opposite view."
       },
       {
         "accepted": [
@@ -608,7 +608,7 @@
           "intending",
           "looking"
         ],
-        "explanation": "Participio que equivale a una relativa: «a buyer seeking to rely» = un comprador que pretende invocar."
+        "explanation": "A participle acting as a relative clause: “a buyer seeking to rely” means a buyer who tries to rely."
       },
       {
         "accepted": [
@@ -616,13 +616,13 @@
           "little",
           "no"
         ],
-        "explanation": "«Small wonder» / «little wonder» / «no wonder» = no es de extrañar."
+        "explanation": "“Small wonder” / “little wonder” / “no wonder” means it is not surprising."
       },
       {
         "accepted": [
           "as"
         ],
-        "explanation": "«As they often do» = como suelen hacer."
+        "explanation": "“As they often do” means as usually happens."
       }
     ]
   },
@@ -638,31 +638,31 @@
         "accepted": [
           "because"
         ],
-        "explanation": "«Precisely because» = precisamente porque."
+        "explanation": "“Precisely because” stresses the exact reason."
       },
       {
         "accepted": [
           "doing"
         ],
-        "explanation": "«Skilled at doing so» = hábiles en hacerlo; tras preposición, gerundio."
+        "explanation": "“Skilled at doing so”: after a preposition, use a gerund."
       },
       {
         "accepted": [
           "back"
         ],
-        "explanation": "«Keep coming back for more» = seguir volviendo a por más."
+        "explanation": "“Keep coming back for more” means return again and again."
       },
       {
         "accepted": [
           "how"
         ],
-        "explanation": "«How easily we do so» = con qué facilidad lo hacemos."
+        "explanation": "“How easily we do so” is an indirect exclamation."
       },
       {
         "accepted": [
           "if"
         ],
-        "explanation": "«If anything» = en todo caso, más bien."
+        "explanation": "“If anything” means actually, if there is any difference at all."
       }
     ]
   },
@@ -679,26 +679,26 @@
           "but",
           "yet"
         ],
-        "explanation": "Contraste: se presenta como algo para los demás, pero los voluntarios también se benefician."
+        "explanation": "A contrast: it is presented as something for others, but volunteers benefit too."
       },
       {
         "accepted": [
           "who",
           "that"
         ],
-        "explanation": "Relativo de persona: «those who do not» = los que no lo hacen."
+        "explanation": "A relative pronoun for people: “those who do not”."
       },
       {
         "accepted": [
           "what"
         ],
-        "explanation": "«What is more» = además, es más."
+        "explanation": "“What is more” adds a further point."
       },
       {
         "accepted": [
           "whose"
         ],
-        "explanation": "Posesivo: las personas mayores, cuyo riesgo de aislamiento es mayor."
+        "explanation": "A possessive relative: older people, whose risk of isolation is higher."
       },
       {
         "accepted": [
@@ -706,7 +706,7 @@
           "therefore",
           "thus"
         ],
-        "explanation": "«It is not surprising, then, that…» = no sorprende, por tanto, que…"
+        "explanation": "“It is not surprising, then, that…” draws a conclusion."
       }
     ]
   },
@@ -722,14 +722,14 @@
         "accepted": [
           "at"
         ],
-        "explanation": "«At least» = como mínimo."
+        "explanation": "“At least” means as a minimum."
       },
       {
         "accepted": [
           "to",
           "with"
         ],
-        "explanation": "«Be linked to/with something» = estar relacionado con algo."
+        "explanation": "“Be linked to/with something” means be connected to it."
       },
       {
         "accepted": [
@@ -737,20 +737,20 @@
           "whenever",
           "if"
         ],
-        "explanation": "Conjunción temporal o condicional: cuando estamos ocupados."
+        "explanation": "A time or condition conjunction: when we are busy."
       },
       {
         "accepted": [
           "as",
           "though"
         ],
-        "explanation": "«As simple as these steps may seem» = por simples que parezcan. La inversión con «as» es concesiva."
+        "explanation": "“As simple as these steps may seem” is a concession: however simple they seem. Inversion with “as” expresses this."
       },
       {
         "accepted": [
           "how"
         ],
-        "explanation": "«How well we sleep» = lo bien que dormimos."
+        "explanation": "“How well we sleep” is an indirect question."
       }
     ]
   },
@@ -767,32 +767,32 @@
           "with",
           "involving"
         ],
-        "explanation": "«Cases with similar facts» = casos con hechos similares."
+        "explanation": "“Cases with similar facts” is the correct phrase."
       },
       {
         "accepted": [
           "will",
           "would"
         ],
-        "explanation": "Modal de predicción: cómo se les aplicará la ley."
+        "explanation": "A modal of prediction: how the law will be applied to them."
       },
       {
         "accepted": [
           "unless"
         ],
-        "explanation": "«Unless and until» = a menos que y hasta que. Es una fórmula fija del lenguaje jurídico."
+        "explanation": "“Unless and until” is a fixed formula in legal English."
       },
       {
         "accepted": [
           "so"
         ],
-        "explanation": "«So as to avoid» = para evitar."
+        "explanation": "“So as to avoid” means in order to avoid."
       },
       {
         "accepted": [
           "only"
         ],
-        "explanation": "«But only slowly» = pero solo lentamente."
+        "explanation": "“But only slowly” limits the previous statement."
       }
     ]
   },
@@ -811,32 +811,32 @@
           "although",
           "though"
         ],
-        "explanation": "Concesión: aunque esto sea cierto de la rima…"
+        "explanation": "A concession: although this is true of rhyme…"
       },
       {
         "accepted": [
           "for"
         ],
-        "explanation": "«Word for word» = palabra por palabra."
+        "explanation": "“Word for word” means exactly, in the same words."
       },
       {
         "accepted": [
           "every",
           "each"
         ],
-        "explanation": "«Every choice» = cada elección."
+        "explanation": "“Every choice” refers to each individual choice."
       },
       {
         "accepted": [
           "were"
         ],
-        "explanation": "«Were it not for…» = si no fuera por… Es un condicional con inversión."
+        "explanation": "“Were it not for…” is an inverted conditional meaning “if it were not for…”."
       },
       {
         "accepted": [
           "from"
         ],
-        "explanation": "«Far from being…» = lejos de ser…"
+        "explanation": "“Far from being…” means the very opposite of being…"
       }
     ]
   },
@@ -855,31 +855,31 @@
           "whereas",
           "and"
         ],
-        "explanation": "Une dos hechos simultáneos: el precio baja mientras la cantidad sube."
+        "explanation": "It links two simultaneous facts: the price falls while the quantity rises."
       },
       {
         "accepted": [
           "on"
         ],
-        "explanation": "«Based on» = basado en."
+        "explanation": "“Based on” is the correct participle phrase."
       },
       {
         "accepted": [
           "being"
         ],
-        "explanation": "Pasiva con gerundio tras preposición: «before being thrown away»."
+        "explanation": "A passive gerund after a preposition: “before being thrown away”."
       },
       {
         "accepted": [
           "which"
         ],
-        "explanation": "Relativo explicativo tras coma: el problema, que es que compramos demasiado."
+        "explanation": "A non-defining relative clause after a comma: the problem, which is that we buy too much."
       },
       {
         "accepted": [
           "well"
         ],
-        "explanation": "«As well as» = además de, tanto como."
+        "explanation": "“As well as” means in addition to."
       }
     ]
   }

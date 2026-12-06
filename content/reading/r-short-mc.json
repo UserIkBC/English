@@ -11,7 +11,7 @@
       "Staff must buy a special ticket to park on Mill Road."
     ],
     "answer": 0,
-    "explanation": "El aviso dice que el aparcamiento de Mill Road será gratuito esos días (del 12 al 14) enseñando la tarjeta de empleado. No menciona más plazas ni ningún billete especial."
+    "explanation": "The notice says the Mill Road car park will be free on those days (12 to 14 May) if staff show their ID card. It does not mention extra spaces or any special ticket."
   },
   {
     "id": "r-short-mc-0002",
@@ -25,7 +25,7 @@
       "Tom thinks section 3 needs to be completely rewritten."
     ],
     "answer": 1,
-    "explanation": "Tom detecta que las cifras de la sección 3 no coinciden con lo acordado y pide a Marta que las compruebe. No pide enviarlo ya («no rush») ni reescribir toda la sección."
+    "explanation": "Tom notices that the figures in section 3 do not match what was agreed and asks Marta to check them. He does not ask her to send it now (“no rush”) or to rewrite the whole section."
   },
   {
     "id": "r-short-mc-0003",
@@ -39,7 +39,7 @@
       "The terms of service changes have been cancelled for annual subscribers."
     ],
     "answer": 1,
-    "explanation": "«Will continue to be honoured at their original price until their renewal date» significa que el precio antiguo se mantiene hasta la renovación. «Notwithstanding» (a pesar de) indica que los cambios siguen en pie: no se cancelan."
+    "explanation": "“Will continue to be honoured at their original price until their renewal date” means the old price stays until renewal. “Notwithstanding” (despite) shows the changes still go ahead: they are not cancelled."
   },
   {
     "id": "r-short-mc-0004",
@@ -53,7 +53,7 @@
       "You will pay a small fine for each day a book is late."
     ],
     "answer": 0,
-    "explanation": "Se puede renovar hasta tres veces salvo que otro lector lo haya reservado. No hay renovaciones ilimitadas y no se habla de multa diaria, sino de pagar el coste completo pasadas dos semanas."
+    "explanation": "You can renew up to three times unless another reader has reserved the item. Renewals are not unlimited, and there is no daily fine: you pay the full cost after two weeks."
   },
   {
     "id": "r-short-mc-0005",
@@ -67,7 +67,7 @@
       "The plumber will need the whole of Saturday to do the job."
     ],
     "answer": 1,
-    "explanation": "Anna estará fuera y pide a Sam que haya alguien en casa para abrir al fontanero el sábado por la mañana. El trabajo durará solo una hora."
+    "explanation": "Anna will be away and asks Sam to make sure someone is at home to let the plumber in on Saturday morning. The job will only take an hour."
   },
   {
     "id": "r-short-mc-0006",
@@ -81,7 +81,7 @@
       "An alternative to a card refund is available in some cases."
     ],
     "answer": 2,
-    "explanation": "Si la tarjeta original ha caducado o se ha cancelado, ofrecen un vale (credit note) como alternativa. No se queda sin nada ni se devuelve en efectivo."
+    "explanation": "If the original card has expired or been cancelled, they offer a credit note instead. The customer is not left with nothing, and there is no cash refund."
   },
   {
     "id": "r-short-mc-0007",
@@ -95,7 +95,7 @@
       "Priya will now be responsible for running the meeting."
     ],
     "answer": 0,
-    "explanation": "«Every other Monday» (cada dos lunes) significa menos frecuencia y «capped at 30 minutes» limita la duración. El orden del día se envía antes, y Priya solo recibe propuestas; no dice que dirija la reunión."
+    "explanation": "“Every other Monday” means less often, and “capped at 30 minutes” limits the length. The agenda is sent beforehand, and Priya only collects proposals; the text does not say she chairs the meeting."
   },
   {
     "id": "r-short-mc-0008",
@@ -109,7 +109,7 @@
       "Mr Hughes has already paid and will receive a refund."
     ],
     "answer": 1,
-    "explanation": "El pedido queda en espera y se enviará cuando llegue el stock; no se cobrará hasta entonces. No tiene que volver a pedirlo y no ha pagado todavía."
+    "explanation": "The order is on hold and will be sent when stock arrives; there is no charge until then. The customer does not need to reorder and has not paid yet."
   },
   {
     "id": "r-short-mc-0009",
@@ -124,7 +124,7 @@
       "The original arrangements should be kept for now."
     ],
     "answer": 2,
-    "explanation": "Mark pide no cancelar la sala porque aún hay una pequeña posibilidad de firmar en la fecha prevista. No es seguro que sea el 20 y el retraso, de hecho, les viene bien («suits us»)."
+    "explanation": "Mark asks them not to cancel the room because there is still a small chance of signing on the planned date. The 20th is not certain, and the delay actually “suits us”."
   },
   {
     "id": "r-short-mc-0010",
@@ -138,7 +138,7 @@
       "Guests are charged a fee for using the reception safe."
     ],
     "answer": 0,
-    "explanation": "«Accepts no liability» significa que el hotel no responde por objetos dejados en la habitación: es riesgo del cliente. Depositarlos en recepción es una opción («may»), no una obligación, y no se menciona ninguna tarifa."
+    "explanation": "“Accepts no liability” means the hotel is not responsible for items left in the room: guests leave them at their own risk. Leaving them at reception is optional (“may”), not compulsory, and no fee is mentioned."
   },
   {
     "id": "r-short-mc-0011",
@@ -152,7 +152,7 @@
       "Ben wants the commercial team to renegotiate the whole contract."
     ],
     "answer": 1,
-    "explanation": "Ben preferiría esperar a que acoten la cláusula de limitación de responsabilidad, salvo que el equipo comercial tenga mucha prisa por cerrar. No acepta todo ni pide renegociar todo el contrato."
+    "explanation": "Ben would rather wait until the limitation of liability clause is narrowed, unless the sales team is in a real hurry to close. He neither accepts everything nor asks to renegotiate the whole contract."
   },
   {
     "id": "r-short-mc-0012",
@@ -166,7 +166,7 @@
       "Applicants should contact the employer after four weeks."
     ],
     "answer": 1,
-    "explanation": "Si no tienes noticias en cuatro semanas, debes entender que no has sido seleccionado: solo contactan a los preseleccionados. No dan explicaciones a los demás ni piden que se les llame."
+    "explanation": "If you hear nothing within four weeks, you should assume you have not been selected: they only contact shortlisted candidates. They give no feedback to the others and do not ask anyone to call."
   },
   {
     "id": "r-short-mc-0013",
@@ -181,7 +181,7 @@
       "Shareholders must send their votes to the company secretary."
     ],
     "answer": 1,
-    "explanation": "Los formularios de representación recibidos fuera de plazo «will be disregarded» (no se tendrán en cuenta). Se puede votar por medio de representante, y lo que se envía es el formulario, no el voto."
+    "explanation": "Proxy forms received after the deadline “will be disregarded” (ignored). You can vote by proxy, and what you send is the form, not the vote itself."
   },
   {
     "id": "r-short-mc-0014",
@@ -195,7 +195,7 @@
       "H. believes the due diligence will cause the deadline to be missed."
     ],
     "answer": 1,
-    "explanation": "H. acepta el argumento sobre el calendario («I take your point»), pero prefiere hablar de fecha objetivo y no de plazo cerrado hasta ver los resultados de la due diligence. No rechaza el calendario ni predice un retraso."
+    "explanation": "H. accepts the point about timing (“I take your point”) but prefers to call it a target date rather than a fixed deadline until the due diligence results are in. H. neither rejects the timetable nor predicts a delay."
   },
   {
     "id": "r-short-mc-0015",
@@ -209,7 +209,7 @@
       "Readers are advised not to take any action concerning legal matters."
     ],
     "answer": 1,
-    "explanation": "Es un aviso legal: la información es orientativa y hay que pedir asesoramiento adaptado al caso antes de actuar (o dejar de actuar) basándose en ella. No garantiza exactitud ni desaconseja actuar en general."
+    "explanation": "This is a disclaimer: the information is general guidance, and you should get advice tailored to your case before acting (or not acting) on it. It does not guarantee accuracy or advise against acting in general."
   },
   {
     "id": "r-short-mc-0016",
@@ -223,7 +223,7 @@
       "The visit will go ahead unless the tenant says otherwise."
     ],
     "answer": 2,
-    "explanation": "Si no avisan antes del martes, entrarán con su llave: la visita se hace salvo que el inquilino diga lo contrario. No hace falta confirmar ni estar en casa."
+    "explanation": "Unless the tenant says otherwise before Tuesday, they will let themselves in with their key: the visit goes ahead by default. There is no need to confirm or to be at home."
   },
   {
     "id": "r-short-mc-0017",
@@ -237,7 +237,7 @@
       "The café in the lobby will only open in the afternoons."
     ],
     "answer": 1,
-    "explanation": "La cantina sigue sirviendo comida caliente a mediodía; solo cierra antes, y para comer más tarde hay que ir a la cafetería del vestíbulo."
+    "explanation": "The canteen still serves hot food at lunchtime; it just closes earlier. For a later meal you have to go to the café in the lobby."
   },
   {
     "id": "r-short-mc-0018",
@@ -251,7 +251,7 @@
       "The agreement applies only in cases of fraud or personal injury."
     ],
     "answer": 0,
-    "explanation": "La cláusula dice que el contrato NO puede excluir ni limitar la responsabilidad por muerte, lesiones por negligencia o fraude. «Shall operate to» = tendrá el efecto de."
+    "explanation": "The clause says the contract can NOT exclude or limit liability for death, personal injury caused by negligence, or fraud. “Shall operate to” means “will have the effect of”."
   },
   {
     "id": "r-short-mc-0019",
@@ -265,7 +265,7 @@
       "The reviewer respected the writing but was not emotionally affected."
     ],
     "answer": 2,
-    "explanation": "«For all its elegance» = pese a su elegancia; admira la técnica («craftsmanship») pero se queda «unmoved», sin emocionarse."
+    "explanation": "“For all its elegance” means “despite its elegance”. The reviewer admires the “craftsmanship” but is left “unmoved”: it does not touch them emotionally."
   },
   {
     "id": "r-short-mc-0020",
@@ -279,6 +279,6 @@
       "The call has been postponed until later in the day."
     ],
     "answer": 0,
-    "explanation": "«Kick things off» = empezar la reunión; «go through the figures» = repasar las cifras. «Moved forward» significa adelantar, no retrasar; la invitación ya está actualizada."
+    "explanation": "“Kick things off” means start the meeting; “go through the figures” means review the numbers. “Moved forward” means brought earlier, not postponed, and the invitation has already been updated."
   }
 ]
