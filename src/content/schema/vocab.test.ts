@@ -56,12 +56,14 @@ describe("vocabEntrySchema", () => {
   });
 
   it("rejects a legal entry without spanishLaw", () => {
-    const { spanishLaw: _, ...rest } = base;
+    const rest: Record<string, unknown> = { ...base };
+    delete rest.spanishLaw;
     expect(vocabEntrySchema.safeParse(rest).success).toBe(false);
   });
 
   it("rejects a legal entry without legalArea", () => {
-    const { legalArea: _, ...rest } = base;
+    const rest: Record<string, unknown> = { ...base };
+    delete rest.legalArea;
     expect(vocabEntrySchema.safeParse(rest).success).toBe(false);
   });
 
@@ -74,7 +76,8 @@ describe("vocabEntrySchema", () => {
   });
 
   it("requires misuse", () => {
-    const { misuse: _, ...rest } = base;
+    const rest: Record<string, unknown> = { ...base };
+    delete rest.misuse;
     expect(vocabEntrySchema.safeParse(rest).success).toBe(false);
   });
 });
