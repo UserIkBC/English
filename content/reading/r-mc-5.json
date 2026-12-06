@@ -16,7 +16,7 @@
           "Keep it exactly as it was."
         ],
         "answer": 1,
-        "explanation": "«Everyone expected her to modernise it»."
+        "explanation": "“Everyone expected her to modernise it.”"
       },
       {
         "prompt": "Why had Anna's grandfather started buying frozen bread?",
@@ -27,7 +27,7 @@
           "The bakery was too small."
         ],
         "answer": 2,
-        "explanation": "«Because it was cheaper»."
+        "explanation": "“Because it was cheaper.”"
       },
       {
         "prompt": "According to the third paragraph, the bakery became successful mainly because",
@@ -38,7 +38,7 @@
           "Anna started selling tea and cakes."
         ],
         "answer": 1,
-        "explanation": "El éxito vino de la conversación: las mesas y el té gratis la convirtieron en un punto de encuentro."
+        "explanation": "Success came from conversation: the tables and free tea turned the place into a meeting point."
       },
       {
         "prompt": "Why has Anna refused to open a second shop?",
@@ -49,7 +49,7 @@
           "She does not like the nearby city."
         ],
         "answer": 2,
-        "explanation": "Tendría que gestionar personas en lugar de hornear y perdería lo que hace funcionar el negocio."
+        "explanation": "She would have to manage people instead of baking, and she would lose what makes the business work."
       },
       {
         "prompt": "What does Anna say about her job in London?",
@@ -60,7 +60,7 @@
           "It paid much better than the bakery."
         ],
         "answer": 1,
-        "explanation": "«I never knew who I was doing it for»: no sentía conexión con aquellos para quienes trabajaba."
+        "explanation": "“I never knew who I was doing it for”: she felt no connection with the people she worked for."
       }
     ]
   },
@@ -81,7 +81,7 @@
           "Its staff had been punished for missing targets."
         ],
         "answer": 1,
-        "explanation": "Los pacientes se quedaban en ambulancias fuera para que el reloj no empezara: un método engañoso."
+        "explanation": "Patients were kept in ambulances outside so the clock would not start: a misleading trick."
       },
       {
         "prompt": "In the second paragraph, the writer argues that the main problem with targets is that",
@@ -92,7 +92,7 @@
           "they are designed by people with no practical experience."
         ],
         "answer": 2,
-        "explanation": "La gente es ingeniosa para alcanzar el número, no para perseguir el objetivo que representa."
+        "explanation": "People are clever at hitting the number, not at pursuing the goal it stands for."
       },
       {
         "prompt": "What is the writer's view of measurement in the third paragraph?",
@@ -103,7 +103,7 @@
           "It has been largely discredited."
         ],
         "answer": 0,
-        "explanation": "«Using figures as a guide rather than a verdict»: necesaria, pero no definitiva."
+        "explanation": "“Using figures as a guide rather than a verdict”: measurement is necessary, but not final."
       },
       {
         "prompt": "According to the fourth paragraph, increasing the number of targets",
@@ -114,7 +114,7 @@
           "has been widely successful."
         ],
         "answer": 1,
-        "explanation": "«This tends to produce a different kind of distortion»."
+        "explanation": "“This tends to produce a different kind of distortion.”"
       },
       {
         "prompt": "What does the writer recommend in the final paragraph?",
@@ -125,7 +125,7 @@
           "Abolishing targets in public services."
         ],
         "answer": 2,
-        "explanation": "Recomienda desconfiar de las mejoras llamativas e ir a comprobarlas en persona."
+        "explanation": "The writer recommends being suspicious of striking improvements and checking them in person."
       }
     ]
   },
@@ -146,7 +146,7 @@
           "the sentence should be left untranslated."
         ],
         "answer": 1,
-        "explanation": "«Whichever path is taken, something will be lost»."
+        "explanation": "“Whichever path is taken, something will be lost.”"
       },
       {
         "prompt": "What point does the writer make with the image of 'redrawing a map'?",
@@ -157,7 +157,7 @@
           "Translators often change the meaning of texts."
         ],
         "answer": 1,
-        "explanation": "Las lenguas no solo etiquetan la misma realidad: la dividen de forma distinta."
+        "explanation": "Languages do not just label the same reality: they divide it up differently."
       },
       {
         "prompt": "The example of 'consideration' is used to show that",
@@ -168,7 +168,7 @@
           "legal translators should avoid technical vocabulary."
         ],
         "answer": 1,
-        "explanation": "«A literal rendering may be not merely unhelpful but actively misleading»."
+        "explanation": "“A literal rendering may be not merely unhelpful but actively misleading.”"
       },
       {
         "prompt": "Why does the writer consider fluency in machine translation potentially dangerous?",
@@ -179,7 +179,7 @@
           "It changes the style of the original."
         ],
         "answer": 1,
-        "explanation": "Una traducción fluida no da motivos para sospechar que algo va mal: oculta los errores."
+        "explanation": "A fluent translation gives no reason to suspect anything is wrong: it hides the errors."
       },
       {
         "prompt": "What concern does the writer express in the final paragraph?",
@@ -190,7 +190,7 @@
           "Routine translation work is becoming less accurate."
         ],
         "answer": 2,
-        "explanation": "Le preocupa que quienes encargan traducciones crean que el trabajo rutinario es todo lo que hay."
+        "explanation": "The writer worries that people who commission translations will believe routine work is all there is."
       }
     ]
   },
@@ -211,7 +211,7 @@
           "She was too busy with her job."
         ],
         "answer": 0,
-        "explanation": "Vivía en la ciudad, con autobuses cada cinco minutos, y el coche le parecía un lujo caro: no lo necesitaba."
+        "explanation": "She lived in the city, with buses every five minutes, and saw a car as an expensive luxury: she did not need one."
       },
       {
         "prompt": "How did the writer feel before her first lesson?",
@@ -222,7 +222,7 @@
           "Worried about how much it would cost."
         ],
         "answer": 1,
-        "explanation": "Estaba muy nerviosa y pensaba que el instructor, mucho más joven, la vería como una tonta."
+        "explanation": "She was very nervous and thought the much younger instructor would see her as foolish."
       },
       {
         "prompt": "What did Dave say about older learners?",
@@ -233,7 +233,7 @@
           "They find it hard to pass the test first time."
         ],
         "answer": 0,
-        "explanation": "Dijo que algunos de sus mejores alumnos eran mayores porque eran más prudentes que los adolescentes."
+        "explanation": "He said some of his best students were older because they were more careful than teenagers."
       },
       {
         "prompt": "Why did the writer fail her first test?",
@@ -244,7 +244,7 @@
           "She stalled the car several times."
         ],
         "answer": 2,
-        "explanation": "Suspendió por conducir demasiado despacio en una carretera principal. Lo del semáforo verde pasó durante las clases, no en el examen."
+        "explanation": "She failed for driving too slowly on a main road. The green light incident happened during lessons, not in the test."
       },
       {
         "prompt": "What is the writer's main message?",
@@ -255,7 +255,7 @@
           "It is better to fail a test than to pass it too easily."
         ],
         "answer": 2,
-        "explanation": "Su consejo final: si crees que eres demasiado mayor para aprender algo, deja de pensarlo y apúntate a la primera clase."
+        "explanation": "Her final advice: if you think you are too old to learn something, stop thinking it and sign up for the first lesson."
       }
     ]
   },
@@ -276,7 +276,7 @@
           "She wanted to sell her old tools."
         ],
         "answer": 0,
-        "explanation": "Le parecía absurdo que sus vecinos compraran herramientas caras para trabajos de una tarde, cuando un taladro se usa muy poco."
+        "explanation": "He found it absurd that his neighbours bought expensive tools for one afternoon's work, when a drill is hardly ever used."
       },
       {
         "prompt": "How did Margaret get the tools for the library?",
@@ -287,7 +287,7 @@
           "A local shop gave them to her."
         ],
         "answer": 2,
-        "explanation": "Puso un anuncio en el periódico local pidiendo herramientas que la gente ya no necesitara y reunió más de trescientas."
+        "explanation": "He put an advert in the local paper asking for tools people no longer needed and collected more than three hundred."
       },
       {
         "prompt": "What can members do?",
@@ -298,7 +298,7 @@
           "Take free classes on Saturday mornings."
         ],
         "answer": 3,
-        "explanation": "Algunos voluntarios dan clases gratuitas los sábados por la mañana. El préstamo es de tres objetos como máximo, una semana, y la cuota es de veinte libras al año."
+        "explanation": "Some volunteers give free classes on Saturday mornings. Loans are limited to three items for one week, and membership costs twenty pounds a year."
       },
       {
         "prompt": "What problem did the library have in its first year?",
@@ -309,7 +309,7 @@
           "Not enough people became members."
         ],
         "answer": 0,
-        "explanation": "Varias herramientas se devolvieron rotas y algunas nunca se devolvieron."
+        "explanation": "Several tools came back broken and some never came back at all."
       },
       {
         "prompt": "What does Margaret say about starting a tool library?",
@@ -320,7 +320,7 @@
           "It only works in small towns."
         ],
         "answer": 0,
-        "explanation": "«You don't need a lot of money»: basta con un local, herramientas y algunos voluntarios."
+        "explanation": "“You don't need a lot of money”: a room, some tools and a few volunteers are enough."
       }
     ]
   },
@@ -341,7 +341,7 @@
           "She felt she was using it in a way she could not control."
         ],
         "answer": 3,
-        "explanation": "Sentía que el móvil la controlaba a ella: lo cogía para mirar el tiempo y acababa viendo vídeos durante cuarenta minutos."
+        "explanation": "She felt the phone was controlling her: she picked it up to check the weather and ended up watching videos for forty minutes."
       },
       {
         "prompt": "What does the writer say about the first two weeks?",
@@ -352,7 +352,7 @@
           "Her friends stopped inviting her out."
         ],
         "answer": 2,
-        "explanation": "«More than once I came close to giving up»: estuvo a punto de rendirse varias veces."
+        "explanation": "“More than once I came close to giving up”: she nearly gave up several times."
       },
       {
         "prompt": "What change surprised the writer most?",
@@ -363,7 +363,7 @@
           "She began reading books again."
         ],
         "answer": 1,
-        "explanation": "«Most surprisingly, my sleep improved dramatically»: lo que más le sorprendió fue dormir mucho mejor."
+        "explanation": "“Most surprisingly, my sleep improved dramatically”: what surprised her most was sleeping much better."
       },
       {
         "prompt": "How have the writer's friends reacted?",
@@ -374,7 +374,7 @@
           "Most of them have followed her example."
         ],
         "answer": 1,
-        "explanation": "Algunos se molestaron al principio porque dejó los chats de grupo, pero la mayoría ahora le escriben por separado."
+        "explanation": "Some friends were annoyed at first because she left the group chats, but most now message her individually."
       },
       {
         "prompt": "What does the writer recommend in the final paragraph?",
@@ -385,7 +385,7 @@
           "That parents should limit their children's phone use."
         ],
         "answer": 0,
-        "explanation": "No pide que todos hagan lo mismo, sino que quien se sienta igual pruebe ciertos límites, como desactivar notificaciones."
+        "explanation": "She does not ask everyone to do the same; she suggests that anyone who feels the same should try some limits, such as turning off notifications."
       }
     ]
   },
@@ -406,7 +406,7 @@
           "Employers have always encouraged them."
         ],
         "answer": 2,
-        "explanation": "Antes se hacía a escondidas («quietly, without the boss finding out»); ahora la gente presume de ello."
+        "explanation": "It used to be done in secret (“quietly, without the boss finding out”); now people boast about it."
       },
       {
         "prompt": "What does Lucy value most about her furniture business?",
@@ -417,7 +417,7 @@
           "The chance to work as part of a team."
         ],
         "answer": 0,
-        "explanation": "Lo describe como la parte de la semana que es realmente suya: en el taller todas las decisiones son suyas."
+        "explanation": "He describes it as the part of the week that is truly his: in the workshop every decision is his own."
       },
       {
         "prompt": "Why do some employers support side hustles?",
@@ -428,7 +428,7 @@
           "Staff are required to declare them."
         ],
         "answer": 0,
-        "explanation": "Algunos creen que quienes llevan un pequeño negocio aportan habilidades útiles a la oficina, como marketing o atención al cliente."
+        "explanation": "Some believe people who run a small business bring useful skills to the office, such as marketing or customer service."
       },
       {
         "prompt": "What risk does the writer mention?",
@@ -439,7 +439,7 @@
           "Losing one's main job."
         ],
         "answer": 1,
-        "explanation": "Hay que declarar los ingresos y algunos solo lo descubren al recibir una factura de Hacienda inesperada."
+        "explanation": "The income must be declared, and some people only find out when they get an unexpected tax bill."
       },
       {
         "prompt": "What is the point of the final paragraph?",
@@ -450,7 +450,7 @@
           "Very few side hustles grow into a person's main work."
         ],
         "answer": 3,
-        "explanation": "Solo una pequeña minoría convierte su actividad paralela en un negocio a tiempo completo; para la mayoría sigue siendo algo secundario."
+        "explanation": "Only a small minority turn their side activity into a full-time business; for most it stays secondary."
       }
     ]
   },
@@ -471,7 +471,7 @@
           "She was pleased to be given responsibility so early."
         ],
         "answer": 0,
-        "explanation": "Se preguntaba si para eso había estudiado: le parecían tareas por debajo de su formación."
+        "explanation": "She wondered whether that was what she had studied for: the tasks seemed beneath her training."
       },
       {
         "prompt": "What did the writer learn from checking documents?",
@@ -482,7 +482,7 @@
           "How to work faster than other trainees."
         ],
         "answer": 0,
-        "explanation": "Aprendió, entre otras cosas, «how easily a small error can create a large problem»."
+        "explanation": "Among other things, she learnt “how easily a small error can create a large problem”."
       },
       {
         "prompt": "Why did the writer avoid asking questions at first?",
@@ -493,7 +493,7 @@
           "She was afraid of appearing less capable."
         ],
         "answer": 3,
-        "explanation": "Pensaba que preguntar la haría parecer lenta, así que intentaba resolverlo todo sola."
+        "explanation": "She thought asking questions would make her look slow, so she tried to solve everything alone."
       },
       {
         "prompt": "What misunderstanding does the writer describe in the fourth paragraph?",
@@ -504,7 +504,7 @@
           "She thought some tasks were less urgent than they were."
         ],
         "answer": 3,
-        "explanation": "Interpretaba «when you have a moment» como poco prioritario, cuando en realidad significaba «antes de que acabe el día»."
+        "explanation": "She read “when you have a moment” as low priority, when it actually meant “before the end of the day”."
       },
       {
         "prompt": "What is the writer's view now?",
@@ -515,7 +515,7 @@
           "Her studies were more useful than she had thought."
         ],
         "answer": 2,
-        "explanation": "En derecho los detalles no están separados del trabajo de verdad: muchas veces son el trabajo de verdad."
+        "explanation": "In law, details are not separate from the real work: very often they are the real work."
       }
     ]
   },
@@ -537,7 +537,7 @@
           "It is the main reason high streets are struggling."
         ],
         "answer": 2,
-        "explanation": "Es «part of the story» pero «far from the whole picture»: también influyen los centros comerciales y la mala gestión."
+        "explanation": "It is “part of the story” but “far from the whole picture”: shopping centres and poor management also play a part."
       },
       {
         "prompt": "What does Adeyemi say about landlords?",
@@ -548,7 +548,7 @@
           "They have sold their properties to councils."
         ],
         "answer": 2,
-        "explanation": "Muchos propietarios preferían dejar los locales vacíos antes que bajar el alquiler."
+        "explanation": "Many landlords preferred to leave shops empty rather than lower the rent."
       },
       {
         "prompt": "Why does the writer mention the town in the Midlands?",
@@ -559,7 +559,7 @@
           "To compare it with towns that are doing badly."
         ],
         "answer": 2,
-        "explanation": "Es el ejemplo de un pueblo que ha dado otros usos a su centro (biblioteca, centro de salud, cine) y ha aumentado la afluencia."
+        "explanation": "It is the example of a town that has given its centre other uses (a library, a health centre, a cinema) and has increased footfall."
       },
       {
         "prompt": "What does Adeyemi mean by 'a shopping facility'?",
@@ -570,7 +570,7 @@
           "A street with too many cafés and restaurants."
         ],
         "answer": 0,
-        "explanation": "Una calle que se vacía a las cinco y media no es una comunidad: es solo un lugar al que se va a comprar."
+        "explanation": "A street that empties at half past five is not a community: it is just a place where you go shopping."
       },
       {
         "prompt": "What concern do some shopkeepers have?",
@@ -581,7 +581,7 @@
           "New flats will make the town centre too noisy."
         ],
         "answer": 1,
-        "explanation": "Temen que, si los locales se convierten en viviendas, los nuevos negocios no encuentren dónde instalarse cuando mejore la economía."
+        "explanation": "They fear that if shops are turned into homes, new businesses will have nowhere to set up when the economy improves."
       }
     ]
   },
@@ -602,7 +602,7 @@
           "The importance of heads of terms is often underestimated."
         ],
         "answer": 3,
-        "explanation": "Se suelen tratar como un trámite («administrative afterthought»), pero para el autor son de lo más trascendental de toda la operación."
+        "explanation": "They are usually treated as an “administrative afterthought”, but for the writer they are among the most important parts of the whole deal."
       },
       {
         "prompt": "What does the writer mean by 'gravitational pull'?",
@@ -613,7 +613,7 @@
           "Heads of terms make the parties more likely to agree quickly."
         ],
         "answer": 2,
-        "explanation": "Aunque no sean vinculantes, apartarse de ellas se percibe como renegociar, lo que tiene un coste: en la práctica cuesta alejarse de lo firmado."
+        "explanation": "Although they are not binding, moving away from them is seen as renegotiating, which has a cost: in practice it is hard to depart from what was signed."
       },
       {
         "prompt": "According to the writer, how does leverage usually change during a deal?",
@@ -624,7 +624,7 @@
           "It remains equal if the heads of terms are signed."
         ],
         "answer": 1,
-        "explanation": "La capacidad de presión se desplaza hacia el comprador a medida que el vendedor se compromete emocional y económicamente con el cierre."
+        "explanation": "Bargaining power shifts towards the buyer as the seller becomes emotionally and financially committed to closing."
       },
       {
         "prompt": "What advice does the writer give to sellers' lawyers?",
@@ -635,7 +635,7 @@
           "Draft the heads of terms as a full contract."
         ],
         "answer": 1,
-        "explanation": "La clave es identificar los pocos puntos que probablemente causarán conflicto y fijarlos cuando el entusiasmo es máximo, sin convertir el documento en un contrato."
+        "explanation": "The key is to identify the few points likely to cause conflict and fix them while enthusiasm is at its peak, without turning the document into a contract."
       },
       {
         "prompt": "What is the writer's attitude to buyers who prefer vague heads of terms?",
@@ -646,7 +646,7 @@
           "He believes it is unethical."
         ],
         "answer": 1,
-        "explanation": "«Whether that strategy is wise is another matter»: un vendedor que se siente emboscado puede abandonar la operación, lo que perjudica a todos."
+        "explanation": "“Whether that strategy is wise is another matter”: a seller who feels ambushed may walk away from the deal, which hurts everyone."
       }
     ]
   },
@@ -667,7 +667,7 @@
           "People are more easily bored than in the past."
         ],
         "answer": 1,
-        "explanation": "El móvil permite llenar cada segundo libre, así que esos momentos de aburrimiento casi han desaparecido."
+        "explanation": "The phone lets us fill every spare second, so those moments of boredom have almost disappeared."
       },
       {
         "prompt": "What is the psychologists' main argument about boredom?",
@@ -678,7 +678,7 @@
           "It is more pleasant than people assume."
         ],
         "answer": 0,
-        "explanation": "No dicen que sea agradable, sino útil: la mente poco estimulada divaga y crea conexiones inesperadas."
+        "explanation": "The researchers do not say it is pleasant, but useful: an understimulated mind wanders and makes unexpected connections."
       },
       {
         "prompt": "Why does the writer mention the telephone directory experiment?",
@@ -689,7 +689,7 @@
           "To show that dull tasks can boost creativity afterwards."
         ],
         "answer": 3,
-        "explanation": "Quienes acababan de hacer una tarea tediosa rindieron después mejor en pruebas de pensamiento creativo."
+        "explanation": "People who had just done a tedious task then did better on tests of creative thinking."
       },
       {
         "prompt": "In what sense is boredom compared to hunger?",
@@ -700,7 +700,7 @@
           "Both are physical sensations."
         ],
         "answer": 1,
-        "explanation": "Como el hambre o el cansancio, el aburrimiento es una señal de que algo no funciona y nos empuja a cambiar."
+        "explanation": "Like hunger or tiredness, boredom is a signal that something is not working, and it pushes us to change."
       },
       {
         "prompt": "What do the researchers recommend?",
@@ -711,7 +711,7 @@
           "Giving up smartphones completely."
         ],
         "answer": 0,
-        "explanation": "Proponen algo modesto: dedicar a veces unos minutos sin pantalla para ver qué hace la mente sola. No piden abandonar el móvil."
+        "explanation": "They suggest something modest: spending a few screen-free minutes now and then to see what the mind does on its own. They do not ask people to give up their phones."
       }
     ]
   },
@@ -732,7 +732,7 @@
           "People should copy fewer colleagues into emails."
         ],
         "answer": 1,
-        "explanation": "Habla del caso opuesto al típico: la cadena de correos que debería haber sido una reunión, porque un desacuerdo se enquista por email."
+        "explanation": "The writer describes the opposite of the usual case: the email chain that should have been a meeting, because a disagreement festers by email."
       },
       {
         "prompt": "According to Dr Marsh, what is the underlying problem?",
@@ -743,7 +743,7 @@
           "Organisations hold too many meetings."
         ],
         "answer": 2,
-        "explanation": "El problema no son las reuniones en sí, sino la falta de una regla clara sobre para qué sirven."
+        "explanation": "The problem is not meetings as such, but the lack of a clear rule about what they are for."
       },
       {
         "prompt": "Which of the following would Dr Marsh say should be discussed in a meeting?",
@@ -754,7 +754,7 @@
           "An update on the progress of a project."
         ],
         "answer": 0,
-        "explanation": "La información se escribe; las decisiones se hablan. Sopesar prioridades enfrentadas exige conversación en tiempo real."
+        "explanation": "Information should be written; decisions should be talked through. Weighing competing priorities needs real-time conversation."
       },
       {
         "prompt": "What does Dr Marsh mean by 'meeting creep'?",
@@ -765,7 +765,7 @@
           "Meetings being held without an agenda."
         ],
         "answer": 0,
-        "explanation": "Una reunión breve va sumando asistentes y puntos del orden del día hasta ocupar toda una mañana."
+        "explanation": "A short meeting keeps gaining attendees and agenda items until it fills a whole morning."
       },
       {
         "prompt": "How does Dr Marsh respond to the sceptics?",
@@ -776,7 +776,7 @@
           "She agrees that senior leaders must set an example."
         ],
         "answer": 3,
-        "explanation": "Acepta la objeción y dice que la cultura cambia desde arriba: si el director general cancela reuniones inútiles, los demás se sentirán autorizados."
+        "explanation": "The writer accepts the objection and says culture changes from the top: if the CEO cancels pointless meetings, others will feel allowed to do the same."
       }
     ]
   },
@@ -798,7 +798,7 @@
           "It is promoted by buyers to attract sellers."
         ],
         "answer": 0,
-        "explanation": "La imagen del momento triunfal choca con una realidad «considerably more complicated»."
+        "explanation": "The image of the triumphant moment clashes with a reality that is “considerably more complicated”."
       },
       {
         "prompt": "Why do buyers use earn-outs?",
@@ -809,7 +809,7 @@
           "To reduce the total price they pay."
         ],
         "answer": 0,
-        "explanation": "No quieren pagarlo todo por adelantado cuando el valor depende mucho del fundador, así que una parte se aplaza y se condiciona a objetivos."
+        "explanation": "Buyers do not want to pay everything upfront when the value depends heavily on the founder, so part of the price is deferred and tied to targets."
       },
       {
         "prompt": "What problem with earn-outs does the writer identify?",
@@ -820,7 +820,7 @@
           "Buyers often refuse to pay anything at all."
         ],
         "answer": 0,
-        "explanation": "El fundador dirige la empresa con reglas ajenas, objetivos que no fijó y decisiones que no siempre controla."
+        "explanation": "The founder runs the company under someone else's rules, with targets they did not set and decisions they do not always control."
       },
       {
         "prompt": "Why do some founders start new businesses soon after selling?",
@@ -831,7 +831,7 @@
           "They miss having a project that defines them."
         ],
         "answer": 3,
-        "explanation": "No siempre por tener una gran idea, sino porque no soportan no tener una: echan de menos esa identidad."
+        "explanation": "Not always because they have a great idea, but because they cannot bear not having one: they miss that identity."
       },
       {
         "prompt": "What does the final quotation suggest?",
@@ -842,7 +842,7 @@
           "Founders should negotiate a higher price."
         ],
         "answer": 2,
-        "explanation": "La pregunta no es solo qué vendes, sino qué harás contigo mismo el lunes por la mañana: hay que pensar en el después."
+        "explanation": "The question is not only what you are selling, but what you will do with yourself on Monday morning: you need to think about afterwards."
       }
     ]
   },
@@ -863,7 +863,7 @@
           "He accepts it without reservation."
         ],
         "answer": 2,
-        "explanation": "Parece evidente, pero el autor muestra cómo la medición puede corroer la actividad que pretende mejorar: lo matiza, no lo acepta sin más."
+        "explanation": "It seems obvious, but the writer shows how measurement can corrode the activity it is meant to improve: the idea is qualified, not simply accepted."
       },
       {
         "prompt": "How does the writer explain behaviour such as 'teaching to the test'?",
@@ -874,7 +874,7 @@
           "As the result of poor training."
         ],
         "answer": 1,
-        "explanation": "No es deshonestidad en sentido burdo, sino «the rational response of intelligent people to the incentives»."
+        "explanation": "It is not dishonesty in any crude sense, but “the rational response of intelligent people to the incentives”."
       },
       {
         "prompt": "What does the writer consider 'more insidious'?",
@@ -885,7 +885,7 @@
           "The cost of collecting statistics."
         ],
         "answer": 1,
-        "explanation": "Lo más dañino es que lo no medible (paciencia, tiempo explicando, criterio) queda marginado e invisible."
+        "explanation": "The most damaging effect is that what cannot be measured (patience, time spent explaining, judgement) is pushed aside and becomes invisible."
       },
       {
         "prompt": "What does 'Some eventually stop' refer to?",
@@ -896,7 +896,7 @@
           "Managers ceasing to use targets."
         ],
         "answer": 2,
-        "explanation": "Algunos profesionales acaban dejando de hacer esas tareas valiosas pero invisibles para la institución."
+        "explanation": "Some professionals end up giving up those valuable tasks that the institution cannot see."
       },
       {
         "prompt": "What does the writer recommend to those who design metrics?",
@@ -907,7 +907,7 @@
           "Introducing more targets to cover every activity."
         ],
         "answer": 0,
-        "explanation": "Antes de fijar un objetivo hay que preguntarse qué desincentivará en silencio, porque ahí suele estar el daño. No propone abandonar la medición."
+        "explanation": "Before setting a target, ask what it will quietly discourage, because that is usually where the damage lies. The writer does not propose abandoning measurement."
       }
     ]
   },
@@ -928,7 +928,7 @@
           "With complete indifference."
         ],
         "answer": 0,
-        "explanation": "«Translators, on the whole, are less enchanted»: miran estos artículos con escepticismo."
+        "explanation": "“Translators, on the whole, are less enchanted”: they view these articles with scepticism."
       },
       {
         "prompt": "What misconception do translators identify?",
@@ -939,7 +939,7 @@
           "That context is unimportant in translation."
         ],
         "answer": 0,
-        "explanation": "La idea de lo intraducible parte de creer que se traduce palabra por palabra, cuando la unidad de sentido es la frase o el texto."
+        "explanation": "The idea of the untranslatable assumes we translate word for word, when the unit of meaning is the sentence or the text."
       },
       {
         "prompt": "Why does the writer mention Schadenfreude?",
@@ -950,7 +950,7 @@
           "To show that a missing word does not mean a missing concept."
         ],
         "answer": 3,
-        "explanation": "Que el inglés no tenga una palabra no ha impedido entender perfectamente el sentimiento; de hecho, la han tomado prestada."
+        "explanation": "English having no word for it has not stopped people understanding the feeling perfectly; in fact, English has borrowed the word."
       },
       {
         "prompt": "What does the writer find 'faintly condescending'?",
@@ -961,7 +961,7 @@
           "The claim that languages shape attention."
         ],
         "answer": 2,
-        "explanation": "Es condescendiente suponer que un pueblo siente algo porque tiene una palabra para ello, y que los demás no lo conocen."
+        "explanation": "It is condescending to assume a people feels something because they have a word for it, and that others do not know the feeling."
       },
       {
         "prompt": "According to the final paragraph, what is truly difficult to translate?",
@@ -972,7 +972,7 @@
           "Features such as wordplay, rhythm and register."
         ],
         "answer": 3,
-        "explanation": "Lo que realmente se resiste es el juego de palabras, el ritmo, las asociaciones y el registro, no una palabra suelta."
+        "explanation": "What really resists translation is wordplay, rhythm, associations and register, not a single word."
       }
     ]
   },
@@ -992,7 +992,7 @@
           "Companies had to hire more staff."
         ],
         "answer": 0,
-        "explanation": "«On condition that they maintained their output»: debían mantener la producción."
+        "explanation": "“On condition that they maintained their output”: they had to keep productivity at the same level."
       },
       {
         "prompt": "What does the writer find most striking about the results?",
@@ -1002,7 +1002,7 @@
           "The fact that every company made the change permanent."
         ],
         "answer": 1,
-        "explanation": "«More striking were the effects on staff»: menos burnout, menos bajas y menos gente que se iba."
+        "explanation": "“More striking were the effects on staff”: less burnout, fewer sick days and fewer people leaving."
       },
       {
         "prompt": "How did most companies make the shorter week possible?",
@@ -1012,7 +1012,7 @@
           "By cutting unnecessary meetings and tasks."
         ],
         "answer": 2,
-        "explanation": "Revisaron el uso del tiempo: menos reuniones, periodos sin interrupciones y tareas suprimidas."
+        "explanation": "They reviewed how time was used: fewer meetings, periods without interruptions and tasks that were dropped."
       },
       {
         "prompt": "What criticism of the trial is mentioned?",
@@ -1022,7 +1022,7 @@
           "Customers complained about the service."
         ],
         "answer": 0,
-        "explanation": "Eran voluntarias, entusiastas y casi todas pequeñas empresas de oficina."
+        "explanation": "The companies were volunteers, enthusiastic, and almost all small office-based firms."
       },
       {
         "prompt": "What does the writer suggest in the final paragraph?",
@@ -1032,7 +1032,7 @@
           "The four-day week is still a fantasy."
         ],
         "answer": 1,
-        "explanation": "«Less a question of whether it can work than of where, and for whom.»"
+        "explanation": "“Less a question of whether it can work than of where, and for whom.”"
       }
     ]
   },
@@ -1052,7 +1052,7 @@
           "are mostly about astronomy."
         ],
         "answer": 0,
-        "explanation": "Algunas tareas solo piden un móvil y unos minutos; otras, semanas de atención."
+        "explanation": "Some tasks need only a phone and a few minutes; others need weeks of attention."
       },
       {
         "prompt": "Why are volunteers particularly useful to scientists?",
@@ -1062,7 +1062,7 @@
           "They work faster than professionals."
         ],
         "answer": 1,
-        "explanation": "Hay cantidades de datos que ningún equipo podría procesar solo."
+        "explanation": "There are amounts of data that no team could process alone."
       },
       {
         "prompt": "How do projects deal with the risk of errors?",
@@ -1072,7 +1072,7 @@
           "Answers from several volunteers are compared."
         ],
         "answer": 2,
-        "explanation": "La misma imagen la ven varios voluntarios y solo se acepta la respuesta mayoritaria."
+        "explanation": "Several volunteers see the same image, and only the majority answer is accepted."
       },
       {
         "prompt": "What have studies of volunteer data found?",
@@ -1082,7 +1082,7 @@
           "It is more accurate than experts’ work."
         ],
         "answer": 0,
-        "explanation": "«The differences [are] small»: las diferencias con los expertos son pequeñas."
+        "explanation": "“The differences [are] small”: volunteers' results differ only slightly from the experts'."
       },
       {
         "prompt": "What does the writer consider the most valuable effect of citizen science?",
@@ -1092,7 +1092,7 @@
           "Increasing the number of professional scientists."
         ],
         "answer": 1,
-        "explanation": "Los participantes ven la ciencia como un proceso del que pueden formar parte, algo valioso en tiempos de desconfianza."
+        "explanation": "Participants see science as a process they can be part of, which is valuable at a time of mistrust."
       }
     ]
   },
@@ -1112,7 +1112,7 @@
           "is rarely used in modern trials."
         ],
         "answer": 0,
-        "explanation": "Tiene muchísimo peso ante el jurado y, sin embargo, es de las pruebas menos fiables."
+        "explanation": "It carries enormous weight with juries, and yet it is one of the least reliable kinds of evidence."
       },
       {
         "prompt": "According to the second paragraph, why do witnesses make mistakes?",
@@ -1122,7 +1122,7 @@
           "They tend to forget details quickly."
         ],
         "answer": 1,
-        "explanation": "Cada recuerdo se reconstruye e incorpora detalles posteriores; el testigo no miente."
+        "explanation": "Each memory is rebuilt and absorbs later details; the witness is not lying."
       },
       {
         "prompt": "What does the third paragraph show?",
@@ -1132,7 +1132,7 @@
           "Mistaken identification has contributed to many wrongful convictions."
         ],
         "answer": 2,
-        "explanation": "Aparece en unas siete de cada diez condenas erróneas anuladas gracias al ADN."
+        "explanation": "It appears in about seven out of ten wrongful convictions overturned by DNA evidence."
       },
       {
         "prompt": "Why is a witness’s initial confidence recorded immediately?",
@@ -1142,7 +1142,7 @@
           "To allow the police to reject uncertain witnesses."
         ],
         "answer": 0,
-        "explanation": "«Before any feedback can inflate it»: para que nada la infle después."
+        "explanation": "“Before any feedback can inflate it”: so that nothing can boost the witness's confidence afterwards."
       },
       {
         "prompt": "What is the writer’s view in the final paragraph?",
@@ -1152,7 +1152,7 @@
           "Juries should be told to disbelieve witnesses."
         ],
         "answer": 1,
-        "explanation": "No se trata de elegir entre confiar o sospechar, sino de calibrar una cosa frente a la otra."
+        "explanation": "It is not a choice between trust and suspicion, but a matter of weighing one against the other."
       }
     ]
   },
@@ -1172,7 +1172,7 @@
           "A government programme for small towns."
         ],
         "answer": 0,
-        "explanation": "El alcalde se inspiró en la campaña Slow Food contra la comida rápida."
+        "explanation": "The mayor was inspired by the Slow Food campaign against fast food."
       },
       {
         "prompt": "Which criticism of the movement does the writer partly accept?",
@@ -1182,7 +1182,7 @@
           "It has spread to too many countries."
         ],
         "answer": 1,
-        "explanation": "«There is some justice in the charge»: muchos miembros ya eran pueblos prósperos y pintorescos."
+        "explanation": "“There is some justice in the charge”: many members were already prosperous, picturesque towns."
       },
       {
         "prompt": "According to the movement’s advocates, a slow city…",
@@ -1192,7 +1192,7 @@
           "chooses carefully which changes to accept."
         ],
         "answer": 2,
-        "explanation": "No rechaza el cambio: lo elige de forma deliberada."
+        "explanation": "The movement does not reject change: it chooses change deliberately."
       },
       {
         "prompt": "Which towns have been most successful, according to the writer?",
@@ -1202,7 +1202,7 @@
           "Those with the largest populations."
         ],
         "answer": 0,
-        "explanation": "Los que han conseguido que lo local «pague» (comida, turismo, artesanía)."
+        "explanation": "The towns that have made local things “pay” (food, tourism, crafts)."
       },
       {
         "prompt": "What does the writer see as the movement’s main achievement?",
@@ -1212,7 +1212,7 @@
           "It has stopped globalisation."
         ],
         "answer": 1,
-        "explanation": "Ha dado nombre a un malestar difuso y ha permitido debatirlo."
+        "explanation": "It has given a name to a vague unease and made it possible to debate it."
       }
     ]
   }

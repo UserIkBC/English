@@ -15,7 +15,7 @@
           "He wanted to teach children."
         ],
         "answer": 1,
-        "explanation": "El texto dice que fue porque su médico le dijo que hiciera más ejercicio."
+        "explanation": "The text says it was because his doctor told him to take more exercise."
       },
       {
         "prompt": "What is Peter going to do next?",
@@ -25,7 +25,7 @@
           "Start growing tomatoes at home."
         ],
         "answer": 0,
-        "explanation": "«Peter is now planning a similar course for adults»: adultos = «grown-ups»."
+        "explanation": "“Peter is now planning a similar course for adults”: adults = “grown-ups”."
       }
     ]
   },
@@ -46,7 +46,7 @@
           "It ignores the role of individuals."
         ],
         "answer": 1,
-        "explanation": "«Specialists may feel she occasionally overstates her case»: exagera a veces su tesis."
+        "explanation": "“Specialists may feel she occasionally overstates her case”: she sometimes exaggerates her argument."
       },
       {
         "prompt": "According to the reviewer, the book's greatest strength is",
@@ -57,7 +57,7 @@
           "its fast-moving detective plot."
         ],
         "answer": 2,
-        "explanation": "«Where the book really excels is in its portraits of… [people] who have been entirely forgotten»."
+        "explanation": "“Where the book really excels is in its portraits of… [people] who have been entirely forgotten.”"
       }
     ]
   },
@@ -78,7 +78,7 @@
           "has exaggerated the number of homes."
         ],
         "answer": 0,
-        "explanation": "«It rests on a curious reading of the council's own figures»: interpreta los datos de forma discutible."
+        "explanation": "“It rests on a curious reading of the council's own figures”: the writer thinks the data has been interpreted in a questionable way."
       },
       {
         "prompt": "What is the writer's main concern?",
@@ -89,7 +89,7 @@
           "The council's figures are out of date."
         ],
         "answer": 1,
-        "explanation": "La última frase lo resume: duda de que los residentes actuales se beneficien."
+        "explanation": "The last sentence sums it up: the writer doubts that current residents will benefit."
       }
     ]
   },
@@ -109,7 +109,7 @@
           "It wants to attract new members."
         ],
         "answer": 0,
-        "explanation": "Se cambia tras una encuesta en la que muchos socios dijeron que querían hacer ejercicio antes del trabajo."
+        "explanation": "The change follows a survey in which many members said they wanted to exercise before work."
       },
       {
         "prompt": "What does the text say about the early swimming sessions?",
@@ -119,7 +119,7 @@
           "They are for people who want to swim lengths."
         ],
         "answer": 2,
-        "explanation": "«Lane swimming only»: solo para nadar largos por calles. No hay actividades infantiles hasta las 9 y el cambio es entre semana."
+        "explanation": "“Lane swimming only”: the pool is just for swimming lengths. There are no children's activities until 9, and the change applies on weekdays."
       }
     ]
   },
@@ -139,7 +139,7 @@
           "Martin cannot afford to pay for the repair."
         ],
         "answer": 1,
-        "explanation": "El técnico ya vino, pero necesita una pieza que no llegará hasta finales de la semana que viene."
+        "explanation": "The engineer has already been, but needs a part that will not arrive until the end of next week."
       },
       {
         "prompt": "What is Martin offering to do?",
@@ -149,7 +149,7 @@
           "Let tenants move to a lower floor."
         ],
         "answer": 1,
-        "explanation": "Rebajará el alquiler de este mes a todos para compensar las molestias. No ofrece cambiar de piso ni pagar la compra."
+        "explanation": "The landlord will reduce everyone's rent this month to make up for the trouble. There is no offer to move flats or pay for shopping."
       }
     ]
   },
@@ -169,7 +169,7 @@
           "Members have preferred popular titles."
         ],
         "answer": 0,
-        "explanation": "Esperaba leer superventas, pero los libros desconocidos han generado las mejores discusiones."
+        "explanation": "The writer expected to read bestsellers, but the little-known books have produced the best discussions."
       },
       {
         "prompt": "What does the writer say about some quieter colleagues?",
@@ -179,7 +179,7 @@
           "They feel more valued at the book club."
         ],
         "answer": 2,
-        "explanation": "Quienes apenas hablan en reuniones participan mucho; una compañera dijo que era el único momento en que sentía que su opinión importaba."
+        "explanation": "People who hardly speak in meetings take an active part; one colleague said it was the only time she felt her opinion mattered."
       }
     ]
   },
@@ -199,7 +199,7 @@
           "They have injured several customers."
         ],
         "answer": 1,
-        "explanation": "El interruptor puede no apagarse cuando el agua ya ha hervido. Se dice expresamente que no ha habido heridos."
+        "explanation": "The switch may not turn off once the water has boiled. The notice says clearly that nobody has been hurt."
       },
       {
         "prompt": "What should customers with an affected kettle expect?",
@@ -209,7 +209,7 @@
           "To take the kettle back to the shop."
         ],
         "answer": 0,
-        "explanation": "Recibirán una tetera nueva gratis y una etiqueta prepagada para devolver la defectuosa por correo."
+        "explanation": "Customers will get a free new kettle and a prepaid label to send the faulty one back by post."
       }
     ]
   },
@@ -229,7 +229,7 @@
           "Every team must work in the office on the same two days."
         ],
         "answer": 1,
-        "explanation": "Hay que ir al menos dos días, y uno de ellos tiene que ser el miércoles. El resto lo decide cada equipo."
+        "explanation": "Staff must come in at least two days, and one of them has to be Wednesday. Each team decides the rest."
       },
       {
         "prompt": "What should staff who cannot follow the policy do?",
@@ -239,7 +239,7 @@
           "Wait until after the consultation."
         ],
         "answer": 0,
-        "explanation": "Deben hablar con Recursos Humanos, que estudiará cada caso. La consulta ya se ha hecho."
+        "explanation": "They should talk to HR, who will look at each case. The consultation has already taken place."
       }
     ]
   },
@@ -260,7 +260,7 @@
           "It is of a very high standard."
         ],
         "answer": 2,
-        "explanation": "Todo estaba cocinado con mucho cuidado y el cordero fue el mejor en años. Menciona que la carta es corta, pero no lo critica, y los precios le parecen razonables."
+        "explanation": "Everything was cooked with great care, and the lamb was the best in years. The reviewer mentions the short menu without criticising it and finds the prices reasonable."
       },
       {
         "prompt": "What is the reviewer's main criticism?",
@@ -270,7 +270,7 @@
           "The wine is of poor quality."
         ],
         "answer": 0,
-        "explanation": "«If I have one complaint, it's the noise»: su única queja real es el ruido. Del vino solo dice que faltan opciones baratas."
+        "explanation": "“If I have one complaint, it's the noise”: the noise is the only real complaint. About the wine, the reviewer only says there are few cheap options."
       }
     ]
   },
@@ -290,7 +290,7 @@
           "The warranties will be drafted before the disclosure letter arrives."
         ],
         "answer": 1,
-        "explanation": "Ha dicho que es posible, pero solo si el cliente envía la carta de revelación (disclosure letter) mañana antes del cierre."
+        "explanation": "It is possible, but only if the client sends the disclosure letter before close of business tomorrow."
       },
       {
         "prompt": "Why does the partner suggest starting on the completion mechanics?",
@@ -300,7 +300,7 @@
           "They are unlikely to be affected by the client's input."
         ],
         "answer": 2,
-        "explanation": "Son bastante estándar y no deberían depender de lo que diga el cliente, así que se pueden avanzar ya."
+        "explanation": "They are fairly standard and should not depend on what the client says, so work on them can start now."
       }
     ]
   },
@@ -320,7 +320,7 @@
           "What is allowed is not clearly defined."
         ],
         "answer": 2,
-        "explanation": "«The rules are vague»: no está claro qué se permite. Además, quienes hacen ruido ni siquiera saben que hacen algo mal, así que no es deliberado."
+        "explanation": "“The rules are vague”: it is not clear what is allowed. And the people making noise do not even know they are doing anything wrong, so it is not deliberate."
       },
       {
         "prompt": "How do most passengers react to noise in quiet carriages?",
@@ -330,7 +330,7 @@
           "They complain to the person making it."
         ],
         "answer": 1,
-        "explanation": "La mayoría prefiere aguantar antes que enfrentarse a un desconocido, y acaban «quietly seething» (rabiando en silencio)."
+        "explanation": "Most people would rather put up with it than confront a stranger, and they end up “quietly seething” (silently angry)."
       }
     ]
   },
@@ -350,7 +350,7 @@
           "To go ahead with the acquisition on a certain condition."
         ],
         "answer": 2,
-        "explanation": "Se acordó seguir adelante siempre que el contrato incluya una indemnidad específica por el litigio fiscal."
+        "explanation": "They agreed to go ahead as long as the contract includes a specific indemnity for the tax dispute."
       },
       {
         "prompt": "What was the Finance Director asked to do?",
@@ -360,7 +360,7 @@
           "Estimate the financial implications of the indemnity."
         ],
         "answer": 2,
-        "explanation": "Debe informar sobre el coste probable de la indemnidad antes de la próxima reunión."
+        "explanation": "He must report on the likely cost of the indemnity before the next meeting."
       }
     ]
   },
@@ -381,7 +381,7 @@
           "The mentor's advice on building contacts."
         ],
         "answer": 1,
-        "explanation": "Lo más útil fue tener a alguien veterano sin relación con sus evaluaciones; por eso podía ser sincero. Lo del networking era lo que temía, no lo que valoró."
+        "explanation": "The most useful thing was having someone senior with no role in his appraisals, so he could be honest. Networking was what he had feared, not what he valued."
       },
       {
         "prompt": "Why does the writer describe the result as a paradox?",
@@ -391,7 +391,7 @@
           "The writer's supervisor became more critical as a result."
         ],
         "answer": 0,
-        "explanation": "Reconocer errores y dudas, algo que en principio parece una debilidad, le hizo mejor profesional porque los problemas se resolvían a tiempo."
+        "explanation": "Admitting mistakes and doubts, which at first seems like a weakness, made him a better professional because problems were solved in time."
       }
     ]
   },
@@ -411,7 +411,7 @@
           "It is responsible for contracts becoming longer."
         ],
         "answer": 0,
-        "explanation": "«Won most of the arguments and lost … the battles»: ha convencido en teoría pero ha cambiado poco en la práctica. Los contratos se alargan por miedo al riesgo, no por la campaña."
+        "explanation": "“Won most of the arguments and lost … the battles”: the campaign has convinced people in theory but changed little in practice. Contracts get longer out of fear of risk, not because of the campaign."
       },
       {
         "prompt": "According to the writer, why do contracts keep growing?",
@@ -421,7 +421,7 @@
           "Clients demand more detailed protection."
         ],
         "answer": 0,
-        "explanation": "La razón es el riesgo, no la vanidad: nadie quiere ser el abogado que omitió la frase que habría ganado el pleito."
+        "explanation": "The reason is risk, not vanity: no lawyer wants to be the one who left out the sentence that would have won the case."
       }
     ]
   },
@@ -441,7 +441,7 @@
           "It is a form of mild illness."
         ],
         "answer": 0,
-        "explanation": "La nostalgia moderada refuerza la sensación de que la vida tiene sentido y continuidad, y aumenta el optimismo. Lo de enfermedad era la visión antigua."
+        "explanation": "Moderate nostalgia strengthens the sense that life has meaning and continuity, and it increases optimism. Seeing it as an illness was the old view."
       },
       {
         "prompt": "According to the writer, when does nostalgia become a problem?",
@@ -451,7 +451,7 @@
           "When people forget the difficulties of the past."
         ],
         "answer": 0,
-        "explanation": "El peligro no es mirar atrás, sino usar un pasado idealizado como vara de medir que el presente nunca puede alcanzar."
+        "explanation": "The danger is not looking back, but using an idealised past as a yardstick that the present can never match."
       }
     ]
   },
@@ -471,7 +471,7 @@
           "Staff stopped using email."
         ],
         "answer": 0,
-        "explanation": "La interacción cara a cara cayó, a veces hasta dos tercios, y aumentaron el email y la mensajería."
+        "explanation": "Face-to-face interaction fell, sometimes by as much as two thirds, while email and messaging increased."
       },
       {
         "prompt": "What is the writer’s conclusion?",
@@ -481,7 +481,7 @@
           "Headphones should be banned at work."
         ],
         "answer": 1,
-        "explanation": "No defiende los despachos privados; dice que se ha subestimado nuestra necesidad de controlar cuándo y con quién interactuamos."
+        "explanation": "The writer does not argue for private offices; the point is that we have underestimated our need to control when and with whom we interact."
       }
     ]
   },
@@ -501,7 +501,7 @@
           "not allowed in restaurants."
         ],
         "answer": 1,
-        "explanation": "«It functions as part of the worker’s wage»: forma parte del sueldo en la práctica."
+        "explanation": "“It functions as part of the worker’s wage”: in practice, it is part of the pay."
       },
       {
         "prompt": "What do economists say about tipping?",
@@ -511,7 +511,7 @@
           "It clearly improves the quality of service."
         ],
         "answer": 0,
-        "explanation": "El vínculo entre propina y calidad del servicio es débil: depende del hábito, el humor o el tiempo."
+        "explanation": "The link between tips and quality of service is weak: tipping depends on habit, mood or even the weather."
       }
     ]
   },
@@ -531,7 +531,7 @@
           "Lay readers actually prefer them."
         ],
         "answer": 1,
-        "explanation": "Han adquirido significados precisos por décadas de interpretación judicial; cambiarlas podría reabrir cuestiones ya resueltas."
+        "explanation": "These words have acquired precise meanings through decades of court interpretation; changing them could reopen questions that are already settled."
       },
       {
         "prompt": "What does the writer say about the plain-language movement?",
@@ -541,7 +541,7 @@
           "It has had no influence on lawyers."
         ],
         "answer": 0,
-        "explanation": "«Its target is not technical vocabulary as such, but the needless complexity that surrounds it.»"
+        "explanation": "“Its target is not technical vocabulary as such, but the needless complexity that surrounds it.”"
       }
     ]
   },
@@ -561,7 +561,7 @@
           "Completely dismissive."
         ],
         "answer": 1,
-        "explanation": "Reconoce «a kernel of wisdom» (algo de verdad), pero critica que sea un privilegio de quienes triunfaron después."
+        "explanation": "The writer accepts “a kernel of wisdom” in it but criticises it as a privilege of those who later succeeded."
       },
       {
         "prompt": "What point does the writer make in the last sentence?",
@@ -571,7 +571,7 @@
           "The failure stories we hear come mostly from people who later succeeded."
         ],
         "answer": 2,
-        "explanation": "Quienes fracasaron de verdad (deudas, carreras arruinadas) rara vez dan conferencias: hay un sesgo de supervivencia."
+        "explanation": "People who truly failed (debts, ruined careers) rarely give talks: there is survivorship bias."
       }
     ]
   },
@@ -591,7 +591,7 @@
           "They mainly serve children."
         ],
         "answer": 0,
-        "explanation": "Ahora son sitio de trabajo, acceso a internet, clubes de empleo, actividades infantiles… además de libros."
+        "explanation": "Libraries are now places to work, get online, attend job clubs and children's activities… as well as borrow books."
       },
       {
         "prompt": "What do supporters of libraries believe?",
@@ -601,7 +601,7 @@
           "Closing libraries may end up costing more."
         ],
         "answer": 2,
-        "explanation": "«A false economy» = un falso ahorro: sustituir sus servicios costaría mucho más."
+        "explanation": "“A false economy” is a saving that ends up costing more: replacing their services would be far more expensive."
       }
     ]
   }
