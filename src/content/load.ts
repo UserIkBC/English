@@ -69,3 +69,18 @@ export function getStory(id: string): StoryWithMinutes | undefined {
 }
 
 export { getVocab, getVocabEntry } from "./vocabData";
+
+import { writingPromptSchema, type WritingPart, type WritingPrompt } from "./schema/writing";
+import writing1 from "../../content/writing/part1.json";
+import writing2 from "../../content/writing/part2.json";
+
+const WRITING: WritingPrompt[] = z.array(writingPromptSchema).parse([...writing1, ...writing2]);
+
+/** Writing prompts, optionally of one part. */
+export function getWritingPrompts(part?: WritingPart): WritingPrompt[] {
+  return part ? WRITING.filter((p) => p.part === part) : WRITING;
+}
+
+export function getWritingPrompt(id: string): WritingPrompt | undefined {
+  return WRITING.find((p) => p.id === id);
+}

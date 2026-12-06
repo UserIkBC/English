@@ -1,4 +1,4 @@
-import { validateBank, validateStories, validateVocab } from "../src/content/validate";
+import { validateBank, validateStories, validateVocab, validateWriting } from "../src/content/validate";
 
 let failed = false;
 for (const section of ["reading", "listening"] as const) {
@@ -28,6 +28,13 @@ console.log(`\nVOCAB\n${vb.count} entries\n${fmt(vb.byCategory)}\n${fmt(vb.byLev
 const vocabProblems = [...vb.errors, ...vb.duplicateIds.map((d) => `duplicate id: ${d}`), ...vb.duplicateTerms.map((d) => `duplicate term: ${d}`)];
 if (vocabProblems.length) {
   console.error("\nProblems:\n" + vocabProblems.join("\n"));
+  failed = true;
+}
+const wr = validateWriting();
+console.log(`\nWRITING\nPart 1: ${wr.count[1]}  Part 2: ${wr.count[2]}`);
+const writingProblems = [...wr.errors, ...wr.duplicateIds.map((d) => `duplicate id: ${d}`)];
+if (writingProblems.length) {
+  console.error("\nProblems:\n" + writingProblems.join("\n"));
   failed = true;
 }
 if (failed) process.exit(1);

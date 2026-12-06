@@ -5,6 +5,7 @@ import { readingItemSchema, type Level } from "./schema/reading";
 import { listeningItemSchema } from "./schema/listening";
 import { storySchema } from "./schema/story";
 import { vocabEntrySchema } from "./schema/vocab";
+import { writingPromptSchema } from "./schema/writing";
 
 export type BankReport = {
   files: { type: string; count: number; levels: Partial<Record<Level, number>> }[];
@@ -142,6 +143,40 @@ export function validateVocab(root = path.join(process.cwd(), "content")): Vocab
       report.byCategory[e.category] = (report.byCategory[e.category] ?? 0) + 1;
       report.byLevel[e.level] = (report.byLevel[e.level] ?? 0) + 1;
       if (e.legalArea) report.byLegalArea[e.legalArea] = (report.byLegalArea[e.legalArea] ?? 0) + 1;
+    });
+  }
+  return report;
+}
+
+export type WritingReport = { count: Record<1 | 2, number>; errors: string[]; duplicateIds: string[] };
+
+/** Validates content/writing/*.json (each file an array of prompts). */
+export function validateWriting(root = path.join(process.cwd(), "content")): WritingReport {
+  const dir = path.join(root, "writing");
+  const report: WritingReport = { count: { 1: 0, 2: 0 }, errors: [], duplicateIds: [] };
+  const ids = new Set<string>();
+  for (const file of readdirSync(dir).filter((f) => f.endsWith(".json")).sort()) {
+    let raw: unknown;
+    try {
+      raw = JSON.parse(readFileSync(path.join(dir, file), "utf8"));
+    } catch (e) {
+      report.errors.push(`${file}: invalid JSON (${(e as Error).message})`);
+      continue;
+    }
+    if (!Array.isArray(raw)) {
+      report.errors.push(`${file}: must be an array`);
+      continue;
+    }
+    raw.forEach((x, i) => {
+      const parsed = writingPromptSchema.safeParse(x);
+      const id = (x as { id?: string })?.id ?? `#${i}`;
+      if (!parsed.success) {
+        report.errors.push(`${file} ${id}: ${parsed.error.issues.map((m) => `${m.path.join(".")}: ${m.message}`).join("; ")}`);
+        return;
+      }
+      if (ids.has(parsed.data.id)) report.duplicateIds.push(parsed.data.id);
+      ids.add(parsed.data.id);
+      report.count[parsed.data.part]++;
     });
   }
   return report;

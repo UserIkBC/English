@@ -1,0 +1,197 @@
+[
+  {
+    "id": "w1-team-away-day",
+    "part": 1,
+    "topic": "work",
+    "situation": "Your manager is organising a team away day and has asked everyone for ideas.",
+    "inputEmail": {
+      "from": "Laura, your manager",
+      "subject": "Team away day – your ideas?",
+      "body": "Hi,\n\nAs you know, we're planning a team away day next month. I'd really like everyone to have a say in it. Could you let me know what kind of activities you think would work best, where we could go, and whether there's anything we should avoid? I'd like to make it a day people actually enjoy.\n\nThanks,\nLaura"
+    },
+    "points": ["suggest one or two activities", "recommend a place to go", "mention something the team should avoid"],
+    "instruction": "Write an email to Laura. Write at least 50 words."
+  },
+  {
+    "id": "w1-language-course",
+    "part": 1,
+    "topic": "education",
+    "situation": "A friend is thinking about doing an intensive language course abroad and has asked for your advice.",
+    "inputEmail": {
+      "from": "Marco, a friend",
+      "subject": "Language course abroad?",
+      "body": "Hey!\n\nI'm thinking of spending a month abroad on an intensive English course this summer. You did something similar a couple of years ago, didn't you? Was it worth it? I'm not sure whether to stay with a host family or in a student residence, and I'm also a bit worried about the cost. Any advice?\n\nMarco"
+    },
+    "points": ["say whether your course was worth it", "advise him on where to stay", "suggest how he could keep costs down"],
+    "instruction": "Write an email to Marco. Write at least 50 words."
+  },
+  {
+    "id": "w1-new-app-feedback",
+    "part": 1,
+    "topic": "technology",
+    "situation": "Your company has introduced a new app for booking meeting rooms, and the IT department wants feedback.",
+    "inputEmail": {
+      "from": "IT Support Team",
+      "subject": "Room booking app – tell us what you think",
+      "body": "Dear colleague,\n\nYou've now been using the new room booking app for three weeks. We'd be grateful if you could tell us what you like about it, any problems you've had while using it, and one change that would make it more useful for you. Your comments will help us improve the next version.\n\nBest regards,\nIT Support Team"
+    },
+    "points": ["say what you like about the app", "describe a problem you have had", "suggest one improvement"],
+    "instruction": "Write an email to the IT Support Team. Write at least 50 words."
+  },
+  {
+    "id": "w1-neighbourhood-cleanup",
+    "part": 1,
+    "topic": "environment",
+    "situation": "A neighbour is organising a clean-up of the local park and has emailed everyone in your street.",
+    "inputEmail": {
+      "from": "Helen, a neighbour",
+      "subject": "Park clean-up on Saturday",
+      "body": "Hello everyone,\n\nThe park at the end of our street is in a terrible state, so I'm organising a clean-up next Saturday morning. Could you let me know if you can come, whether you could bring anything useful, and if you have any ideas for keeping the park clean after we've finished? Every bit of help counts!\n\nHelen"
+    },
+    "points": ["say whether you can come", "offer to bring something", "suggest a way to keep the park clean"],
+    "instruction": "Write an email to Helen. Write at least 50 words."
+  },
+  {
+    "id": "w1-gym-membership",
+    "part": 1,
+    "topic": "health",
+    "situation": "You recently joined a gym and the manager has sent a short survey by email.",
+    "inputEmail": {
+      "from": "Daniel, gym manager",
+      "subject": "How are you finding us?",
+      "body": "Hi,\n\nThanks for joining us last month. We'd love to hear how you're getting on. Which facilities or classes have you used most? Have you had any difficulties, for example with timetables or equipment? And is there anything new you would like us to offer next year?\n\nKind regards,\nDaniel"
+    },
+    "points": ["say what you have used most", "mention a difficulty you have had", "suggest something new the gym could offer"],
+    "instruction": "Write an email to Daniel. Write at least 50 words."
+  },
+  {
+    "id": "w1-weekend-visit",
+    "part": 1,
+    "topic": "travel",
+    "situation": "An English-speaking friend is coming to visit your city for a weekend.",
+    "inputEmail": {
+      "from": "Sophie, a friend",
+      "subject": "My weekend visit!",
+      "body": "Hi!\n\nI can't wait to see you next month. I've booked my flight, but I haven't planned anything else yet. What do you think we should do while I'm there? Are there any local dishes I really must try? And what's the weather usually like at that time of year – what should I pack?\n\nLove,\nSophie"
+    },
+    "points": ["suggest things to do together", "recommend some local food", "advise her on what to pack"],
+    "instruction": "Write an email to Sophie. Write at least 50 words."
+  },
+  {
+    "id": "w1-cancelled-order",
+    "part": 1,
+    "topic": "consumer",
+    "situation": "You ordered a jacket online, but it arrived late and in the wrong size. The shop has emailed you.",
+    "inputEmail": {
+      "from": "Customer Service, StyleHub",
+      "subject": "Your recent order",
+      "body": "Dear customer,\n\nWe're sorry to hear that there was a problem with your recent order. To help us resolve it as quickly as possible, please tell us exactly what went wrong, what you would like us to do now, and how we could improve our service in future.\n\nKind regards,\nStyleHub Customer Service"
+    },
+    "points": ["explain what went wrong with the order", "say what you would like the shop to do", "suggest how they could improve their service"],
+    "instruction": "Write an email to StyleHub Customer Service. Write at least 50 words."
+  },
+  {
+    "id": "w1-film-club",
+    "part": 1,
+    "topic": "leisure",
+    "situation": "You are a member of an English-language film club. The organiser wants to plan next term.",
+    "inputEmail": {
+      "from": "Tom, film club organiser",
+      "subject": "Next term's films",
+      "body": "Hi all,\n\nI'm starting to plan the programme for next term and I'd like your input. What kind of films would you like to watch? Would you prefer to meet on a weekday evening or at the weekend? And do you think we should do anything different after each film, such as a discussion or a quiz?\n\nCheers,\nTom"
+    },
+    "points": ["say what kind of films you would like", "say when you would prefer to meet", "suggest an activity after each film"],
+    "instruction": "Write an email to Tom. Write at least 50 words."
+  },
+  {
+    "id": "w1-colleague-leaving",
+    "part": 1,
+    "topic": "work",
+    "situation": "A colleague is leaving the company and another colleague is organising a farewell.",
+    "inputEmail": {
+      "from": "Raj, a colleague",
+      "subject": "Farewell for Anna",
+      "body": "Hi,\n\nAs you probably know, Anna is leaving at the end of the month. I'm organising something to say goodbye. Do you think we should have a lunch or drinks after work? Would you be happy to contribute to a present, and if so, have you got any ideas about what we could get her?\n\nThanks,\nRaj"
+    },
+    "points": ["say which type of event you prefer and why", "say whether you will contribute to a present", "suggest a present"],
+    "instruction": "Write an email to Raj. Write at least 50 words."
+  },
+  {
+    "id": "w1-online-course-problem",
+    "part": 1,
+    "topic": "education",
+    "situation": "You are taking an online course and the course tutor has emailed all students.",
+    "inputEmail": {
+      "from": "Dr Patel, course tutor",
+      "subject": "Halfway through the course",
+      "body": "Dear students,\n\nWe are now halfway through the course and I'd like to check how things are going. Which part of the course have you found most useful so far? Have you had any technical or other problems? And is there a topic you would like us to spend more time on in the second half?\n\nBest wishes,\nDr Patel"
+    },
+    "points": ["say which part has been most useful", "describe a problem you have had", "request more time on a topic"],
+    "instruction": "Write an email to Dr Patel. Write at least 50 words."
+  },
+  {
+    "id": "w1-shared-flat",
+    "part": 1,
+    "topic": "home",
+    "situation": "You share a flat with two other people. One of your flatmates has emailed about a problem.",
+    "inputEmail": {
+      "from": "Jess, a flatmate",
+      "subject": "The kitchen…",
+      "body": "Hi,\n\nI don't want to cause any trouble, but the kitchen has been in a real mess lately and it's starting to get me down. Do you think we need some kind of cleaning rota? I'd also like to know how you feel about having guests stay over during the week. Could we talk about this soon?\n\nJess"
+    },
+    "points": ["respond to the problem with the kitchen", "give your opinion on a cleaning rota", "say how you feel about guests during the week"],
+    "instruction": "Write an email to Jess. Write at least 50 words."
+  },
+  {
+    "id": "w1-city-cycling",
+    "part": 1,
+    "topic": "city",
+    "situation": "Your local council is asking residents for their views on a plan to create more cycle lanes.",
+    "inputEmail": {
+      "from": "City Council Transport Office",
+      "subject": "New cycle lanes – have your say",
+      "body": "Dear resident,\n\nWe are planning to create several new cycle lanes in the city centre next year. Before we make any final decisions, we would like to know how you usually travel around the city, what you think of the plan, and which streets you think most need a cycle lane.\n\nYours faithfully,\nTransport Office"
+    },
+    "points": ["say how you usually travel around the city", "give your opinion of the plan", "suggest where a cycle lane is needed"],
+    "instruction": "Write an email to the Transport Office. Write at least 50 words."
+  },
+  {
+    "id": "w1-volunteering",
+    "part": 1,
+    "topic": "community",
+    "situation": "You have seen an advert for volunteers at a local food bank and have received a reply from the coordinator.",
+    "inputEmail": {
+      "from": "Grace, volunteer coordinator",
+      "subject": "Thanks for your interest!",
+      "body": "Hello,\n\nThank you for your interest in volunteering with us. Before we arrange a first session, could you tell me a little about why you'd like to volunteer, how many hours a week you could realistically offer, and whether you have any skills or experience that might be useful to us?\n\nWarm regards,\nGrace"
+    },
+    "points": ["explain why you want to volunteer", "say how much time you can offer", "describe a useful skill or experience"],
+    "instruction": "Write an email to Grace. Write at least 50 words."
+  },
+  {
+    "id": "w1-conference-trip",
+    "part": 1,
+    "topic": "work",
+    "situation": "You attended a conference for your company last week. Your manager wants to know how it went.",
+    "inputEmail": {
+      "from": "Michael, your manager",
+      "subject": "How was the conference?",
+      "body": "Hi,\n\nI hope you got back safely. How was the conference? I'd like to hear which session you found most interesting, whether you made any useful contacts, and whether you think it would be worth sending more people from the team next year. Let me know when you have a moment.\n\nMichael"
+    },
+    "points": ["describe the most interesting session", "mention any useful contacts", "say whether others should go next year"],
+    "instruction": "Write an email to Michael. Write at least 50 words."
+  },
+  {
+    "id": "w1-magazine-article-request",
+    "part": 1,
+    "topic": "media",
+    "situation": "The editor of your college magazine wants students to write about how they use social media.",
+    "inputEmail": {
+      "from": "Nina, magazine editor",
+      "subject": "Can you help with our next issue?",
+      "body": "Hi,\n\nOur next issue will be about students and social media, and I'd love to include your experience. Could you tell me which platforms you use most and why, how much time you spend on them each day, and whether you think social media has had a good or bad effect on your studies?\n\nThanks a lot,\nNina"
+    },
+    "points": ["say which platforms you use and why", "say how much time you spend on them", "give your opinion on their effect on your studies"],
+    "instruction": "Write an email to Nina. Write at least 50 words."
+  }
+]

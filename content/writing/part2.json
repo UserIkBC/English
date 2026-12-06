@@ -1,0 +1,107 @@
+[
+  {
+    "id": "w2-remote-work",
+    "part": 2,
+    "topic": "work",
+    "question": "Some people believe that working from home is better for both employees and companies. Others think that people work better when they are together in an office. Discuss both views and give your own opinion.",
+    "instruction": "Write an essay. Write at least 250 words."
+  },
+  {
+    "id": "w2-university-free",
+    "part": 2,
+    "topic": "education",
+    "question": "Some people think that university education should be free for everyone. Others believe students should pay at least part of the cost. Discuss both views and give your own opinion.",
+    "instruction": "Write an essay. Write at least 250 words."
+  },
+  {
+    "id": "w2-smartphones-children",
+    "part": 2,
+    "topic": "technology",
+    "question": "More and more young children now have their own smartphone. What are the advantages and disadvantages of this trend?",
+    "instruction": "Write an essay. Write at least 250 words."
+  },
+  {
+    "id": "w2-flying-less",
+    "part": 2,
+    "topic": "environment",
+    "question": "Some people argue that individuals should fly less to protect the environment, while others say that governments and large companies should take responsibility. To what extent do you agree that individuals should change their behaviour?",
+    "instruction": "Write an essay. Write at least 250 words."
+  },
+  {
+    "id": "w2-sugar-tax",
+    "part": 2,
+    "topic": "health",
+    "question": "Some governments have introduced taxes on sugary drinks to improve public health. Is this an effective way to encourage people to live more healthily? Give reasons for your answer.",
+    "instruction": "Write an essay. Write at least 250 words."
+  },
+  {
+    "id": "w2-mass-tourism",
+    "part": 2,
+    "topic": "travel",
+    "question": "Many popular cities are now trying to limit the number of tourists who visit them. Do the benefits of tourism for a city outweigh the problems it causes?",
+    "instruction": "Write an essay. Write at least 250 words."
+  },
+  {
+    "id": "w2-online-shopping",
+    "part": 2,
+    "topic": "consumer",
+    "question": "Online shopping has become so popular that many high-street shops are closing. What are the effects of this change on towns and their communities, and what could be done about it?",
+    "instruction": "Write an essay. Write at least 250 words."
+  },
+  {
+    "id": "w2-social-media-news",
+    "part": 2,
+    "topic": "media",
+    "question": "An increasing number of people get their news mainly from social media rather than from newspapers or television. Is this a positive or a negative development?",
+    "instruction": "Write an essay. Write at least 250 words."
+  },
+  {
+    "id": "w2-four-day-week",
+    "part": 2,
+    "topic": "work",
+    "question": "Some companies are trying a four-day working week without reducing salaries. Do you think this should become the norm? Give reasons and examples to support your view.",
+    "instruction": "Write an essay. Write at least 250 words."
+  },
+  {
+    "id": "w2-exams-vs-coursework",
+    "part": 2,
+    "topic": "education",
+    "question": "Some people think that final exams are the fairest way to assess students. Others believe that continuous assessment through coursework and projects is better. Discuss both views and give your own opinion.",
+    "instruction": "Write an essay. Write at least 250 words."
+  },
+  {
+    "id": "w2-artificial-intelligence-jobs",
+    "part": 2,
+    "topic": "technology",
+    "question": "Artificial intelligence is expected to replace many jobs that are done by people today. To what extent should we welcome this development?",
+    "instruction": "Write an essay. Write at least 250 words."
+  },
+  {
+    "id": "w2-car-free-centres",
+    "part": 2,
+    "topic": "city",
+    "question": "Several cities have banned private cars from their centres. What are the advantages and disadvantages of this policy for the people who live and work there?",
+    "instruction": "Write an essay. Write at least 250 words."
+  },
+  {
+    "id": "w2-sport-at-school",
+    "part": 2,
+    "topic": "health",
+    "question": "Some people think that schools should give much more time to sport and physical activity, even if this means less time for academic subjects. Do you agree or disagree?",
+    "instruction": "Write an essay. Write at least 250 words."
+  },
+  {
+    "id": "w2-volunteering-young-people",
+    "part": 2,
+    "topic": "community",
+    "question": "Some people believe that all young people should spend a period of time doing unpaid work for their local community. Discuss the advantages and disadvantages of this idea and give your own opinion.",
+    "instruction": "Write an essay. Write at least 250 words."
+  },
+  {
+    "id": "w2-living-abroad",
+    "part": 2,
+    "topic": "society",
+    "question": "More and more people choose to live and work in a country other than their own. Why is this happening, and is it a positive development for the individuals and countries involved?",
+    "instruction": "Write an essay. Write at least 250 words."
+  }
+]
