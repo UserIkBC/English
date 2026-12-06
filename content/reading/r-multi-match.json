@@ -30,27 +30,27 @@
       {
         "text": "This person's health has improved.",
         "answer": 1,
-        "explanation": "Daniel: «I used to have back problems, but they've almost disappeared»."
+        "explanation": "Daniel: “I used to have back problems, but they've almost disappeared.”"
       },
       {
         "text": "This person would like the activity to happen more frequently.",
         "answer": 2,
-        "explanation": "Priya: «I only wish we met more often»."
+        "explanation": "Priya: “I only wish we met more often.”"
       },
       {
         "text": "This person was worried about not having a particular skill.",
         "answer": 0,
-        "explanation": "Sophie: tenía miedo porque no sabe leer música."
+        "explanation": "Sophie was afraid because she cannot read music."
       },
       {
         "text": "This person finds one aspect of the activity emotionally difficult.",
         "answer": 3,
-        "explanation": "Mark: «it's sad when they leave»."
+        "explanation": "Mark: “it's sad when they leave.”"
       },
       {
         "text": "This person was surprised to make friends.",
         "answer": 1,
-        "explanation": "Daniel: «I've also made some really good friends, which I didn't expect»."
+        "explanation": "Daniel: “I've also made some really good friends, which I didn't expect.”"
       }
     ]
   },
@@ -85,32 +85,32 @@
       {
         "text": "The work can involve both large organisations and private individuals as clients.",
         "answer": 3,
-        "explanation": "D: «Clients range from multinationals to individuals»."
+        "explanation": "D: “Clients range from multinationals to individuals.”"
       },
       {
         "text": "Commercial awareness is more important than legal knowledge alone.",
         "answer": 1,
-        "explanation": "B: «The real skill lies less in knowing the law than in understanding what the client is trying to achieve commercially»."
+        "explanation": "B: “The real skill lies less in knowing the law than in understanding what the client is trying to achieve commercially.”"
       },
       {
         "text": "The routine nature of the work helps junior lawyers develop expertise quickly.",
         "answer": 2,
-        "explanation": "C: la documentación es estandarizada y repetitiva, «but it also means you quickly become genuinely expert»."
+        "explanation": "C: the documents are standardised and repetitive, “but it also means you quickly become genuinely expert”."
       },
       {
         "text": "Lawyers must accept that results are sometimes unpredictable.",
         "answer": 0,
-        "explanation": "A: «cope with uncertainty… the outcome often depends on factors outside your control»."
+        "explanation": "A: “cope with uncertainty… the outcome often depends on factors outside your control”."
       },
       {
         "text": "Working hours are generally easier to plan than in other areas.",
         "answer": 2,
-        "explanation": "C: «The hours are more predictable than in some other practice areas»."
+        "explanation": "C: “The hours are more predictable than in some other practice areas.”"
       },
       {
         "text": "An early task for beginners provides valuable practical insight into business.",
         "answer": 1,
-        "explanation": "B: la due diligence «teaches you more about how businesses actually work than any textbook»."
+        "explanation": "B: due diligence “teaches you more about how businesses actually work than any textbook”."
       }
     ]
   },
@@ -145,27 +145,27 @@
       {
         "text": "The writer argues that a popular attitude ignores inequality.",
         "answer": 1,
-        "explanation": "B: celebrar el fracaso ignora quién puede permitírselo."
+        "explanation": "B: celebrating failure ignores who can afford it."
       },
       {
         "text": "The writer warns against accepting guidance that is delivered with great certainty.",
         "answer": 3,
-        "explanation": "D: «The more confidently it is offered, the more carefully it should be examined»."
+        "explanation": "D: “The more confidently it is offered, the more carefully it should be examined.”"
       },
       {
         "text": "The writer distinguishes between a motivation that lasts and one that does not.",
         "answer": 0,
-        "explanation": "A: una ambición sostiene toda una vida; la otra es frágil."
+        "explanation": "A: one kind of ambition sustains a whole life; the other is fragile."
       },
       {
         "text": "The writer suggests that creative thinking often happens away from work.",
         "answer": 2,
-        "explanation": "C: las ideas llegan en paseos, en la ducha o antes de dormir."
+        "explanation": "C: ideas come on walks, in the shower or just before sleep."
       },
       {
         "text": "The writer points out that people tend to underestimate the role of chance in their own lives.",
         "answer": 3,
-        "explanation": "D: describen sus decisiones, «not the luck they failed to notice»."
+        "explanation": "D: they describe their decisions, “not the luck they failed to notice”."
       }
     ]
   },
@@ -200,32 +200,32 @@
       {
         "text": "Who cooks without using recipes?",
         "answer": 1,
-        "explanation": "Jack: «I don't follow recipes; I just use whatever is in the fridge»."
+        "explanation": "Jack: “I don't follow recipes; I just use whatever is in the fridge.”"
       },
       {
         "text": "Who made new friends through cooking?",
         "answer": 2,
-        "explanation": "Priya sigue siendo amiga de sus compañeros del curso."
+        "explanation": "Priya is still friends with the people from her course."
       },
       {
         "text": "Who started cooking because of a lack of money?",
         "answer": 0,
-        "explanation": "Emma no podía permitirse comer fuera cuando se mudó a su primer piso."
+        "explanation": "Emma could not afford to eat out when she moved into her first flat."
       },
       {
         "text": "Who gets help from family members when cooking?",
         "answer": 3,
-        "explanation": "Leo deja que sus hijos le ayuden a preparar la comida para que la coman."
+        "explanation": "Leo lets his children help him cook so that they will eat the food."
       },
       {
         "text": "Who finds cooking a way to reduce stress?",
         "answer": 1,
-        "explanation": "Para Jack cocinar es su forma de relajarse tras un día estresante."
+        "explanation": "For Jack, cooking is how he relaxes after a stressful day."
       },
       {
         "text": "Who has a dish that other people particularly like?",
         "answer": 0,
-        "explanation": "Los amigos de Emma siempre le piden su tarta de limón."
+        "explanation": "Emma's friends always ask for her lemon tart."
       }
     ]
   },
@@ -260,32 +260,32 @@
       {
         "text": "Which place is good for a group of more than six people?",
         "answer": 3,
-        "explanation": "La casa de la playa admite hasta ocho personas."
+        "explanation": "The beach house sleeps up to eight people."
       },
       {
         "text": "Which place cannot be reached by car?",
         "answer": 0,
-        "explanation": "La cabaña está a dos horas a pie de la carretera más cercana."
+        "explanation": "The cabin is a two-hour walk from the nearest road."
       },
       {
         "text": "Which place offers some free food?",
         "answer": 2,
-        "explanation": "En la casa de campo se incluyen huevos y leche frescos."
+        "explanation": "At the farmhouse, fresh eggs and milk are included."
       },
       {
         "text": "Which place is close to public transport?",
         "answer": 1,
-        "explanation": "El apartamento está a cinco minutos de la estación de tren."
+        "explanation": "The flat is five minutes from the railway station."
       },
       {
         "text": "Which place allows guests to bring their dog?",
         "answer": 3,
-        "explanation": "En la casa de la playa se admiten mascotas."
+        "explanation": "Pets are allowed at the beach house."
       },
       {
         "text": "Which place would be difficult for someone who cannot climb stairs?",
         "answer": 1,
-        "explanation": "El apartamento está en un cuarto piso sin ascensor."
+        "explanation": "The flat is on the fourth floor with no lift."
       }
     ]
   },
@@ -320,32 +320,32 @@
       {
         "text": "Who changed career later in life?",
         "answer": 1,
-        "explanation": "Tom dejó un trabajo de oficina para reciclarse a los treinta y cinco."
+        "explanation": "Tom left an office job to retrain at thirty-five."
       },
       {
         "text": "Who says their job involves constant learning?",
         "answer": 2,
-        "explanation": "Aisha: la tecnología cambia tan deprisa que nunca dejas de estudiar."
+        "explanation": "Aisha: technology changes so fast that you never stop studying."
       },
       {
         "text": "Who feels their training did not prepare them for the reality of the job?",
         "answer": 0,
-        "explanation": "Marta desearía que alguien le hubiera dicho en la universidad que el trabajo consiste sobre todo en gestionar personas."
+        "explanation": "Marta wishes someone had told her at university that the job is mostly about managing people."
       },
       {
         "text": "Who values being able to choose where they work?",
         "answer": 2,
-        "explanation": "Aisha puede trabajar desde cualquier sitio, algo importante para ella."
+        "explanation": "Aisha can work from anywhere, which matters to her."
       },
       {
         "text": "Who says their work is less exciting than people might expect?",
         "answer": 3,
-        "explanation": "Ben dice que la mayoría de las llamadas no son emergencias dramáticas."
+        "explanation": "Ben says most calls are not dramatic emergencies."
       },
       {
         "text": "Who mentions the mental effort of constant decision-making?",
         "answer": 1,
-        "explanation": "Tom toma cientos de pequeñas decisiones cada hora."
+        "explanation": "Tom makes hundreds of small decisions every hour."
       }
     ]
   },
@@ -380,32 +380,32 @@
       {
         "text": "Which reviewer thinks the book is too long?",
         "answer": 3,
-        "explanation": "Market Forces podría haber perdido cien páginas sin que nadie lo notara."
+        "explanation": "Market Forces could have lost a hundred pages without anyone noticing."
       },
       {
         "text": "Which reviewer nearly stopped reading?",
         "answer": 0,
-        "explanation": "Con The Silent Harbour se planteó si merecía la pena acabarlo."
+        "explanation": "With The Silent Harbour, the reviewer wondered whether it was worth finishing."
       },
       {
         "text": "Which reviewer recognises that other readers may not share their opinion?",
         "answer": 1,
-        "explanation": "Letters to Nobody «divides opinion» y la reseñadora entiende por qué."
+        "explanation": "Letters to Nobody “divides opinion”, and the reviewer understands why."
       },
       {
         "text": "Which reviewer praises the writer's knowledge of a particular world?",
         "answer": 3,
-        "explanation": "El autor de Market Forces conoce bien la banca de inversión."
+        "explanation": "The author of Market Forces knows investment banking well."
       },
       {
         "text": "Which reviewer found the characters unconvincing?",
         "answer": 2,
-        "explanation": "En The Last Summer los personajes nunca llegan a cobrar vida."
+        "explanation": "In The Last Summer the characters never come to life."
       },
       {
         "text": "Which reviewer was surprised by the ending?",
         "answer": 0,
-        "explanation": "The Silent Harbour tiene un final que la reseñadora no vio venir."
+        "explanation": "The Silent Harbour has an ending the reviewer did not see coming."
       }
     ]
   },
@@ -440,32 +440,32 @@
       {
         "text": "Which firm offers the chance to work in another country?",
         "answer": 1,
-        "explanation": "Northgate ofrece un traslado temporal (secondment) de seis meses al extranjero."
+        "explanation": "Northgate offers a six-month secondment abroad."
       },
       {
         "text": "Which firm requires trainees to spend time in a particular department?",
         "answer": 0,
-        "explanation": "En Grayson & Hale los seis meses en litigación son obligatorios."
+        "explanation": "At Grayson & Hale the six months in litigation are compulsory."
       },
       {
         "text": "Which firm offers further education to some of its lawyers?",
         "answer": 3,
-        "explanation": "Castell Partners paga un MBA a algunos asociados tras tres años."
+        "explanation": "Castell Partners pays for an MBA for some associates after three years."
       },
       {
         "text": "Which firm is unlikely to suit someone who wants to do transactional work?",
         "answer": 2,
-        "explanation": "En Ferris Legal las oportunidades en operaciones corporativas son limitadas."
+        "explanation": "At Ferris Legal, opportunities in corporate deals are limited."
       },
       {
         "text": "Which firm may not keep all its trainees after they qualify?",
         "answer": 1,
-        "explanation": "En Northgate solo el sesenta por ciento recibe una oferta permanente."
+        "explanation": "At Northgate only sixty per cent get a permanent offer."
       },
       {
         "text": "Which firm is known for staff staying for a long time?",
         "answer": 0,
-        "explanation": "Grayson & Hale tiene una de las tasas de retención más altas de la ciudad."
+        "explanation": "Grayson & Hale has one of the highest retention rates in the city."
       }
     ]
   },
@@ -501,32 +501,32 @@
       {
         "text": "Who chose their home mainly for the benefit of their family?",
         "answer": 2,
-        "explanation": "Helen se mudó cuando sus hijos empezaron el colegio, para que pudieran ir andando de forma segura."
+        "explanation": "Helen moved when her children started school, so they could walk there safely."
       },
       {
         "text": "Who misses something about the place where they grew up?",
         "answer": 1,
-        "explanation": "Rafael echa de menos ver las estrellas, algo propio del pueblo donde creció."
+        "explanation": "Rafael misses seeing the stars, something typical of the village where he grew up."
       },
       {
         "text": "Who mentions a problem with transport?",
         "answer": 0,
-        "explanation": "Kim depende del coche porque solo hay un autobús al día."
+        "explanation": "Kim depends on the car because there is only one bus a day."
       },
       {
         "text": "Who says that their job allows them to live wherever they want?",
         "answer": 3,
-        "explanation": "Omar trabaja desde casa y podría vivir en cualquier sitio."
+        "explanation": "Omar works from home and could live anywhere."
       },
       {
         "text": "Who has developed closer relationships with the people around them?",
         "answer": 0,
-        "explanation": "Kim ha conocido a sus vecinos como nunca en la ciudad."
+        "explanation": "Kim has got to know her neighbours as she never did in the city."
       },
       {
         "text": "Who enjoys something that other people might dislike?",
         "answer": 3,
-        "explanation": "A algunos los inviernos tranquilos les deprimen; Omar disfruta de tener la playa para él solo."
+        "explanation": "Some people find the quiet winters depressing; Omar enjoys having the beach to himself."
       }
     ]
   },
@@ -561,32 +561,32 @@
       {
         "text": "Who would be willing to pay a premium for stability in the people they deal with?",
         "answer": 3,
-        "explanation": "La secretaria del consejo pagaría más por mantener el mismo equipo durante años."
+        "explanation": "The company secretary would pay more to keep the same team for years."
       },
       {
         "text": "Who prefers advice that is concise and practical?",
         "answer": 0,
-        "explanation": "El general counsel no quiere memos de veinte páginas, sino saber qué riesgos importan y qué harían."
+        "explanation": "The general counsel does not want twenty-page memos, but to know which risks matter and what the firm would do."
       },
       {
         "text": "Who expects law firms to bear the financial consequences of delays?",
         "answer": 1,
-        "explanation": "La empresa energética espera que los despachos asuman el riesgo si un asunto se alarga."
+        "explanation": "The energy company expects firms to take on the risk if a matter drags on."
       },
       {
         "text": "Who values being treated as a significant client?",
         "answer": 2,
-        "explanation": "La start-up prefiere un despacho pequeño que la trate como importante."
+        "explanation": "The start-up prefers a small firm that treats it as important."
       },
       {
         "text": "Who accepts that a traditional billing model is sometimes appropriate?",
         "answer": 1,
-        "explanation": "Admite que la facturación por horas tiene sentido en litigios impredecibles."
+        "explanation": "The writer admits that hourly billing makes sense in unpredictable litigation."
       },
       {
         "text": "Who says price is not the deciding factor in choosing a firm?",
         "answer": 0,
-        "explanation": "Siguen contratando a quien entiende su negocio «regardless of price»."
+        "explanation": "They still hire whoever understands their business, “regardless of price”."
       }
     ]
   },
@@ -621,32 +621,32 @@
       {
         "text": "Who warns against overambitious beginnings?",
         "answer": 1,
-        "explanation": "El entrenador ve a gente que hace demasiado demasiado pronto y abandona."
+        "explanation": "The coach sees people who do too much too soon and then give up."
       },
       {
         "text": "Who believes vague advice is ineffective?",
         "answer": 3,
-        "explanation": "La médica dice que «sé más activo» no sirve de nada; hay que concretar."
+        "explanation": "The doctor says “be more active” is useless; advice has to be specific."
       },
       {
         "text": "Who is concerned that exercise may be presented as a complete solution?",
         "answer": 0,
-        "explanation": "La psicóloga advierte que el ejercicio no sustituye al apoyo profesional."
+        "explanation": "The psychologist warns that exercise is no substitute for professional support."
       },
       {
         "text": "Who suggests that people pay too much attention to minor details?",
         "answer": 2,
-        "explanation": "El científico dice que la constancia importa más que los detalles que obsesionan a la gente."
+        "explanation": "The scientist says consistency matters more than the details people obsess about."
       },
       {
         "text": "Who emphasises the importance of enjoyment?",
         "answer": 3,
-        "explanation": "La médica pide a los pacientes que busquen algo que les guste."
+        "explanation": "The doctor asks patients to find something they enjoy."
       },
       {
         "text": "Who says that a modest, long-term commitment is better than a short, intense one?",
         "answer": 1,
-        "explanation": "Prefiere dos sesiones cortas por semana durante un año a un programa intensivo de seis semanas."
+        "explanation": "The coach prefers two short sessions a week for a year to an intensive six-week programme."
       }
     ]
   },
@@ -681,32 +681,32 @@
       {
         "text": "Which structure lets the buyer avoid taking on certain obligations?",
         "answer": 1,
-        "explanation": "En la compra de activos el comprador elige qué adquiere y deja atrás los pasivos no deseados."
+        "explanation": "In an asset purchase the buyer chooses what to acquire and leaves unwanted liabilities behind."
       },
       {
         "text": "Which structure results in one of the parties disappearing as a legal entity?",
         "answer": 2,
-        "explanation": "En la fusión una de las sociedades deja de existir."
+        "explanation": "In a merger one of the companies ceases to exist."
       },
       {
         "text": "Which structure may give a third party bargaining power?",
         "answer": 1,
-        "explanation": "Si un contrato clave requiere consentimiento, la contraparte gana capacidad de presión."
+        "explanation": "If a key contract requires consent, the counterparty gains bargaining power."
       },
       {
         "text": "Which structure includes a mechanism allowing creditors to raise concerns?",
         "answer": 2,
-        "explanation": "En muchas fusiones hay un plazo de oposición de acreedores."
+        "explanation": "Many mergers include a period during which creditors can object."
       },
       {
         "text": "Which structure makes contractual protection for the buyer especially important?",
         "answer": 0,
-        "explanation": "En la compra de acciones se heredan todos los pasivos, de ahí la importancia de manifestaciones e indemnidades."
+        "explanation": "In a share purchase all liabilities are inherited, hence the importance of warranties and indemnities."
       },
       {
         "text": "For which structure is planning for failure particularly important?",
         "answer": 3,
-        "explanation": "En la joint venture lo más importante es prever qué pasa si la relación se rompe."
+        "explanation": "In a joint venture the most important thing is to plan what happens if the relationship breaks down."
       }
     ]
   },
@@ -742,32 +742,32 @@
       {
         "text": "Who uses outside pressure to motivate themselves?",
         "answer": 1,
-        "explanation": "El periodista se inventa plazos y se los comunica a su editor."
+        "explanation": "The journalist invents deadlines and tells his editor about them."
       },
       {
         "text": "Who deliberately interrupts their work at a productive moment?",
         "answer": 0,
-        "explanation": "La novelista para aunque esté inspirada, para que le cueste menos empezar al día siguiente."
+        "explanation": "The novelist stops even when inspired, so that starting the next day is easier."
       },
       {
         "text": "Who believes that periods without writing can be valuable?",
         "answer": 2,
-        "explanation": "La poeta cree que en los meses sin escribir estaba absorbiendo material."
+        "explanation": "The poet believes that in the months without writing she was absorbing material."
       },
       {
         "text": "Who says that ability can sometimes be a disadvantage?",
         "answer": 3,
-        "explanation": "Los guionistas más talentosos son los que peor aceptan los cambios ajenos."
+        "explanation": "The most talented screenwriters are the worst at accepting other people's changes."
       },
       {
         "text": "Who protects their concentration by avoiding distractions?",
         "answer": 0,
-        "explanation": "Escribe antes de mirar el móvil o hablar con nadie."
+        "explanation": "She writes before looking at her phone or talking to anyone."
       },
       {
         "text": "Who admits a tendency to delay starting?",
         "answer": 1,
-        "explanation": "Sin plazo, investiga durante semanas y nunca empieza."
+        "explanation": "Without a deadline, he researches for weeks and never starts."
       }
     ]
   },
@@ -802,32 +802,32 @@
       {
         "text": "Who questions whether the positive results will last?",
         "answer": 3,
-        "explanation": "La investigadora advierte que la novedad pudo influir y pide estudios más largos antes de sacar conclusiones."
+        "explanation": "The researcher warns that novelty may have played a part and asks for longer studies before drawing conclusions."
       },
       {
         "text": "Who regards the issue as fundamentally about how gains are shared?",
         "answer": 0,
-        "explanation": "El economista ve el argumento más fuerte en quién se queda el «dividendo» tecnológico."
+        "explanation": "The economist sees the strongest argument in who keeps the technology “dividend”."
       },
       {
         "text": "Who reports an unexpected advantage?",
         "answer": 1,
-        "explanation": "El empresario no esperaba que la mayor ventaja fuera la contratación."
+        "explanation": "The employer did not expect the biggest advantage to be recruitment."
       },
       {
         "text": "Who distinguishes between two versions of the proposal?",
         "answer": 2,
-        "explanation": "La sindicalista separa comprimir cinco días en cuatro de reducir horas sin bajar el sueldo."
+        "explanation": "The trade unionist distinguishes squeezing five days into four from cutting hours without cutting pay."
       },
       {
         "text": "Who suggests that employers are reluctant to engage with a particular idea?",
         "answer": 2,
-        "explanation": "Los empresarios están mucho menos dispuestos a hablar de reducir horas sin pérdida salarial."
+        "explanation": "Employers are much less willing to talk about cutting hours without loss of pay."
       },
       {
         "text": "Who was initially uncertain about the idea?",
         "answer": 1,
-        "explanation": "El empresario hizo la prueba más por curiosidad que por convicción."
+        "explanation": "The employer ran the trial more out of curiosity than conviction."
       }
     ]
   },
@@ -862,32 +862,32 @@
       {
         "text": "Who challenges a widely held belief about cost?",
         "answer": 1,
-        "explanation": "El litigador desmonta la idea «romántica» de que el arbitraje es más barato."
+        "explanation": "The litigator demolishes the “romantic” idea that arbitration is cheaper."
       },
       {
         "text": "Who stresses the importance of the ongoing relationship between the parties?",
         "answer": 3,
-        "explanation": "El mediador recuerda que la mayoría de relaciones comerciales merecen preservarse."
+        "explanation": "The mediator points out that most business relationships are worth preserving."
       },
       {
         "text": "Who identifies a single consideration as overriding?",
         "answer": 2,
-        "explanation": "Para la in-house counsel la ejecutabilidad pesa más que todo lo demás."
+        "explanation": "For the in-house counsel, enforceability outweighs everything else."
       },
       {
         "text": "Who warns that parties may come to regret a feature they originally wanted?",
         "answer": 0,
-        "explanation": "El árbitro dice que eligen el arbitraje por su carácter definitivo y luego, al perder, descubren lo definitivo que es."
+        "explanation": "The arbitrator says parties choose arbitration because it is final and then, when they lose, discover just how final it is."
       },
       {
         "text": "Who argues that flexibility can have the opposite of its intended effect?",
         "answer": 1,
-        "explanation": "La flexibilidad procesal que debería ahorrar tiempo suele alargar las vistas."
+        "explanation": "The procedural flexibility that should save time often makes hearings longer."
       },
       {
         "text": "Who suggests an alternative to both arbitration and court proceedings?",
         "answer": 3,
-        "explanation": "El mediador propone unos días de negociación estructurada."
+        "explanation": "The mediator proposes a few days of structured negotiation."
       }
     ]
   },
@@ -922,32 +922,32 @@
       {
         "text": "Who changed their academic plans as a result of their year out?",
         "answer": 2,
-        "explanation": "Aisha cambió a Biología por su experiencia en Kenia."
+        "explanation": "Aisha switched to Biology because of her experience in Kenya."
       },
       {
         "text": "Who did not originally intend to take a year out?",
         "answer": 1,
-        "explanation": "Tom: «I didn’t really choose a gap year»; no sacó la nota."
+        "explanation": "Tom: “I didn’t really choose a gap year”; he did not get the grades."
       },
       {
         "text": "Who warns that a year out can easily be wasted?",
         "answer": 3,
-        "explanation": "Liam: sin plan, «a year can disappear very quickly»."
+        "explanation": "Liam: without a plan, “a year can disappear very quickly”."
       },
       {
         "text": "Who wishes they had prepared better in one respect?",
         "answer": 0,
-        "explanation": "Maria lamenta no haber aprendido más español antes de irse."
+        "explanation": "Maria regrets not learning more Spanish before she left."
       },
       {
         "text": "Who mentions that their family had doubts?",
         "answer": 2,
-        "explanation": "Los padres de Aisha temían que no volviera a estudiar."
+        "explanation": "Aisha's parents feared she would not go back to studying."
       },
       {
         "text": "Who felt more motivated than others when starting university?",
         "answer": 1,
-        "explanation": "Tom llegó «far more focused than most of my friends»."
+        "explanation": "Tom arrived “far more focused than most of my friends”."
       }
     ]
   },
@@ -982,32 +982,32 @@
       {
         "text": "Who learnt mainly by example rather than by instruction?",
         "answer": 1,
-        "explanation": "Daniel aprendió observando a una enfermera que nunca sermoneaba."
+        "explanation": "Daniel learnt by watching a nurse who never lectured him."
       },
       {
         "text": "Who received harsh criticism that turned out to be useful?",
         "answer": 0,
-        "explanation": "La mentora de Sophie fue «brutally honest», pero le señaló sus mejores ideas."
+        "explanation": "Sophie's mentor was “brutally honest”, but pointed out her best ideas."
       },
       {
         "text": "Who is critical of mentoring schemes organised by employers?",
         "answer": 2,
-        "explanation": "Rachel: los programas formales de las empresas casi nunca funcionan."
+        "explanation": "Rachel: companies' formal programmes hardly ever work."
       },
       {
         "text": "Who learns from the people they are mentoring?",
         "answer": 3,
-        "explanation": "Marcus: los jóvenes cocineros a veces conocen técnicas mejores."
+        "explanation": "Marcus: young cooks sometimes know better techniques."
       },
       {
         "text": "Who still turns to their mentor for advice?",
         "answer": 2,
-        "explanation": "Rachel todavía llama a su antiguo compañero ante decisiones difíciles."
+        "explanation": "Rachel still calls her former colleague when facing difficult decisions."
       },
       {
         "text": "Who describes an initial period with very little contact?",
         "answer": 0,
-        "explanation": "La mentora de Sophie apenas le habló durante seis meses."
+        "explanation": "Sophie's mentor barely spoke to her for six months."
       }
     ]
   },
@@ -1042,37 +1042,37 @@
       {
         "text": "Who refers to research on how elected judges behave?",
         "answer": 2,
-        "explanation": "El politólogo cita estudios: penas más duras antes de las elecciones."
+        "explanation": "The political scientist cites studies: harsher sentences before elections."
       },
       {
         "text": "Who argues that the current alternative is less neutral than it appears?",
         "answer": 1,
-        "explanation": "El exjuez: los comités de nombramiento tienen sus propios sesgos, solo que ocultos."
+        "explanation": "The former judge: appointment committees have their own biases, they are just hidden."
       },
       {
         "text": "Who suggests the issue is often presented too simplistically?",
         "answer": 3,
-        "explanation": "El periodista: se plantea como dos extremos, pero hay opciones intermedias."
+        "explanation": "The journalist: it is presented as two extremes, but there are options in between."
       },
       {
         "text": "Who stresses the judge’s role in protecting groups without popular support?",
         "answer": 0,
-        "explanation": "El constitucionalista: proteger a minorías impopulares frente a la mayoría."
+        "explanation": "The constitutional lawyer: protecting unpopular minorities from the majority."
       },
       {
         "text": "Who mentions a possible financial influence on decisions?",
         "answer": 2,
-        "explanation": "Las donaciones de bufetes se correlacionan con sentencias favorables."
+        "explanation": "Donations from law firms correlate with favourable rulings."
       },
       {
         "text": "Who draws on their own professional experience?",
         "answer": 1,
-        "explanation": "«I sat for twenty years…»: fue juez."
+        "explanation": "“I sat for twenty years…”: this person was a judge."
       },
       {
         "text": "Who outlines compromise arrangements?",
         "answer": 3,
-        "explanation": "Votos periódicos de ratificación o confirmación por el legislativo."
+        "explanation": "Periodic retention or confirmation votes by the legislature."
       }
     ]
   },
@@ -1107,32 +1107,32 @@
       {
         "text": "Who is concerned about how young lawyers will develop their skills?",
         "answer": 0,
-        "explanation": "El socio: sin ese trabajo pesado, ¿cómo adquirirán criterio los juniors?"
+        "explanation": "The partner: without that heavy groundwork, how will juniors develop judgement?"
       },
       {
         "text": "Who predicts a change in how legal services are paid for?",
         "answer": 3,
-        "explanation": "La directora jurídica cree que la facturación por horas no sobrevivirá."
+        "explanation": "The general counsel believes hourly billing will not survive."
       },
       {
         "text": "Who warns that not understanding technology could have professional consequences?",
         "answer": 2,
-        "explanation": "«Ignorance of how the tools work will not be a defence.»"
+        "explanation": "“Ignorance of how the tools work will not be a defence.”"
       },
       {
         "text": "Who says AI has changed the nature of their work rather than reducing it?",
         "answer": 1,
-        "explanation": "El trainee lee menos contratos, pero verifica más lo que dice la máquina."
+        "explanation": "The trainee reads fewer contracts but checks more of what the machine says."
       },
       {
         "text": "Who mentions the risk of sharing sensitive information?",
         "answer": 2,
-        "explanation": "Subir documentos del cliente a herramientas externas puede romper la confidencialidad."
+        "explanation": "Uploading client documents to external tools can breach confidentiality."
       },
       {
         "text": "Who highlights a dramatic saving of time?",
         "answer": 0,
-        "explanation": "Semanas de revisión documental ahora se hacen en una tarde."
+        "explanation": "Weeks of document review are now done in an afternoon."
       }
     ]
   }
