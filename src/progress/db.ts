@@ -1,6 +1,7 @@
 import Dexie, { type EntityTable } from "dexie";
 import type { Attempt } from "./attempts";
 import type { MockResult } from "./mocks";
+import type { ContentReport, CustomWord, DeckCard, VocabReview } from "@/vocab/deck";
 
 export function newUid(): string {
   return globalThis.crypto?.randomUUID?.() ?? `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
@@ -9,6 +10,10 @@ export function newUid(): string {
 export class EnglishDB extends Dexie {
   attempts!: EntityTable<Attempt, "id">;
   mocks!: EntityTable<MockResult, "id">;
+  vocabCards!: EntityTable<DeckCard, "itemId">;
+  vocabReviews!: EntityTable<VocabReview, "uid">;
+  vocabCustom!: EntityTable<CustomWord, "id">;
+  contentReports!: EntityTable<ContentReport, "uid">;
 
   constructor() {
     super("english");
@@ -26,6 +31,13 @@ export class EnglishDB extends Dexie {
       );
     // v3: resultados de simulacros.
     this.version(3).stores({ mocks: "++id, &uid, kind, at" });
+    // v4: vocabulario (mazo, repasos, palabras propias y avisos de errores).
+    this.version(4).stores({
+      vocabCards: "&itemId, card.due, removedAt",
+      vocabReviews: "&uid, itemId, at",
+      vocabCustom: "&id",
+      contentReports: "&uid",
+    });
   }
 }
 
