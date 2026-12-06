@@ -5,13 +5,25 @@
     "level": "B1",
     "source": "bank",
     "context": "You hear a woman leaving a message for a friend.",
-    "clips": [{ "segments": [
-      { "speaker": "Woman", "voice": "bf_emma", "text": "Hi Tom, it's Sarah. I'm afraid I can't make it to the cinema tonight after all. My sister's car has broken down and I've said I'll drive her to the airport. I'm really sorry. Could we go on Saturday instead? The film's still showing then. Let me know, and I'll book the tickets." }
-    ] }],
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Woman",
+            "voice": "bf_emma",
+            "text": "Hi Tom, it's Sarah. I'm afraid I can't make it to the cinema tonight after all. My sister's car has broken down and I've said I'll drive her to the airport. I'm really sorry. Could we go on Saturday instead? The film's still showing then. Let me know, and I'll book the tickets."
+          }
+        ]
+      }
+    ],
     "question": "Why is Sarah calling Tom?",
-    "options": ["To change their plans", "To ask him for a lift", "To invite him to the airport"],
+    "options": [
+      "To change their plans",
+      "To ask him for a lift",
+      "To invite him to the airport"
+    ],
     "answer": 0,
-    "explanation": "Sarah no puede ir al cine esta noche y propone ir el sábado: llama para cambiar el plan. Es ella quien llevará a su hermana al aeropuerto."
+    "explanation": "Sarah cannot go to the cinema tonight and suggests Saturday instead: she is calling to change the plan. She is the one taking her sister to the airport."
   },
   {
     "id": "l-mc-1-0002",
@@ -19,15 +31,35 @@
     "level": "B2",
     "source": "bank",
     "context": "You hear two colleagues talking in the office.",
-    "clips": [{ "segments": [
-      { "speaker": "Man", "voice": "bm_george", "text": "Have you seen the new expenses system yet? I spent half the morning trying to submit a single taxi receipt." },
-      { "speaker": "Woman", "voice": "af_bella", "text": "Oh, I gave up on it. Honestly, the old forms weren't perfect, but at least you knew where you were. Mind you, I suppose it'll get easier once we're used to it. They did say the first month would be a bit chaotic." },
-      { "speaker": "Man", "voice": "bm_george", "text": "Let's hope so." }
-    ] }],
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Man",
+            "voice": "bm_george",
+            "text": "Have you seen the new expenses system yet? I spent half the morning trying to submit a single taxi receipt."
+          },
+          {
+            "speaker": "Woman",
+            "voice": "af_bella",
+            "text": "Oh, I gave up on it. Honestly, the old forms weren't perfect, but at least you knew where you were. Mind you, I suppose it'll get easier once we're used to it. They did say the first month would be a bit chaotic."
+          },
+          {
+            "speaker": "Man",
+            "voice": "bm_george",
+            "text": "Let's hope so."
+          }
+        ]
+      }
+    ],
     "question": "What does the woman think about the new expenses system?",
-    "options": ["It is worse than the old one in every way.", "It may become less frustrating with time.", "It was introduced too quickly."],
+    "options": [
+      "It is worse than the old one in every way.",
+      "It may become less frustrating with time.",
+      "It was introduced too quickly."
+    ],
     "answer": 1,
-    "explanation": "Dice que supone que será más fácil cuando se acostumbren («it'll get easier once we're used to it»). No dice que sea peor en todo ni que se implantara demasiado rápido."
+    "explanation": "She assumes it will get easier once they get used to it (“it'll get easier once we're used to it”). She does not say it is worse in every way or that it was introduced too quickly."
   },
   {
     "id": "l-mc-1-0003",
@@ -35,13 +67,25 @@
     "level": "B2",
     "source": "bank",
     "context": "You hear a man talking about a training course.",
-    "clips": [{ "segments": [
-      { "speaker": "Man", "voice": "am_michael", "text": "I signed up for the negotiation course mainly because my manager kept suggesting it. I wasn't expecting much, to be honest. But the role-plays turned out to be really useful. Being put on the spot in front of other people, with someone deliberately making things difficult for you, is uncomfortable, but it's exactly the kind of practice you can't get from a book." }
-    ] }],
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Man",
+            "voice": "am_michael",
+            "text": "I signed up for the negotiation course mainly because my manager kept suggesting it. I wasn't expecting much, to be honest. But the role-plays turned out to be really useful. Being put on the spot in front of other people, with someone deliberately making things difficult for you, is uncomfortable, but it's exactly the kind of practice you can't get from a book."
+          }
+        ]
+      }
+    ],
     "question": "What did the man find most valuable about the course?",
-    "options": ["The advice from his manager", "The reading material provided", "The practical exercises"],
+    "options": [
+      "The advice from his manager",
+      "The reading material provided",
+      "The practical exercises"
+    ],
     "answer": 2,
-    "explanation": "Lo más útil fueron los «role-plays», es decir, la práctica. Contrapone esa práctica a lo que se aprende en un libro."
+    "explanation": "The most useful part was the “role-plays”, in other words the practice. She contrasts that practice with what you learn from a book."
   },
   {
     "id": "l-mc-1-0004",
@@ -50,15 +94,35 @@
     "source": "bank",
     "reserved": true,
     "context": "You hear a woman talking to a shop assistant.",
-    "clips": [{ "segments": [
-      { "speaker": "Woman", "voice": "af_sarah", "text": "Hi, I bought this jacket here last week. The zip's broken already, see? I'm not after a refund; I actually really like the jacket. I just want one that works." },
-      { "speaker": "Assistant", "voice": "bm_fable", "text": "Of course. I'm afraid we don't have that colour in your size at the moment, but I can order one in. It should be here by Thursday." },
-      { "speaker": "Woman", "voice": "af_sarah", "text": "That's fine. I can wait." }
-    ] }],
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Woman",
+            "voice": "af_sarah",
+            "text": "Hi, I bought this jacket here last week. The zip's broken already, see? I'm not after a refund; I actually really like the jacket. I just want one that works."
+          },
+          {
+            "speaker": "Assistant",
+            "voice": "bm_fable",
+            "text": "Of course. I'm afraid we don't have that colour in your size at the moment, but I can order one in. It should be here by Thursday."
+          },
+          {
+            "speaker": "Woman",
+            "voice": "af_sarah",
+            "text": "That's fine. I can wait."
+          }
+        ]
+      }
+    ],
     "question": "What does the woman want?",
-    "options": ["Her money back", "An identical jacket", "A jacket in a different colour"],
+    "options": [
+      "Her money back",
+      "An identical jacket",
+      "A jacket in a different colour"
+    ],
     "answer": 1,
-    "explanation": "No quiere el reembolso («I'm not after a refund») sino otra chaqueta igual que funcione. Acepta esperar a que llegue el mismo color en su talla."
+    "explanation": "He does not want his money back (“I'm not after a refund”) but an identical jacket that works. He agrees to wait for the same colour to arrive in his size."
   },
   {
     "id": "l-mc-1-0005",
@@ -66,13 +130,25 @@
     "level": "C1",
     "source": "bank",
     "context": "You hear a lawyer talking to a client.",
-    "clips": [{ "segments": [
-      { "speaker": "Lawyer", "voice": "bf_isabella", "text": "Strictly speaking, you're within your rights to terminate. The supplier has missed three deadlines, and the contract is clear on that point. But I'd urge you to think about what happens next. If you terminate now, you'll need a replacement supplier up and running within weeks, and from what you've told me, that simply isn't realistic. I'd use the breach as leverage to renegotiate rather than walk away." }
-    ] }],
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Lawyer",
+            "voice": "bf_isabella",
+            "text": "Strictly speaking, you're within your rights to terminate. The supplier has missed three deadlines, and the contract is clear on that point. But I'd urge you to think about what happens next. If you terminate now, you'll need a replacement supplier up and running within weeks, and from what you've told me, that simply isn't realistic. I'd use the breach as leverage to renegotiate rather than walk away."
+          }
+        ]
+      }
+    ],
     "question": "What does the lawyer advise the client to do?",
-    "options": ["Terminate the contract immediately", "Use the situation to obtain better terms", "Look for a replacement supplier first"],
+    "options": [
+      "Terminate the contract immediately",
+      "Use the situation to obtain better terms",
+      "Look for a replacement supplier first"
+    ],
     "answer": 1,
-    "explanation": "Recomienda usar el incumplimiento como baza para renegociar («use the breach as leverage to renegotiate»). Reconoce que podría resolver, pero lo desaconseja."
+    "explanation": "She advises using the breach as leverage to renegotiate (“use the breach as leverage to renegotiate”). She admits the client could terminate but advises against it."
   },
   {
     "id": "l-mc-1-0006",
@@ -80,13 +156,25 @@
     "level": "C1",
     "source": "bank",
     "context": "You hear a radio presenter introducing a programme.",
-    "clips": [{ "segments": [
-      { "speaker": "Presenter", "voice": "bm_george", "text": "Tonight we're looking at the rise of the so-called 'quiet quitters': employees who do exactly what their contract requires and not a minute more. Some commentators see it as a crisis of motivation. Our guests tonight would argue the opposite: that it's a perfectly rational response to years of being expected to give more and more for less and less. Whether you agree or not, it's a debate worth having." }
-    ] }],
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Presenter",
+            "voice": "bm_george",
+            "text": "Tonight we're looking at the rise of the so-called 'quiet quitters': employees who do exactly what their contract requires and not a minute more. Some commentators see it as a crisis of motivation. Our guests tonight would argue the opposite: that it's a perfectly rational response to years of being expected to give more and more for less and less. Whether you agree or not, it's a debate worth having."
+          }
+        ]
+      }
+    ],
     "question": "What is the presenter's purpose?",
-    "options": ["To criticise employees who do the minimum", "To introduce a different perspective on a trend", "To persuade listeners to change their working habits"],
+    "options": [
+      "To criticise employees who do the minimum",
+      "To introduce a different perspective on a trend",
+      "To persuade listeners to change their working habits"
+    ],
     "answer": 1,
-    "explanation": "Presenta el tema y anuncia que los invitados defienden la visión contraria a la habitual. No critica ni intenta convencer al oyente."
+    "explanation": "He introduces the topic and announces that the guests argue against the usual view. He does not criticise or try to persuade the listener."
   },
   {
     "id": "l-mc-1-0007",
@@ -94,14 +182,30 @@
     "level": "C1",
     "source": "bank",
     "context": "You hear two people discussing a job offer.",
-    "clips": [{ "segments": [
-      { "speaker": "Woman", "voice": "af_heart", "text": "So are you going to take it?" },
-      { "speaker": "Man", "voice": "am_fenrir", "text": "I keep going back and forth. The salary's better, obviously, and it's a step up. But I'd be leaving a team I really get on with, and the commute would be over an hour each way. What's really holding me back, though, is that I'm not convinced the company's going to be around in five years. They've had three rounds of redundancies already." }
-    ] }],
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Woman",
+            "voice": "af_heart",
+            "text": "So are you going to take it?"
+          },
+          {
+            "speaker": "Man",
+            "voice": "am_fenrir",
+            "text": "I keep going back and forth. The salary's better, obviously, and it's a step up. But I'd be leaving a team I really get on with, and the commute would be over an hour each way. What's really holding me back, though, is that I'm not convinced the company's going to be around in five years. They've had three rounds of redundancies already."
+          }
+        ]
+      }
+    ],
     "question": "What is the man's main concern about the job?",
-    "options": ["The length of his journey to work", "The stability of the company", "Leaving his current colleagues"],
+    "options": [
+      "The length of his journey to work",
+      "The stability of the company",
+      "Leaving his current colleagues"
+    ],
     "answer": 1,
-    "explanation": "Menciona varios inconvenientes, pero lo que de verdad le frena («What's really holding me back») es que no cree que la empresa siga existiendo en cinco años."
+    "explanation": "She mentions several drawbacks, but what is really holding her back is that she does not believe the company will still exist in five years."
   },
   {
     "id": "l-mc-1-0008",
@@ -110,13 +214,25 @@
     "source": "bank",
     "reserved": true,
     "context": "You hear a manager speaking at the start of a meeting.",
-    "clips": [{ "segments": [
-      { "speaker": "Manager", "voice": "af_nicole", "text": "Before we start, I just want to say that I know last quarter's figures came as a disappointment to everyone. I'm not going to pretend otherwise. But I'd ask you to resist the temptation to go looking for someone to blame. What I need from this meeting is three or four concrete things we can do differently, starting next week." }
-    ] }],
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Manager",
+            "voice": "af_nicole",
+            "text": "Before we start, I just want to say that I know last quarter's figures came as a disappointment to everyone. I'm not going to pretend otherwise. But I'd ask you to resist the temptation to go looking for someone to blame. What I need from this meeting is three or four concrete things we can do differently, starting next week."
+          }
+        ]
+      }
+    ],
     "question": "What does the manager want from the meeting?",
-    "options": ["An explanation of who caused the poor results", "Practical changes to how the team works", "A more positive view of the figures"],
+    "options": [
+      "An explanation of who caused the poor results",
+      "Practical changes to how the team works",
+      "A more positive view of the figures"
+    ],
     "answer": 1,
-    "explanation": "Pide «concrete things we can do differently»: cambios prácticos. Rechaza buscar culpables y no intenta maquillar las cifras."
+    "explanation": "She asks for “concrete things we can do differently”: practical changes. She refuses to look for someone to blame and does not try to dress up the figures."
   },
   {
     "id": "l-mc-1-0009",
@@ -124,13 +240,25 @@
     "level": "C2",
     "source": "bank",
     "context": "You hear a partner at a law firm talking to a trainee.",
-    "clips": [{ "segments": [
-      { "speaker": "Partner", "voice": "bm_fable", "text": "The research is thorough, I'll give you that. But you've answered the question you found interesting rather than the one the client actually asked. They don't want a survey of the case law; they want to know whether they can sack the man without ending up in a tribunal. Lead with that, in two sentences, and put the rest in an appendix for anyone who cares." }
-    ] }],
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Partner",
+            "voice": "bm_fable",
+            "text": "The research is thorough, I'll give you that. But you've answered the question you found interesting rather than the one the client actually asked. They don't want a survey of the case law; they want to know whether they can sack the man without ending up in a tribunal. Lead with that, in two sentences, and put the rest in an appendix for anyone who cares."
+          }
+        ]
+      }
+    ],
     "question": "What is the partner's main criticism of the trainee's work?",
-    "options": ["It is not sufficiently well researched.", "It does not address the client's real concern.", "It reaches the wrong legal conclusion."],
+    "options": [
+      "It is not sufficiently well researched.",
+      "It does not address the client's real concern.",
+      "It reaches the wrong legal conclusion."
+    ],
     "answer": 1,
-    "explanation": "Reconoce que la investigación es completa, pero el becario ha respondido a la pregunta que le interesaba a él, no a la del cliente. No dice que la conclusión sea errónea."
+    "explanation": "He admits the research is thorough, but the intern has answered the question that interested him, not the client's. He does not say the conclusion is wrong."
   },
   {
     "id": "l-mc-1-0010",
@@ -138,12 +266,24 @@
     "level": "C2",
     "source": "bank",
     "context": "You hear a writer talking about her latest novel.",
-    "clips": [{ "segments": [
-      { "speaker": "Writer", "voice": "bf_emma", "text": "People keep asking whether the main character is me. And I always say no, which is true, as far as it goes. She doesn't have my job, my family or my history. But the things she's afraid of? Those I'd be lying if I said I'd made up. I suppose every novelist smuggles a bit of herself across the border somewhere." }
-    ] }],
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Writer",
+            "voice": "bf_emma",
+            "text": "People keep asking whether the main character is me. And I always say no, which is true, as far as it goes. She doesn't have my job, my family or my history. But the things she's afraid of? Those I'd be lying if I said I'd made up. I suppose every novelist smuggles a bit of herself across the border somewhere."
+          }
+        ]
+      }
+    ],
     "question": "What does the writer suggest about her main character?",
-    "options": ["She is entirely invented.", "She shares some of the writer's emotions.", "She is based on the writer's family."],
+    "options": [
+      "She is entirely invented.",
+      "She shares some of the writer's emotions.",
+      "She is based on the writer's family."
+    ],
     "answer": 1,
-    "explanation": "El personaje no comparte su vida, pero sí sus miedos: la escritora «se cuela» en él a través de las emociones. No es totalmente inventado ni está basado en su familia."
+    "explanation": "The character does not share her life, but does share her fears: the writer “slips into” the character through emotions. The character is neither completely invented nor based on her family."
   }
 ]

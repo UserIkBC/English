@@ -7,20 +7,75 @@
     "context": "You will hear five people talking about a holiday they went on.",
     "question": "What did each speaker enjoy most about the holiday?",
     "clips": [
-      { "segments": [{ "speaker": "Speaker 1", "voice": "bf_emma", "text": "We went to Italy for a week. The hotel was a bit small, and the weather wasn't great, but honestly I didn't care. Every evening we found a different little restaurant, and the pasta was amazing. I think I ate pizza six days out of seven. I came home heavier, but very happy." }] },
-      { "segments": [{ "speaker": "Speaker 2", "voice": "am_michael", "text": "I went walking in Scotland with a group I'd never met before. The hills were beautiful, of course, but what I'll remember is the people. By the end of the week we were like old friends, and we're already planning another trip together next year." }] },
-      { "segments": [{ "speaker": "Speaker 3", "voice": "af_bella", "text": "We stayed on a quiet island in Greece. There wasn't much to do, which was perfect. I read four books, swam every morning and didn't look at my emails once. After a very busy year at work, it was exactly what I needed: a complete rest." }] },
-      { "segments": [{ "speaker": "Speaker 4", "voice": "bm_george", "text": "We went to Iceland in winter, which everyone said was crazy. It was freezing, and the food was expensive. But on our third night we saw the northern lights. Green and purple, moving across the whole sky. I've never seen anything like it." }] },
-      { "segments": [{ "speaker": "Speaker 5", "voice": "af_heart", "text": "My sister and I went to New York for five days. We saw two shows on Broadway and visited lots of museums, but the best part for me was just walking around the different neighbourhoods. Every street felt like a film set." }] }
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 1",
+            "voice": "bf_emma",
+            "text": "We went to Italy for a week. The hotel was a bit small, and the weather wasn't great, but honestly I didn't care. Every evening we found a different little restaurant, and the pasta was amazing. I think I ate pizza six days out of seven. I came home heavier, but very happy."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 2",
+            "voice": "am_michael",
+            "text": "I went walking in Scotland with a group I'd never met before. The hills were beautiful, of course, but what I'll remember is the people. By the end of the week we were like old friends, and we're already planning another trip together next year."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 3",
+            "voice": "af_bella",
+            "text": "We stayed on a quiet island in Greece. There wasn't much to do, which was perfect. I read four books, swam every morning and didn't look at my emails once. After a very busy year at work, it was exactly what I needed: a complete rest."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 4",
+            "voice": "bm_george",
+            "text": "We went to Iceland in winter, which everyone said was crazy. It was freezing, and the food was expensive. But on our third night we saw the northern lights. Green and purple, moving across the whole sky. I've never seen anything like it."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 5",
+            "voice": "af_heart",
+            "text": "My sister and I went to New York for five days. We saw two shows on Broadway and visited lots of museums, but the best part for me was just walking around the different neighbourhoods. Every street felt like a film set."
+          }
+        ]
+      }
     ],
-    "options": ["the food", "meeting new people", "the chance to relax", "a natural sight", "exploring a city on foot", "the comfortable hotel", "learning a new sport", "the warm weather"],
-    "answers": [0, 1, 2, 3, 4],
+    "options": [
+      "the food",
+      "meeting new people",
+      "the chance to relax",
+      "a natural sight",
+      "exploring a city on foot",
+      "the comfortable hotel",
+      "learning a new sport",
+      "the warm weather"
+    ],
+    "answers": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
     "explanations": [
-      "Lo que recuerda son los restaurantes y la pasta. El hotel y el tiempo no le gustaron.",
-      "Las montañas eran bonitas, pero lo que recordará es la gente del grupo.",
-      "No había mucho que hacer y eso era perfecto: descanso total tras un año de trabajo.",
-      "Hacía frío y era caro, pero vio la aurora boreal: un fenómeno natural.",
-      "Vio espectáculos y museos, pero lo mejor fue pasear por los barrios."
+      "What this speaker remembers is the restaurants and the pasta. The hotel and the weather were disappointing.",
+      "The mountains were beautiful, but what this speaker will remember is the people in the group.",
+      "There was not much to do, and that was perfect: a complete rest after a year of work.",
+      "It was cold and expensive, but this speaker saw the northern lights: a natural phenomenon.",
+      "This speaker saw shows and museums, but the best thing was wandering around the neighbourhoods."
     ]
   },
   {
@@ -31,20 +86,75 @@
     "context": "You will hear five people talking about why they changed jobs.",
     "question": "What was each speaker's main reason for changing jobs?",
     "clips": [
-      { "segments": [{ "speaker": "Speaker 1", "voice": "bm_fable", "text": "The pay at my old company was perfectly fine, and I liked my colleagues. The problem was the journey. It was nearly two hours each way by train, and when the trains were cancelled, which was often, it was even longer. When a job came up ten minutes from my house, I didn't think twice." }] },
-      { "segments": [{ "speaker": "Speaker 2", "voice": "af_nicole", "text": "I'd been doing the same thing for six years, and I'd simply stopped learning. My manager kept promising me new responsibilities, but nothing ever changed. The new role isn't better paid, but I'm working on projects I'd never have been given before, and I feel challenged again." }] },
-      { "segments": [{ "speaker": "Speaker 3", "voice": "bf_isabella", "text": "I loved the work itself, but my boss was impossible. He'd criticise people in front of the whole team and take credit for anything that went well. Several people had already left because of him. In the end, I decided life was too short." }] },
-      { "segments": [{ "speaker": "Speaker 4", "voice": "am_fenrir", "text": "Honestly, it was about money. We'd just had our second child, and my salary wasn't enough any more. I was sad to leave, because it was a lovely place to work, but the new company offered me thirty percent more, and I couldn't say no to that." }] },
-      { "segments": [{ "speaker": "Speaker 5", "voice": "bf_emma", "text": "My old company was taken over by a much bigger firm, and everything changed. There were new rules for everything, endless forms to fill in, and decisions that used to take a day suddenly took a month. It just wasn't the same place any more, so I moved to a small start-up." }] }
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 1",
+            "voice": "bm_fable",
+            "text": "The pay at my old company was perfectly fine, and I liked my colleagues. The problem was the journey. It was nearly two hours each way by train, and when the trains were cancelled, which was often, it was even longer. When a job came up ten minutes from my house, I didn't think twice."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 2",
+            "voice": "af_nicole",
+            "text": "I'd been doing the same thing for six years, and I'd simply stopped learning. My manager kept promising me new responsibilities, but nothing ever changed. The new role isn't better paid, but I'm working on projects I'd never have been given before, and I feel challenged again."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 3",
+            "voice": "bf_isabella",
+            "text": "I loved the work itself, but my boss was impossible. He'd criticise people in front of the whole team and take credit for anything that went well. Several people had already left because of him. In the end, I decided life was too short."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 4",
+            "voice": "am_fenrir",
+            "text": "Honestly, it was about money. We'd just had our second child, and my salary wasn't enough any more. I was sad to leave, because it was a lovely place to work, but the new company offered me thirty percent more, and I couldn't say no to that."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 5",
+            "voice": "bf_emma",
+            "text": "My old company was taken over by a much bigger firm, and everything changed. There were new rules for everything, endless forms to fill in, and decisions that used to take a day suddenly took a month. It just wasn't the same place any more, so I moved to a small start-up."
+          }
+        ]
+      }
     ],
-    "options": ["a difficult manager", "a better salary", "a shorter commute", "a change in the company", "more flexible hours", "the chance to develop", "the opportunity to travel", "fear of losing the job"],
-    "answers": [2, 5, 0, 1, 3],
+    "options": [
+      "a difficult manager",
+      "a better salary",
+      "a shorter commute",
+      "a change in the company",
+      "more flexible hours",
+      "the chance to develop",
+      "the opportunity to travel",
+      "fear of losing the job"
+    ],
+    "answers": [
+      2,
+      5,
+      0,
+      1,
+      3
+    ],
     "explanations": [
-      "El sueldo y los compañeros estaban bien; el problema eran casi dos horas de trayecto.",
-      "Había dejado de aprender. El nuevo puesto no paga más, pero le supone un reto.",
-      "Le gustaba el trabajo, pero su jefe era imposible.",
-      "«Honestly, it was about money»: le ofrecían un treinta por ciento más.",
-      "Su empresa fue absorbida por otra más grande y todo se volvió burocrático."
+      "The pay and colleagues were fine; the problem was a commute of almost two hours.",
+      "This speaker had stopped learning. The new job does not pay more, but it is a challenge.",
+      "This speaker liked the work, but the boss was impossible.",
+      "“Honestly, it was about money”: the offer was thirty per cent more.",
+      "The company was taken over by a bigger one and everything became bureaucratic."
     ]
   },
   {
@@ -55,20 +165,75 @@
     "context": "You will hear five people talking about learning a musical instrument as an adult.",
     "question": "What does each speaker say about the experience?",
     "clips": [
-      { "segments": [{ "speaker": "Speaker 1", "voice": "af_sarah", "text": "I started the piano at forty-five. My teacher is great, but the thing I hadn't expected was how much it would help me switch off. When I'm practising, I can't think about work at all. My whole brain is busy with my hands. It's better than any meditation app I've tried." }] },
-      { "segments": [{ "speaker": "Speaker 2", "voice": "bm_george", "text": "I took up the guitar after I retired. To be honest, my progress has been painfully slow. Children seem to pick things up so quickly, and I'm still struggling with the same three chords after a year. I'm not giving up, but I do get frustrated." }] },
-      { "segments": [{ "speaker": "Speaker 3", "voice": "af_heart", "text": "I'd played the violin as a child and stopped at fourteen. Picking it up again thirty years later, I was amazed by how much my fingers remembered. Within a few weeks, I could play pieces I hadn't touched since school." }] },
-      { "segments": [{ "speaker": "Speaker 4", "voice": "am_puck", "text": "I joined a community band playing the trumpet. I'm not a particularly good player, but that doesn't matter. Most of my friends now are people I've met through the band. We rehearse every Tuesday and usually go to the pub afterwards." }] },
-      { "segments": [{ "speaker": "Speaker 5", "voice": "bf_isabella", "text": "Lessons are expensive, and I couldn't really afford a teacher every week. So I've learned the cello mainly from online videos. It's not ideal, and I'm sure I've picked up some bad habits, but it's made something possible that otherwise wouldn't have been." }] }
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 1",
+            "voice": "af_sarah",
+            "text": "I started the piano at forty-five. My teacher is great, but the thing I hadn't expected was how much it would help me switch off. When I'm practising, I can't think about work at all. My whole brain is busy with my hands. It's better than any meditation app I've tried."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 2",
+            "voice": "bm_george",
+            "text": "I took up the guitar after I retired. To be honest, my progress has been painfully slow. Children seem to pick things up so quickly, and I'm still struggling with the same three chords after a year. I'm not giving up, but I do get frustrated."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 3",
+            "voice": "af_heart",
+            "text": "I'd played the violin as a child and stopped at fourteen. Picking it up again thirty years later, I was amazed by how much my fingers remembered. Within a few weeks, I could play pieces I hadn't touched since school."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 4",
+            "voice": "am_puck",
+            "text": "I joined a community band playing the trumpet. I'm not a particularly good player, but that doesn't matter. Most of my friends now are people I've met through the band. We rehearse every Tuesday and usually go to the pub afterwards."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 5",
+            "voice": "bf_isabella",
+            "text": "Lessons are expensive, and I couldn't really afford a teacher every week. So I've learned the cello mainly from online videos. It's not ideal, and I'm sure I've picked up some bad habits, but it's made something possible that otherwise wouldn't have been."
+          }
+        ]
+      }
     ],
-    "options": ["It has improved my social life.", "It has helped me reduce stress.", "I have been surprised by what I could recall.", "I have found a cheaper way to learn.", "I wish I had started as a child.", "I have performed in public.", "I am disappointed with how fast I am improving.", "My teacher has been very inspiring."],
-    "answers": [1, 6, 2, 0, 3],
+    "options": [
+      "It has improved my social life.",
+      "It has helped me reduce stress.",
+      "I have been surprised by what I could recall.",
+      "I have found a cheaper way to learn.",
+      "I wish I had started as a child.",
+      "I have performed in public.",
+      "I am disappointed with how fast I am improving.",
+      "My teacher has been very inspiring."
+    ],
+    "answers": [
+      1,
+      6,
+      2,
+      0,
+      3
+    ],
     "explanations": [
-      "Le ayuda a desconectar: mientras practica no puede pensar en el trabajo. Menciona a su profesor, pero no como lo principal.",
-      "Su progreso es muy lento y se frustra.",
-      "Le sorprendió cuánto recordaban sus dedos después de treinta años.",
-      "La mayoría de sus amigos los ha conocido en la banda. No dice que actúen en público.",
-      "Las clases eran caras, así que aprende con vídeos en línea."
+      "It helps this speaker switch off: while practising, there is no room to think about work. The teacher is mentioned, but not as the main point.",
+      "Progress is very slow and this speaker gets frustrated.",
+      "This speaker was surprised by how much the fingers remembered after thirty years.",
+      "This speaker met most of their friends in the band. They do not say they perform in public.",
+      "Lessons were expensive, so this speaker learns from online videos."
     ]
   },
   {
@@ -80,20 +245,75 @@
     "context": "You will hear five people talking about moving to a new city.",
     "question": "What did each speaker find most difficult after moving?",
     "clips": [
-      { "segments": [{ "speaker": "Speaker 1", "voice": "am_michael", "text": "I moved to London for work. The job was fine and I found a flat quite quickly, but I was shocked by how much everything cost. A coffee, a sandwich, a train ticket: it all adds up. For the first six months I hardly went out at all." }] },
-      { "segments": [{ "speaker": "Speaker 2", "voice": "bf_emma", "text": "I'd always lived near my parents, so moving to Edinburgh was a big step. The city's beautiful, and I made friends at work. But I really missed Sunday lunch with my family. Phone calls just aren't the same." }] },
-      { "segments": [{ "speaker": "Speaker 3", "voice": "am_fenrir", "text": "When I moved to Berlin, I assumed I'd get by with English. And in shops and restaurants, I did. But dealing with the bank, the council, my landlord: everything was in German, and I felt completely lost. I signed up for classes after the first month." }] },
-      { "segments": [{ "speaker": "Speaker 4", "voice": "af_nicole", "text": "The hardest thing in Toronto was the winter. I'm from Sydney, and I'd never seen snow before. People warned me, but I didn't really understand what minus twenty felt like until I was standing at a bus stop in it." }] },
-      { "segments": [{ "speaker": "Speaker 5", "voice": "bm_fable", "text": "I moved to Manchester for university. Everyone talks about loneliness, but I was fine. What took me ages was finding somewhere decent to live. I looked at about twenty flats, and most of them were awful or already taken by the time I called." }] }
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 1",
+            "voice": "am_michael",
+            "text": "I moved to London for work. The job was fine and I found a flat quite quickly, but I was shocked by how much everything cost. A coffee, a sandwich, a train ticket: it all adds up. For the first six months I hardly went out at all."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 2",
+            "voice": "bf_emma",
+            "text": "I'd always lived near my parents, so moving to Edinburgh was a big step. The city's beautiful, and I made friends at work. But I really missed Sunday lunch with my family. Phone calls just aren't the same."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 3",
+            "voice": "am_fenrir",
+            "text": "When I moved to Berlin, I assumed I'd get by with English. And in shops and restaurants, I did. But dealing with the bank, the council, my landlord: everything was in German, and I felt completely lost. I signed up for classes after the first month."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 4",
+            "voice": "af_nicole",
+            "text": "The hardest thing in Toronto was the winter. I'm from Sydney, and I'd never seen snow before. People warned me, but I didn't really understand what minus twenty felt like until I was standing at a bus stop in it."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 5",
+            "voice": "bm_fable",
+            "text": "I moved to Manchester for university. Everyone talks about loneliness, but I was fine. What took me ages was finding somewhere decent to live. I looked at about twenty flats, and most of them were awful or already taken by the time I called."
+          }
+        ]
+      }
     ],
-    "options": ["the cost of living", "the language", "the climate", "being far from family", "finding accommodation", "making friends", "the transport system", "the noise"],
-    "answers": [0, 3, 1, 2, 4],
+    "options": [
+      "the cost of living",
+      "the language",
+      "the climate",
+      "being far from family",
+      "finding accommodation",
+      "making friends",
+      "the transport system",
+      "the noise"
+    ],
+    "answers": [
+      0,
+      3,
+      1,
+      2,
+      4
+    ],
     "explanations": [
-      "Le sorprendió lo caro que era todo.",
-      "Hizo amigos, pero echaba de menos a su familia.",
-      "En trámites con el banco o el casero todo era en alemán y se sentía perdido.",
-      "Lo más duro fue el invierno: nunca había visto nieve.",
-      "La soledad no fue un problema; le costó mucho encontrar un piso decente."
+      "This speaker was surprised by how expensive everything was.",
+      "This speaker made friends but missed their family.",
+      "Dealing with the bank or the landlord was all in German, and this speaker felt lost.",
+      "The hardest thing was winter: this speaker had never seen snow.",
+      "Loneliness was not a problem; finding a decent flat was very hard."
     ]
   },
   {
@@ -104,20 +324,75 @@
     "context": "You will hear five lawyers talking about the most valuable lesson they learned early in their careers.",
     "question": "What lesson does each speaker describe?",
     "clips": [
-      { "segments": [{ "speaker": "Speaker 1", "voice": "bf_isabella", "text": "In my first year, I spent three days producing a beautifully researched memo on a point of law. The partner read the first paragraph and asked, 'So what should the client do?' I couldn't answer. I've never forgotten it. Clients don't pay for analysis; they pay for a recommendation." }] },
-      { "segments": [{ "speaker": "Speaker 2", "voice": "am_michael", "text": "I once missed a filing deadline by a single day because I'd assumed someone else in the team was dealing with it. Fortunately, the other side agreed to an extension, but I was terrified. Since then, I never assume. If something matters, I ask who owns it, and I write it down." }] },
-      { "segments": [{ "speaker": "Speaker 3", "voice": "bf_emma", "text": "On my first big deal, I tried to look like I knew everything. I nodded through meetings I barely understood. A senior associate took me aside and said nobody expected me to know, but everybody expected me to ask. Asking questions felt like weakness then; now I see it as part of the job." }] },
-      { "segments": [{ "speaker": "Speaker 4", "voice": "bm_george", "text": "Early on, I was negotiating with a lawyer who was, frankly, extremely rude. I responded in kind, and the whole thing turned into a shouting match. My client was furious with me, not with him. The lesson was that losing your temper is a gift to the other side." }] },
-      { "segments": [{ "speaker": "Speaker 5", "voice": "af_nicole", "text": "I used to say yes to every piece of work I was offered, because I wanted to impress people. Within a year, I was exhausted and doing everything badly. Learning to say, 'I can do this, but not by Friday', was the most important professional skill I ever developed." }] }
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 1",
+            "voice": "bf_isabella",
+            "text": "In my first year, I spent three days producing a beautifully researched memo on a point of law. The partner read the first paragraph and asked, 'So what should the client do?' I couldn't answer. I've never forgotten it. Clients don't pay for analysis; they pay for a recommendation."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 2",
+            "voice": "am_michael",
+            "text": "I once missed a filing deadline by a single day because I'd assumed someone else in the team was dealing with it. Fortunately, the other side agreed to an extension, but I was terrified. Since then, I never assume. If something matters, I ask who owns it, and I write it down."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 3",
+            "voice": "bf_emma",
+            "text": "On my first big deal, I tried to look like I knew everything. I nodded through meetings I barely understood. A senior associate took me aside and said nobody expected me to know, but everybody expected me to ask. Asking questions felt like weakness then; now I see it as part of the job."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 4",
+            "voice": "bm_george",
+            "text": "Early on, I was negotiating with a lawyer who was, frankly, extremely rude. I responded in kind, and the whole thing turned into a shouting match. My client was furious with me, not with him. The lesson was that losing your temper is a gift to the other side."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 5",
+            "voice": "af_nicole",
+            "text": "I used to say yes to every piece of work I was offered, because I wanted to impress people. Within a year, I was exhausted and doing everything badly. Learning to say, 'I can do this, but not by Friday', was the most important professional skill I ever developed."
+          }
+        ]
+      }
     ],
-    "options": ["Give practical advice, not just analysis.", "Take clear responsibility for tasks.", "Don't be afraid to admit what you don't know.", "Stay calm under provocation.", "Be realistic about your workload.", "Always read the contract twice.", "Build relationships with clients early.", "Specialise as soon as possible."],
-    "answers": [0, 1, 2, 3, 4],
+    "options": [
+      "Give practical advice, not just analysis.",
+      "Take clear responsibility for tasks.",
+      "Don't be afraid to admit what you don't know.",
+      "Stay calm under provocation.",
+      "Be realistic about your workload.",
+      "Always read the contract twice.",
+      "Build relationships with clients early.",
+      "Specialise as soon as possible."
+    ],
+    "answers": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
     "explanations": [
-      "Los clientes no pagan por el análisis sino por una recomendación.",
-      "Supuso que otro se encargaba del plazo; ahora pregunta quién es responsable y lo anota.",
-      "Fingía saberlo todo; aprendió que se espera que preguntes.",
-      "Perder los nervios es «un regalo para la otra parte».",
-      "Decía que sí a todo; aprendió a decir «puedo hacerlo, pero no para el viernes»."
+      "Clients do not pay for the analysis but for a recommendation.",
+      "This speaker assumed someone else was handling the deadline; now they ask who is responsible and write it down.",
+      "This speaker pretended to know everything and learnt that you are expected to ask questions.",
+      "Losing your temper is “a gift to the other side”.",
+      "This speaker said yes to everything and learnt to say “I can do it, but not by Friday”."
     ]
   },
   {
@@ -128,20 +403,75 @@
     "context": "You will hear five people talking about a book that had a strong effect on them.",
     "question": "How did each book affect the speaker?",
     "clips": [
-      { "segments": [{ "speaker": "Speaker 1", "voice": "am_fenrir", "text": "I read it on holiday, expecting a light thriller. Instead, it turned out to be about a family business slowly falling apart, and it was uncomfortably close to what was happening with my own father's company. I came home and finally had the conversation with him that I'd been avoiding for years." }] },
-      { "segments": [{ "speaker": "Speaker 2", "voice": "af_heart", "text": "Before that book, I'd always assumed that poverty was largely the result of bad decisions. The author spent a year living alongside families in temporary housing, and the stories completely dismantled that assumption. I'm a bit embarrassed by how I used to think." }] },
-      { "segments": [{ "speaker": "Speaker 3", "voice": "bm_fable", "text": "It's a collection of essays about walking, of all things. I'd never been particularly interested in the outdoors. But after reading it, I started walking to work instead of taking the bus, and now I walk for at least an hour every day. It sounds trivial, but it's changed my routine completely." }] },
-      { "segments": [{ "speaker": "Speaker 4", "voice": "bf_isabella", "text": "I was given it by a friend during a very difficult period after my divorce. It's a novel about a woman rebuilding her life in her fifties. Nothing dramatic happens, but it made me feel less alone. I must have read it four times that year." }] },
-      { "segments": [{ "speaker": "Speaker 5", "voice": "am_puck", "text": "I was halfway through a degree in accounting, and I was miserable. Then I read a biography of a marine biologist, and something clicked. Within six months I'd switched courses. My parents thought I'd lost my mind, but I've never regretted it." }] }
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 1",
+            "voice": "am_fenrir",
+            "text": "I read it on holiday, expecting a light thriller. Instead, it turned out to be about a family business slowly falling apart, and it was uncomfortably close to what was happening with my own father's company. I came home and finally had the conversation with him that I'd been avoiding for years."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 2",
+            "voice": "af_heart",
+            "text": "Before that book, I'd always assumed that poverty was largely the result of bad decisions. The author spent a year living alongside families in temporary housing, and the stories completely dismantled that assumption. I'm a bit embarrassed by how I used to think."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 3",
+            "voice": "bm_fable",
+            "text": "It's a collection of essays about walking, of all things. I'd never been particularly interested in the outdoors. But after reading it, I started walking to work instead of taking the bus, and now I walk for at least an hour every day. It sounds trivial, but it's changed my routine completely."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 4",
+            "voice": "bf_isabella",
+            "text": "I was given it by a friend during a very difficult period after my divorce. It's a novel about a woman rebuilding her life in her fifties. Nothing dramatic happens, but it made me feel less alone. I must have read it four times that year."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 5",
+            "voice": "am_puck",
+            "text": "I was halfway through a degree in accounting, and I was miserable. Then I read a biography of a marine biologist, and something clicked. Within six months I'd switched courses. My parents thought I'd lost my mind, but I've never regretted it."
+          }
+        ]
+      }
     ],
-    "options": ["It made me deal with a personal issue.", "It changed my views on a social issue.", "It led me to change a daily habit.", "It gave me comfort at a hard time.", "It inspired me to change direction in my studies.", "It made me want to become a writer.", "It disappointed me after hearing so much about it.", "It helped me understand a historical period."],
-    "answers": [0, 1, 2, 3, 4],
+    "options": [
+      "It made me deal with a personal issue.",
+      "It changed my views on a social issue.",
+      "It led me to change a daily habit.",
+      "It gave me comfort at a hard time.",
+      "It inspired me to change direction in my studies.",
+      "It made me want to become a writer.",
+      "It disappointed me after hearing so much about it.",
+      "It helped me understand a historical period."
+    ],
+    "answers": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
     "explanations": [
-      "Le recordó a la empresa de su padre y por fin tuvo con él la conversación que evitaba.",
-      "Desmontó su idea de que la pobreza era fruto de malas decisiones.",
-      "Empezó a caminar al trabajo y ahora camina una hora al día.",
-      "En un momento difícil tras el divorcio, le hizo sentirse menos sola.",
-      "Tras leer la biografía, cambió de carrera en seis meses."
+      "It reminded this speaker of their father's company, and they finally had the conversation with him they had been avoiding.",
+      "It demolished this speaker's belief that poverty comes from bad choices.",
+      "This speaker started walking to work and now walks for an hour a day.",
+      "At a difficult time after her divorce, it made her feel less alone.",
+      "After reading the biography, this speaker changed career within six months."
     ]
   },
   {
@@ -152,20 +482,75 @@
     "context": "You will hear five business owners talking about using artificial intelligence in their companies.",
     "question": "What is each speaker's attitude towards AI?",
     "clips": [
-      { "segments": [{ "speaker": "Speaker 1", "voice": "bm_george", "text": "We introduced it for customer service emails about a year ago, and I was sceptical. But response times have halved, and customer satisfaction has actually gone up. I'm not saying it's perfect, but the numbers speak for themselves. I'd be foolish to ignore them." }] },
-      { "segments": [{ "speaker": "Speaker 2", "voice": "af_bella", "text": "Everyone tells me I'm falling behind. Maybe I am. But we're a small design studio, and our clients come to us precisely because our work feels personal. I'm not against the technology in principle; I just haven't seen anything yet that would improve what we actually do." }] },
-      { "segments": [{ "speaker": "Speaker 3", "voice": "am_michael", "text": "What concerns me isn't the technology itself but what happens to our data. We handle sensitive client information, and many of these tools aren't clear about where it goes or who can see it. Until I get proper answers to that, we won't be using them." }] },
-      { "segments": [{ "speaker": "Speaker 4", "voice": "bf_emma", "text": "We've tried three different tools so far, and each one promised far more than it delivered. A lot of time went into setting them up and training staff, and the results were disappointing. I think there's a lot of hype and very little substance at the moment." }] },
-      { "segments": [{ "speaker": "Speaker 5", "voice": "am_fenrir", "text": "Honestly, I'm torn. It's made some tasks much quicker, and my younger staff love it. But I worry about the junior people never learning the basics properly, because the software does it for them. I can see both sides, and I haven't made up my mind." }] }
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 1",
+            "voice": "bm_george",
+            "text": "We introduced it for customer service emails about a year ago, and I was sceptical. But response times have halved, and customer satisfaction has actually gone up. I'm not saying it's perfect, but the numbers speak for themselves. I'd be foolish to ignore them."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 2",
+            "voice": "af_bella",
+            "text": "Everyone tells me I'm falling behind. Maybe I am. But we're a small design studio, and our clients come to us precisely because our work feels personal. I'm not against the technology in principle; I just haven't seen anything yet that would improve what we actually do."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 3",
+            "voice": "am_michael",
+            "text": "What concerns me isn't the technology itself but what happens to our data. We handle sensitive client information, and many of these tools aren't clear about where it goes or who can see it. Until I get proper answers to that, we won't be using them."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 4",
+            "voice": "bf_emma",
+            "text": "We've tried three different tools so far, and each one promised far more than it delivered. A lot of time went into setting them up and training staff, and the results were disappointing. I think there's a lot of hype and very little substance at the moment."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 5",
+            "voice": "am_fenrir",
+            "text": "Honestly, I'm torn. It's made some tasks much quicker, and my younger staff love it. But I worry about the junior people never learning the basics properly, because the software does it for them. I can see both sides, and I haven't made up my mind."
+          }
+        ]
+      }
     ],
-    "options": ["convinced by the results", "unconvinced that it suits the business", "worried about security", "disappointed by its performance", "undecided about its overall value", "afraid it will replace staff", "excited about future possibilities", "concerned about the cost"],
-    "answers": [0, 1, 2, 3, 4],
+    "options": [
+      "convinced by the results",
+      "unconvinced that it suits the business",
+      "worried about security",
+      "disappointed by its performance",
+      "undecided about its overall value",
+      "afraid it will replace staff",
+      "excited about future possibilities",
+      "concerned about the cost"
+    ],
+    "answers": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
     "explanations": [
-      "Era escéptico, pero los números hablan por sí solos.",
-      "No está en contra en principio; no ha visto nada que mejore lo que hacen.",
-      "Le preocupa adónde va la información sensible de sus clientes.",
-      "Han probado tres herramientas y todas prometían más de lo que daban.",
-      "«I'm torn… I haven't made up my mind»: está dividido."
+      "This speaker was sceptical, but the numbers speak for themselves.",
+      "This speaker is not against it in principle, but has seen nothing that improves on what they do.",
+      "This speaker worries about where clients' sensitive information goes.",
+      "They have tried three tools and all of them promised more than they delivered.",
+      "“I'm torn… I haven't made up my mind”: this speaker is undecided."
     ]
   },
   {
@@ -177,20 +562,75 @@
     "context": "You will hear five people talking about volunteering.",
     "question": "What has each speaker gained from volunteering?",
     "clips": [
-      { "segments": [{ "speaker": "Speaker 1", "voice": "af_sarah", "text": "I volunteer at a food bank on Saturday mornings. I went along thinking I'd be helping others, which I suppose I am, but I've been struck by how much I've learnt about my own town. Streets I drive past every day, families I'd never have met. I see the place completely differently now." }] },
-      { "segments": [{ "speaker": "Speaker 2", "voice": "bm_fable", "text": "I was unemployed for nearly a year, and my confidence had hit rock bottom. Helping out at the charity shop gave me a reason to get up in the morning. When they asked me to manage the other volunteers, I realised I was actually quite good at organising people. I got a paid job three months later." }] },
-      { "segments": [{ "speaker": "Speaker 3", "voice": "af_nicole", "text": "I coach a children's football team. It's chaotic and noisy, and I love it. What I hadn't expected was how much patience I'd develop. I used to be the sort of person who'd get annoyed waiting in a queue. Six-year-olds have cured me of that." }] },
-      { "segments": [{ "speaker": "Speaker 4", "voice": "am_puck", "text": "After my wife died, the house felt enormous and silent. A neighbour suggested the local conservation group, and I went along mainly to get out. Now we meet three times a week to repair footpaths, and those people have become some of my closest friends." }] },
-      { "segments": [{ "speaker": "Speaker 5", "voice": "bf_isabella", "text": "I spend two evenings a week helping refugees with their English. I'd always thought of myself as a fairly good communicator, but explaining my own language to someone who doesn't share it has made me think much more carefully about how I express myself, even at work." }] }
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 1",
+            "voice": "af_sarah",
+            "text": "I volunteer at a food bank on Saturday mornings. I went along thinking I'd be helping others, which I suppose I am, but I've been struck by how much I've learnt about my own town. Streets I drive past every day, families I'd never have met. I see the place completely differently now."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 2",
+            "voice": "bm_fable",
+            "text": "I was unemployed for nearly a year, and my confidence had hit rock bottom. Helping out at the charity shop gave me a reason to get up in the morning. When they asked me to manage the other volunteers, I realised I was actually quite good at organising people. I got a paid job three months later."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 3",
+            "voice": "af_nicole",
+            "text": "I coach a children's football team. It's chaotic and noisy, and I love it. What I hadn't expected was how much patience I'd develop. I used to be the sort of person who'd get annoyed waiting in a queue. Six-year-olds have cured me of that."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 4",
+            "voice": "am_puck",
+            "text": "After my wife died, the house felt enormous and silent. A neighbour suggested the local conservation group, and I went along mainly to get out. Now we meet three times a week to repair footpaths, and those people have become some of my closest friends."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 5",
+            "voice": "bf_isabella",
+            "text": "I spend two evenings a week helping refugees with their English. I'd always thought of myself as a fairly good communicator, but explaining my own language to someone who doesn't share it has made me think much more carefully about how I express myself, even at work."
+          }
+        ]
+      }
     ],
-    "options": ["a new understanding of a place", "skills that led to employment", "greater patience", "companionship", "better communication skills", "physical fitness", "a qualification", "contacts in a new industry"],
-    "answers": [0, 1, 2, 3, 4],
+    "options": [
+      "a new understanding of a place",
+      "skills that led to employment",
+      "greater patience",
+      "companionship",
+      "better communication skills",
+      "physical fitness",
+      "a qualification",
+      "contacts in a new industry"
+    ],
+    "answers": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
     "explanations": [
-      "Ha aprendido mucho sobre su propia ciudad y ahora la ve de otro modo.",
-      "Descubrió que sabía organizar personas y tres meses después encontró trabajo.",
-      "Los niños le han enseñado a ser paciente.",
-      "Tras la muerte de su mujer, el grupo le dio amigos íntimos.",
-      "Explicar su idioma le hace pensar más en cómo se expresa, incluso en el trabajo."
+      "This speaker has learnt a lot about their own city and now sees it differently.",
+      "This speaker discovered a talent for organising people and found a job three months later.",
+      "The children have taught this speaker to be patient.",
+      "After his wife died, the group gave him close friends.",
+      "Explaining their language makes this speaker think more about how they express themselves, even at work."
     ]
   },
   {
@@ -201,20 +641,75 @@
     "context": "You will hear five in-house lawyers talking about their relationship with external law firms.",
     "question": "What criticism does each speaker make of external law firms?",
     "clips": [
-      { "segments": [{ "speaker": "Speaker 1", "voice": "bf_emma", "text": "The quality of the work is rarely the problem. It's the invoices. I agree a fee estimate at the start, and then, three months in, I receive a bill that's forty percent higher with a vague note about 'additional complexity'. If something's changed, tell me when it changes, not afterwards." }] },
-      { "segments": [{ "speaker": "Speaker 2", "voice": "am_michael", "text": "I'll have a partner pitch for the work, charming, impressive, clearly very experienced, and then I never see them again. Everything is handled by someone in their second year who's learning on my file. I don't object to juniors, but I object to being sold one thing and given another." }] },
-      { "segments": [{ "speaker": "Speaker 3", "voice": "bf_isabella", "text": "I ask a straightforward question: can we do this or not? What I get back is twelve pages setting out every conceivable risk, without ever committing to a view. I understand they're protecting themselves, but I can't take a twelve-page memo to my board." }] },
-      { "segments": [{ "speaker": "Speaker 4", "voice": "bm_george", "text": "They're technically excellent but they've no idea how our business works. They'll suggest a structure that's legally elegant and commercially impossible, because they haven't bothered to understand our supply chain or how we make money. A morning visiting our warehouse would save weeks of wasted effort." }] },
-      { "segments": [{ "speaker": "Speaker 5", "voice": "af_heart", "text": "Weeks of silence, followed by a frantic email at six o'clock on a Friday saying they need my comments by Monday. I've lost count of the weekends that's cost me. A brief weekly update would make my life immeasurably easier." }] }
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 1",
+            "voice": "bf_emma",
+            "text": "The quality of the work is rarely the problem. It's the invoices. I agree a fee estimate at the start, and then, three months in, I receive a bill that's forty percent higher with a vague note about 'additional complexity'. If something's changed, tell me when it changes, not afterwards."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 2",
+            "voice": "am_michael",
+            "text": "I'll have a partner pitch for the work, charming, impressive, clearly very experienced, and then I never see them again. Everything is handled by someone in their second year who's learning on my file. I don't object to juniors, but I object to being sold one thing and given another."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 3",
+            "voice": "bf_isabella",
+            "text": "I ask a straightforward question: can we do this or not? What I get back is twelve pages setting out every conceivable risk, without ever committing to a view. I understand they're protecting themselves, but I can't take a twelve-page memo to my board."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 4",
+            "voice": "bm_george",
+            "text": "They're technically excellent but they've no idea how our business works. They'll suggest a structure that's legally elegant and commercially impossible, because they haven't bothered to understand our supply chain or how we make money. A morning visiting our warehouse would save weeks of wasted effort."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 5",
+            "voice": "af_heart",
+            "text": "Weeks of silence, followed by a frantic email at six o'clock on a Friday saying they need my comments by Monday. I've lost count of the weekends that's cost me. A brief weekly update would make my life immeasurably easier."
+          }
+        ]
+      }
     ],
-    "options": ["They exceed agreed costs without warning.", "Senior lawyers delegate work after winning it.", "Their advice is overly cautious and unclear.", "They lack commercial understanding.", "They communicate poorly and at the last minute.", "They are too slow to respond to emails.", "Their technical knowledge is weak.", "They are reluctant to use technology."],
-    "answers": [0, 1, 2, 3, 4],
+    "options": [
+      "They exceed agreed costs without warning.",
+      "Senior lawyers delegate work after winning it.",
+      "Their advice is overly cautious and unclear.",
+      "They lack commercial understanding.",
+      "They communicate poorly and at the last minute.",
+      "They are too slow to respond to emails.",
+      "Their technical knowledge is weak.",
+      "They are reluctant to use technology."
+    ],
+    "answers": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
     "explanations": [
-      "El problema son las facturas: superan el presupuesto y avisan después.",
-      "El socio consigue el asunto y luego lo lleva un junior: le venden una cosa y le dan otra.",
-      "Piden una respuesta clara y reciben doce páginas de riesgos sin opinión.",
-      "Son técnicamente excelentes pero no entienden el negocio.",
-      "Semanas de silencio y luego un correo urgente el viernes por la tarde. La opción de tardar en contestar correos no encaja: el problema es la falta de información periódica."
+      "The problem is the bills: they go over budget and the firm only says so afterwards.",
+      "The partner wins the work and then a junior handles it: they sell one thing and deliver another.",
+      "They ask for a clear answer and get twelve pages of risks with no opinion.",
+      "They are technically excellent but do not understand the business.",
+      "Weeks of silence and then an urgent email on Friday afternoon. The option about slow email replies does not fit: the problem is the lack of regular updates."
     ]
   },
   {
@@ -225,20 +720,75 @@
     "context": "You will hear five people talking about a decision they later reconsidered.",
     "question": "How does each speaker now feel about the decision?",
     "clips": [
-      { "segments": [{ "speaker": "Speaker 1", "voice": "am_fenrir", "text": "I turned down a partnership offer to set up on my own. At the time, everyone thought I was mad, and for the first two years I rather suspected they were right. But I wouldn't undo it now. The firm's thriving, and more to the point, it's mine." }] },
-      { "segments": [{ "speaker": "Speaker 2", "voice": "af_bella", "text": "We sold the family house after my mother died, mainly because none of us could face dealing with it. It was the sensible thing financially. But I drive past it sometimes, and I can't help thinking we rushed it. We weren't in a state to decide anything that year." }] },
-      { "segments": [{ "speaker": "Speaker 3", "voice": "bm_george", "text": "I left medicine after six years to become a teacher. People still ask whether I regret it, and the honest answer is that I genuinely don't know. Some days I miss it terribly; other days I'm certain I made the right call. I've stopped expecting to resolve it." }] },
-      { "segments": [{ "speaker": "Speaker 4", "voice": "bf_emma", "text": "I'd always been rather proud of having refused to sign a non-compete clause, even though it cost me a job I wanted. Looking back, I think it was more stubbornness than principle. The clause was perfectly reasonable, and I'd have been fine." }] },
-      { "segments": [{ "speaker": "Speaker 5", "voice": "am_puck", "text": "I moved to Singapore for three years and came back after one. My friends assume it was a failure, but I see it differently. I learnt more about myself in that year than in the previous ten, including that I didn't want to live abroad. That's worth knowing." }] }
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 1",
+            "voice": "am_fenrir",
+            "text": "I turned down a partnership offer to set up on my own. At the time, everyone thought I was mad, and for the first two years I rather suspected they were right. But I wouldn't undo it now. The firm's thriving, and more to the point, it's mine."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 2",
+            "voice": "af_bella",
+            "text": "We sold the family house after my mother died, mainly because none of us could face dealing with it. It was the sensible thing financially. But I drive past it sometimes, and I can't help thinking we rushed it. We weren't in a state to decide anything that year."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 3",
+            "voice": "bm_george",
+            "text": "I left medicine after six years to become a teacher. People still ask whether I regret it, and the honest answer is that I genuinely don't know. Some days I miss it terribly; other days I'm certain I made the right call. I've stopped expecting to resolve it."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 4",
+            "voice": "bf_emma",
+            "text": "I'd always been rather proud of having refused to sign a non-compete clause, even though it cost me a job I wanted. Looking back, I think it was more stubbornness than principle. The clause was perfectly reasonable, and I'd have been fine."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 5",
+            "voice": "am_puck",
+            "text": "I moved to Singapore for three years and came back after one. My friends assume it was a failure, but I see it differently. I learnt more about myself in that year than in the previous ten, including that I didn't want to live abroad. That's worth knowing."
+          }
+        ]
+      }
     ],
-    "options": ["It was right, despite early doubts.", "It was made too hastily.", "Feelings about it remain mixed.", "The motives for it were not admirable.", "It taught something valuable even though it was reversed.", "It was forced on the speaker by others.", "It saved the speaker money.", "It damaged an important relationship."],
-    "answers": [0, 1, 2, 3, 4],
+    "options": [
+      "It was right, despite early doubts.",
+      "It was made too hastily.",
+      "Feelings about it remain mixed.",
+      "The motives for it were not admirable.",
+      "It taught something valuable even though it was reversed.",
+      "It was forced on the speaker by others.",
+      "It saved the speaker money.",
+      "It damaged an important relationship."
+    ],
+    "answers": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
     "explanations": [
-      "Durante dos años dudó, pero no lo desharía: la empresa va bien.",
-      "Fue lo sensato económicamente, pero cree que se precipitaron.",
-      "No sabe si se arrepiente: unos días lo echa de menos y otros no.",
-      "Ahora cree que fue más terquedad que principios.",
-      "Volvió antes de tiempo, pero aprendió mucho sobre sí mismo."
+      "For two years this speaker had doubts, but would not undo it: the company is doing well.",
+      "It was the sensible decision financially, but this speaker thinks they rushed it.",
+      "This speaker does not know whether they regret it: some days they miss it and some days they do not.",
+      "This speaker now thinks it was more stubbornness than principle.",
+      "This speaker came back early, but learnt a lot about themselves."
     ]
   }
 ]

@@ -5,15 +5,53 @@
     "level": "B1",
     "source": "bank",
     "context": "You hear a man talking to a friend about his new flat.",
-    "clips": [{ "segments": [
-      { "speaker": "Woman", "voice": "af_heart", "text": "So, how's the new flat?" },
-      { "speaker": "Man", "voice": "bm_george", "text": "I love it, mostly. It's much bigger than my old place, and the kitchen's brilliant. The only thing is the noise. There's a bar on the corner, and on Friday and Saturday nights it's really loud until about two in the morning." },
-      { "speaker": "Woman", "voice": "af_heart", "text": "Oh no. Have you thought about moving the bedroom to the back?" },
-      { "speaker": "Man", "voice": "bm_george", "text": "That's exactly what I'm going to do. The second bedroom's at the back, so I'll sleep there and use the front room as an office. I work from home, so I'll be in there during the day when it's quiet anyway." }
-    ] }],
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Woman",
+            "voice": "af_heart",
+            "text": "So, how's the new flat?"
+          },
+          {
+            "speaker": "Man",
+            "voice": "bm_george",
+            "text": "I love it, mostly. It's much bigger than my old place, and the kitchen's brilliant. The only thing is the noise. There's a bar on the corner, and on Friday and Saturday nights it's really loud until about two in the morning."
+          },
+          {
+            "speaker": "Woman",
+            "voice": "af_heart",
+            "text": "Oh no. Have you thought about moving the bedroom to the back?"
+          },
+          {
+            "speaker": "Man",
+            "voice": "bm_george",
+            "text": "That's exactly what I'm going to do. The second bedroom's at the back, so I'll sleep there and use the front room as an office. I work from home, so I'll be in there during the day when it's quiet anyway."
+          }
+        ]
+      }
+    ],
     "questions": [
-      { "prompt": "What problem does the man have with the flat?", "options": ["It is too small.", "It is noisy at weekends.", "The kitchen needs repairs."], "answer": 1, "explanation": "El bar de la esquina hace mucho ruido los viernes y sábados por la noche. El piso es más grande y la cocina le encanta." },
-      { "prompt": "What is the man going to do?", "options": ["Move to a different flat", "Complain to the bar", "Change which room he sleeps in"], "answer": 2, "explanation": "Dormirá en el dormitorio de atrás y usará el de delante como despacho." }
+      {
+        "prompt": "What problem does the man have with the flat?",
+        "options": [
+          "It is too small.",
+          "It is noisy at weekends.",
+          "The kitchen needs repairs."
+        ],
+        "answer": 1,
+        "explanation": "The bar on the corner is very noisy on Friday and Saturday nights. The flat is bigger and she loves the kitchen."
+      },
+      {
+        "prompt": "What is the man going to do?",
+        "options": [
+          "Move to a different flat",
+          "Complain to the bar",
+          "Change which room he sleeps in"
+        ],
+        "answer": 2,
+        "explanation": "She will sleep in the back bedroom and use the front one as a study."
+      }
     ]
   },
   {
@@ -22,15 +60,53 @@
     "level": "B2",
     "source": "bank",
     "context": "You hear two colleagues talking about a conference.",
-    "clips": [{ "segments": [
-      { "speaker": "Woman", "voice": "bf_emma", "text": "How was the conference in Berlin?" },
-      { "speaker": "Man", "voice": "am_michael", "text": "Mixed, to be honest. The talks were pretty disappointing. Most of the speakers were basically advertising their own products. But I made some really good contacts at the evening events. I've already got a meeting set up with a potential client from Munich." },
-      { "speaker": "Woman", "voice": "bf_emma", "text": "That's great. Would you go again next year?" },
-      { "speaker": "Man", "voice": "am_michael", "text": "Probably, but I wouldn't bother with the full three days. I'd go for the last day, when the networking dinner is, and skip the rest. It'd save the company quite a bit on the hotel too." }
-    ] }],
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Woman",
+            "voice": "bf_emma",
+            "text": "How was the conference in Berlin?"
+          },
+          {
+            "speaker": "Man",
+            "voice": "am_michael",
+            "text": "Mixed, to be honest. The talks were pretty disappointing. Most of the speakers were basically advertising their own products. But I made some really good contacts at the evening events. I've already got a meeting set up with a potential client from Munich."
+          },
+          {
+            "speaker": "Woman",
+            "voice": "bf_emma",
+            "text": "That's great. Would you go again next year?"
+          },
+          {
+            "speaker": "Man",
+            "voice": "am_michael",
+            "text": "Probably, but I wouldn't bother with the full three days. I'd go for the last day, when the networking dinner is, and skip the rest. It'd save the company quite a bit on the hotel too."
+          }
+        ]
+      }
+    ],
     "questions": [
-      { "prompt": "What did the man find most useful about the conference?", "options": ["The presentations", "Meeting new people", "The product demonstrations"], "answer": 1, "explanation": "Las charlas le decepcionaron, pero hizo buenos contactos en los eventos de la tarde e incluso tiene una reunión con un posible cliente." },
-      { "prompt": "What does he suggest for next year?", "options": ["Attending for a shorter time", "Sending a colleague instead", "Staying in a cheaper hotel"], "answer": 0, "explanation": "Iría solo el último día, el de la cena de networking. Menciona el ahorro en hotel como consecuencia, no como propuesta de cambiar de hotel." }
+      {
+        "prompt": "What did the man find most useful about the conference?",
+        "options": [
+          "The presentations",
+          "Meeting new people",
+          "The product demonstrations"
+        ],
+        "answer": 1,
+        "explanation": "The talks disappointed him, but he made good contacts at the evening events and even has a meeting with a possible client."
+      },
+      {
+        "prompt": "What does he suggest for next year?",
+        "options": [
+          "Attending for a shorter time",
+          "Sending a colleague instead",
+          "Staying in a cheaper hotel"
+        ],
+        "answer": 0,
+        "explanation": "He would go only on the last day, the one with the networking dinner. He mentions the saving on the hotel as a result, not as a proposal to change hotels."
+      }
     ]
   },
   {
@@ -39,12 +115,38 @@
     "level": "B2",
     "source": "bank",
     "context": "You hear a woman talking about learning to play the piano as an adult.",
-    "clips": [{ "segments": [
-      { "speaker": "Woman", "voice": "af_bella", "text": "I started piano lessons at forty-five, which everyone told me was too late. And in a way they were right: I'm never going to be a concert pianist. But that was never the point. What I didn't expect was how much it would help with stress. For half an hour every evening, I can't think about work or anything else, because the music takes all my concentration. My teacher says I'm progressing faster than most of her children, mainly because I actually practise. The hardest thing has been accepting that some pieces just take months to get right. I'm used to being good at things quickly, and the piano doesn't let you do that." }
-    ] }],
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Woman",
+            "voice": "af_bella",
+            "text": "I started piano lessons at forty-five, which everyone told me was too late. And in a way they were right: I'm never going to be a concert pianist. But that was never the point. What I didn't expect was how much it would help with stress. For half an hour every evening, I can't think about work or anything else, because the music takes all my concentration. My teacher says I'm progressing faster than most of her children, mainly because I actually practise. The hardest thing has been accepting that some pieces just take months to get right. I'm used to being good at things quickly, and the piano doesn't let you do that."
+          }
+        ]
+      }
+    ],
     "questions": [
-      { "prompt": "What unexpected benefit has she found from playing the piano?", "options": ["It has improved her concentration at work.", "It helps her to relax.", "It has helped her make new friends."], "answer": 1, "explanation": "No esperaba que le ayudara tanto con el estrés: durante media hora no piensa en el trabajo." },
-      { "prompt": "What has she found most difficult?", "options": ["Finding time to practise", "Being patient with her progress", "Reading music"], "answer": 1, "explanation": "Lo más difícil es aceptar que algunas piezas tardan meses: está acostumbrada a hacer bien las cosas rápido." }
+      {
+        "prompt": "What unexpected benefit has she found from playing the piano?",
+        "options": [
+          "It has improved her concentration at work.",
+          "It helps her to relax.",
+          "It has helped her make new friends."
+        ],
+        "answer": 1,
+        "explanation": "She did not expect it to help so much with stress: for half an hour she does not think about work."
+      },
+      {
+        "prompt": "What has she found most difficult?",
+        "options": [
+          "Finding time to practise",
+          "Being patient with her progress",
+          "Reading music"
+        ],
+        "answer": 1,
+        "explanation": "The hardest part is accepting that some pieces take months: she is used to doing things well and quickly."
+      }
     ]
   },
   {
@@ -54,14 +156,48 @@
     "source": "bank",
     "reserved": true,
     "context": "You hear a manager talking to an employee about her performance review.",
-    "clips": [{ "segments": [
-      { "speaker": "Manager", "voice": "bm_fable", "text": "Overall, Emma, it's been a strong year. Your clients are clearly very happy, and the Henderson project was a real success. The one area I'd like you to work on is delegating. You're still doing a lot of things yourself that the junior team could handle, and it's meaning you're working late far too often." },
-      { "speaker": "Emma", "voice": "bf_isabella", "text": "I know. I suppose I worry that if I hand things over, they won't be done properly." },
-      { "speaker": "Manager", "voice": "bm_fable", "text": "That's understandable. But they won't learn unless you give them the chance. Why don't you pick one task a week to hand over, and check it carefully at first? I think you'll be surprised." }
-    ] }],
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Manager",
+            "voice": "bm_fable",
+            "text": "Overall, Emma, it's been a strong year. Your clients are clearly very happy, and the Henderson project was a real success. The one area I'd like you to work on is delegating. You're still doing a lot of things yourself that the junior team could handle, and it's meaning you're working late far too often."
+          },
+          {
+            "speaker": "Emma",
+            "voice": "bf_isabella",
+            "text": "I know. I suppose I worry that if I hand things over, they won't be done properly."
+          },
+          {
+            "speaker": "Manager",
+            "voice": "bm_fable",
+            "text": "That's understandable. But they won't learn unless you give them the chance. Why don't you pick one task a week to hand over, and check it carefully at first? I think you'll be surprised."
+          }
+        ]
+      }
+    ],
     "questions": [
-      { "prompt": "What does the manager want Emma to improve?", "options": ["Her relationship with clients", "Her time management on projects", "Passing work on to others"], "answer": 2, "explanation": "Le pide delegar más («delegating»): sigue haciendo cosas que podría hacer el equipo junior." },
-      { "prompt": "What does the manager suggest?", "options": ["Gradually giving the team more responsibility", "Asking another manager for help", "Reducing the number of clients she has"], "answer": 0, "explanation": "Propone delegar una tarea por semana y revisarla al principio: un traspaso gradual." }
+      {
+        "prompt": "What does the manager want Emma to improve?",
+        "options": [
+          "Her relationship with clients",
+          "Her time management on projects",
+          "Passing work on to others"
+        ],
+        "answer": 2,
+        "explanation": "She asks him to delegate more: he still does things the junior team could do."
+      },
+      {
+        "prompt": "What does the manager suggest?",
+        "options": [
+          "Gradually giving the team more responsibility",
+          "Asking another manager for help",
+          "Reducing the number of clients she has"
+        ],
+        "answer": 0,
+        "explanation": "She suggests delegating one task a week and reviewing it at first: a gradual handover."
+      }
     ]
   },
   {
@@ -70,15 +206,53 @@
     "level": "C1",
     "source": "bank",
     "context": "You hear two lawyers discussing a draft contract.",
-    "clips": [{ "segments": [
-      { "speaker": "Woman", "voice": "bf_emma", "text": "I've been through the supplier's draft. On the whole it's not bad, but the limitation of liability clause is a problem. They've capped their liability at the fees paid in the previous three months." },
-      { "speaker": "Man", "voice": "bm_george", "text": "That's absurdly low for a contract of this size. If the system fails, our client's losses could be a hundred times that." },
-      { "speaker": "Woman", "voice": "bf_emma", "text": "Exactly. I don't think we'll get them to remove the cap altogether, though. They'll say no supplier in the market accepts unlimited liability, and they'd be right. I'd push for a cap linked to the total annual value of the contract, with carve-outs for data breaches and confidentiality." },
-      { "speaker": "Man", "voice": "bm_george", "text": "Sounds sensible. Let's put that to the client before we send anything back." }
-    ] }],
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Woman",
+            "voice": "bf_emma",
+            "text": "I've been through the supplier's draft. On the whole it's not bad, but the limitation of liability clause is a problem. They've capped their liability at the fees paid in the previous three months."
+          },
+          {
+            "speaker": "Man",
+            "voice": "bm_george",
+            "text": "That's absurdly low for a contract of this size. If the system fails, our client's losses could be a hundred times that."
+          },
+          {
+            "speaker": "Woman",
+            "voice": "bf_emma",
+            "text": "Exactly. I don't think we'll get them to remove the cap altogether, though. They'll say no supplier in the market accepts unlimited liability, and they'd be right. I'd push for a cap linked to the total annual value of the contract, with carve-outs for data breaches and confidentiality."
+          },
+          {
+            "speaker": "Man",
+            "voice": "bm_george",
+            "text": "Sounds sensible. Let's put that to the client before we send anything back."
+          }
+        ]
+      }
+    ],
     "questions": [
-      { "prompt": "What is the problem with the clause?", "options": ["It excludes liability entirely.", "The limit on liability is too low.", "It does not mention data breaches clearly."], "answer": 1, "explanation": "El tope equivale a lo pagado en tres meses, algo absurdamente bajo para un contrato así." },
-      { "prompt": "What does the woman propose?", "options": ["Asking for unlimited liability", "Accepting the clause as drafted", "Raising the limit and excluding certain risks from it"], "answer": 2, "explanation": "Propone un tope ligado al valor anual del contrato y exclusiones (carve-outs) para filtraciones de datos y confidencialidad. Descarta pedir responsabilidad ilimitada." }
+      {
+        "prompt": "What is the problem with the clause?",
+        "options": [
+          "It excludes liability entirely.",
+          "The limit on liability is too low.",
+          "It does not mention data breaches clearly."
+        ],
+        "answer": 1,
+        "explanation": "The cap equals three months of fees, which is absurdly low for a contract like this."
+      },
+      {
+        "prompt": "What does the woman propose?",
+        "options": [
+          "Asking for unlimited liability",
+          "Accepting the clause as drafted",
+          "Raising the limit and excluding certain risks from it"
+        ],
+        "answer": 2,
+        "explanation": "She proposes a cap linked to the annual value of the contract and carve-outs for data breaches and confidentiality. She rules out asking for unlimited liability."
+      }
     ]
   },
   {
@@ -87,12 +261,38 @@
     "level": "C1",
     "source": "bank",
     "context": "You hear a scientist talking about her research on sleep.",
-    "clips": [{ "segments": [
-      { "speaker": "Scientist", "voice": "af_nicole", "text": "When we started the study, our hypothesis was fairly straightforward: people who slept less would perform worse on memory tests. And broadly, that's what we found. What we hadn't anticipated was how poor people were at judging their own performance. Participants who'd had only five hours' sleep consistently rated themselves as just as sharp as those who'd had eight. In other words, the very faculty you'd need to notice the problem is the one that's impaired. That has real implications for professions like medicine or aviation, where people are routinely asked to decide for themselves whether they're fit to work." }
-    ] }],
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Scientist",
+            "voice": "af_nicole",
+            "text": "When we started the study, our hypothesis was fairly straightforward: people who slept less would perform worse on memory tests. And broadly, that's what we found. What we hadn't anticipated was how poor people were at judging their own performance. Participants who'd had only five hours' sleep consistently rated themselves as just as sharp as those who'd had eight. In other words, the very faculty you'd need to notice the problem is the one that's impaired. That has real implications for professions like medicine or aviation, where people are routinely asked to decide for themselves whether they're fit to work."
+          }
+        ]
+      }
+    ],
     "questions": [
-      { "prompt": "What surprised the researchers?", "options": ["Lack of sleep had little effect on memory.", "Tired people did not realise their performance had dropped.", "Some people needed far more sleep than others."], "answer": 1, "explanation": "Lo inesperado fue que quienes durmieron cinco horas se valoraban igual de bien que los que durmieron ocho: no notaban su propio deterioro." },
-      { "prompt": "Why does she mention medicine and aviation?", "options": ["Workers there sleep less than average.", "They have already changed their rules.", "Workers there often assess their own fitness to work."], "answer": 2, "explanation": "En esas profesiones se pide a la gente que decida por sí misma si está en condiciones de trabajar, justo lo que el cansancio impide juzgar bien." }
+      {
+        "prompt": "What surprised the researchers?",
+        "options": [
+          "Lack of sleep had little effect on memory.",
+          "Tired people did not realise their performance had dropped.",
+          "Some people needed far more sleep than others."
+        ],
+        "answer": 1,
+        "explanation": "The unexpected finding was that people who slept five hours rated themselves as highly as those who slept eight: they did not notice their own decline."
+      },
+      {
+        "prompt": "Why does she mention medicine and aviation?",
+        "options": [
+          "Workers there sleep less than average.",
+          "They have already changed their rules.",
+          "Workers there often assess their own fitness to work."
+        ],
+        "answer": 2,
+        "explanation": "In those professions people are asked to decide for themselves whether they are fit to work, which is exactly what tiredness stops them judging well."
+      }
     ]
   },
   {
@@ -101,15 +301,53 @@
     "level": "C1",
     "source": "bank",
     "context": "You hear part of a podcast about entrepreneurship.",
-    "clips": [{ "segments": [
-      { "speaker": "Host", "voice": "am_fenrir", "text": "So when your first business failed, what did you take away from it?" },
-      { "speaker": "Guest", "voice": "af_sarah", "text": "Honestly? That I'd fallen in love with my product and never really asked whether anyone wanted it. I spent eighteen months perfecting something before a single customer had seen it. This time round, I did the opposite. I put a very rough version in front of people within six weeks, and most of what I thought they'd care about, they didn't. The features they actually asked for were things I'd never have thought of." },
-      { "speaker": "Host", "voice": "am_fenrir", "text": "And that's what you'd tell other founders?" },
-      { "speaker": "Guest", "voice": "af_sarah", "text": "Yes. Be prepared to be embarrassed by your first version. If you're not, you've probably launched too late." }
-    ] }],
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Host",
+            "voice": "am_fenrir",
+            "text": "So when your first business failed, what did you take away from it?"
+          },
+          {
+            "speaker": "Guest",
+            "voice": "af_sarah",
+            "text": "Honestly? That I'd fallen in love with my product and never really asked whether anyone wanted it. I spent eighteen months perfecting something before a single customer had seen it. This time round, I did the opposite. I put a very rough version in front of people within six weeks, and most of what I thought they'd care about, they didn't. The features they actually asked for were things I'd never have thought of."
+          },
+          {
+            "speaker": "Host",
+            "voice": "am_fenrir",
+            "text": "And that's what you'd tell other founders?"
+          },
+          {
+            "speaker": "Guest",
+            "voice": "af_sarah",
+            "text": "Yes. Be prepared to be embarrassed by your first version. If you're not, you've probably launched too late."
+          }
+        ]
+      }
+    ],
     "questions": [
-      { "prompt": "Why did her first business fail, according to the guest?", "options": ["She launched it without enough money.", "She did not test whether there was demand for it.", "Her product had too few features."], "answer": 1, "explanation": "Se enamoró de su producto y nunca comprobó si alguien lo quería: pasó 18 meses perfeccionándolo sin enseñarlo a clientes." },
-      { "prompt": "What is her advice to other founders?", "options": ["Launch early, even if the product is imperfect.", "Spend longer developing the product.", "Ask other founders for feedback."], "answer": 0, "explanation": "Hay que estar dispuesto a avergonzarse de la primera versión: si no te avergüenza, has lanzado demasiado tarde." }
+      {
+        "prompt": "Why did her first business fail, according to the guest?",
+        "options": [
+          "She launched it without enough money.",
+          "She did not test whether there was demand for it.",
+          "Her product had too few features."
+        ],
+        "answer": 1,
+        "explanation": "He fell in love with his product and never checked whether anyone wanted it: he spent 18 months perfecting it without showing it to customers."
+      },
+      {
+        "prompt": "What is her advice to other founders?",
+        "options": [
+          "Launch early, even if the product is imperfect.",
+          "Spend longer developing the product.",
+          "Ask other founders for feedback."
+        ],
+        "answer": 0,
+        "explanation": "You have to be willing to be embarrassed by the first version: if it does not embarrass you, you launched too late."
+      }
     ]
   },
   {
@@ -119,12 +357,38 @@
     "source": "bank",
     "reserved": true,
     "context": "You hear a general counsel talking about how she chooses law firms.",
-    "clips": [{ "segments": [
-      { "speaker": "General counsel", "voice": "bf_isabella", "text": "People assume that price is the deciding factor when we choose outside counsel. It matters, of course, but it's rarely decisive. What I'm really looking for is judgement. I don't need a forty-page memo setting out every conceivable risk; my own team can produce that. I need someone senior who'll tell me which two or three risks actually matter and what they would do in my position. The other thing is continuity. Nothing frustrates me more than a firm that wins the work with a brilliant partner in the pitch meeting, and then hands it over to someone I've never met." }
-    ] }],
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "General counsel",
+            "voice": "bf_isabella",
+            "text": "People assume that price is the deciding factor when we choose outside counsel. It matters, of course, but it's rarely decisive. What I'm really looking for is judgement. I don't need a forty-page memo setting out every conceivable risk; my own team can produce that. I need someone senior who'll tell me which two or three risks actually matter and what they would do in my position. The other thing is continuity. Nothing frustrates me more than a firm that wins the work with a brilliant partner in the pitch meeting, and then hands it over to someone I've never met."
+          }
+        ]
+      }
+    ],
     "questions": [
-      { "prompt": "What does she value most in external lawyers?", "options": ["Detailed analysis of every risk", "Clear advice on what matters most", "Competitive fees"], "answer": 1, "explanation": "Busca criterio: alguien que le diga qué dos o tres riesgos importan y qué haría. Dice que el precio importa pero rara vez decide." },
-      { "prompt": "What frustrates her?", "options": ["Firms changing the people who work on her matters", "Partners who are too senior to be available", "Firms that charge for pitch meetings"], "answer": 0, "explanation": "Le molesta que el socio brillante de la presentación desaparezca y la cuenta pase a alguien que no conoce: falta de continuidad." }
+      {
+        "prompt": "What does she value most in external lawyers?",
+        "options": [
+          "Detailed analysis of every risk",
+          "Clear advice on what matters most",
+          "Competitive fees"
+        ],
+        "answer": 1,
+        "explanation": "She wants judgement: someone who tells her which two or three risks matter and what they would do. She says price matters but rarely decides."
+      },
+      {
+        "prompt": "What frustrates her?",
+        "options": [
+          "Firms changing the people who work on her matters",
+          "Partners who are too senior to be available",
+          "Firms that charge for pitch meetings"
+        ],
+        "answer": 0,
+        "explanation": "It annoys her when the brilliant partner from the pitch disappears and the account passes to someone she does not know: a lack of continuity."
+      }
     ]
   },
   {
@@ -133,13 +397,43 @@
     "level": "C2",
     "source": "bank",
     "context": "You hear an economist being interviewed on the radio.",
-    "clips": [{ "segments": [
-      { "speaker": "Interviewer", "voice": "bm_george", "text": "Many people would say that a four-day week is simply unaffordable. What's your response?" },
-      { "speaker": "Economist", "voice": "af_nicole", "text": "I'd say that's the wrong way to frame it. The question isn't whether we can afford to work less; it's who benefits from the productivity gains we've already made. Over the last forty years, output per hour has risen enormously, and almost none of that has been taken in the form of free time. It's gone into profits and, to some extent, into wages. Whether some of it should now go into time is a political choice, not an economic law. Having said that, I'd be wary of anyone who claims it can be done overnight, or in every sector at once. Hospitals and schools are not software companies." }
-    ] }],
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Interviewer",
+            "voice": "bm_george",
+            "text": "Many people would say that a four-day week is simply unaffordable. What's your response?"
+          },
+          {
+            "speaker": "Economist",
+            "voice": "af_nicole",
+            "text": "I'd say that's the wrong way to frame it. The question isn't whether we can afford to work less; it's who benefits from the productivity gains we've already made. Over the last forty years, output per hour has risen enormously, and almost none of that has been taken in the form of free time. It's gone into profits and, to some extent, into wages. Whether some of it should now go into time is a political choice, not an economic law. Having said that, I'd be wary of anyone who claims it can be done overnight, or in every sector at once. Hospitals and schools are not software companies."
+          }
+        ]
+      }
+    ],
     "questions": [
-      { "prompt": "What is the economist's main argument?", "options": ["A four-day week would reduce productivity.", "The issue is about how existing gains are distributed.", "Wages should rise before working hours fall."], "answer": 1, "explanation": "Dice que la cuestión es quién se beneficia de las ganancias de productividad ya obtenidas: es una decisión política sobre su reparto." },
-      { "prompt": "What reservation does she express?", "options": ["The change should be introduced gradually and selectively.", "Software companies should not be included.", "It would make public services too expensive."], "answer": 0, "explanation": "Desconfía de quien diga que puede hacerse de golpe o en todos los sectores a la vez: hay que hacerlo poco a poco y no en todas partes igual." }
+      {
+        "prompt": "What is the economist's main argument?",
+        "options": [
+          "A four-day week would reduce productivity.",
+          "The issue is about how existing gains are distributed.",
+          "Wages should rise before working hours fall."
+        ],
+        "answer": 1,
+        "explanation": "He says the question is who benefits from productivity gains already made: it is a political decision about how they are shared."
+      },
+      {
+        "prompt": "What reservation does she express?",
+        "options": [
+          "The change should be introduced gradually and selectively.",
+          "Software companies should not be included.",
+          "It would make public services too expensive."
+        ],
+        "answer": 0,
+        "explanation": "He distrusts anyone who says it can be done all at once or in every sector at the same time: it has to be gradual and not the same everywhere."
+      }
     ]
   },
   {
@@ -148,12 +442,38 @@
     "level": "C2",
     "source": "bank",
     "context": "You hear a historian talking about a famous inventor.",
-    "clips": [{ "segments": [
-      { "speaker": "Historian", "voice": "bm_fable", "text": "We like our inventors solitary: one man, one flash of inspiration, and the world is changed. Edison fits the template beautifully, which is precisely why we should treat it with suspicion. His laboratory at Menlo Park employed dozens of people, many of them highly skilled, whose names have all but vanished from the story. That's not to diminish Edison. His genius, if anything, lay less in invention than in organisation: he understood, before almost anyone else, that discovery could be industrialised. But the myth of the lone genius does us a disservice, because it encourages young people to wait for inspiration rather than to seek out collaborators." }
-    ] }],
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Historian",
+            "voice": "bm_fable",
+            "text": "We like our inventors solitary: one man, one flash of inspiration, and the world is changed. Edison fits the template beautifully, which is precisely why we should treat it with suspicion. His laboratory at Menlo Park employed dozens of people, many of them highly skilled, whose names have all but vanished from the story. That's not to diminish Edison. His genius, if anything, lay less in invention than in organisation: he understood, before almost anyone else, that discovery could be industrialised. But the myth of the lone genius does us a disservice, because it encourages young people to wait for inspiration rather than to seek out collaborators."
+          }
+        ]
+      }
+    ],
     "questions": [
-      { "prompt": "According to the historian, what was Edison's real talent?", "options": ["Generating original ideas on his own", "Organising the process of invention", "Promoting his inventions to the public"], "answer": 1, "explanation": "Su genio estaba más en la organización que en la invención: entendió que el descubrimiento podía industrializarse." },
-      { "prompt": "Why does the historian think the myth is harmful?", "options": ["It is unfair to Edison's family.", "It may discourage people from working together.", "It exaggerates the importance of science."], "answer": 1, "explanation": "Hace que los jóvenes esperen la inspiración en lugar de buscar colaboradores." }
+      {
+        "prompt": "According to the historian, what was Edison's real talent?",
+        "options": [
+          "Generating original ideas on his own",
+          "Organising the process of invention",
+          "Promoting his inventions to the public"
+        ],
+        "answer": 1,
+        "explanation": "His genius lay more in organisation than in invention: he understood that discovery could be industrialised."
+      },
+      {
+        "prompt": "Why does the historian think the myth is harmful?",
+        "options": [
+          "It is unfair to Edison's family.",
+          "It may discourage people from working together.",
+          "It exaggerates the importance of science."
+        ],
+        "answer": 1,
+        "explanation": "It makes young people wait for inspiration instead of looking for collaborators."
+      }
     ]
   }
 ]

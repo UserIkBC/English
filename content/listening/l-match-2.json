@@ -6,21 +6,73 @@
     "source": "bank",
     "context": "You will hear three people talking about a sport they do.",
     "clips": [
-      { "segments": [{ "speaker": "Speaker 1", "voice": "bf_emma", "text": "I started swimming two years ago because my doctor told me I needed more exercise. I go to the pool before work, three times a week. I like it because it's quiet and nobody talks to me. The only problem is the price. The membership costs nearly fifty pounds a month, which is a lot for me. I'm thinking about finding a cheaper pool, but it would be further from my house." }] },
-      { "segments": [{ "speaker": "Speaker 2", "voice": "am_michael", "text": "I play basketball with some friends from university every Sunday. We're not very good, but that's not the point. It's the only time we all see each other now that we have jobs and families. What I find hard is the injuries. Last month I hurt my ankle and couldn't play for three weeks. I'm not twenty any more." }] },
-      { "segments": [{ "speaker": "Speaker 3", "voice": "af_heart", "text": "I've been running for about a year. I chose it because you don't need any equipment, just a pair of shoes, and you can do it anywhere. I'm training for my first half-marathon now. The hardest thing is finding the time. With two small children, I usually have to run at six in the morning or late at night." }] }
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 1",
+            "voice": "bf_emma",
+            "text": "I started swimming two years ago because my doctor told me I needed more exercise. I go to the pool before work, three times a week. I like it because it's quiet and nobody talks to me. The only problem is the price. The membership costs nearly fifty pounds a month, which is a lot for me. I'm thinking about finding a cheaper pool, but it would be further from my house."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 2",
+            "voice": "am_michael",
+            "text": "I play basketball with some friends from university every Sunday. We're not very good, but that's not the point. It's the only time we all see each other now that we have jobs and families. What I find hard is the injuries. Last month I hurt my ankle and couldn't play for three weeks. I'm not twenty any more."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 3",
+            "voice": "af_heart",
+            "text": "I've been running for about a year. I chose it because you don't need any equipment, just a pair of shoes, and you can do it anywhere. I'm training for my first half-marathon now. The hardest thing is finding the time. With two small children, I usually have to run at six in the morning or late at night."
+          }
+        ]
+      }
     ],
     "tasks": [
-      { "question": "Why did each speaker start the sport?", "options": ["for health reasons", "to spend time with friends", "because it is simple to do", "to lose weight", "because a family member did it"], "answers": [0, 1, 2] },
-      { "question": "What problem does each speaker mention?", "options": ["the cost", "getting hurt", "lack of time", "bad weather", "the distance to travel"], "answers": [0, 1, 2] }
+      {
+        "question": "Why did each speaker start the sport?",
+        "options": [
+          "for health reasons",
+          "to spend time with friends",
+          "because it is simple to do",
+          "to lose weight",
+          "because a family member did it"
+        ],
+        "answers": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "question": "What problem does each speaker mention?",
+        "options": [
+          "the cost",
+          "getting hurt",
+          "lack of time",
+          "bad weather",
+          "the distance to travel"
+        ],
+        "answers": [
+          0,
+          1,
+          2
+        ]
+      }
     ],
     "explanations": [
-      "Hablante 1, motivo: se lo recomendó su médico.",
-      "Hablante 2, motivo: es la única ocasión en que ve a sus amigos.",
-      "Hablante 3, motivo: no hace falta equipo y se puede hacer en cualquier sitio.",
-      "Hablante 1, problema: la cuota cuesta casi cincuenta libras. Menciona la distancia, pero solo como alternativa.",
-      "Hablante 2, problema: las lesiones, como la del tobillo.",
-      "Hablante 3, problema: encontrar tiempo con dos niños pequeños."
+      "Speaker 1, reason: their doctor recommended it.",
+      "Speaker 2, reason: it is the only time they see their friends.",
+      "Speaker 3, reason: no equipment is needed and you can do it anywhere.",
+      "Speaker 1, problem: membership costs almost fifty pounds. Distance is mentioned, but only as an alternative.",
+      "Speaker 2, problem: injuries, like the ankle one.",
+      "Speaker 3, problem: finding time with two small children."
     ]
   },
   {
@@ -30,21 +82,73 @@
     "source": "bank",
     "context": "You will hear three people talking about working from home.",
     "clips": [
-      { "segments": [{ "speaker": "Speaker 1", "voice": "af_nicole", "text": "I've worked from home three days a week since the pandemic. The best thing, for me, is that I can pick my kids up from school, which I could never do before. I used to miss so much of their lives. On the other hand, I sometimes feel a bit cut off from what's happening in the company. Decisions get made in the office corridor, and I only hear about them later." }] },
-      { "segments": [{ "speaker": "Speaker 2", "voice": "bm_fable", "text": "Honestly, I get far more done at home. In the office, I was interrupted every ten minutes. Now I can concentrate for hours. The downside is that I find it really hard to stop. My laptop's on the kitchen table, so I end up checking emails at ten o'clock at night. My partner's not impressed." }] },
-      { "segments": [{ "speaker": "Speaker 3", "voice": "af_bella", "text": "I moved out of the city to a village by the sea, which I could only do because I don't have to commute every day. I'm saving a fortune on rent and I'm much happier. What I hadn't anticipated was how expensive heating the house would be in winter. My energy bills have almost doubled." }] }
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 1",
+            "voice": "af_nicole",
+            "text": "I've worked from home three days a week since the pandemic. The best thing, for me, is that I can pick my kids up from school, which I could never do before. I used to miss so much of their lives. On the other hand, I sometimes feel a bit cut off from what's happening in the company. Decisions get made in the office corridor, and I only hear about them later."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 2",
+            "voice": "bm_fable",
+            "text": "Honestly, I get far more done at home. In the office, I was interrupted every ten minutes. Now I can concentrate for hours. The downside is that I find it really hard to stop. My laptop's on the kitchen table, so I end up checking emails at ten o'clock at night. My partner's not impressed."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 3",
+            "voice": "af_bella",
+            "text": "I moved out of the city to a village by the sea, which I could only do because I don't have to commute every day. I'm saving a fortune on rent and I'm much happier. What I hadn't anticipated was how expensive heating the house would be in winter. My energy bills have almost doubled."
+          }
+        ]
+      }
     ],
     "tasks": [
-      { "question": "What is the main advantage for each speaker?", "options": ["being more productive", "spending more time with family", "being able to live somewhere else", "saving money on travel", "having flexible hours"], "answers": [1, 0, 2] },
-      { "question": "What disadvantage does each speaker mention?", "options": ["missing information", "higher household costs", "difficulty switching off", "loneliness", "problems with technology"], "answers": [0, 2, 1] }
+      {
+        "question": "What is the main advantage for each speaker?",
+        "options": [
+          "being more productive",
+          "spending more time with family",
+          "being able to live somewhere else",
+          "saving money on travel",
+          "having flexible hours"
+        ],
+        "answers": [
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "question": "What disadvantage does each speaker mention?",
+        "options": [
+          "missing information",
+          "higher household costs",
+          "difficulty switching off",
+          "loneliness",
+          "problems with technology"
+        ],
+        "answers": [
+          0,
+          2,
+          1
+        ]
+      }
     ],
     "explanations": [
-      "Hablante 1, ventaja: puede recoger a sus hijos del colegio.",
-      "Hablante 2, ventaja: en casa hace mucho más trabajo.",
-      "Hablante 3, ventaja: se mudó a un pueblo junto al mar. El ahorro es en alquiler, no en transporte.",
-      "Hablante 1, inconveniente: se entera tarde de las decisiones.",
-      "Hablante 2, inconveniente: le cuesta parar y mira el correo de noche.",
-      "Hablante 3, inconveniente: la calefacción ha casi duplicado sus facturas."
+      "Speaker 1, advantage: they can pick their children up from school.",
+      "Speaker 2, advantage: they get much more work done at home.",
+      "Speaker 3, advantage: they moved to a village by the sea. The saving is on rent, not on travel.",
+      "Speaker 1, drawback: they hear about decisions late.",
+      "Speaker 2, drawback: they find it hard to stop and check email at night.",
+      "Speaker 3, drawback: heating has almost doubled their bills."
     ]
   },
   {
@@ -54,21 +158,73 @@
     "source": "bank",
     "context": "You will hear three people talking about a course they recently took.",
     "clips": [
-      { "segments": [{ "speaker": "Speaker 1", "voice": "am_fenrir", "text": "I did an evening course in photography at the local college. I signed up because my company was starting a newsletter and I'd been asked to take the pictures, so it was really for work. The teacher was brilliant, very patient, and explained everything clearly. If I'm honest, the other students weren't very friendly, and I never really felt part of the group." }] },
-      { "segments": [{ "speaker": "Speaker 2", "voice": "bf_isabella", "text": "I took a ten-week Italian course because I'd always wanted to read Italian novels in the original. It was purely for pleasure. What I liked most was the people. We still meet up for dinner once a month. The only thing I'd criticise is that the classes were too big. With twenty-five students, you hardly got a chance to speak." }] },
-      { "segments": [{ "speaker": "Speaker 3", "voice": "am_puck", "text": "My doctor suggested a cookery course to help me eat more healthily, so I did one online. It was cheap and I could do it whenever I wanted, which was great. But I missed having someone to tell me what I was doing wrong. You can't taste food through a screen." }] }
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 1",
+            "voice": "am_fenrir",
+            "text": "I did an evening course in photography at the local college. I signed up because my company was starting a newsletter and I'd been asked to take the pictures, so it was really for work. The teacher was brilliant, very patient, and explained everything clearly. If I'm honest, the other students weren't very friendly, and I never really felt part of the group."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 2",
+            "voice": "bf_isabella",
+            "text": "I took a ten-week Italian course because I'd always wanted to read Italian novels in the original. It was purely for pleasure. What I liked most was the people. We still meet up for dinner once a month. The only thing I'd criticise is that the classes were too big. With twenty-five students, you hardly got a chance to speak."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 3",
+            "voice": "am_puck",
+            "text": "My doctor suggested a cookery course to help me eat more healthily, so I did one online. It was cheap and I could do it whenever I wanted, which was great. But I missed having someone to tell me what I was doing wrong. You can't taste food through a screen."
+          }
+        ]
+      }
     ],
     "tasks": [
-      { "question": "Why did each speaker take the course?", "options": ["for a personal interest", "for health reasons", "because of their job", "to meet new people", "to get a qualification"], "answers": [2, 0, 1] },
-      { "question": "What did each speaker dislike?", "options": ["the other students", "the size of the group", "the cost", "the lack of feedback", "the teacher's methods"], "answers": [0, 1, 3] }
+      {
+        "question": "Why did each speaker take the course?",
+        "options": [
+          "for a personal interest",
+          "for health reasons",
+          "because of their job",
+          "to meet new people",
+          "to get a qualification"
+        ],
+        "answers": [
+          2,
+          0,
+          1
+        ]
+      },
+      {
+        "question": "What did each speaker dislike?",
+        "options": [
+          "the other students",
+          "the size of the group",
+          "the cost",
+          "the lack of feedback",
+          "the teacher's methods"
+        ],
+        "answers": [
+          0,
+          1,
+          3
+        ]
+      }
     ],
     "explanations": [
-      "Hablante 1, motivo: le pidieron las fotos del boletín de su empresa.",
-      "Hablante 2, motivo: quería leer novelas en italiano; era por placer.",
-      "Hablante 3, motivo: su médico se lo sugirió para comer más sano.",
-      "Hablante 1, lo que no le gustó: los otros alumnos no eran simpáticos. Del profesor habla bien.",
-      "Hablante 2, lo que no le gustó: las clases eran demasiado grandes.",
-      "Hablante 3, lo que no le gustó: nadie le decía qué hacía mal."
+      "Speaker 1, reason: they were asked to take photos for the company newsletter.",
+      "Speaker 2, reason: they wanted to read novels in Italian; it was for pleasure.",
+      "Speaker 3, reason: their doctor suggested it so they would eat more healthily.",
+      "Speaker 1, what they disliked: the other students were not friendly. They speak well of the teacher.",
+      "Speaker 2, what they disliked: the classes were too big.",
+      "Speaker 3, what they disliked: nobody told them what they were doing wrong."
     ]
   },
   {
@@ -79,21 +235,73 @@
     "reserved": true,
     "context": "You will hear three people talking about buying their first home.",
     "clips": [
-      { "segments": [{ "speaker": "Speaker 1", "voice": "bm_george", "text": "We'd been renting for eight years, and we were tired of giving our money to a landlord every month. That was the main reason we bought. The process itself was a nightmare, though. The sale nearly fell through twice because the seller kept changing his mind, and we didn't know until the last day whether it would happen." }] },
-      { "segments": [{ "speaker": "Speaker 2", "voice": "af_sarah", "text": "I bought a small flat on my own last year. I wanted somewhere I could decorate exactly as I liked, without asking anyone's permission. Saving the deposit took me nearly six years. What I wasn't ready for were all the extra costs: legal fees, surveys, insurance. Nobody tells you about those." }] },
-      { "segments": [{ "speaker": "Speaker 3", "voice": "am_michael", "text": "We bought because we're having a baby in the spring, and we needed somewhere with a garden and a second bedroom. We found the house quickly, but the survey showed the roof needed replacing. That's been our biggest headache. The builders are only starting next month." }] }
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 1",
+            "voice": "bm_george",
+            "text": "We'd been renting for eight years, and we were tired of giving our money to a landlord every month. That was the main reason we bought. The process itself was a nightmare, though. The sale nearly fell through twice because the seller kept changing his mind, and we didn't know until the last day whether it would happen."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 2",
+            "voice": "af_sarah",
+            "text": "I bought a small flat on my own last year. I wanted somewhere I could decorate exactly as I liked, without asking anyone's permission. Saving the deposit took me nearly six years. What I wasn't ready for were all the extra costs: legal fees, surveys, insurance. Nobody tells you about those."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 3",
+            "voice": "am_michael",
+            "text": "We bought because we're having a baby in the spring, and we needed somewhere with a garden and a second bedroom. We found the house quickly, but the survey showed the roof needed replacing. That's been our biggest headache. The builders are only starting next month."
+          }
+        ]
+      }
     ],
     "tasks": [
-      { "question": "Why did each speaker buy a home?", "options": ["to stop paying rent", "to have freedom to make changes", "because the family was growing", "as an investment", "to live closer to work"], "answers": [0, 1, 2] },
-      { "question": "What problem did each speaker have?", "options": ["uncertainty about whether the purchase would go ahead", "unexpected expenses", "repairs to the property", "finding a mortgage", "difficult neighbours"], "answers": [0, 1, 2] }
+      {
+        "question": "Why did each speaker buy a home?",
+        "options": [
+          "to stop paying rent",
+          "to have freedom to make changes",
+          "because the family was growing",
+          "as an investment",
+          "to live closer to work"
+        ],
+        "answers": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "question": "What problem did each speaker have?",
+        "options": [
+          "uncertainty about whether the purchase would go ahead",
+          "unexpected expenses",
+          "repairs to the property",
+          "finding a mortgage",
+          "difficult neighbours"
+        ],
+        "answers": [
+          0,
+          1,
+          2
+        ]
+      }
     ],
     "explanations": [
-      "Hablante 1, motivo: estaban cansados de pagar alquiler.",
-      "Hablante 2, motivo: quería decorar a su gusto sin pedir permiso.",
-      "Hablante 3, motivo: van a tener un bebé y necesitan más espacio.",
-      "Hablante 1, problema: la venta casi se cae dos veces.",
-      "Hablante 2, problema: los gastos extra (abogados, tasaciones, seguros).",
-      "Hablante 3, problema: hay que cambiar el tejado."
+      "Speaker 1, reason: they were tired of paying rent.",
+      "Speaker 2, reason: they wanted to decorate as they liked without asking permission.",
+      "Speaker 3, reason: they are having a baby and need more space.",
+      "Speaker 1, problem: the sale nearly fell through twice.",
+      "Speaker 2, problem: the extra costs (lawyers, valuations, insurance).",
+      "Speaker 3, problem: the roof needs replacing."
     ]
   },
   {
@@ -103,21 +311,73 @@
     "source": "bank",
     "context": "You will hear three lawyers talking about negotiating a commercial contract.",
     "clips": [
-      { "segments": [{ "speaker": "Speaker 1", "voice": "bf_emma", "text": "The deal was a long-term supply agreement, and the sticking point was the liability cap. The other side wanted it at the value of a single year's orders; we wanted it at three. What eventually unlocked things was linking the cap to the length of the contract, so that it reduced as the agreement went on. Looking back, I spent too long arguing over the drafting of minor clauses before we tackled the real issue." }] },
-      { "segments": [{ "speaker": "Speaker 2", "voice": "am_fenrir", "text": "We were licensing software to a bank, and the bank's lawyers insisted on unlimited liability for data breaches, which no supplier could sensibly accept. In the end, we agreed a separate, much higher cap specifically for data protection, backed by insurance. What I'd do differently is involve the insurers earlier. We lost two weeks waiting for them to confirm cover." }] },
-      { "segments": [{ "speaker": "Speaker 3", "voice": "bf_isabella", "text": "It was a joint venture between two family-owned companies, and the legal points were actually fairly straightforward. The real problem was trust. Each side was convinced the other would try to take control. We broke the deadlock with a rotating chairmanship and a list of decisions requiring unanimous approval. If I could change anything, I'd have pushed for the two families to meet face to face much earlier, instead of communicating only through lawyers." }] }
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 1",
+            "voice": "bf_emma",
+            "text": "The deal was a long-term supply agreement, and the sticking point was the liability cap. The other side wanted it at the value of a single year's orders; we wanted it at three. What eventually unlocked things was linking the cap to the length of the contract, so that it reduced as the agreement went on. Looking back, I spent too long arguing over the drafting of minor clauses before we tackled the real issue."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 2",
+            "voice": "am_fenrir",
+            "text": "We were licensing software to a bank, and the bank's lawyers insisted on unlimited liability for data breaches, which no supplier could sensibly accept. In the end, we agreed a separate, much higher cap specifically for data protection, backed by insurance. What I'd do differently is involve the insurers earlier. We lost two weeks waiting for them to confirm cover."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 3",
+            "voice": "bf_isabella",
+            "text": "It was a joint venture between two family-owned companies, and the legal points were actually fairly straightforward. The real problem was trust. Each side was convinced the other would try to take control. We broke the deadlock with a rotating chairmanship and a list of decisions requiring unanimous approval. If I could change anything, I'd have pushed for the two families to meet face to face much earlier, instead of communicating only through lawyers."
+          }
+        ]
+      }
     ],
     "tasks": [
-      { "question": "What was the main area of disagreement in each negotiation?", "options": ["the limit on financial liability", "responsibility for data breaches", "control of decision-making", "payment terms", "the length of the agreement"], "answers": [0, 1, 2] },
-      { "question": "What would each speaker do differently?", "options": ["focus on the key issue sooner", "bring in a third party earlier", "encourage direct contact between the parties", "prepare a first draft themselves", "reduce their opening demands"], "answers": [0, 1, 2] }
+      {
+        "question": "What was the main area of disagreement in each negotiation?",
+        "options": [
+          "the limit on financial liability",
+          "responsibility for data breaches",
+          "control of decision-making",
+          "payment terms",
+          "the length of the agreement"
+        ],
+        "answers": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "question": "What would each speaker do differently?",
+        "options": [
+          "focus on the key issue sooner",
+          "bring in a third party earlier",
+          "encourage direct contact between the parties",
+          "prepare a first draft themselves",
+          "reduce their opening demands"
+        ],
+        "answers": [
+          0,
+          1,
+          2
+        ]
+      }
     ],
     "explanations": [
-      "Hablante 1, desacuerdo: el límite de responsabilidad (uno o tres años de pedidos).",
-      "Hablante 2, desacuerdo: la responsabilidad ilimitada por fugas de datos.",
-      "Hablante 3, desacuerdo: la confianza y quién controlaría la empresa conjunta.",
-      "Hablante 1, qué cambiaría: discutió demasiado tiempo cláusulas menores antes de abordar el punto clave.",
-      "Hablante 2, qué cambiaría: implicar antes a las aseguradoras.",
-      "Hablante 3, qué cambiaría: que las familias se reunieran cara a cara antes."
+      "Speaker 1, disagreement: the liability cap (one or three years of orders).",
+      "Speaker 2, disagreement: unlimited liability for data breaches.",
+      "Speaker 3, disagreement: trust, and who would control the joint venture.",
+      "Speaker 1, what they would change: they argued too long over minor clauses before tackling the key point.",
+      "Speaker 2, what they would change: involving the insurers earlier.",
+      "Speaker 3, what they would change: getting the families to meet face to face sooner."
     ]
   },
   {
@@ -127,21 +387,73 @@
     "source": "bank",
     "context": "You will hear three people talking about starting a podcast.",
     "clips": [
-      { "segments": [{ "speaker": "Speaker 1", "voice": "am_michael", "text": "I'm a history teacher, and I started the podcast because I was frustrated that my students found the subject dull. I wanted to show them it was full of extraordinary stories. To my surprise, most of my listeners turned out to be retired people rather than teenagers. The technical side was harder than I'd expected; I spent months learning to edit audio properly." }] },
-      { "segments": [{ "speaker": "Speaker 2", "voice": "af_nicole", "text": "Honestly, I started it to promote my consultancy. I thought that if I interviewed interesting people in my industry, potential clients would hear me and get in touch. That has happened, a little. But the real challenge has been finding guests. People say yes enthusiastically and then cancel the day before. I've had to keep a list of reserves." }] },
-      { "segments": [{ "speaker": "Speaker 3", "voice": "bm_fable", "text": "My best friend and I lived in different countries, and we started the podcast basically as an excuse to talk every week. We never expected anyone to listen. It's grown a lot, which is lovely, but it's also created pressure. Now there's an audience expecting an episode every Monday, and sometimes it feels like a job rather than fun." }] }
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 1",
+            "voice": "am_michael",
+            "text": "I'm a history teacher, and I started the podcast because I was frustrated that my students found the subject dull. I wanted to show them it was full of extraordinary stories. To my surprise, most of my listeners turned out to be retired people rather than teenagers. The technical side was harder than I'd expected; I spent months learning to edit audio properly."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 2",
+            "voice": "af_nicole",
+            "text": "Honestly, I started it to promote my consultancy. I thought that if I interviewed interesting people in my industry, potential clients would hear me and get in touch. That has happened, a little. But the real challenge has been finding guests. People say yes enthusiastically and then cancel the day before. I've had to keep a list of reserves."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 3",
+            "voice": "bm_fable",
+            "text": "My best friend and I lived in different countries, and we started the podcast basically as an excuse to talk every week. We never expected anyone to listen. It's grown a lot, which is lovely, but it's also created pressure. Now there's an audience expecting an episode every Monday, and sometimes it feels like a job rather than fun."
+          }
+        ]
+      }
     ],
     "tasks": [
-      { "question": "Why did each speaker start the podcast?", "options": ["to make a subject more appealing", "to attract business", "to stay in touch with someone", "to earn advertising money", "to develop a new skill"], "answers": [0, 1, 2] },
-      { "question": "What difficulty has each speaker experienced?", "options": ["mastering the technology", "unreliable guests", "the obligation to produce regularly", "negative reviews", "attracting listeners"], "answers": [0, 1, 2] }
+      {
+        "question": "Why did each speaker start the podcast?",
+        "options": [
+          "to make a subject more appealing",
+          "to attract business",
+          "to stay in touch with someone",
+          "to earn advertising money",
+          "to develop a new skill"
+        ],
+        "answers": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "question": "What difficulty has each speaker experienced?",
+        "options": [
+          "mastering the technology",
+          "unreliable guests",
+          "the obligation to produce regularly",
+          "negative reviews",
+          "attracting listeners"
+        ],
+        "answers": [
+          0,
+          1,
+          2
+        ]
+      }
     ],
     "explanations": [
-      "Hablante 1, motivo: mostrar a sus alumnos que la historia no es aburrida.",
-      "Hablante 2, motivo: promocionar su consultoría.",
-      "Hablante 3, motivo: una excusa para hablar cada semana con su mejor amigo.",
-      "Hablante 1, dificultad: tardó meses en aprender a editar audio.",
-      "Hablante 2, dificultad: los invitados cancelan el día antes.",
-      "Hablante 3, dificultad: la presión de publicar cada lunes."
+      "Speaker 1, reason: to show their students that history is not boring.",
+      "Speaker 2, reason: to promote their consultancy.",
+      "Speaker 3, reason: an excuse to talk to their best friend every week.",
+      "Speaker 1, difficulty: it took months to learn to edit audio.",
+      "Speaker 2, difficulty: guests cancel the day before.",
+      "Speaker 3, difficulty: the pressure of publishing every Monday."
     ]
   },
   {
@@ -151,21 +463,73 @@
     "source": "bank",
     "context": "You will hear three managers talking about a change they introduced at work.",
     "clips": [
-      { "segments": [{ "speaker": "Speaker 1", "voice": "bf_isabella", "text": "We introduced a four-day week as a trial. My main motivation was retention: we kept losing good people to competitors who paid more, and I couldn't match the salaries. Six months on, nobody has left. What surprised me was that output didn't fall at all. If anything, meetings became shorter and more focused, because everyone knew time was limited." }] },
-      { "segments": [{ "speaker": "Speaker 2", "voice": "am_puck", "text": "I abolished most internal email in favour of a messaging platform. I'd become convinced that email was slowing decisions down. The result wasn't what I'd hoped. People simply started sending more messages, and they expected instant replies. Stress levels actually went up. We've had to introduce rules about when people are expected to respond." }] },
-      { "segments": [{ "speaker": "Speaker 3", "voice": "af_heart", "text": "I made salaries visible to everyone in the company. I'd discovered that two people doing identical jobs were paid very differently, purely because one had negotiated harder, and I thought that was unfair. The first few weeks were awkward, and a few people were upset. But it forced us to fix the anomalies, and trust in management has improved considerably." }] }
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 1",
+            "voice": "bf_isabella",
+            "text": "We introduced a four-day week as a trial. My main motivation was retention: we kept losing good people to competitors who paid more, and I couldn't match the salaries. Six months on, nobody has left. What surprised me was that output didn't fall at all. If anything, meetings became shorter and more focused, because everyone knew time was limited."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 2",
+            "voice": "am_puck",
+            "text": "I abolished most internal email in favour of a messaging platform. I'd become convinced that email was slowing decisions down. The result wasn't what I'd hoped. People simply started sending more messages, and they expected instant replies. Stress levels actually went up. We've had to introduce rules about when people are expected to respond."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 3",
+            "voice": "af_heart",
+            "text": "I made salaries visible to everyone in the company. I'd discovered that two people doing identical jobs were paid very differently, purely because one had negotiated harder, and I thought that was unfair. The first few weeks were awkward, and a few people were upset. But it forced us to fix the anomalies, and trust in management has improved considerably."
+          }
+        ]
+      }
     ],
     "tasks": [
-      { "question": "Why did each manager introduce the change?", "options": ["to keep staff from leaving", "to speed up decision-making", "to address unfairness", "to reduce costs", "to attract younger employees"], "answers": [0, 1, 2] },
-      { "question": "What was the result of each change?", "options": ["Productivity was maintained.", "It created new pressures.", "Confidence in leadership grew.", "Some staff resigned.", "It was abandoned."], "answers": [0, 1, 2] }
+      {
+        "question": "Why did each manager introduce the change?",
+        "options": [
+          "to keep staff from leaving",
+          "to speed up decision-making",
+          "to address unfairness",
+          "to reduce costs",
+          "to attract younger employees"
+        ],
+        "answers": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "question": "What was the result of each change?",
+        "options": [
+          "Productivity was maintained.",
+          "It created new pressures.",
+          "Confidence in leadership grew.",
+          "Some staff resigned.",
+          "It was abandoned."
+        ],
+        "answers": [
+          0,
+          1,
+          2
+        ]
+      }
     ],
     "explanations": [
-      "Hablante 1, motivo: perdían buenos empleados que se iban a la competencia.",
-      "Hablante 2, motivo: creía que el correo ralentizaba las decisiones.",
-      "Hablante 3, motivo: dos personas con el mismo trabajo cobraban muy distinto.",
-      "Hablante 1, resultado: la producción no bajó.",
-      "Hablante 2, resultado: más mensajes, exigencia de respuesta inmediata y más estrés.",
-      "Hablante 3, resultado: la confianza en la dirección ha mejorado mucho."
+      "Speaker 1, reason: they were losing good staff to competitors.",
+      "Speaker 2, reason: they believed email slowed decisions down.",
+      "Speaker 3, reason: two people doing the same job were paid very differently.",
+      "Speaker 1, result: output did not fall.",
+      "Speaker 2, result: more messages, pressure to reply instantly and more stress.",
+      "Speaker 3, result: trust in management has improved a lot."
     ]
   },
   {
@@ -176,21 +540,73 @@
     "reserved": true,
     "context": "You will hear three people talking about learning a foreign language as an adult.",
     "clips": [
-      { "segments": [{ "speaker": "Speaker 1", "voice": "bm_george", "text": "I learnt Japanese because I was posted to Tokyo for work, so I didn't really have a choice. What helped most was watching television with Japanese subtitles. I'd pause every few seconds at first, but gradually I began to follow. My biggest frustration was the writing system. I could hold a conversation long before I could read a menu." }] },
-      { "segments": [{ "speaker": "Speaker 2", "voice": "af_bella", "text": "My partner's family is Brazilian, and I was tired of sitting at family dinners not understanding a word, so I started Portuguese. The thing that made the difference was a weekly conversation exchange with a student. But I struggled terribly with my nerves. I'd know exactly what to say and then freeze completely." }] },
-      { "segments": [{ "speaker": "Speaker 3", "voice": "bf_emma", "text": "I started Spanish at sixty, purely because I'd always regretted giving it up at school. I used an app every day for two years, and the daily habit was what really got me through. The hardest part for me was understanding native speakers. They speak so fast, and I'd always be three sentences behind." }] }
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 1",
+            "voice": "bm_george",
+            "text": "I learnt Japanese because I was posted to Tokyo for work, so I didn't really have a choice. What helped most was watching television with Japanese subtitles. I'd pause every few seconds at first, but gradually I began to follow. My biggest frustration was the writing system. I could hold a conversation long before I could read a menu."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 2",
+            "voice": "af_bella",
+            "text": "My partner's family is Brazilian, and I was tired of sitting at family dinners not understanding a word, so I started Portuguese. The thing that made the difference was a weekly conversation exchange with a student. But I struggled terribly with my nerves. I'd know exactly what to say and then freeze completely."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 3",
+            "voice": "bf_emma",
+            "text": "I started Spanish at sixty, purely because I'd always regretted giving it up at school. I used an app every day for two years, and the daily habit was what really got me through. The hardest part for me was understanding native speakers. They speak so fast, and I'd always be three sentences behind."
+          }
+        ]
+      }
     ],
     "tasks": [
-      { "question": "What helped each speaker most?", "options": ["watching programmes", "regular conversation practice", "studying every day", "private lessons", "living with a host family"], "answers": [0, 1, 2] },
-      { "question": "What did each speaker find most difficult?", "options": ["reading", "lack of confidence when speaking", "following fast speech", "remembering vocabulary", "grammar"], "answers": [0, 1, 2] }
+      {
+        "question": "What helped each speaker most?",
+        "options": [
+          "watching programmes",
+          "regular conversation practice",
+          "studying every day",
+          "private lessons",
+          "living with a host family"
+        ],
+        "answers": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "question": "What did each speaker find most difficult?",
+        "options": [
+          "reading",
+          "lack of confidence when speaking",
+          "following fast speech",
+          "remembering vocabulary",
+          "grammar"
+        ],
+        "answers": [
+          0,
+          1,
+          2
+        ]
+      }
     ],
     "explanations": [
-      "Hablante 1, lo que más ayudó: ver la televisión con subtítulos en japonés.",
-      "Hablante 2, lo que más ayudó: un intercambio de conversación semanal.",
-      "Hablante 3, lo que más ayudó: el hábito diario con una aplicación.",
-      "Hablante 1, lo más difícil: la escritura; podía conversar antes de leer un menú.",
-      "Hablante 2, lo más difícil: los nervios; se bloqueaba.",
-      "Hablante 3, lo más difícil: entender a los nativos porque hablan muy rápido."
+      "Speaker 1, what helped most: watching TV with Japanese subtitles.",
+      "Speaker 2, what helped most: a weekly conversation exchange.",
+      "Speaker 3, what helped most: the daily habit with an app.",
+      "Speaker 1, hardest part: the writing system; they could hold a conversation before they could read a menu.",
+      "Speaker 2, hardest part: nerves; they would freeze.",
+      "Speaker 3, hardest part: understanding native speakers because they talk very fast."
     ]
   },
   {
@@ -200,21 +616,73 @@
     "source": "bank",
     "context": "You will hear three people talking about a dispute that ended up in arbitration.",
     "clips": [
-      { "segments": [{ "speaker": "Speaker 1", "voice": "bm_fable", "text": "We'd supplied turbines to a power plant, and the client withheld the final payment, claiming the equipment underperformed. We were confident in our data, so we pressed ahead. We won on the merits, but it took nearly three years and the legal costs consumed most of what we recovered. What I'd tell anyone now is that being right and coming out ahead are two quite different things." }] },
-      { "segments": [{ "speaker": "Speaker 2", "voice": "af_nicole", "text": "Our distributor in Asia had been selling a competitor's products in breach of an exclusivity clause. The arbitration itself went smoothly enough. The real ordeal came afterwards, getting the award enforced against assets in a jurisdiction where the local courts seemed determined to find reasons not to. If I'd known then what I know now, I'd have insisted on security, a bank guarantee, at the outset of the relationship." }] },
-      { "segments": [{ "speaker": "Speaker 3", "voice": "am_fenrir", "text": "A joint venture partner accused us of misusing shared technology. Frankly, the claim was weak, and the tribunal said so. But what struck me was the damage to the relationship. We'd worked together for a decade, and that was gone. In hindsight, I'd have pushed much harder for mediation before anyone appointed arbitrators. Once the lawyers are dug in, the chance of a negotiated outcome largely disappears." }] }
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 1",
+            "voice": "bm_fable",
+            "text": "We'd supplied turbines to a power plant, and the client withheld the final payment, claiming the equipment underperformed. We were confident in our data, so we pressed ahead. We won on the merits, but it took nearly three years and the legal costs consumed most of what we recovered. What I'd tell anyone now is that being right and coming out ahead are two quite different things."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 2",
+            "voice": "af_nicole",
+            "text": "Our distributor in Asia had been selling a competitor's products in breach of an exclusivity clause. The arbitration itself went smoothly enough. The real ordeal came afterwards, getting the award enforced against assets in a jurisdiction where the local courts seemed determined to find reasons not to. If I'd known then what I know now, I'd have insisted on security, a bank guarantee, at the outset of the relationship."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 3",
+            "voice": "am_fenrir",
+            "text": "A joint venture partner accused us of misusing shared technology. Frankly, the claim was weak, and the tribunal said so. But what struck me was the damage to the relationship. We'd worked together for a decade, and that was gone. In hindsight, I'd have pushed much harder for mediation before anyone appointed arbitrators. Once the lawyers are dug in, the chance of a negotiated outcome largely disappears."
+          }
+        ]
+      }
     ],
     "tasks": [
-      { "question": "What was each dispute about?", "options": ["non-payment for goods", "a breach of exclusivity", "alleged misuse of technology", "a delay in delivery", "a disputed termination"], "answers": [0, 1, 2] },
-      { "question": "What lesson does each speaker draw?", "options": ["Winning may not justify the cost.", "Secure protection before problems arise.", "Try a less adversarial process first.", "Choose a neutral venue.", "Keep better records."], "answers": [0, 1, 2] }
+      {
+        "question": "What was each dispute about?",
+        "options": [
+          "non-payment for goods",
+          "a breach of exclusivity",
+          "alleged misuse of technology",
+          "a delay in delivery",
+          "a disputed termination"
+        ],
+        "answers": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "question": "What lesson does each speaker draw?",
+        "options": [
+          "Winning may not justify the cost.",
+          "Secure protection before problems arise.",
+          "Try a less adversarial process first.",
+          "Choose a neutral venue.",
+          "Keep better records."
+        ],
+        "answers": [
+          0,
+          1,
+          2
+        ]
+      }
     ],
     "explanations": [
-      "Hablante 1, disputa: el cliente retuvo el último pago por las turbinas.",
-      "Hablante 2, disputa: el distribuidor vendía productos de la competencia pese a la exclusividad.",
-      "Hablante 3, disputa: le acusaron de usar indebidamente tecnología compartida.",
-      "Hablante 1, lección: tener razón y salir ganando son cosas distintas; las costas se comieron lo recuperado.",
-      "Hablante 2, lección: exigir una garantía bancaria desde el principio.",
-      "Hablante 3, lección: insistir en la mediación antes del arbitraje."
+      "Speaker 1, dispute: the client withheld the final payment for the turbines.",
+      "Speaker 2, dispute: the distributor sold competitors' products despite the exclusivity.",
+      "Speaker 3, dispute: they were accused of misusing shared technology.",
+      "Speaker 1, lesson: being right and coming out ahead are different things; the costs ate up what was recovered.",
+      "Speaker 2, lesson: demand a bank guarantee from the start.",
+      "Speaker 3, lesson: insist on mediation before arbitration."
     ]
   },
   {
@@ -224,21 +692,73 @@
     "source": "bank",
     "context": "You will hear three writers talking about their working methods.",
     "clips": [
-      { "segments": [{ "speaker": "Speaker 1", "voice": "bf_isabella", "text": "I plan everything meticulously before I write a word: chapter outlines, character histories, even the weather on particular days. Some writers find that stifling, but for me it's liberating, because once the structure's in place I can concentrate on the sentences. The irony is that my best scenes are invariably the ones that weren't in the plan at all." }] },
-      { "segments": [{ "speaker": "Speaker 2", "voice": "am_michael", "text": "I write first thing in the morning, before I've spoken to anyone or looked at a screen. Two hours, every day, regardless of whether I feel inspired. Inspiration is vastly overrated; showing up is what matters. What I've never managed to master is revision. I find it agonising, and I tend to put it off for months." }] },
-      { "segments": [{ "speaker": "Speaker 3", "voice": "bf_emma", "text": "I'm not a disciplined writer at all. I go weeks without writing anything, and then produce twenty thousand words in a fortnight. What keeps me going is reading my drafts aloud. You hear immediately where the rhythm's wrong. The danger with my approach is that I've started three novels for every one I've finished." }] }
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 1",
+            "voice": "bf_isabella",
+            "text": "I plan everything meticulously before I write a word: chapter outlines, character histories, even the weather on particular days. Some writers find that stifling, but for me it's liberating, because once the structure's in place I can concentrate on the sentences. The irony is that my best scenes are invariably the ones that weren't in the plan at all."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 2",
+            "voice": "am_michael",
+            "text": "I write first thing in the morning, before I've spoken to anyone or looked at a screen. Two hours, every day, regardless of whether I feel inspired. Inspiration is vastly overrated; showing up is what matters. What I've never managed to master is revision. I find it agonising, and I tend to put it off for months."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 3",
+            "voice": "bf_emma",
+            "text": "I'm not a disciplined writer at all. I go weeks without writing anything, and then produce twenty thousand words in a fortnight. What keeps me going is reading my drafts aloud. You hear immediately where the rhythm's wrong. The danger with my approach is that I've started three novels for every one I've finished."
+          }
+        ]
+      }
     ],
     "tasks": [
-      { "question": "What does each writer say about their approach?", "options": ["Detailed preparation frees them to focus on style.", "Routine matters more than inspiration.", "They work in irregular intense bursts.", "They prefer to write in public places.", "They rely heavily on feedback from editors."], "answers": [0, 1, 2] },
-      { "question": "What does each writer admit?", "options": ["Their most successful material is unplanned.", "They avoid a necessary part of the process.", "Many of their projects remain incomplete.", "They often miss deadlines.", "They dislike reading their own work."], "answers": [0, 1, 2] }
+      {
+        "question": "What does each writer say about their approach?",
+        "options": [
+          "Detailed preparation frees them to focus on style.",
+          "Routine matters more than inspiration.",
+          "They work in irregular intense bursts.",
+          "They prefer to write in public places.",
+          "They rely heavily on feedback from editors."
+        ],
+        "answers": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "question": "What does each writer admit?",
+        "options": [
+          "Their most successful material is unplanned.",
+          "They avoid a necessary part of the process.",
+          "Many of their projects remain incomplete.",
+          "They often miss deadlines.",
+          "They dislike reading their own work."
+        ],
+        "answers": [
+          0,
+          1,
+          2
+        ]
+      }
     ],
     "explanations": [
-      "Hablante 1, método: lo planifica todo para luego centrarse en las frases.",
-      "Hablante 2, método: dos horas cada mañana; la inspiración está sobrevalorada.",
-      "Hablante 3, método: semanas sin escribir y luego rachas de veinte mil palabras.",
-      "Hablante 1, confesión: sus mejores escenas son las que no estaban en el plan.",
-      "Hablante 2, confesión: la revisión le resulta agónica y la aplaza meses.",
-      "Hablante 3, confesión: empieza tres novelas por cada una que termina. Lee sus borradores en voz alta, así que la última opción no encaja."
+      "Speaker 1, method: plans everything so they can then focus on the sentences.",
+      "Speaker 2, method: two hours every morning; inspiration is overrated.",
+      "Speaker 3, method: weeks without writing, then bursts of twenty thousand words.",
+      "Speaker 1, confession: their best scenes are the ones that were not in the plan.",
+      "Speaker 2, confession: revising is agony and they put it off for months.",
+      "Speaker 3, confession: they start three novels for every one they finish. They read their drafts aloud, so the last option does not fit."
     ]
   }
 ]
