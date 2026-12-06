@@ -81,7 +81,7 @@ type Result = { item: VocabItem; correct: boolean };
 
 /** Free practice over a filtered selection. Nothing here touches the review schedule, except the Add buttons. */
 export function PracticeSession({ initial, rng = Math.random }: { initial: PracticeFilters; rng?: () => number }) {
-  const { deck, custom, ready } = useDeck();
+  const { deck, custom, extras, ready } = useDeck();
   const [f, setF] = useState<PracticeFilters>(initial);
   const [lastChanged, setLastChanged] = useState<string | null>(null);
   const [run, setRun] = useState<{ steps: PracticeStep[]; skipped: number } | null>(null);
@@ -91,8 +91,8 @@ export function PracticeSession({ initial, rng = Math.random }: { initial: Pract
 
   const items = useMemo(() => {
     const ids = [...getVocab().map((e) => e.id), ...custom.map((w) => w.id)];
-    return [...resolveItems(ids, custom).values()];
-  }, [custom]);
+    return [...resolveItems(ids, custom, extras).values()];
+  }, [custom, extras]);
   const deckIds = useMemo(() => new Set(deck.map((c) => c.itemId)), [deck]);
   const matched = useMemo(() => matchPractice(items, deckIds, f), [items, deckIds, f]);
   const facets = useMemo(() => practiceFacets(items, deckIds, f), [items, deckIds, f]);

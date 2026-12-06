@@ -19,7 +19,7 @@ const CATEGORY_ICON = { legal: "scale", "phrasal-verb": "cards", "false-friend":
 
 export function VocabHome() {
   const origin = useSearchParams().get("origin") ?? undefined;
-  const { deck, custom, ready } = useDeck();
+  const { deck, custom, extras, ready } = useDeck();
   const [due, setDue] = useState<number | null>(null);
   const [query, setQuery] = useState("");
 
@@ -32,7 +32,7 @@ export function VocabHome() {
     };
   }, [ready, deck]);
 
-  const items = useMemo(() => resolveItems(deck.map((c) => c.itemId), custom), [deck, custom]);
+  const items = useMemo(() => resolveItems(deck.map((c) => c.itemId), custom, extras), [deck, custom, extras]);
   const bankCount = useMemo(() => {
     const m = new Map<string, number>();
     for (const e of getVocab()) m.set(e.category, (m.get(e.category) ?? 0) + 1);

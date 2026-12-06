@@ -8,6 +8,8 @@ import { getVocabEntry } from "@/content/vocabData";
 import { Button } from "@/components/ui/Button";
 import { reportError } from "./deck";
 import { AddButton } from "./AddButton";
+import { deleteExtraExample } from "./extraExamples";
+import { MoreExamples } from "./MoreExamples";
 import type { VocabItem } from "./items";
 import { CATEGORY_LABEL, LEGAL_AREA_LABEL, LEVEL_LABEL, itemHref } from "./labels";
 import { practiceHref } from "./practice";
@@ -15,7 +17,8 @@ import { useDeck } from "./useDeck";
 import styles from "./vocab.module.css";
 
 export function EntryCard({ item }: { item: VocabItem }) {
-  const { deck } = useDeck();
+  const { deck, extras } = useDeck();
+  const saved = extras.filter((e) => e.itemId === item.id);
   const card = deck.find((c) => c.itemId === item.id);
   const confusables = (item.confusables ?? []).map((id) => getVocabEntry(id)).filter((e) => e !== undefined);
 
@@ -32,16 +35,25 @@ export function EntryCard({ item }: { item: VocabItem }) {
       </p>
       {item.definition && <p className={styles.def}>{item.definition}</p>}
 
-      {item.examples.length > 0 && (
-        <>
-          <p className={styles.label}>Examples</p>
-          {item.examples.map((x) => (
-            <p key={x} className={styles.example}>
-              {x}
-            </p>
+      {(item.examples.length > 0 || saved.length > 0) && <p className={styles.label}>Examples</p>}
+      {item.examples.map((x) => (
+        <p key={x} className={styles.example}>
+          {x}
+        </p>
+      ))}
+      {saved.length > 0 && (
+        <ul className={styles.aiExamples}>
+          {saved.map((e) => (
+            <li key={e.uid}>
+              <span className={styles.example}>{e.sentence}</span>
+              <button type="button" className={styles.linkButton} onClick={() => void deleteExtraExample(e.uid)}>
+                Remove
+              </button>
+            </li>
           ))}
-        </>
+        </ul>
       )}
+      {item.source === "bank" && <MoreExamples itemId={item.id} />}
 
       {item.misuse && (
         <>

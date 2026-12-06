@@ -5,6 +5,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import type { LegalArea, VocabCategory } from "@/content/schema/vocab";
 import { getDb } from "@/progress/db";
 import { getDeck, getDue, recordReview, type DeckCard } from "./deck";
+import { getExtraExamples } from "./extraExamples";
 import { resolveItems, type VocabItem } from "./items";
 import { CATEGORY_LABEL, LEVEL_LABEL } from "./labels";
 import { buildQuestion, modesFor, type Question } from "./questions";
@@ -33,6 +34,7 @@ async function buildSteps(filter: ReviewFilter, choice: LevelChoice, rng: () => 
   const items = resolveItems(
     deck.map((c) => c.itemId),
     custom,
+    await getExtraExamples(),
   );
   const allowed = new Set(
     deck

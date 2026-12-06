@@ -5,6 +5,7 @@ import { getVocab, getVocabEntry } from "@/content/vocabData";
 import { addToDeck, type CustomWord } from "./deck";
 import type { Level } from "./srs";
 import { getDb } from "@/progress/db";
+import type { ExtraExample } from "./extraExamples";
 
 export type VocabItem = {
   id: string;
@@ -107,8 +108,11 @@ export function itemFromCustom(w: CustomWord): VocabItem {
   };
 }
 
-/** Bank entries by id, plus the user's own and story-derived words (stored in vocabCustom). */
-export function resolveItems(ids: string[], custom: CustomWord[]): Map<string, VocabItem> {
+/**
+ * Bank entries by id, plus the user's own and story-derived words (stored in vocabCustom).
+ * Saved AI examples (not deleted) go after each word's own examples.
+ */
+export function resolveItems(ids: string[], custom: CustomWord[], extras: ExtraExample[] = []): Map<string, VocabItem> {
   const customById = new Map(custom.filter((w) => w.deletedAt == null).map((w) => [w.id, w]));
   const out = new Map<string, VocabItem>();
   for (const id of ids) {
@@ -118,6 +122,10 @@ export function resolveItems(ids: string[], custom: CustomWord[]): Map<string, V
       const w = customById.get(id);
       if (w) out.set(id, itemFromCustom(w));
     }
+  }
+  for (const e of extras) {
+    const it = out.get(e.itemId);
+    if (it && e.deletedAt == null && !it.examples.includes(e.sentence)) out.set(e.itemId, { ...it, examples: [...it.examples, e.sentence] });
   }
   return out;
 }

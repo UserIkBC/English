@@ -486,3 +486,22 @@
 .matchCount {
   font-weight: 600;
 }
+
+/* Ejemplos de IA */
+.moreExamples {
+  margin: var(--space-2) 0 var(--space-3);
+}
+.aiExamples {
+  list-style: none;
+  margin: 0 0 var(--space-2);
+  padding: 0;
+}
+.aiExamples li {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+.aiExamples .example {
+  margin: 0;
+}
