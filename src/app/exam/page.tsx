@@ -5,6 +5,7 @@ import { getListeningItems, getReadingItems } from "@/content/load";
 import { LISTENING_TYPES } from "@/content/schema/listening";
 import { ReadingTypeList } from "@/exam/ReadingTypeList";
 import { MockRow } from "@/exam/MockRow";
+import { WRITING_PARTS } from "@/content/schema/writing";
 
 export default function ExamPage() {
   const counts = Object.fromEntries(
@@ -26,6 +27,13 @@ export default function ExamPage() {
       <ReadingTypeList counts={counts} />
       <SectionLabel>Listening</SectionLabel>
       <ReadingTypeList counts={listeningCounts} kind="listening" />
+      <SectionLabel>Writing</SectionLabel>
+      <GroupedList>
+        {WRITING_PARTS.map((p) => (
+          <GroupedList.Row key={p.part} href={`/exam/writing/${p.part}`} icon="notebook" label={p.label} sub={`At least ${p.minWords} words · AI feedback`} />
+        ))}
+        <GroupedList.Row href="/exam/writing" label="Your writings" sub="History and feedback" />
+      </GroupedList>
     </main>
   );
 }
