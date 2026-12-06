@@ -4,9 +4,10 @@ import { afterEach, describe, expect, it } from "vitest";
 import { getDb, resetDb } from "@/progress/db";
 import type { DeckCard } from "./deck";
 import { newCardState } from "./srs";
-import { syncVocab, type VocabPayload } from "./sync";
+import { REVIEWS_SENT_KEY, syncVocab, type VocabPayload } from "./sync";
 
 afterEach(async () => {
+  localStorage.removeItem(REVIEWS_SENT_KEY);
   await resetDb();
   await Dexie.delete("english");
 });
@@ -42,7 +43,9 @@ function fakeServer(initial: VocabPayload = empty) {
     }
     for (const r of p.reviews) if (!state.reviews.some((x) => x.uid === r.uid)) state.reviews.push(r);
     for (const r of p.reports) if (!state.reports.some((x) => x.uid === r.uid)) state.reports.push(r);
-    return structuredClone(state);
+    const { reviews: _log, ...rest } = structuredClone(state);
+    void _log;
+    return rest;
   };
   return { state, sent, send };
 }
@@ -74,14 +77,36 @@ describe("syncVocab", () => {
     expect((await db.vocabCards.get("a"))?.removedAt).toBe(200);
   });
 
-  it("reviews are not duplicated after two syncs", async () => {
+  it("reviews are uploaded once and never downloaded", async () => {
     const db = (await getDb())!;
-    await db.vocabReviews.add({ uid: "r1", itemId: "a", at: 1, rating: "good", mode: "type", correct: true });
-    const server = fakeServer({ ...empty, reviews: [{ uid: "r2", itemId: "b", at: 2, rating: "again", mode: "choice", correct: false }] });
+    await db.vocabReviews.add({ uid: "review-1", itemId: "a", at: 1, rating: "good", mode: "type", correct: true });
+    const server = fakeServer();
+    await syncVocab(server.send);
+    await db.vocabReviews.add({ uid: "review-2", itemId: "b", at: 2, rating: "again", mode: "choice", correct: false });
     await syncVocab(server.send);
     await syncVocab(server.send);
-    expect(await db.vocabReviews.count()).toBe(2);
+    expect(server.sent.map((p) => p.reviews.map((r) => r.uid))).toEqual([["review-1"], ["review-2"], []]);
     expect(server.state.reviews).toHaveLength(2);
+  });
+
+  it("does not download the account's review log", async () => {
+    const db = (await getDb())!;
+    const server = fakeServer({ ...empty, reviews: [{ uid: "review-9", itemId: "b", at: 2, rating: "again", mode: "choice", correct: false }] });
+    await syncVocab(server.send);
+    expect(await db.vocabReviews.count()).toBe(0);
+  });
+
+  it("a row too long for the account stays local and the rest still syncs", async () => {
+    const db = (await getDb())!;
+    await db.vocabCards.put(card("a", 100));
+    await db.vocabCustom.put({ id: "mine:long", term: "clause", translation: "cláusula", example: "x".repeat(1200), updatedAt: 1, deletedAt: null });
+    await db.contentReports.add({ uid: "report-1", itemId: "a", comment: "y".repeat(2500), at: 1 });
+    const server = fakeServer();
+    expect((await syncVocab(server.send)).ok).toBe(true);
+    expect(server.sent[0].cards).toHaveLength(1);
+    expect(server.sent[0].custom).toHaveLength(0);
+    expect(server.sent[0].reports).toHaveLength(0);
+    expect(await db.vocabCustom.get("mine:long")).toBeDefined();
   });
 
   it("keeps deleted custom words deleted", async () => {

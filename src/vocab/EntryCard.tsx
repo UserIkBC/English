@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { VOCAB_LIMITS } from "@/server/syncSchema";
 import { useState } from "react";
 import { getVocabEntry } from "@/content/vocabData";
 import { Button } from "@/components/ui/Button";
@@ -110,7 +111,7 @@ function ReportError({ itemId }: { itemId: string }) {
     >
       <label className={styles.field}>
         What is wrong? (optional)
-        <textarea rows={3} value={comment} onChange={(e) => setComment(e.target.value)} />
+        <textarea rows={3} value={comment} onChange={(e) => setComment(e.target.value)} maxLength={VOCAB_LIMITS.comment} />
       </label>
       <div className={styles.actions} style={{ marginTop: 8 }}>
         <Button type="submit" variant="primary">

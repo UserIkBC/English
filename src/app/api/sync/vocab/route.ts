@@ -6,6 +6,7 @@ import { syncVocabBodySchema } from "@/server/syncSchema";
 /**
  * Uploads the device's vocabulary state and returns the account's.
  * Cards and own words: the newest updated_at wins. Reviews and reports: insert once by id.
+ * The review log is not returned.
  */
 export async function POST(req: Request) {
   const session = await auth.api.getSession({ headers: await headers() });
@@ -69,19 +70,15 @@ export async function POST(req: Request) {
     client.release();
   }
 
-  const [c, w, r, p] = await Promise.all([
+  // The review log is upload-only: returning it would grow every response with every review.
+  const [c, w, p] = await Promise.all([
     pool.query(`select data from vocab_card where user_id = $1`, [userId]),
     pool.query(`select data from vocab_custom where user_id = $1`, [userId]),
-    pool.query(
-      `select id as uid, item_id as "itemId", at::float8 as at, rating, mode, correct from vocab_review where user_id = $1 order by at`,
-      [userId],
-    ),
     pool.query(`select id as uid, item_id as "itemId", comment, at::float8 as at from content_report where user_id = $1 order by at`, [userId]),
   ]);
   return Response.json({
     cards: c.rows.map((x) => x.data),
     custom: w.rows.map((x) => x.data),
-    reviews: r.rows,
     reports: p.rows,
   });
 }

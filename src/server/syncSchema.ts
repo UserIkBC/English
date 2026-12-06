@@ -62,19 +62,24 @@ const vocabReview = z.object({
   mode: z.string().min(1).max(20),
   correct: z.boolean(),
 });
+/** Longest text the account accepts per field; the forms cap their inputs at these. */
+export const VOCAB_LIMITS = { term: 200, translation: 300, definition: 1000, example: 1000, notes: 2000, comment: 2000 } as const;
 const short = (n: number) => z.string().max(n).optional();
 const customWord = z.object({
   id,
-  term: z.string().min(1).max(200),
-  translation: z.string().min(1).max(300),
-  definition: short(1000),
+  term: z.string().min(1).max(VOCAB_LIMITS.term),
+  translation: z.string().min(1).max(VOCAB_LIMITS.translation),
+  definition: short(VOCAB_LIMITS.definition),
   category: short(40),
-  example: short(1000),
-  notes: short(2000),
+  example: short(VOCAB_LIMITS.example),
+  notes: short(VOCAB_LIMITS.notes),
   updatedAt: ms,
   deletedAt: ms.nullable(),
 });
-const contentReport = z.object({ uid: z.string().min(8).max(64), itemId: id, comment: z.string().max(2000), at: ms });
+const contentReport = z.object({ uid: z.string().min(8).max(64), itemId: id, comment: z.string().max(VOCAB_LIMITS.comment), at: ms });
+
+/** One schema per row, so the client can keep back a row the account would reject. */
+export const vocabRowSchemas = { cards: vocabCard, reviews: vocabReview, custom: customWord, reports: contentReport };
 
 export const syncVocabBodySchema = z.object({
   cards: z.array(vocabCard).max(20000),

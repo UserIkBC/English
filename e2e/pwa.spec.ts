@@ -37,3 +37,21 @@ test("el service worker se sirve sin caché y la app abre sin conexión", async 
   await expect(page.getByRole("heading", { name: "Exam", exact: true })).toBeVisible();
   await context.setOffline(false);
 });
+
+test("vocabulary review opens offline after only visiting the home page", async ({ page, context }) => {
+  await page.goto("/");
+  await page.evaluate(async () => {
+    await navigator.serviceWorker.ready;
+  });
+  await context.setOffline(true);
+  const pages: [string, string][] = [
+    ["/vocab/review", "Review"],
+    ["/vocab/legal", "Legal English"],
+    ["/vocab/mine", "Your own words"],
+  ];
+  for (const [path, title] of pages) {
+    await page.goto(path);
+    await expect(page.getByRole("heading", { name: title, exact: true }), path).toBeVisible();
+  }
+  await context.setOffline(false);
+});

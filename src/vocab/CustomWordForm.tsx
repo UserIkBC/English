@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { VOCAB_LIMITS } from "@/server/syncSchema";
 import { useState } from "react";
 import { VOCAB_CATEGORIES, type VocabCategory } from "@/content/schema/vocab";
 import { Button } from "@/components/ui/Button";
@@ -54,7 +55,7 @@ export function CustomWordForm({ onSaved }: { onSaved?: () => void }) {
     <form className={styles.form} onSubmit={save}>
       <label className={styles.field}>
         Term
-        <input value={f.term} onChange={set("term")} autoComplete="off" />
+        <input value={f.term} onChange={set("term")} maxLength={VOCAB_LIMITS.term} autoComplete="off" />
       </label>
       {bankId && (
         <div className={styles.notice}>
@@ -75,11 +76,11 @@ export function CustomWordForm({ onSaved }: { onSaved?: () => void }) {
       )}
       <label className={styles.field}>
         Spanish translation
-        <input value={f.translation} onChange={set("translation")} autoComplete="off" />
+        <input value={f.translation} onChange={set("translation")} maxLength={VOCAB_LIMITS.translation} autoComplete="off" />
       </label>
       <label className={styles.field}>
         Definition (optional)
-        <input value={f.definition} onChange={set("definition")} autoComplete="off" />
+        <input value={f.definition} onChange={set("definition")} maxLength={VOCAB_LIMITS.definition} autoComplete="off" />
       </label>
       <label className={styles.field}>
         Category
@@ -93,11 +94,11 @@ export function CustomWordForm({ onSaved }: { onSaved?: () => void }) {
       </label>
       <label className={styles.field}>
         Example sentence (optional, unlocks typing practice)
-        <textarea rows={2} value={f.example} onChange={set("example")} />
+        <textarea rows={2} value={f.example} onChange={set("example")} maxLength={VOCAB_LIMITS.example} />
       </label>
       <label className={styles.field}>
         Notes (optional)
-        <textarea rows={2} value={f.notes} onChange={set("notes")} />
+        <textarea rows={2} value={f.notes} onChange={set("notes")} maxLength={VOCAB_LIMITS.notes} />
       </label>
       <div>
         <Button type="submit" variant="primary" disabled={!canSave}>
