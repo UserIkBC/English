@@ -1,0 +1,3693 @@
+[
+  {
+    "id": "v-wf-indecisive",
+    "term": "indecisive",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "indeciso",
+    "definition": "Unable to make decisions quickly.",
+    "examples": [
+      "He's too indecisive to lead the team.",
+      "An indecisive manager slows everyone down."
+    ],
+    "misuse": {
+      "sentence": "His indecisive cost us the deal.",
+      "why": "The noun is \"indecision\"; indecisive is an adjective."
+    },
+    "topics": [
+      "work-business",
+      "emotions-character"
+    ],
+    "root": "decide",
+    "family": [
+      "decision",
+      "decisive",
+      "indecision"
+    ]
+  },
+  {
+    "id": "v-wf-unemployment",
+    "term": "unemployment",
+    "category": "word-formation",
+    "level": "B2",
+    "translation": "desempleo",
+    "definition": "The state of not having a job; the number of people without jobs.",
+    "examples": [
+      "Unemployment rose to 12%.",
+      "Youth unemployment is a serious problem."
+    ],
+    "misuse": {
+      "sentence": "Many young people are unemployment.",
+      "why": "For people say \"unemployed\"; unemployment is the noun."
+    },
+    "topics": [
+      "work-business",
+      "society-politics"
+    ],
+    "root": "employ",
+    "family": [
+      "employer",
+      "employee",
+      "employment",
+      "unemployed"
+    ]
+  },
+  {
+    "id": "v-wf-inexplicable",
+    "term": "inexplicable",
+    "category": "word-formation",
+    "level": "C2",
+    "translation": "inexplicable",
+    "definition": "Impossible to explain.",
+    "examples": [
+      "His absence was inexplicable.",
+      "For some inexplicable reason, the file vanished."
+    ],
+    "misuse": {
+      "sentence": "He inexplicable left the meeting.",
+      "why": "The adverb is \"inexplicably\"."
+    },
+    "topics": [
+      "communication"
+    ],
+    "root": "explain",
+    "family": [
+      "explanation",
+      "explanatory",
+      "inexplicably"
+    ]
+  },
+  {
+    "id": "v-wf-irreversible",
+    "term": "irreversible",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "irreversible",
+    "definition": "Impossible to change back.",
+    "examples": [
+      "The damage is irreversible.",
+      "An irreversible decision."
+    ],
+    "misuse": {
+      "sentence": "They irreversible changed the law.",
+      "why": "The adverb is \"irreversibly\"."
+    },
+    "topics": [
+      "health",
+      "society-politics"
+    ],
+    "root": "reverse",
+    "family": [
+      "reversal",
+      "reversible",
+      "irreversibly"
+    ]
+  },
+  {
+    "id": "v-wf-misunderstanding",
+    "term": "misunderstanding",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "malentendido",
+    "definition": "A failure to understand something correctly.",
+    "examples": [
+      "There's been a misunderstanding.",
+      "The dispute arose from a misunderstanding."
+    ],
+    "misuse": {
+      "sentence": "I misunderstanding what you meant.",
+      "why": "The verb is \"misunderstood\"; misunderstanding is a noun."
+    },
+    "topics": [
+      "communication",
+      "relationships"
+    ],
+    "root": "understand",
+    "family": [
+      "understanding",
+      "misunderstand",
+      "misunderstood"
+    ]
+  },
+  {
+    "id": "v-wf-reluctance",
+    "term": "reluctance",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "reticencia, renuencia",
+    "definition": "Unwillingness to do something.",
+    "examples": [
+      "She showed some reluctance to sign.",
+      "Despite his reluctance, he agreed."
+    ],
+    "misuse": {
+      "sentence": "He was reluctance to sign the contract.",
+      "why": "The adjective is \"reluctant\"."
+    },
+    "topics": [
+      "emotions-character"
+    ],
+    "root": "reluctant",
+    "family": [
+      "reluctantly"
+    ]
+  },
+  {
+    "id": "v-wf-insufficient",
+    "term": "insufficient",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "insuficiente",
+    "definition": "Not enough.",
+    "examples": [
+      "There is insufficient evidence.",
+      "Funds were insufficient to cover costs."
+    ],
+    "misuse": {
+      "sentence": "The insufficient of funds stopped the project.",
+      "why": "The noun is \"insufficiency\" or \"lack\"."
+    },
+    "topics": [
+      "law",
+      "money"
+    ],
+    "root": "suffice",
+    "family": [
+      "sufficient",
+      "sufficiently",
+      "insufficiently"
+    ]
+  },
+  {
+    "id": "v-wf-deterioration",
+    "term": "deterioration",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "deterioro",
+    "definition": "The process of becoming worse.",
+    "examples": [
+      "We saw a deterioration in relations.",
+      "The deterioration of the building was rapid."
+    ],
+    "misuse": {
+      "sentence": "His health deterioration quickly.",
+      "why": "The verb is \"deteriorated\"."
+    },
+    "topics": [
+      "health",
+      "society-politics"
+    ],
+    "root": "deteriorate",
+    "family": [
+      "deteriorating"
+    ]
+  },
+  {
+    "id": "v-wf-inadequate",
+    "term": "inadequate",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "inadecuado, insuficiente",
+    "definition": "Not good enough or not enough.",
+    "examples": [
+      "The safety measures were inadequate.",
+      "Inadequate funding hurt the project."
+    ],
+    "misuse": {
+      "sentence": "The inadequate of the measures was clear.",
+      "why": "The noun is \"inadequacy\"."
+    },
+    "topics": [
+      "work-business",
+      "law"
+    ],
+    "root": "adequate",
+    "family": [
+      "adequacy",
+      "inadequacy",
+      "adequately"
+    ]
+  },
+  {
+    "id": "v-wf-unpredictable",
+    "term": "unpredictable",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "impredecible",
+    "definition": "Impossible to know in advance.",
+    "examples": [
+      "The weather is unpredictable.",
+      "Markets are unpredictable."
+    ],
+    "misuse": {
+      "sentence": "The unpredictable of markets worries investors.",
+      "why": "The noun is \"unpredictability\"."
+    },
+    "topics": [
+      "money",
+      "travel-daily-life"
+    ],
+    "root": "predict",
+    "family": [
+      "prediction",
+      "predictable",
+      "unpredictability"
+    ]
+  },
+  {
+    "id": "v-wf-dissatisfaction",
+    "term": "dissatisfaction",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "insatisfacción, descontento",
+    "definition": "A feeling of not being pleased.",
+    "examples": [
+      "There is growing dissatisfaction among staff.",
+      "Customers expressed dissatisfaction."
+    ],
+    "misuse": {
+      "sentence": "The staff are dissatisfaction with pay.",
+      "why": "The adjective is \"dissatisfied\"."
+    },
+    "topics": [
+      "work-business",
+      "emotions-character"
+    ],
+    "root": "satisfy",
+    "family": [
+      "satisfaction",
+      "satisfied",
+      "dissatisfied",
+      "satisfactory"
+    ]
+  },
+  {
+    "id": "v-wf-enforceable",
+    "term": "enforceable",
+    "category": "word-formation",
+    "level": "C2",
+    "translation": "ejecutable, exigible",
+    "definition": "Able to be made effective by law.",
+    "examples": [
+      "The clause is not enforceable.",
+      "An enforceable contract needs consideration."
+    ],
+    "misuse": {
+      "sentence": "The court will enforceable the contract.",
+      "why": "The verb is \"enforce\"."
+    },
+    "topics": [
+      "law"
+    ],
+    "root": "force",
+    "family": [
+      "enforce",
+      "enforcement",
+      "unenforceable"
+    ]
+  },
+  {
+    "id": "v-wf-contractual",
+    "term": "contractual",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "contractual",
+    "definition": "Relating to a contract.",
+    "examples": [
+      "They have a contractual obligation to deliver.",
+      "Contractual terms must be clear."
+    ],
+    "misuse": {
+      "sentence": "We signed a contractual yesterday.",
+      "why": "The noun is \"contract\"."
+    },
+    "topics": [
+      "law"
+    ],
+    "root": "contract",
+    "family": [
+      "contractor",
+      "contractually"
+    ]
+  },
+  {
+    "id": "v-wf-inheritance",
+    "term": "inheritance",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "herencia",
+    "definition": "Money or property received from someone who has died.",
+    "examples": [
+      "She received a large inheritance.",
+      "Inheritance tax is high."
+    ],
+    "misuse": {
+      "sentence": "He will inheritance the house.",
+      "why": "The verb is \"inherit\"."
+    },
+    "topics": [
+      "law",
+      "money",
+      "relationships"
+    ],
+    "root": "inherit",
+    "family": [
+      "heir",
+      "inherited"
+    ]
+  },
+  {
+    "id": "v-wf-ownership",
+    "term": "ownership",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "propiedad, titularidad",
+    "definition": "The fact of owning something.",
+    "examples": [
+      "Ownership of the land is disputed.",
+      "Home ownership has fallen."
+    ],
+    "misuse": {
+      "sentence": "Who ownership this car?",
+      "why": "The verb is \"owns\"."
+    },
+    "topics": [
+      "law",
+      "money"
+    ],
+    "root": "own",
+    "family": [
+      "owner",
+      "owned"
+    ]
+  },
+  {
+    "id": "v-wf-entitlement",
+    "term": "entitlement",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "derecho (a algo)",
+    "definition": "The right to have something.",
+    "examples": [
+      "Holiday entitlement is 25 days.",
+      "A sense of entitlement."
+    ],
+    "misuse": {
+      "sentence": "You are entitlement to a refund.",
+      "why": "The adjective is \"entitled\"."
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ],
+    "root": "entitle",
+    "family": [
+      "entitled"
+    ]
+  },
+  {
+    "id": "v-wf-reliance",
+    "term": "reliance",
+    "category": "word-formation",
+    "level": "C2",
+    "translation": "dependencia, confianza (en algo)",
+    "definition": "The state of depending on something.",
+    "examples": [
+      "Our reliance on imports is risky.",
+      "Reliance on one client is dangerous."
+    ],
+    "misuse": {
+      "sentence": "You can reliance on me.",
+      "why": "The verb is \"rely\"."
+    },
+    "topics": [
+      "work-business",
+      "money"
+    ],
+    "root": "rely",
+    "family": [
+      "reliable",
+      "reliably",
+      "reliant",
+      "reliability"
+    ]
+  },
+  {
+    "id": "v-wf-withdrawal",
+    "term": "withdrawal",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "retirada; reintegro",
+    "definition": "The act of taking back or removing.",
+    "examples": [
+      "The withdrawal of troops began.",
+      "He made a cash withdrawal."
+    ],
+    "misuse": {
+      "sentence": "He decided to withdrawal the offer.",
+      "why": "The verb is \"withdraw\"."
+    },
+    "topics": [
+      "money",
+      "society-politics"
+    ],
+    "root": "withdraw",
+    "family": [
+      "withdrawn"
+    ]
+  },
+  {
+    "id": "v-wf-refusal",
+    "term": "refusal",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "negativa, rechazo",
+    "definition": "Saying no to something.",
+    "examples": [
+      "His refusal to pay led to court.",
+      "A refusal of entry."
+    ],
+    "misuse": {
+      "sentence": "She refusal to answer.",
+      "why": "The verb is \"refused\"."
+    },
+    "topics": [
+      "law",
+      "communication"
+    ],
+    "root": "refuse",
+    "family": [
+      "refused"
+    ]
+  },
+  {
+    "id": "v-wf-approval",
+    "term": "approval",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "aprobación, visto bueno",
+    "definition": "Official agreement or permission.",
+    "examples": [
+      "The plan needs board approval.",
+      "She won her parents' approval."
+    ],
+    "misuse": {
+      "sentence": "The board will approval the plan.",
+      "why": "The verb is \"approve\"."
+    },
+    "topics": [
+      "work-business",
+      "law"
+    ],
+    "root": "approve",
+    "family": [
+      "disapproval",
+      "approved"
+    ]
+  },
+  {
+    "id": "v-wf-denial",
+    "term": "denial",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "negación",
+    "definition": "Saying something is not true.",
+    "examples": [
+      "He issued a firm denial.",
+      "She's in denial about the problem."
+    ],
+    "misuse": {
+      "sentence": "He denial the charges.",
+      "why": "The verb is \"denied\"."
+    },
+    "topics": [
+      "communication",
+      "law"
+    ],
+    "root": "deny",
+    "family": [
+      "undeniable",
+      "undeniably"
+    ]
+  },
+  {
+    "id": "v-wf-survival",
+    "term": "survival",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "supervivencia",
+    "definition": "Continuing to live or exist.",
+    "examples": [
+      "The firm's survival depends on new clients.",
+      "Survival rates have improved."
+    ],
+    "misuse": {
+      "sentence": "Few people survival the crash.",
+      "why": "The verb is \"survived\"."
+    },
+    "topics": [
+      "health",
+      "work-business"
+    ],
+    "root": "survive",
+    "family": [
+      "survivor"
+    ]
+  },
+  {
+    "id": "v-wf-undeniable",
+    "term": "undeniable",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "innegable",
+    "definition": "Impossible to deny.",
+    "examples": [
+      "Her talent is undeniable.",
+      "The evidence is undeniable."
+    ],
+    "misuse": {
+      "sentence": "He undeniable lied.",
+      "why": "The adverb is \"undeniably\"."
+    },
+    "topics": [
+      "communication",
+      "law"
+    ],
+    "root": "deny",
+    "family": [
+      "denial",
+      "undeniably"
+    ]
+  },
+  {
+    "id": "v-wf-unavoidable",
+    "term": "unavoidable",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "inevitable",
+    "definition": "Impossible to avoid.",
+    "examples": [
+      "Delays are unavoidable.",
+      "An unavoidable accident."
+    ],
+    "misuse": {
+      "sentence": "The unavoidable of the delay annoyed us.",
+      "why": "For a noun say \"the inevitability\"."
+    },
+    "topics": [
+      "work-business",
+      "travel-daily-life"
+    ],
+    "root": "avoid",
+    "family": [
+      "avoidance",
+      "avoidable"
+    ]
+  },
+  {
+    "id": "v-wf-uncompromising",
+    "term": "uncompromising",
+    "category": "word-formation",
+    "level": "C2",
+    "translation": "intransigente",
+    "definition": "Not willing to change your opinion.",
+    "examples": [
+      "She's uncompromising on quality.",
+      "An uncompromising approach."
+    ],
+    "misuse": {
+      "sentence": "He uncompromising refused.",
+      "why": "The adverb is \"uncompromisingly\"."
+    },
+    "topics": [
+      "emotions-character",
+      "work-business"
+    ],
+    "root": "compromise",
+    "family": [
+      "compromise"
+    ]
+  },
+  {
+    "id": "v-wf-outnumber",
+    "term": "outnumber",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "superar en número",
+    "definition": "To be more in number than another group.",
+    "examples": [
+      "Women outnumber men in the firm.",
+      "Protesters were outnumbered by police."
+    ],
+    "misuse": {
+      "sentence": "There is an outnumber of women.",
+      "why": "Outnumber is a verb; say \"there are more women\"."
+    },
+    "topics": [
+      "society-politics"
+    ],
+    "root": "number",
+    "family": [
+      "numerous"
+    ]
+  },
+  {
+    "id": "v-wf-overestimate",
+    "term": "overestimate",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "sobrestimar",
+    "definition": "To think something is bigger or better than it is.",
+    "examples": [
+      "Don't overestimate your chances.",
+      "They overestimated demand."
+    ],
+    "misuse": {
+      "sentence": "We overestimate demand last year and lost money.",
+      "why": "For a finished past action use \"overestimated\"."
+    },
+    "topics": [
+      "money",
+      "work-business"
+    ],
+    "root": "estimate",
+    "family": [
+      "underestimate",
+      "estimation"
+    ]
+  },
+  {
+    "id": "v-wf-underestimate",
+    "term": "underestimate",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "subestimar",
+    "definition": "To think something is smaller or worse than it is.",
+    "examples": [
+      "Never underestimate your opponent.",
+      "We underestimated the cost."
+    ],
+    "misuse": {
+      "sentence": "We underestimate the cost last year and went over budget.",
+      "why": "For a finished past action use \"underestimated\"."
+    },
+    "topics": [
+      "work-business"
+    ],
+    "root": "estimate",
+    "family": [
+      "overestimate",
+      "estimation"
+    ]
+  },
+  {
+    "id": "v-wf-strengthen",
+    "term": "strengthen",
+    "category": "word-formation",
+    "level": "B2",
+    "translation": "reforzar, fortalecer",
+    "definition": "To make stronger.",
+    "examples": [
+      "The deal will strengthen our position.",
+      "Exercise strengthens muscles."
+    ],
+    "misuse": {
+      "sentence": "We need to strengthen of our position.",
+      "why": "Strengthen takes a direct object: \"strengthen our position\"."
+    },
+    "topics": [
+      "work-business",
+      "health"
+    ],
+    "root": "strong",
+    "family": [
+      "strength",
+      "strongly"
+    ]
+  },
+  {
+    "id": "v-wf-lengthen",
+    "term": "lengthen",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "alargar",
+    "definition": "To make longer.",
+    "examples": [
+      "They lengthened the contract.",
+      "The days lengthen in spring."
+    ],
+    "misuse": {
+      "sentence": "The lengthen of the contract is two years.",
+      "why": "The noun is \"length\"."
+    },
+    "topics": [
+      "work-business",
+      "travel-daily-life"
+    ],
+    "root": "long",
+    "family": [
+      "length",
+      "lengthy"
+    ]
+  },
+  {
+    "id": "v-wf-widen",
+    "term": "widen",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "ensanchar, ampliar",
+    "definition": "To make wider.",
+    "examples": [
+      "They widened the road.",
+      "The gap is widening."
+    ],
+    "misuse": {
+      "sentence": "The widen of the road took a year.",
+      "why": "The noun is \"widening\" or \"width\"."
+    },
+    "topics": [
+      "travel-daily-life",
+      "society-politics"
+    ],
+    "root": "wide",
+    "family": [
+      "width",
+      "widely"
+    ]
+  },
+  {
+    "id": "v-wf-broaden",
+    "term": "broaden",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "ampliar",
+    "definition": "To make broader.",
+    "examples": [
+      "Travel broadens the mind.",
+      "We want to broaden our client base."
+    ],
+    "misuse": {
+      "sentence": "The broaden of our client base is the goal.",
+      "why": "The noun is \"broadening\"."
+    },
+    "topics": [
+      "work-business",
+      "travel-daily-life"
+    ],
+    "root": "broad",
+    "family": [
+      "breadth",
+      "broadly"
+    ]
+  },
+  {
+    "id": "v-wf-deepen",
+    "term": "deepen",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "profundizar, agravar",
+    "definition": "To make or become deeper.",
+    "examples": [
+      "The crisis deepened.",
+      "We want to deepen our cooperation."
+    ],
+    "misuse": {
+      "sentence": "The deepen of the crisis worried everyone.",
+      "why": "The noun is \"deepening\" or \"depth\"."
+    },
+    "topics": [
+      "society-politics",
+      "relationships"
+    ],
+    "root": "deep",
+    "family": [
+      "depth",
+      "deeply"
+    ]
+  },
+  {
+    "id": "v-wf-heighten",
+    "term": "heighten",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "aumentar, intensificar",
+    "definition": "To increase an effect or feeling.",
+    "examples": [
+      "The news heightened tension.",
+      "Heightened security at airports."
+    ],
+    "misuse": {
+      "sentence": "The heighten of tension was clear.",
+      "why": "The noun is \"heightening\" or \"height\"."
+    },
+    "topics": [
+      "society-politics",
+      "emotions-character"
+    ],
+    "root": "high",
+    "family": [
+      "height",
+      "highly"
+    ]
+  },
+  {
+    "id": "v-wf-weaken",
+    "term": "weaken",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "debilitar",
+    "definition": "To make weaker.",
+    "examples": [
+      "The scandal weakened the government.",
+      "The euro weakened."
+    ],
+    "misuse": {
+      "sentence": "The weaken of the euro hurt exports.",
+      "why": "The noun is \"weakness\" or \"weakening\"."
+    },
+    "topics": [
+      "money",
+      "society-politics"
+    ],
+    "root": "weak",
+    "family": [
+      "weakness",
+      "weakly"
+    ]
+  },
+  {
+    "id": "v-wf-shorten",
+    "term": "shorten",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "acortar",
+    "definition": "To make shorter.",
+    "examples": [
+      "They shortened the deadline.",
+      "Please shorten the report."
+    ],
+    "misuse": {
+      "sentence": "The shorten of the deadline surprised us.",
+      "why": "The noun is \"shortening\"."
+    },
+    "topics": [
+      "work-business"
+    ],
+    "root": "short",
+    "family": [
+      "shortage",
+      "shortly"
+    ]
+  },
+  {
+    "id": "v-wf-enlarge",
+    "term": "enlarge",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "ampliar, agrandar",
+    "definition": "To make bigger.",
+    "examples": [
+      "They enlarged the office.",
+      "Enlarge the photo."
+    ],
+    "misuse": {
+      "sentence": "The enlarge of the office took months.",
+      "why": "The noun is \"enlargement\"."
+    },
+    "topics": [
+      "travel-daily-life",
+      "work-business"
+    ],
+    "root": "large",
+    "family": [
+      "enlargement",
+      "largely"
+    ]
+  },
+  {
+    "id": "v-wf-endanger",
+    "term": "endanger",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "poner en peligro",
+    "definition": "To put in danger.",
+    "examples": [
+      "Smoking endangers your health.",
+      "The leak endangered lives."
+    ],
+    "misuse": {
+      "sentence": "Pandas are an endanger species.",
+      "why": "The adjective is \"endangered\"."
+    },
+    "topics": [
+      "health",
+      "society-politics"
+    ],
+    "root": "danger",
+    "family": [
+      "dangerous",
+      "endangered"
+    ]
+  },
+  {
+    "id": "v-wf-enable",
+    "term": "enable",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "permitir, posibilitar",
+    "definition": "To make something possible.",
+    "examples": [
+      "The software enables remote work.",
+      "The loan enabled us to expand."
+    ],
+    "misuse": {
+      "sentence": "The software enable remote work.",
+      "why": "With a singular subject: \"the software enables\"."
+    },
+    "topics": [
+      "technology",
+      "work-business"
+    ],
+    "root": "able",
+    "family": [
+      "ability",
+      "unable",
+      "disable"
+    ]
+  },
+  {
+    "id": "v-wf-enrich",
+    "term": "enrich",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "enriquecer",
+    "definition": "To improve the quality of something.",
+    "examples": [
+      "Travel enriches your life.",
+      "Enriched with vitamins."
+    ],
+    "misuse": {
+      "sentence": "The enrich of the soil helps crops.",
+      "why": "The noun is \"enrichment\"."
+    },
+    "topics": [
+      "emotions-character",
+      "travel-daily-life"
+    ],
+    "root": "rich",
+    "family": [
+      "riches",
+      "enrichment"
+    ]
+  },
+  {
+    "id": "v-wf-empower",
+    "term": "empower",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "empoderar, facultar",
+    "definition": "To give someone power or confidence.",
+    "examples": [
+      "The law empowers judges to act.",
+      "Education empowers women."
+    ],
+    "misuse": {
+      "sentence": "Education is an empower for women.",
+      "why": "The noun is \"empowerment\"."
+    },
+    "topics": [
+      "society-politics",
+      "law"
+    ],
+    "root": "power",
+    "family": [
+      "powerful",
+      "empowerment"
+    ]
+  },
+  {
+    "id": "v-wf-modernise",
+    "term": "modernise",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "modernizar",
+    "definition": "To make more modern.",
+    "examples": [
+      "We need to modernise the system.",
+      "The firm modernised its offices."
+    ],
+    "misuse": {
+      "sentence": "The modernise of the system took years.",
+      "why": "The noun is \"modernisation\"."
+    },
+    "topics": [
+      "technology",
+      "work-business"
+    ],
+    "root": "modern",
+    "family": [
+      "modernisation",
+      "modernity"
+    ]
+  },
+  {
+    "id": "v-wf-legalise",
+    "term": "legalise",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "legalizar",
+    "definition": "To make legal.",
+    "examples": [
+      "They legalised same-sex marriage.",
+      "Should cannabis be legalised?"
+    ],
+    "misuse": {
+      "sentence": "The legalise of cannabis is controversial.",
+      "why": "The noun is \"legalisation\"."
+    },
+    "topics": [
+      "law",
+      "society-politics"
+    ],
+    "root": "legal",
+    "family": [
+      "legality",
+      "legally",
+      "legalisation"
+    ]
+  },
+  {
+    "id": "v-wf-criminalise",
+    "term": "criminalise",
+    "category": "word-formation",
+    "level": "C2",
+    "translation": "criminalizar, tipificar como delito",
+    "definition": "To make something a crime.",
+    "examples": [
+      "The law criminalises hate speech.",
+      "They criminalised the practice."
+    ],
+    "misuse": {
+      "sentence": "Hate speech is criminalise.",
+      "why": "The past participle is \"criminalised\"."
+    },
+    "topics": [
+      "law",
+      "society-politics"
+    ],
+    "root": "crime",
+    "family": [
+      "criminal",
+      "criminally"
+    ]
+  },
+  {
+    "id": "v-wf-prioritise",
+    "term": "prioritise",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "priorizar",
+    "definition": "To deal with the most important things first.",
+    "examples": [
+      "Prioritise urgent tasks.",
+      "We prioritised safety."
+    ],
+    "misuse": {
+      "sentence": "Safety is our prioritise.",
+      "why": "The noun is \"priority\"."
+    },
+    "topics": [
+      "work-business"
+    ],
+    "root": "priority",
+    "family": [
+      "priority"
+    ]
+  },
+  {
+    "id": "v-wf-minimise",
+    "term": "minimise",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "minimizar, reducir al mínimo",
+    "definition": "To reduce to the lowest possible level.",
+    "examples": [
+      "We must minimise risk.",
+      "Steps to minimise costs."
+    ],
+    "misuse": {
+      "sentence": "The minimise of risk is key.",
+      "why": "The noun is \"minimisation\"; or say \"keeping risk to a minimum\"."
+    },
+    "topics": [
+      "work-business",
+      "money"
+    ],
+    "root": "minimum",
+    "family": [
+      "minimal",
+      "minimum"
+    ]
+  },
+  {
+    "id": "v-wf-maximise",
+    "term": "maximise",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "maximizar",
+    "definition": "To increase as much as possible.",
+    "examples": [
+      "Maximise your profits.",
+      "We maximised efficiency."
+    ],
+    "misuse": {
+      "sentence": "The maximise of profits is our aim.",
+      "why": "The noun is \"maximisation\"."
+    },
+    "topics": [
+      "money",
+      "work-business"
+    ],
+    "root": "maximum",
+    "family": [
+      "maximal",
+      "maximum"
+    ]
+  },
+  {
+    "id": "v-wf-clarify",
+    "term": "clarify",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "aclarar",
+    "definition": "To make clearer.",
+    "examples": [
+      "Can you clarify your position?",
+      "The court clarified the rule."
+    ],
+    "misuse": {
+      "sentence": "The clarify of the rules is poor.",
+      "why": "The noun is \"clarity\" or \"clarification\"."
+    },
+    "topics": [
+      "communication",
+      "law"
+    ],
+    "root": "clear",
+    "family": [
+      "clarity",
+      "clarification",
+      "clearly"
+    ]
+  },
+  {
+    "id": "v-wf-simplify",
+    "term": "simplify",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "simplificar",
+    "definition": "To make simpler.",
+    "examples": [
+      "We simplified the process.",
+      "Let me simplify this."
+    ],
+    "misuse": {
+      "sentence": "The simplify of the process helped.",
+      "why": "The noun is \"simplification\" or \"simplicity\"."
+    },
+    "topics": [
+      "work-business"
+    ],
+    "root": "simple",
+    "family": [
+      "simplicity",
+      "simplification",
+      "simply"
+    ]
+  },
+  {
+    "id": "v-wf-justify",
+    "term": "justify",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "justificar",
+    "definition": "To give a good reason for something.",
+    "examples": [
+      "Can you justify the cost?",
+      "The end doesn't justify the means."
+    ],
+    "misuse": {
+      "sentence": "There is no justify for this.",
+      "why": "The noun is \"justification\"."
+    },
+    "topics": [
+      "communication",
+      "law"
+    ],
+    "root": "just",
+    "family": [
+      "justification",
+      "justice",
+      "justifiable"
+    ]
+  },
+  {
+    "id": "v-wf-intensify",
+    "term": "intensify",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "intensificar",
+    "definition": "To make or become stronger.",
+    "examples": [
+      "The pressure intensified.",
+      "They intensified the search."
+    ],
+    "misuse": {
+      "sentence": "The intensify of the search continued.",
+      "why": "The noun is \"intensification\"."
+    },
+    "topics": [
+      "society-politics",
+      "work-business"
+    ],
+    "root": "intense",
+    "family": [
+      "intensity",
+      "intensive",
+      "intensely"
+    ]
+  },
+  {
+    "id": "v-wf-classify",
+    "term": "classify",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "clasificar",
+    "definition": "To put into groups.",
+    "examples": [
+      "Documents are classified by date.",
+      "How do we classify this?"
+    ],
+    "misuse": {
+      "sentence": "The classify of documents is done by date.",
+      "why": "The noun is \"classification\"."
+    },
+    "topics": [
+      "work-business",
+      "technology"
+    ],
+    "root": "class",
+    "family": [
+      "classification",
+      "classified"
+    ]
+  },
+  {
+    "id": "v-wf-beneficial",
+    "term": "beneficial",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "beneficioso",
+    "definition": "Having a good effect.",
+    "examples": [
+      "Exercise is beneficial to health.",
+      "A mutually beneficial deal."
+    ],
+    "misuse": {
+      "sentence": "Exercise beneficial your health.",
+      "why": "The verb is \"benefits\"."
+    },
+    "topics": [
+      "health",
+      "money"
+    ],
+    "root": "benefit",
+    "family": [
+      "beneficiary",
+      "beneficially"
+    ]
+  },
+  {
+    "id": "v-wf-advantageous",
+    "term": "advantageous",
+    "category": "word-formation",
+    "level": "C2",
+    "translation": "ventajoso",
+    "definition": "Giving an advantage.",
+    "examples": [
+      "The deal is advantageous to both sides.",
+      "An advantageous position."
+    ],
+    "misuse": {
+      "sentence": "We have an advantageous over rivals.",
+      "why": "The noun is \"advantage\"."
+    },
+    "topics": [
+      "work-business",
+      "money"
+    ],
+    "root": "advantage",
+    "family": [
+      "disadvantage",
+      "advantageously"
+    ]
+  },
+  {
+    "id": "v-wf-disadvantaged",
+    "term": "disadvantaged",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "desfavorecido",
+    "definition": "Having less money and fewer opportunities.",
+    "examples": [
+      "Disadvantaged children need support.",
+      "The area is disadvantaged."
+    ],
+    "misuse": {
+      "sentence": "They are at a disadvantaged.",
+      "why": "The noun is \"disadvantage\": \"at a disadvantage\"."
+    },
+    "topics": [
+      "society-politics"
+    ],
+    "root": "advantage",
+    "family": [
+      "disadvantage",
+      "disadvantageous"
+    ]
+  },
+  {
+    "id": "v-wf-controversial",
+    "term": "controversial",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "polémico",
+    "definition": "Causing disagreement.",
+    "examples": [
+      "It's a controversial decision.",
+      "A controversial law."
+    ],
+    "misuse": {
+      "sentence": "The controversial about the law continues.",
+      "why": "The noun is \"controversy\"."
+    },
+    "topics": [
+      "society-politics",
+      "communication"
+    ],
+    "root": "controversy",
+    "family": [
+      "controversy",
+      "controversially"
+    ]
+  },
+  {
+    "id": "v-wf-substantial",
+    "term": "substantial",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "considerable, sustancial",
+    "definition": "Large in amount.",
+    "examples": [
+      "A substantial increase in sales.",
+      "Substantial damages were awarded."
+    ],
+    "misuse": {
+      "sentence": "The increase was substantial larger.",
+      "why": "The adverb is \"substantially\"."
+    },
+    "topics": [
+      "money",
+      "law"
+    ],
+    "root": "substance",
+    "family": [
+      "substantially",
+      "substantive"
+    ]
+  },
+  {
+    "id": "v-wf-influential",
+    "term": "influential",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "influyente",
+    "definition": "Having a lot of influence.",
+    "examples": [
+      "An influential judge.",
+      "She's very influential."
+    ],
+    "misuse": {
+      "sentence": "She influential the decision.",
+      "why": "The verb is \"influenced\"."
+    },
+    "topics": [
+      "society-politics",
+      "work-business"
+    ],
+    "root": "influence",
+    "family": [
+      "influence",
+      "influencer"
+    ]
+  },
+  {
+    "id": "v-wf-confidential",
+    "term": "confidential",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "confidencial",
+    "definition": "Meant to be kept secret.",
+    "examples": [
+      "This information is confidential.",
+      "A confidential report."
+    ],
+    "misuse": {
+      "sentence": "Please treat this with confidential.",
+      "why": "The noun is \"confidentiality\"."
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ],
+    "root": "confide",
+    "family": [
+      "confidence",
+      "confidentiality",
+      "confidentially"
+    ]
+  },
+  {
+    "id": "v-wf-preferential",
+    "term": "preferential",
+    "category": "word-formation",
+    "level": "C2",
+    "translation": "preferente, preferencial",
+    "definition": "Giving an advantage to one group.",
+    "examples": [
+      "They received preferential treatment.",
+      "Preferential tax rates."
+    ],
+    "misuse": {
+      "sentence": "I preferential tea to coffee.",
+      "why": "The verb is \"prefer\"."
+    },
+    "topics": [
+      "money",
+      "law"
+    ],
+    "root": "prefer",
+    "family": [
+      "preference",
+      "preferable",
+      "preferably"
+    ]
+  },
+  {
+    "id": "v-wf-residential",
+    "term": "residential",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "residencial",
+    "definition": "Used for living in.",
+    "examples": [
+      "A quiet residential area.",
+      "Residential property prices rose."
+    ],
+    "misuse": {
+      "sentence": "The residential of the town complained.",
+      "why": "The noun is \"residents\"."
+    },
+    "topics": [
+      "travel-daily-life",
+      "money"
+    ],
+    "root": "reside",
+    "family": [
+      "resident",
+      "residence"
+    ]
+  },
+  {
+    "id": "v-wf-inconclusive",
+    "term": "inconclusive",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "no concluyente",
+    "definition": "Not leading to a firm result.",
+    "examples": [
+      "The evidence was inconclusive.",
+      "Inconclusive talks."
+    ],
+    "misuse": {
+      "sentence": "The talks inconclusive.",
+      "why": "The verb phrase is \"ended without a conclusion\"."
+    },
+    "topics": [
+      "law",
+      "communication"
+    ],
+    "root": "conclude",
+    "family": [
+      "conclusion",
+      "conclusive",
+      "conclusively"
+    ]
+  },
+  {
+    "id": "v-wf-persuasive",
+    "term": "persuasive",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "persuasivo, convincente",
+    "definition": "Able to convince people.",
+    "examples": [
+      "A persuasive argument.",
+      "She's very persuasive."
+    ],
+    "misuse": {
+      "sentence": "He persuasive me to come.",
+      "why": "The verb is \"persuaded\"."
+    },
+    "topics": [
+      "communication",
+      "law"
+    ],
+    "root": "persuade",
+    "family": [
+      "persuasion",
+      "persuasively"
+    ]
+  },
+  {
+    "id": "v-wf-decisive",
+    "term": "decisive",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "decisivo; resolutivo",
+    "definition": "Having a big effect; able to decide quickly.",
+    "examples": [
+      "A decisive victory.",
+      "Be decisive."
+    ],
+    "misuse": {
+      "sentence": "He made a decisive quickly.",
+      "why": "The noun is \"decision\"."
+    },
+    "topics": [
+      "work-business",
+      "emotions-character"
+    ],
+    "root": "decide",
+    "family": [
+      "decision",
+      "decisively",
+      "indecisive"
+    ]
+  },
+  {
+    "id": "v-wf-defensive",
+    "term": "defensive",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "a la defensiva; defensivo",
+    "definition": "Behaving as if being attacked.",
+    "examples": [
+      "He got defensive when asked.",
+      "A defensive strategy."
+    ],
+    "misuse": {
+      "sentence": "The defensive lawyer spoke first.",
+      "why": "For the lawyer say \"defence lawyer\"."
+    },
+    "topics": [
+      "emotions-character",
+      "law"
+    ],
+    "root": "defend",
+    "family": [
+      "defence",
+      "defendant",
+      "defensively"
+    ]
+  },
+  {
+    "id": "v-wf-offensive",
+    "term": "offensive",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "ofensivo",
+    "definition": "Causing offence.",
+    "examples": [
+      "An offensive remark.",
+      "His jokes are offensive."
+    ],
+    "misuse": {
+      "sentence": "I don't want to offensive anyone.",
+      "why": "The verb is \"offend\"."
+    },
+    "topics": [
+      "communication",
+      "relationships"
+    ],
+    "root": "offend",
+    "family": [
+      "offence",
+      "offender",
+      "offensively"
+    ]
+  },
+  {
+    "id": "v-wf-productivity",
+    "term": "productivity",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "productividad",
+    "definition": "How efficiently work is done.",
+    "examples": [
+      "Productivity rose 3%.",
+      "Remote work affects productivity."
+    ],
+    "misuse": {
+      "sentence": "The factory is very productivity.",
+      "why": "The adjective is \"productive\"."
+    },
+    "topics": [
+      "work-business",
+      "money"
+    ],
+    "root": "produce",
+    "family": [
+      "product",
+      "production",
+      "productive"
+    ]
+  },
+  {
+    "id": "v-wf-creativity",
+    "term": "creativity",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "creatividad",
+    "definition": "The ability to produce new ideas.",
+    "examples": [
+      "The job requires creativity.",
+      "Creativity drives innovation."
+    ],
+    "misuse": {
+      "sentence": "She is very creativity.",
+      "why": "The adjective is \"creative\"."
+    },
+    "topics": [
+      "work-business",
+      "emotions-character"
+    ],
+    "root": "create",
+    "family": [
+      "creation",
+      "creative",
+      "creatively"
+    ]
+  },
+  {
+    "id": "v-wf-reliability",
+    "term": "reliability",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "fiabilidad",
+    "definition": "Being reliable.",
+    "examples": [
+      "The reliability of the data is doubtful.",
+      "We value reliability."
+    ],
+    "misuse": {
+      "sentence": "He's a reliability person.",
+      "why": "The adjective is \"reliable\"."
+    },
+    "topics": [
+      "work-business",
+      "technology"
+    ],
+    "root": "rely",
+    "family": [
+      "reliable",
+      "reliance",
+      "reliably"
+    ]
+  },
+  {
+    "id": "v-wf-accountability",
+    "term": "accountability",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "rendición de cuentas",
+    "definition": "Being responsible for your actions.",
+    "examples": [
+      "There's a lack of accountability.",
+      "Public accountability matters."
+    ],
+    "misuse": {
+      "sentence": "Ministers must be accountability.",
+      "why": "The adjective is \"accountable\"."
+    },
+    "topics": [
+      "society-politics",
+      "work-business"
+    ],
+    "root": "account",
+    "family": [
+      "accountable",
+      "accountant"
+    ]
+  },
+  {
+    "id": "v-wf-flexibility",
+    "term": "flexibility",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "flexibilidad",
+    "definition": "The ability to change easily.",
+    "examples": [
+      "The job offers flexibility.",
+      "We need more flexibility."
+    ],
+    "misuse": {
+      "sentence": "The hours are very flexibility.",
+      "why": "The adjective is \"flexible\"."
+    },
+    "topics": [
+      "work-business"
+    ],
+    "root": "flexible",
+    "family": [
+      "flexible",
+      "inflexible",
+      "flexibly"
+    ]
+  },
+  {
+    "id": "v-wf-availability",
+    "term": "availability",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "disponibilidad",
+    "definition": "Being available.",
+    "examples": [
+      "Check room availability.",
+      "Subject to availability."
+    ],
+    "misuse": {
+      "sentence": "The room is availability.",
+      "why": "The adjective is \"available\"."
+    },
+    "topics": [
+      "travel-daily-life",
+      "work-business"
+    ],
+    "root": "available",
+    "family": [
+      "available",
+      "unavailable"
+    ]
+  },
+  {
+    "id": "v-wf-feasibility",
+    "term": "feasibility",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "viabilidad",
+    "definition": "How possible something is.",
+    "examples": [
+      "A feasibility study.",
+      "We doubt the feasibility of the plan."
+    ],
+    "misuse": {
+      "sentence": "The plan is feasibility.",
+      "why": "The adjective is \"feasible\"."
+    },
+    "topics": [
+      "work-business"
+    ],
+    "root": "feasible",
+    "family": [
+      "feasible",
+      "unfeasible"
+    ]
+  },
+  {
+    "id": "v-wf-affordable",
+    "term": "affordable",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "asequible",
+    "definition": "Cheap enough to buy.",
+    "examples": [
+      "Affordable housing is scarce.",
+      "An affordable price."
+    ],
+    "misuse": {
+      "sentence": "We can't affordable it.",
+      "why": "The verb is \"afford\"."
+    },
+    "topics": [
+      "money",
+      "travel-daily-life"
+    ],
+    "root": "afford",
+    "family": [
+      "affordability",
+      "unaffordable"
+    ]
+  },
+  {
+    "id": "v-wf-sustainable",
+    "term": "sustainable",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "sostenible",
+    "definition": "Able to continue without harming the environment.",
+    "examples": [
+      "Sustainable growth.",
+      "Sustainable energy."
+    ],
+    "misuse": {
+      "sentence": "We must sustainable growth.",
+      "why": "The verb is \"sustain\"."
+    },
+    "topics": [
+      "society-politics",
+      "money"
+    ],
+    "root": "sustain",
+    "family": [
+      "sustainability",
+      "unsustainable"
+    ]
+  },
+  {
+    "id": "v-wf-comparable",
+    "term": "comparable",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "comparable",
+    "definition": "Similar enough to be compared.",
+    "examples": [
+      "Prices are comparable.",
+      "A comparable case."
+    ],
+    "misuse": {
+      "sentence": "Let's comparable the prices.",
+      "why": "The verb is \"compare\"."
+    },
+    "topics": [
+      "money"
+    ],
+    "root": "compare",
+    "family": [
+      "comparison",
+      "comparative",
+      "comparably"
+    ]
+  },
+  {
+    "id": "v-wf-negligible",
+    "term": "negligible",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "insignificante, despreciable",
+    "definition": "Too small to matter.",
+    "examples": [
+      "The difference is negligible.",
+      "Negligible risk."
+    ],
+    "misuse": {
+      "sentence": "The driver was negligible and caused the crash.",
+      "why": "For carelessness say \"negligent\"; negligible means very small."
+    },
+    "topics": [
+      "money",
+      "work-business"
+    ],
+    "root": "neglect",
+    "family": [
+      "negligence",
+      "negligent"
+    ]
+  },
+  {
+    "id": "v-wf-inaccessible",
+    "term": "inaccessible",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "inaccesible",
+    "definition": "Impossible to reach.",
+    "examples": [
+      "The village is inaccessible by car.",
+      "Inaccessible files."
+    ],
+    "misuse": {
+      "sentence": "We inaccessible the files.",
+      "why": "For lack of access say \"couldn't access\"."
+    },
+    "topics": [
+      "travel-daily-life",
+      "technology"
+    ],
+    "root": "access",
+    "family": [
+      "accessible",
+      "accessibility"
+    ]
+  },
+  {
+    "id": "v-wf-irresponsible",
+    "term": "irresponsible",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "irresponsable",
+    "definition": "Not thinking about consequences.",
+    "examples": [
+      "Irresponsible behaviour.",
+      "It's irresponsible to drive tired."
+    ],
+    "misuse": {
+      "sentence": "His irresponsible caused the accident.",
+      "why": "The noun is \"irresponsibility\"."
+    },
+    "topics": [
+      "emotions-character",
+      "relationships"
+    ],
+    "root": "responsible",
+    "family": [
+      "responsibility",
+      "responsibly"
+    ]
+  },
+  {
+    "id": "v-wf-illegitimate",
+    "term": "illegitimate",
+    "category": "word-formation",
+    "level": "C2",
+    "translation": "ilegítimo",
+    "definition": "Not allowed by law or rules.",
+    "examples": [
+      "An illegitimate government.",
+      "The claim is illegitimate."
+    ],
+    "misuse": {
+      "sentence": "The illegitimate of the claim was clear.",
+      "why": "The noun is \"illegitimacy\"."
+    },
+    "topics": [
+      "law",
+      "society-politics"
+    ],
+    "root": "legitimate",
+    "family": [
+      "legitimacy",
+      "legitimately"
+    ]
+  },
+  {
+    "id": "v-wf-irrelevant",
+    "term": "irrelevant",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "irrelevante, que no viene al caso",
+    "definition": "Not connected with the matter.",
+    "examples": [
+      "That's irrelevant to the case.",
+      "Irrelevant details."
+    ],
+    "misuse": {
+      "sentence": "The irrelevant of that point was clear.",
+      "why": "The noun is \"irrelevance\"."
+    },
+    "topics": [
+      "law",
+      "communication"
+    ],
+    "root": "relevant",
+    "family": [
+      "relevance",
+      "relevant"
+    ]
+  },
+  {
+    "id": "v-wf-immature",
+    "term": "immature",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "inmaduro",
+    "definition": "Not behaving like an adult.",
+    "examples": [
+      "He's very immature.",
+      "Immature behaviour."
+    ],
+    "misuse": {
+      "sentence": "His immature caused problems.",
+      "why": "The noun is \"immaturity\"."
+    },
+    "topics": [
+      "emotions-character",
+      "relationships"
+    ],
+    "root": "mature",
+    "family": [
+      "maturity",
+      "maturely"
+    ]
+  },
+  {
+    "id": "v-wf-impartial",
+    "term": "impartial",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "imparcial",
+    "definition": "Not supporting one side.",
+    "examples": [
+      "An impartial judge.",
+      "Impartial advice."
+    ],
+    "misuse": {
+      "sentence": "The judge acted impartial.",
+      "why": "The adverb is \"impartially\"."
+    },
+    "topics": [
+      "law"
+    ],
+    "root": "partial",
+    "family": [
+      "impartiality",
+      "impartially"
+    ]
+  },
+  {
+    "id": "v-wf-misconduct",
+    "term": "misconduct",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "falta de conducta, mala conducta",
+    "definition": "Bad or unacceptable behaviour by a professional.",
+    "examples": [
+      "He was dismissed for gross misconduct.",
+      "Professional misconduct."
+    ],
+    "misuse": {
+      "sentence": "He was misconduct at work and lost his job.",
+      "why": "Misconduct is a noun: \"he was guilty of misconduct\"."
+    },
+    "topics": [
+      "work-business",
+      "law"
+    ],
+    "root": "conduct",
+    "family": [
+      "conduct"
+    ]
+  },
+  {
+    "id": "v-wf-mismanagement",
+    "term": "mismanagement",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "mala gestión",
+    "definition": "Bad management.",
+    "examples": [
+      "The firm failed due to mismanagement.",
+      "Financial mismanagement."
+    ],
+    "misuse": {
+      "sentence": "They mismanagement the funds.",
+      "why": "The verb is \"mismanaged\"."
+    },
+    "topics": [
+      "work-business",
+      "money"
+    ],
+    "root": "manage",
+    "family": [
+      "management",
+      "manager",
+      "mismanage"
+    ]
+  },
+  {
+    "id": "v-wf-malpractice",
+    "term": "malpractice",
+    "category": "word-formation",
+    "level": "C2",
+    "translation": "negligencia profesional",
+    "definition": "Careless or illegal professional behaviour.",
+    "examples": [
+      "Medical malpractice.",
+      "He was accused of malpractice."
+    ],
+    "misuse": {
+      "sentence": "The doctor malpractice.",
+      "why": "Malpractice is a noun: \"committed malpractice\"."
+    },
+    "topics": [
+      "law",
+      "health"
+    ],
+    "root": "practice",
+    "family": [
+      "practise",
+      "practitioner"
+    ]
+  },
+  {
+    "id": "v-wf-counterproductive",
+    "term": "counterproductive",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "contraproducente",
+    "definition": "Having the opposite effect.",
+    "examples": [
+      "Punishment can be counterproductive.",
+      "It's counterproductive to shout."
+    ],
+    "misuse": {
+      "sentence": "The counterproductive of shouting is clear.",
+      "why": "Counterproductive is an adjective."
+    },
+    "topics": [
+      "work-business",
+      "emotions-character"
+    ],
+    "root": "produce",
+    "family": [
+      "productive",
+      "productivity"
+    ]
+  },
+  {
+    "id": "v-wf-overwhelmingly",
+    "term": "overwhelmingly",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "abrumadoramente",
+    "definition": "By a very large amount.",
+    "examples": [
+      "They voted overwhelmingly in favour.",
+      "It's overwhelmingly positive."
+    ],
+    "misuse": {
+      "sentence": "The vote was an overwhelmingly.",
+      "why": "The adjective is \"overwhelming\"."
+    },
+    "topics": [
+      "society-politics"
+    ],
+    "root": "overwhelm",
+    "family": [
+      "overwhelming"
+    ]
+  },
+  {
+    "id": "v-wf-predominantly",
+    "term": "predominantly",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "predominantemente, mayoritariamente",
+    "definition": "Mostly.",
+    "examples": [
+      "The area is predominantly rural.",
+      "Predominantly young voters."
+    ],
+    "misuse": {
+      "sentence": "Young voters predominantly the area.",
+      "why": "The verb is \"predominate\" or \"dominate\"."
+    },
+    "topics": [
+      "society-politics"
+    ],
+    "root": "dominate",
+    "family": [
+      "predominant",
+      "dominance"
+    ]
+  },
+  {
+    "id": "v-wf-allegedly",
+    "term": "allegedly",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "presuntamente, supuestamente",
+    "definition": "According to what people say, without proof.",
+    "examples": [
+      "He allegedly stole the money.",
+      "The allegedly corrupt official."
+    ],
+    "misuse": {
+      "sentence": "They allegedly him of fraud.",
+      "why": "The verb is \"alleged\"."
+    },
+    "topics": [
+      "law"
+    ],
+    "root": "allege",
+    "family": [
+      "allegation",
+      "alleged"
+    ]
+  },
+  {
+    "id": "v-wf-reportedly",
+    "term": "reportedly",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "según se informa",
+    "definition": "According to reports.",
+    "examples": [
+      "He reportedly resigned.",
+      "The deal is reportedly worth $1bn."
+    ],
+    "misuse": {
+      "sentence": "The newspaper reportedly the deal.",
+      "why": "The verb is \"reported\"."
+    },
+    "topics": [
+      "communication",
+      "society-politics"
+    ],
+    "root": "report",
+    "family": [
+      "report",
+      "reporter"
+    ]
+  },
+  {
+    "id": "v-wf-arguably",
+    "term": "arguably",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "posiblemente, podría decirse que",
+    "definition": "Used to say something can be argued.",
+    "examples": [
+      "She's arguably the best lawyer.",
+      "It's arguably the worst decision."
+    ],
+    "misuse": {
+      "sentence": "They arguably about money.",
+      "why": "The verb is \"argue\"."
+    },
+    "topics": [
+      "communication"
+    ],
+    "root": "argue",
+    "family": [
+      "argument",
+      "arguable"
+    ]
+  },
+  {
+    "id": "v-wf-undoubtedly",
+    "term": "undoubtedly",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "indudablemente",
+    "definition": "Without doubt.",
+    "examples": [
+      "It's undoubtedly true.",
+      "She's undoubtedly talented."
+    ],
+    "misuse": {
+      "sentence": "There is no undoubtedly about it.",
+      "why": "The noun is \"doubt\"."
+    },
+    "topics": [
+      "communication"
+    ],
+    "root": "doubt",
+    "family": [
+      "doubtful",
+      "undoubted"
+    ]
+  },
+  {
+    "id": "v-wf-considerably",
+    "term": "considerably",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "considerablemente",
+    "definition": "Much; a lot.",
+    "examples": [
+      "Costs rose considerably.",
+      "Considerably cheaper."
+    ],
+    "misuse": {
+      "sentence": "It's a considerably increase.",
+      "why": "The adjective is \"considerable\"."
+    },
+    "topics": [
+      "money"
+    ],
+    "root": "consider",
+    "family": [
+      "considerable",
+      "consideration"
+    ]
+  },
+  {
+    "id": "v-wf-increasingly",
+    "term": "increasingly",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "cada vez más",
+    "definition": "More and more.",
+    "examples": [
+      "It's increasingly difficult.",
+      "Increasingly popular."
+    ],
+    "misuse": {
+      "sentence": "The increasingly of prices worries us.",
+      "why": "The noun is \"increase\"."
+    },
+    "topics": [
+      "society-politics"
+    ],
+    "root": "increase",
+    "family": [
+      "increase",
+      "increasing"
+    ]
+  },
+  {
+    "id": "v-wf-respectively",
+    "term": "respectively",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "respectivamente",
+    "definition": "In the order mentioned.",
+    "examples": [
+      "They scored 70 and 80, respectively.",
+      "John and Ann are 20 and 25 respectively."
+    ],
+    "misuse": {
+      "sentence": "He spoke respectively to the judge.",
+      "why": "For politeness say \"respectfully\"."
+    },
+    "topics": [
+      "communication"
+    ],
+    "root": "respect",
+    "family": [
+      "respective",
+      "respectful"
+    ]
+  },
+  {
+    "id": "v-wf-presumably",
+    "term": "presumably",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "presumiblemente, es de suponer",
+    "definition": "Used to say what you think is likely.",
+    "examples": [
+      "Presumably he'll come.",
+      "You've presumably read it."
+    ],
+    "misuse": {
+      "sentence": "We presumably that he's innocent.",
+      "why": "The verb is \"presume\"."
+    },
+    "topics": [
+      "communication"
+    ],
+    "root": "presume",
+    "family": [
+      "presumption",
+      "presumed"
+    ]
+  },
+  {
+    "id": "v-wf-invariably",
+    "term": "invariably",
+    "category": "word-formation",
+    "level": "C2",
+    "translation": "invariablemente, siempre",
+    "definition": "Always.",
+    "examples": [
+      "He's invariably late.",
+      "Talks invariably fail."
+    ],
+    "misuse": {
+      "sentence": "The prices invariably every week.",
+      "why": "The verb is \"vary\"."
+    },
+    "topics": [
+      "communication"
+    ],
+    "root": "vary",
+    "family": [
+      "variable",
+      "variation",
+      "variety"
+    ]
+  },
+  {
+    "id": "v-wf-supposedly",
+    "term": "supposedly",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "supuestamente",
+    "definition": "According to what is believed (often with doubt).",
+    "examples": [
+      "It's supposedly safe.",
+      "The supposedly impartial judge."
+    ],
+    "misuse": {
+      "sentence": "I supposedly you're right.",
+      "why": "The verb is \"suppose\"."
+    },
+    "topics": [
+      "communication"
+    ],
+    "root": "suppose",
+    "family": [
+      "supposition",
+      "supposed"
+    ]
+  },
+  {
+    "id": "v-wf-hesitation",
+    "term": "hesitation",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "vacilación, duda",
+    "definition": "A pause before doing something.",
+    "examples": [
+      "She agreed without hesitation.",
+      "His hesitation was obvious."
+    ],
+    "misuse": {
+      "sentence": "Don't hesitation to call.",
+      "why": "The verb is \"hesitate\"."
+    },
+    "topics": [
+      "emotions-character",
+      "communication"
+    ],
+    "root": "hesitate",
+    "family": [
+      "hesitant",
+      "hesitantly"
+    ]
+  },
+  {
+    "id": "v-wf-assumption",
+    "term": "assumption",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "suposición, supuesto",
+    "definition": "Something you believe without proof.",
+    "examples": [
+      "That's a big assumption.",
+      "Don't make assumptions."
+    ],
+    "misuse": {
+      "sentence": "I assumption you're right.",
+      "why": "The verb is \"assume\"."
+    },
+    "topics": [
+      "communication"
+    ],
+    "root": "assume",
+    "family": [
+      "assumed"
+    ]
+  },
+  {
+    "id": "v-wf-consumption",
+    "term": "consumption",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "consumo",
+    "definition": "The use of goods or energy.",
+    "examples": [
+      "Energy consumption is rising.",
+      "Alcohol consumption."
+    ],
+    "misuse": {
+      "sentence": "We consumption too much sugar.",
+      "why": "The verb is \"consume\"."
+    },
+    "topics": [
+      "health",
+      "money"
+    ],
+    "root": "consume",
+    "family": [
+      "consumer",
+      "consumerism"
+    ]
+  },
+  {
+    "id": "v-wf-resumption",
+    "term": "resumption",
+    "category": "word-formation",
+    "level": "C2",
+    "translation": "reanudación",
+    "definition": "Starting again after a pause.",
+    "examples": [
+      "The resumption of talks.",
+      "Resumption of trading."
+    ],
+    "misuse": {
+      "sentence": "They will resumption talks.",
+      "why": "The verb is \"resume\"."
+    },
+    "topics": [
+      "work-business",
+      "society-politics"
+    ],
+    "root": "resume",
+    "family": [
+      "resumed"
+    ]
+  },
+  {
+    "id": "v-wf-proficiency",
+    "term": "proficiency",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "dominio, competencia",
+    "definition": "A high level of skill.",
+    "examples": [
+      "English proficiency is required.",
+      "Proficiency in Excel."
+    ],
+    "misuse": {
+      "sentence": "She is proficiency in English.",
+      "why": "The adjective is \"proficient\"."
+    },
+    "topics": [
+      "work-business",
+      "communication"
+    ],
+    "root": "proficient",
+    "family": [
+      "proficient"
+    ]
+  },
+  {
+    "id": "v-wf-consistency",
+    "term": "consistency",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "coherencia, regularidad",
+    "definition": "Always behaving or performing in a similar way.",
+    "examples": [
+      "We need consistency in decisions.",
+      "Her consistency impressed us."
+    ],
+    "misuse": {
+      "sentence": "His work is consistency good.",
+      "why": "The adverb is \"consistently\"."
+    },
+    "topics": [
+      "work-business"
+    ],
+    "root": "consistent",
+    "family": [
+      "consistent",
+      "consistently",
+      "inconsistent"
+    ]
+  },
+  {
+    "id": "v-wf-transparency",
+    "term": "transparency",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "transparencia",
+    "definition": "Openness; not hiding information.",
+    "examples": [
+      "Transparency is essential.",
+      "Lack of transparency."
+    ],
+    "misuse": {
+      "sentence": "The process is transparency.",
+      "why": "The adjective is \"transparent\"."
+    },
+    "topics": [
+      "society-politics",
+      "law"
+    ],
+    "root": "transparent",
+    "family": [
+      "transparent",
+      "transparently"
+    ]
+  },
+  {
+    "id": "v-wf-efficiency",
+    "term": "efficiency",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "eficiencia",
+    "definition": "Working well without waste.",
+    "examples": [
+      "Energy efficiency.",
+      "We improved efficiency."
+    ],
+    "misuse": {
+      "sentence": "The system is efficiency.",
+      "why": "The adjective is \"efficient\"."
+    },
+    "topics": [
+      "work-business",
+      "technology"
+    ],
+    "root": "efficient",
+    "family": [
+      "efficient",
+      "efficiently",
+      "inefficient"
+    ]
+  },
+  {
+    "id": "v-wf-urgency",
+    "term": "urgency",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "urgencia",
+    "definition": "Importance requiring quick action.",
+    "examples": [
+      "A sense of urgency.",
+      "The urgency of the matter."
+    ],
+    "misuse": {
+      "sentence": "This is urgency.",
+      "why": "The adjective is \"urgent\"."
+    },
+    "topics": [
+      "work-business"
+    ],
+    "root": "urgent",
+    "family": [
+      "urgent",
+      "urgently"
+    ]
+  },
+  {
+    "id": "v-wf-dependence",
+    "term": "dependence",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "dependencia",
+    "definition": "Needing someone or something.",
+    "examples": [
+      "Dependence on oil.",
+      "Drug dependence."
+    ],
+    "misuse": {
+      "sentence": "The country is dependence on oil.",
+      "why": "The adjective is \"dependent\"."
+    },
+    "topics": [
+      "health",
+      "money"
+    ],
+    "root": "depend",
+    "family": [
+      "dependent",
+      "dependable",
+      "independence"
+    ]
+  },
+  {
+    "id": "v-wf-occurrence",
+    "term": "occurrence",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "suceso, frecuencia",
+    "definition": "Something that happens.",
+    "examples": [
+      "A common occurrence.",
+      "The occurrence of errors."
+    ],
+    "misuse": {
+      "sentence": "Errors occurrence often.",
+      "why": "The verb is \"occur\"."
+    },
+    "topics": [
+      "communication"
+    ],
+    "root": "occur",
+    "family": [
+      "occur"
+    ]
+  },
+  {
+    "id": "v-wf-interference",
+    "term": "interference",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "intromisión, interferencia",
+    "definition": "Getting involved without being wanted.",
+    "examples": [
+      "Political interference.",
+      "Interference in the case."
+    ],
+    "misuse": {
+      "sentence": "Don't interference in my work.",
+      "why": "The verb is \"interfere\"."
+    },
+    "topics": [
+      "society-politics",
+      "law"
+    ],
+    "root": "interfere",
+    "family": [
+      "interfering"
+    ]
+  },
+  {
+    "id": "v-wf-acquaintance",
+    "term": "acquaintance",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "conocido",
+    "definition": "Someone you know a little.",
+    "examples": [
+      "He's just an acquaintance.",
+      "A business acquaintance."
+    ],
+    "misuse": {
+      "sentence": "I acquaintance him from school.",
+      "why": "Say \"I know him\"; acquaintance is a noun."
+    },
+    "topics": [
+      "relationships"
+    ],
+    "root": "acquaint",
+    "family": [
+      "acquainted"
+    ]
+  },
+  {
+    "id": "v-wf-endurance",
+    "term": "endurance",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "resistencia, aguante",
+    "definition": "The ability to continue despite difficulty.",
+    "examples": [
+      "The race tests endurance.",
+      "Physical endurance."
+    ],
+    "misuse": {
+      "sentence": "He endurance a lot.",
+      "why": "The verb is \"endured\"."
+    },
+    "topics": [
+      "health",
+      "emotions-character"
+    ],
+    "root": "endure",
+    "family": [
+      "enduring"
+    ]
+  },
+  {
+    "id": "v-wf-resistance",
+    "term": "resistance",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "resistencia, oposición",
+    "definition": "Refusal to accept something.",
+    "examples": [
+      "Resistance to change.",
+      "Antibiotic resistance."
+    ],
+    "misuse": {
+      "sentence": "They resistance the plan.",
+      "why": "The verb is \"resisted\"."
+    },
+    "topics": [
+      "society-politics",
+      "health"
+    ],
+    "root": "resist",
+    "family": [
+      "resistant",
+      "irresistible"
+    ]
+  },
+  {
+    "id": "v-wf-grievance",
+    "term": "grievance",
+    "category": "word-formation",
+    "level": "C2",
+    "translation": "queja formal, agravio",
+    "definition": "A complaint about unfair treatment.",
+    "examples": [
+      "He filed a grievance.",
+      "Workers have grievances."
+    ],
+    "misuse": {
+      "sentence": "He grievance about his pay.",
+      "why": "The verb is \"complained\"; grievance is a noun."
+    },
+    "topics": [
+      "work-business",
+      "law"
+    ],
+    "root": "grieve",
+    "family": [
+      "grief"
+    ]
+  },
+  {
+    "id": "v-wf-betrayal",
+    "term": "betrayal",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "traición",
+    "definition": "Being disloyal.",
+    "examples": [
+      "A sense of betrayal.",
+      "The betrayal shocked her."
+    ],
+    "misuse": {
+      "sentence": "He betrayal his friend.",
+      "why": "The verb is \"betrayed\"."
+    },
+    "topics": [
+      "relationships",
+      "emotions-character"
+    ],
+    "root": "betray",
+    "family": [
+      "betrayed"
+    ]
+  },
+  {
+    "id": "v-wf-retrieval",
+    "term": "retrieval",
+    "category": "word-formation",
+    "level": "C2",
+    "translation": "recuperación (de datos)",
+    "definition": "Getting something back.",
+    "examples": [
+      "Data retrieval.",
+      "Retrieval of documents."
+    ],
+    "misuse": {
+      "sentence": "We retrieval the data.",
+      "why": "The verb is \"retrieve\"."
+    },
+    "topics": [
+      "technology"
+    ],
+    "root": "retrieve",
+    "family": [
+      "retrievable"
+    ]
+  },
+  {
+    "id": "v-wf-disposal",
+    "term": "disposal",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "eliminación; disposición",
+    "definition": "Getting rid of something; availability.",
+    "examples": [
+      "Waste disposal.",
+      "I'm at your disposal."
+    ],
+    "misuse": {
+      "sentence": "Please disposal of the rubbish.",
+      "why": "The verb is \"dispose of\"."
+    },
+    "topics": [
+      "travel-daily-life",
+      "law"
+    ],
+    "root": "dispose",
+    "family": [
+      "disposable"
+    ]
+  },
+  {
+    "id": "v-wf-scarcity",
+    "term": "scarcity",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "escasez",
+    "definition": "Not having enough.",
+    "examples": [
+      "Water scarcity.",
+      "Scarcity of resources."
+    ],
+    "misuse": {
+      "sentence": "Water is scarcity here.",
+      "why": "The adjective is \"scarce\"."
+    },
+    "topics": [
+      "society-politics",
+      "money"
+    ],
+    "root": "scarce",
+    "family": [
+      "scarce",
+      "scarcely"
+    ]
+  },
+  {
+    "id": "v-wf-hostility",
+    "term": "hostility",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "hostilidad",
+    "definition": "Unfriendly behaviour.",
+    "examples": [
+      "There's hostility between them.",
+      "Hostility towards migrants."
+    ],
+    "misuse": {
+      "sentence": "He was hostility to me.",
+      "why": "The adjective is \"hostile\"."
+    },
+    "topics": [
+      "relationships",
+      "society-politics"
+    ],
+    "root": "hostile",
+    "family": [
+      "hostile"
+    ]
+  },
+  {
+    "id": "v-wf-anonymity",
+    "term": "anonymity",
+    "category": "word-formation",
+    "level": "C2",
+    "translation": "anonimato",
+    "definition": "Not being known by name.",
+    "examples": [
+      "He requested anonymity.",
+      "Online anonymity."
+    ],
+    "misuse": {
+      "sentence": "The donor is anonymity.",
+      "why": "The adjective is \"anonymous\"."
+    },
+    "topics": [
+      "technology",
+      "law"
+    ],
+    "root": "anonymous",
+    "family": [
+      "anonymous",
+      "anonymously"
+    ]
+  },
+  {
+    "id": "v-wf-curiosity",
+    "term": "curiosity",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "curiosidad",
+    "definition": "Wanting to know things.",
+    "examples": [
+      "Out of curiosity, why?",
+      "Curiosity drives research."
+    ],
+    "misuse": {
+      "sentence": "She is curiosity about it.",
+      "why": "The adjective is \"curious\"."
+    },
+    "topics": [
+      "emotions-character"
+    ],
+    "root": "curious",
+    "family": [
+      "curious",
+      "curiously"
+    ]
+  },
+  {
+    "id": "v-wf-generosity",
+    "term": "generosity",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "generosidad",
+    "definition": "Being generous.",
+    "examples": [
+      "Thanks for your generosity.",
+      "Her generosity is well known."
+    ],
+    "misuse": {
+      "sentence": "He is very generosity.",
+      "why": "The adjective is \"generous\"."
+    },
+    "topics": [
+      "relationships",
+      "emotions-character"
+    ],
+    "root": "generous",
+    "family": [
+      "generous",
+      "generously"
+    ]
+  },
+  {
+    "id": "v-wf-complexity",
+    "term": "complexity",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "complejidad",
+    "definition": "Being complicated.",
+    "examples": [
+      "The complexity of the case.",
+      "Growing complexity."
+    ],
+    "misuse": {
+      "sentence": "The case is complexity.",
+      "why": "The adjective is \"complex\"."
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ],
+    "root": "complex",
+    "family": [
+      "complex",
+      "complicated"
+    ]
+  },
+  {
+    "id": "v-wf-brevity",
+    "term": "brevity",
+    "category": "word-formation",
+    "level": "C2",
+    "translation": "brevedad",
+    "definition": "Shortness.",
+    "examples": [
+      "For brevity, I'll summarise.",
+      "The brevity of the report."
+    ],
+    "misuse": {
+      "sentence": "Please be brevity.",
+      "why": "The adjective is \"brief\"."
+    },
+    "topics": [
+      "communication"
+    ],
+    "root": "brief",
+    "family": [
+      "brief",
+      "briefly"
+    ]
+  },
+  {
+    "id": "v-wf-clarity",
+    "term": "clarity",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "claridad",
+    "definition": "Clearness.",
+    "examples": [
+      "We need more clarity.",
+      "Clarity of thought."
+    ],
+    "misuse": {
+      "sentence": "The rules are clarity.",
+      "why": "The adjective is \"clear\"."
+    },
+    "topics": [
+      "communication"
+    ],
+    "root": "clear",
+    "family": [
+      "clearly",
+      "clarify"
+    ]
+  },
+  {
+    "id": "v-wf-neutrality",
+    "term": "neutrality",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "neutralidad",
+    "definition": "Not supporting either side.",
+    "examples": [
+      "Swiss neutrality.",
+      "Neutrality of the judge."
+    ],
+    "misuse": {
+      "sentence": "The judge must be neutrality.",
+      "why": "The adjective is \"neutral\"."
+    },
+    "topics": [
+      "society-politics",
+      "law"
+    ],
+    "root": "neutral",
+    "family": [
+      "neutral",
+      "neutralise"
+    ]
+  },
+  {
+    "id": "v-wf-legality",
+    "term": "legality",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "legalidad",
+    "definition": "Being legal.",
+    "examples": [
+      "The legality of the deal.",
+      "They questioned its legality."
+    ],
+    "misuse": {
+      "sentence": "Is it legality?",
+      "why": "The adjective is \"legal\"."
+    },
+    "topics": [
+      "law"
+    ],
+    "root": "legal",
+    "family": [
+      "legal",
+      "illegal",
+      "legally"
+    ]
+  },
+  {
+    "id": "v-wf-validity",
+    "term": "validity",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "validez",
+    "definition": "Being legally or logically acceptable.",
+    "examples": [
+      "The validity of the contract.",
+      "Its validity expired."
+    ],
+    "misuse": {
+      "sentence": "The contract is validity.",
+      "why": "The adjective is \"valid\"."
+    },
+    "topics": [
+      "law"
+    ],
+    "root": "valid",
+    "family": [
+      "valid",
+      "invalid",
+      "validate"
+    ]
+  },
+  {
+    "id": "v-wf-hardship",
+    "term": "hardship",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "penuria, dificultades",
+    "definition": "Difficult living conditions.",
+    "examples": [
+      "Financial hardship.",
+      "Years of hardship."
+    ],
+    "misuse": {
+      "sentence": "They hardship a lot.",
+      "why": "Say \"suffered hardship\"; hardship is a noun."
+    },
+    "topics": [
+      "money",
+      "society-politics"
+    ],
+    "root": "hard",
+    "family": [
+      "hard",
+      "hardly"
+    ]
+  },
+  {
+    "id": "v-wf-leadership",
+    "term": "leadership",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "liderazgo",
+    "definition": "The ability or position of leading.",
+    "examples": [
+      "Strong leadership.",
+      "Leadership skills."
+    ],
+    "misuse": {
+      "sentence": "She leadership the team.",
+      "why": "The verb is \"leads\"."
+    },
+    "topics": [
+      "work-business"
+    ],
+    "root": "lead",
+    "family": [
+      "leader",
+      "leading"
+    ]
+  },
+  {
+    "id": "v-wf-wisdom",
+    "term": "wisdom",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "sabiduría, sensatez",
+    "definition": "Good judgement from experience.",
+    "examples": [
+      "The wisdom of age.",
+      "I question the wisdom of this."
+    ],
+    "misuse": {
+      "sentence": "He's very wisdom.",
+      "why": "The adjective is \"wise\"."
+    },
+    "topics": [
+      "emotions-character"
+    ],
+    "root": "wise",
+    "family": [
+      "wise",
+      "wisely"
+    ]
+  },
+  {
+    "id": "v-wf-boredom",
+    "term": "boredom",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "aburrimiento",
+    "definition": "Being bored.",
+    "examples": [
+      "Boredom at work.",
+      "Out of boredom."
+    ],
+    "misuse": {
+      "sentence": "I'm boredom.",
+      "why": "The adjective is \"bored\"."
+    },
+    "topics": [
+      "emotions-character"
+    ],
+    "root": "bore",
+    "family": [
+      "bored",
+      "boring"
+    ]
+  },
+  {
+    "id": "v-wf-outspoken",
+    "term": "outspoken",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "franco, que no se calla",
+    "definition": "Saying openly what you think.",
+    "examples": [
+      "An outspoken critic.",
+      "She's very outspoken."
+    ],
+    "misuse": {
+      "sentence": "He outspoken against the law.",
+      "why": "Say \"spoke out against\"; outspoken is an adjective."
+    },
+    "topics": [
+      "communication",
+      "emotions-character"
+    ],
+    "root": "speak",
+    "family": [
+      "speech",
+      "speaker"
+    ]
+  },
+  {
+    "id": "v-wf-unforeseen",
+    "term": "unforeseen",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "imprevisto",
+    "definition": "Not expected.",
+    "examples": [
+      "Unforeseen circumstances.",
+      "Unforeseen costs."
+    ],
+    "misuse": {
+      "sentence": "We unforeseen the problem.",
+      "why": "Say \"didn't foresee\"; unforeseen is an adjective."
+    },
+    "topics": [
+      "work-business",
+      "law"
+    ],
+    "root": "foresee",
+    "family": [
+      "foreseeable",
+      "unforeseeable"
+    ]
+  },
+  {
+    "id": "v-wf-unrivalled",
+    "term": "unrivalled",
+    "category": "word-formation",
+    "level": "C2",
+    "translation": "sin rival, inigualable",
+    "definition": "Better than all others.",
+    "examples": [
+      "Unrivalled expertise.",
+      "An unrivalled view."
+    ],
+    "misuse": {
+      "sentence": "They unrivalled us.",
+      "why": "Unrivalled is an adjective; the verb is \"rival\"."
+    },
+    "topics": [
+      "work-business"
+    ],
+    "root": "rival",
+    "family": [
+      "rivalry"
+    ]
+  },
+  {
+    "id": "v-wf-unparalleled",
+    "term": "unparalleled",
+    "category": "word-formation",
+    "level": "C2",
+    "translation": "sin parangón, sin precedentes",
+    "definition": "Having no equal.",
+    "examples": [
+      "Unparalleled success.",
+      "An unparalleled opportunity."
+    ],
+    "misuse": {
+      "sentence": "Nothing unparalleled this.",
+      "why": "The verb is \"parallel\" or \"equal\"."
+    },
+    "topics": [
+      "society-politics"
+    ],
+    "root": "parallel",
+    "family": [
+      "parallel"
+    ]
+  },
+  {
+    "id": "v-wf-disproportionate",
+    "term": "disproportionate",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "desproporcionado",
+    "definition": "Too large or small in comparison.",
+    "examples": [
+      "A disproportionate punishment.",
+      "Disproportionate costs."
+    ],
+    "misuse": {
+      "sentence": "The disproportionate of the fine is clear.",
+      "why": "The noun is \"disproportion\"."
+    },
+    "topics": [
+      "law"
+    ],
+    "root": "proportion",
+    "family": [
+      "proportional",
+      "proportionate"
+    ]
+  },
+  {
+    "id": "v-wf-discontinue",
+    "term": "discontinue",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "suspender, dejar de fabricar",
+    "definition": "To stop doing or making something.",
+    "examples": [
+      "The model was discontinued.",
+      "They discontinued the service."
+    ],
+    "misuse": {
+      "sentence": "The discontinue of the service angered users.",
+      "why": "The noun is \"discontinuation\"."
+    },
+    "topics": [
+      "work-business"
+    ],
+    "root": "continue",
+    "family": [
+      "continuous",
+      "continuation"
+    ]
+  },
+  {
+    "id": "v-wf-disqualify",
+    "term": "disqualify",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "descalificar, inhabilitar",
+    "definition": "To stop someone from taking part.",
+    "examples": [
+      "He was disqualified from driving.",
+      "Disqualified directors."
+    ],
+    "misuse": {
+      "sentence": "His disqualify was announced.",
+      "why": "The noun is \"disqualification\"."
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ],
+    "root": "qualify",
+    "family": [
+      "qualification",
+      "qualified"
+    ]
+  },
+  {
+    "id": "v-wf-distrust",
+    "term": "distrust",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "desconfianza",
+    "definition": "A feeling of not trusting.",
+    "examples": [
+      "Public distrust of politicians.",
+      "Deep distrust."
+    ],
+    "misuse": {
+      "sentence": "They are distrust.",
+      "why": "The adjective is \"distrustful\"."
+    },
+    "topics": [
+      "relationships",
+      "society-politics"
+    ],
+    "root": "trust",
+    "family": [
+      "trustworthy",
+      "distrustful"
+    ]
+  },
+  {
+    "id": "v-wf-relocate",
+    "term": "relocate",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "trasladar(se)",
+    "definition": "To move to a new place.",
+    "examples": [
+      "The firm relocated to Madrid.",
+      "Staff will relocate."
+    ],
+    "misuse": {
+      "sentence": "The relocate cost millions.",
+      "why": "The noun is \"relocation\"."
+    },
+    "topics": [
+      "work-business",
+      "travel-daily-life"
+    ],
+    "root": "locate",
+    "family": [
+      "location",
+      "relocation"
+    ]
+  },
+  {
+    "id": "v-wf-reassure",
+    "term": "reassure",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "tranquilizar",
+    "definition": "To make someone stop worrying.",
+    "examples": [
+      "The doctor reassured her.",
+      "Let me reassure you."
+    ],
+    "misuse": {
+      "sentence": "His words were very reassure.",
+      "why": "The adjective is \"reassuring\"."
+    },
+    "topics": [
+      "emotions-character",
+      "health"
+    ],
+    "root": "assure",
+    "family": [
+      "reassurance",
+      "reassuring"
+    ]
+  },
+  {
+    "id": "v-wf-renewable",
+    "term": "renewable",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "renovable",
+    "definition": "Able to be replaced naturally; able to be extended.",
+    "examples": [
+      "Renewable energy.",
+      "A renewable contract."
+    ],
+    "misuse": {
+      "sentence": "We will renewable the contract.",
+      "why": "The verb is \"renew\"."
+    },
+    "topics": [
+      "technology",
+      "society-politics"
+    ],
+    "root": "renew",
+    "family": [
+      "renewal"
+    ]
+  },
+  {
+    "id": "v-wf-reconsider",
+    "term": "reconsider",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "reconsiderar",
+    "definition": "To think again about a decision.",
+    "examples": [
+      "Please reconsider.",
+      "They reconsidered the offer."
+    ],
+    "misuse": {
+      "sentence": "After reconsider, we agreed.",
+      "why": "After a preposition use -ing: \"after reconsidering\"."
+    },
+    "topics": [
+      "work-business"
+    ],
+    "root": "consider",
+    "family": [
+      "reconsideration"
+    ]
+  },
+  {
+    "id": "v-wf-coexist",
+    "term": "coexist",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "coexistir",
+    "definition": "To exist together.",
+    "examples": [
+      "The two systems coexist.",
+      "Peacefully coexist."
+    ],
+    "misuse": {
+      "sentence": "The coexist of cultures.",
+      "why": "The noun is \"coexistence\"."
+    },
+    "topics": [
+      "society-politics"
+    ],
+    "root": "exist",
+    "family": [
+      "existence",
+      "coexistence"
+    ]
+  },
+  {
+    "id": "v-wf-cooperation",
+    "term": "cooperation",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "cooperación",
+    "definition": "Working together.",
+    "examples": [
+      "Thanks for your cooperation.",
+      "International cooperation."
+    ],
+    "misuse": {
+      "sentence": "We will cooperation with the police.",
+      "why": "The verb is \"cooperate\"."
+    },
+    "topics": [
+      "society-politics",
+      "work-business"
+    ],
+    "root": "operate",
+    "family": [
+      "cooperate",
+      "cooperative"
+    ]
+  },
+  {
+    "id": "v-wf-interaction",
+    "term": "interaction",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "interacción",
+    "definition": "Communication between people.",
+    "examples": [
+      "Social interaction.",
+      "Drug interactions."
+    ],
+    "misuse": {
+      "sentence": "They interaction well.",
+      "why": "The verb is \"interact\"."
+    },
+    "topics": [
+      "relationships",
+      "health"
+    ],
+    "root": "act",
+    "family": [
+      "interact",
+      "interactive"
+    ]
+  },
+  {
+    "id": "v-wf-intervention",
+    "term": "intervention",
+    "category": "word-formation",
+    "level": "C1",
+    "translation": "intervención",
+    "definition": "Getting involved to change something.",
+    "examples": [
+      "Government intervention.",
+      "Early intervention."
+    ],
+    "misuse": {
+      "sentence": "The state will intervention.",
+      "why": "The verb is \"intervene\"."
+    },
+    "topics": [
+      "society-politics",
+      "health"
+    ],
+    "root": "intervene",
+    "family": [
+      "intervene"
+    ]
+  }
+]

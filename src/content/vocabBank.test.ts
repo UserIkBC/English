@@ -35,6 +35,7 @@ describe("vocabulary bank", () => {
     expect(count((e) => e.category === "general-c1")).toBeGreaterThanOrEqual(25);
     expect(count((e) => e.category === "confusable")).toBeGreaterThanOrEqual(60);
     expect(count((e) => e.category === "dependent-preposition")).toBeGreaterThanOrEqual(90);
+    expect(count((e) => e.category === "word-formation")).toBeGreaterThanOrEqual(90);
   });
 
   it("leans towards C1-C2 (at least 60%)", () => {
@@ -70,5 +71,10 @@ describe("vocabulary bank", () => {
     const modes = modesOf("dependent-preposition");
     expect(modes.length).toBeGreaterThan(0);
     expect(modes.filter((m) => m.includes("particle")).length / modes.length).toBeGreaterThanOrEqual(0.9);
+  });
+  it("every word-formation entry can be practised with the form exercise", () => {
+    const modes = modesOf("word-formation");
+    expect(modes.length).toBeGreaterThan(0);
+    expect(modes.filter((m) => !m.includes("form"))).toEqual([]);
   });
 });
