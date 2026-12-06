@@ -96,6 +96,40 @@ async function main() {
     );
   `);
   console.log("Tabla user_pref lista");
+
+  await pool.query(`
+    create table if not exists ai_usage (
+      user_id text not null references "user"(id) on delete cascade,
+      day text not null,
+      count int not null,
+      primary key (user_id, day)
+    );
+    create table if not exists writing_attempt (
+      id text primary key,
+      user_id text not null references "user"(id) on delete cascade,
+      part int not null,
+      prompt_id text not null,
+      data jsonb not null,
+      updated_at bigint not null
+    );
+    create index if not exists writing_attempt_user_idx on writing_attempt (user_id);
+    create table if not exists ai_chat (
+      user_id text not null references "user"(id) on delete cascade,
+      id text not null,
+      data jsonb not null,
+      updated_at bigint not null,
+      primary key (user_id, id)
+    );
+    create table if not exists vocab_extra_example (
+      id text primary key,
+      user_id text not null references "user"(id) on delete cascade,
+      item_id text not null,
+      data jsonb not null,
+      updated_at bigint not null
+    );
+    create index if not exists vocab_extra_example_user_idx on vocab_extra_example (user_id);
+  `);
+  console.log("Tablas ai_usage, writing_attempt, ai_chat y vocab_extra_example listas");
   await pool.end();
 }
 

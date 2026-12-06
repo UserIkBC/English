@@ -52,3 +52,6 @@ playwright-report
 
 # audio temporal del generador
 .audio-tmp.wav
+
+# variable names only, no values
+!.env.example

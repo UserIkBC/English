@@ -1,0 +1,86 @@
+import { afterEach, describe, expect, it, vi } from "vitest";
+import { aiConfig } from "./config";
+import { aiError, isQuotaError, withFallback } from "./model";
+
+const quota = Object.assign(new Error("Resource has been exhausted"), { statusCode: 429 });
+
+afterEach(() => vi.unstubAllEnvs());
+
+describe("aiConfig", () => {
+  it("defaults to the flash aliases and a limit of 50", () => {
+    vi.stubEnv("GOOGLE_GENERATIVE_AI_API_KEY", "");
+    vi.stubEnv("GEMINI_MODEL", "");
+    vi.stubEnv("GEMINI_FALLBACK_MODEL", "");
+    vi.stubEnv("AI_DAILY_LIMIT", "");
+    expect(aiConfig()).toEqual({ configured: false, model: "gemini-flash-latest", fallbackModel: "gemini-flash-lite-latest", dailyLimit: 50 });
+  });
+
+  it("reads the environment", () => {
+    vi.stubEnv("GOOGLE_GENERATIVE_AI_API_KEY", "k");
+    vi.stubEnv("GEMINI_MODEL", "m1");
+    vi.stubEnv("GEMINI_FALLBACK_MODEL", "m2");
+    vi.stubEnv("AI_DAILY_LIMIT", "7");
+    expect(aiConfig()).toEqual({ configured: true, model: "m1", fallbackModel: "m2", dailyLimit: 7 });
+  });
+});
+
+describe("isQuotaError", () => {
+  it("recognises a 429 directly, wrapped, or by message", () => {
+    expect(isQuotaError(quota)).toBe(true);
+    expect(isQuotaError({ lastError: quota })).toBe(true);
+    expect(isQuotaError({ cause: quota })).toBe(true);
+    expect(isQuotaError(new Error("RESOURCE_EXHAUSTED: quota"))).toBe(true);
+    expect(isQuotaError(new Error("boom"))).toBe(false);
+    expect(isQuotaError(null)).toBe(false);
+  });
+});
+
+describe("withFallback", () => {
+  it("retries once with the fallback model on a quota error", async () => {
+    const used: string[] = [];
+    const out = await withFallback(
+      async (id) => {
+        used.push(id);
+        if (used.length === 1) throw quota;
+        return "ok";
+      },
+      async () => true,
+      { model: "main", fallbackModel: "lite" },
+    );
+    expect(out).toBe("ok");
+    expect(used).toEqual(["main", "lite"]);
+  });
+
+  it("does not retry when the extra call is not allowed", async () => {
+    const run = vi.fn(async () => {
+      throw quota;
+    });
+    await expect(withFallback(run, async () => false, { model: "main", fallbackModel: "lite" })).rejects.toBe(quota);
+    expect(run).toHaveBeenCalledTimes(1);
+  });
+
+  it("does not retry other errors", async () => {
+    const run = vi.fn(async () => {
+      throw new Error("bad");
+    });
+    await expect(withFallback(run, async () => true, { model: "main", fallbackModel: "lite" })).rejects.toThrow("bad");
+    expect(run).toHaveBeenCalledTimes(1);
+  });
+});
+
+describe("aiError", () => {
+  it("uses the exact messages and status codes", async () => {
+    const cases = [
+      ["auth", 401, "Sign in to use AI."],
+      ["config", 503, "AI not configured."],
+      ["limit", 429, "Daily AI limit reached — try again tomorrow."],
+      ["google-limit", 429, "Daily AI limit reached — try again tomorrow."],
+      ["failed", 502, "Couldn't get feedback, try again."],
+    ] as const;
+    for (const [kind, status, error] of cases) {
+      const r = aiError(kind);
+      expect(r.status).toBe(status);
+      expect(await r.json()).toEqual({ error, kind });
+    }
+  });
+});

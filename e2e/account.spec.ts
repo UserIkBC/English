@@ -31,3 +31,9 @@ test("without a session the vocabulary sync API refuses", async ({ request }) =>
   const res = await request.post("/api/sync/vocab", { data: { cards: [], reviews: [], custom: [], reports: [] } });
   expect(res.status()).toBe(401);
 });
+
+test("without a session the AI status says signedIn false", async ({ request }) => {
+  const res = await request.get("/api/ai/status");
+  expect(res.status()).toBe(200);
+  expect((await res.json()).signedIn).toBe(false);
+});
