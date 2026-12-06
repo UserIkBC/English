@@ -3,9 +3,11 @@
     "id": "s-lighthouse-keeper",
     "title": "The lighthouse keeper who never left",
     "level": "C1",
-    "theme": "Deber y soledad",
-    "summary": "Un farero cumple durante cuarenta años una promesa que nadie le pidió que cumpliera.",
-    "cover": { "scene": "lighthouse" },
+    "theme": "Duty and solitude",
+    "summary": "A lighthouse keeper spends forty years keeping a promise that nobody asked him to keep.",
+    "cover": {
+      "scene": "lighthouse"
+    },
     "paragraphs": [
       "The letter from the Northern Lights Board arrived on a Tuesday, which was the only day the boat came, and Tobias Grant read it standing on the jetty with the wind trying to take it out of his hands. It was very polite. It thanked him for thirty-nine years of loyal service. It explained that the light on Skerry Mhor would be fully automated by the end of the following spring, that a technician would visit twice a year to carry out maintenance, and that his position would therefore cease to exist. It wished him a long and happy retirement. At the bottom, in blue ink, someone had added a handwritten line: “We’ll make sure you’re well looked after, Toby.” He did not know who had written it. He folded the letter twice, put it in the inside pocket of his oilskin and carried the week’s groceries up the hundred and twelve steps to the cottage.",
       "He had come to the island at twenty-three, when there were still three keepers and the light was turned by clockwork that had to be wound every two hours through the night. He had come, if he was honest, because he was running away from something, although at the time he would have said he was running towards it. His father had wanted him to take over the hardware shop in Oban. His girlfriend had wanted him to take her to Glasgow. He had wanted neither, and the advertisement in the newspaper had seemed like a door opening in a wall he had not known was there. The older keepers, Murdo and a quiet man from Lewis called Angus, had taken one look at him and given him six months. Murdo told him later that they had had a bet on it. Angus had said four months; Murdo, being the optimist, had said a year.",
@@ -38,26 +40,137 @@
       "He still looks at the light sometimes, in the evenings, standing at the particular place by the sink. Two flashes, then nine seconds of dark. But he no longer counts. He has come to think of it less as a duty than as an old friend who lives a long way off, and who is, as far as he can tell, getting on perfectly well without him."
     ],
     "expressions": [
-      { "text": "carry out", "type": "phrasal verb", "definition": "to do or complete a task, especially an official or planned one", "translation": "llevar a cabo, realizar", "example": "The auditors will carry out a full review next month." },
-      { "text": "cease to exist", "type": "collocation", "definition": "to stop existing; formal way of saying something ends", "translation": "dejar de existir", "example": "The old company ceased to exist after the merger." },
-      { "text": "take over", "type": "phrasal verb", "definition": "to take control of or responsibility for something from someone else", "translation": "hacerse cargo de, asumir", "example": "She will take over as managing partner in January." },
-      { "text": "if he was honest", "type": "idiom", "definition": "used to admit something that is true but perhaps uncomfortable", "translation": "si era sincero, a decir verdad", "example": "If I'm honest, I didn't read the whole contract." },
-      { "text": "go out of his way", "type": "idiom", "definition": "to make a special effort to do something", "translation": "esforzarse especialmente, molestarse en", "example": "She went out of her way to help the new trainees." },
-      { "text": "draw him into", "type": "phrasal verb", "definition": "to make someone become involved in something, often against their wishes", "translation": "involucrarlo, arrastrarlo a", "example": "He refused to be drawn into the argument." },
-      { "text": "given in", "type": "phrasal verb", "definition": "to finally agree to something after resisting", "translation": "ceder, rendirse", "example": "After weeks of negotiation, the seller finally gave in." },
-      { "text": "take no for an answer", "type": "idiom", "definition": "(usually negative) to keep insisting until someone agrees", "translation": "no aceptar un no por respuesta", "example": "Our client won't take no for an answer on the deadline." },
-      { "text": "hover", "type": "word", "definition": "to stay close to someone in a way that is unnecessary or annoying", "translation": "rondar, estar encima de alguien", "example": "Please don't hover while I'm reviewing the draft." },
-      { "text": "kicks in", "type": "phrasal verb", "definition": "to start to have an effect or to start working", "translation": "entrar en funcionamiento, hacer efecto", "example": "The penalty clause kicks in after thirty days." },
-      { "text": "without any preamble", "type": "collocation", "definition": "immediately, without any introduction", "translation": "sin preámbulos", "example": "Without any preamble, the judge asked for the evidence." },
-      { "text": "taken a gamble", "type": "collocation", "definition": "to do something risky hoping it will succeed", "translation": "arriesgarse, jugársela", "example": "They took a gamble on an unknown supplier." },
-      { "text": "held you responsible", "type": "collocation", "definition": "to consider someone to be to blame for something", "translation": "considerarte responsable", "example": "The court held the director personally responsible." },
-      { "text": "getting on", "type": "phrasal verb", "definition": "to manage or make progress in a situation", "translation": "arreglárselas, ir tirando", "example": "How are you getting on with the new job?" }
+      {
+        "text": "carry out",
+        "type": "phrasal verb",
+        "definition": "to do or complete a task, especially an official or planned one",
+        "translation": "llevar a cabo, realizar",
+        "example": "The auditors will carry out a full review next month."
+      },
+      {
+        "text": "cease to exist",
+        "type": "collocation",
+        "definition": "to stop existing; formal way of saying something ends",
+        "translation": "dejar de existir",
+        "example": "The old company ceased to exist after the merger."
+      },
+      {
+        "text": "take over",
+        "type": "phrasal verb",
+        "definition": "to take control of or responsibility for something from someone else",
+        "translation": "hacerse cargo de, asumir",
+        "example": "She will take over as managing partner in January."
+      },
+      {
+        "text": "if he was honest",
+        "type": "idiom",
+        "definition": "used to admit something that is true but perhaps uncomfortable",
+        "translation": "si era sincero, a decir verdad",
+        "example": "If I'm honest, I didn't read the whole contract."
+      },
+      {
+        "text": "go out of his way",
+        "type": "idiom",
+        "definition": "to make a special effort to do something",
+        "translation": "esforzarse especialmente, molestarse en",
+        "example": "She went out of her way to help the new trainees."
+      },
+      {
+        "text": "draw him into",
+        "type": "phrasal verb",
+        "definition": "to make someone become involved in something, often against their wishes",
+        "translation": "involucrarlo, arrastrarlo a",
+        "example": "He refused to be drawn into the argument."
+      },
+      {
+        "text": "given in",
+        "type": "phrasal verb",
+        "definition": "to finally agree to something after resisting",
+        "translation": "ceder, rendirse",
+        "example": "After weeks of negotiation, the seller finally gave in."
+      },
+      {
+        "text": "take no for an answer",
+        "type": "idiom",
+        "definition": "(usually negative) to keep insisting until someone agrees",
+        "translation": "no aceptar un no por respuesta",
+        "example": "Our client won't take no for an answer on the deadline."
+      },
+      {
+        "text": "hover",
+        "type": "word",
+        "definition": "to stay close to someone in a way that is unnecessary or annoying",
+        "translation": "rondar, estar encima de alguien",
+        "example": "Please don't hover while I'm reviewing the draft."
+      },
+      {
+        "text": "kicks in",
+        "type": "phrasal verb",
+        "definition": "to start to have an effect or to start working",
+        "translation": "entrar en funcionamiento, hacer efecto",
+        "example": "The penalty clause kicks in after thirty days."
+      },
+      {
+        "text": "without any preamble",
+        "type": "collocation",
+        "definition": "immediately, without any introduction",
+        "translation": "sin preámbulos",
+        "example": "Without any preamble, the judge asked for the evidence."
+      },
+      {
+        "text": "taken a gamble",
+        "type": "collocation",
+        "definition": "to do something risky hoping it will succeed",
+        "translation": "arriesgarse, jugársela",
+        "example": "They took a gamble on an unknown supplier."
+      },
+      {
+        "text": "held you responsible",
+        "type": "collocation",
+        "definition": "to consider someone to be to blame for something",
+        "translation": "considerarte responsable",
+        "example": "The court held the director personally responsible."
+      },
+      {
+        "text": "getting on",
+        "type": "phrasal verb",
+        "definition": "to manage or make progress in a situation",
+        "translation": "arreglárselas, ir tirando",
+        "example": "How are you getting on with the new job?"
+      }
     ],
     "questions": [
-      { "prompt": "Why did Tobias promise never to leave the light unwatched?", "options": ["The Board had ordered him to stay awake.", "He felt guilty about falling asleep the night a boat sank.", "Murdo had made him promise before retiring."], "answer": 1, "explanation": "Se quedó dormido unos veinte minutos la noche en que se hundió el Kittiwake, aunque no pudo haber evitado nada." },
-      { "prompt": "What is Fiona's purpose when she speaks to Tobias on the gallery?", "options": ["To reassure him that the light will be safe.", "To ask him to stay as a technician.", "To criticise the way he ran the lighthouse."], "answer": 0, "explanation": "Le explica que la luz estará mejor vigilada que nunca porque cree que él necesita oírlo." },
-      { "prompt": "What finally helps Tobias let go of his promise?", "options": ["Giving a talk at the school.", "Morag telling him nobody ever blamed him.", "Moving to a flat where he cannot see the light."], "answer": 1, "explanation": "Morag le dice que nadie que quisiera a Donald le culpó nunca y que ya ha cumplido la promesa bastante tiempo." }
+      {
+        "prompt": "Why did Tobias promise never to leave the light unwatched?",
+        "options": [
+          "The Board had ordered him to stay awake.",
+          "He felt guilty about falling asleep the night a boat sank.",
+          "Murdo had made him promise before retiring."
+        ],
+        "answer": 1,
+        "explanation": "He fell asleep for about twenty minutes on the night the Kittiwake sank, although he could not have prevented anything."
+      },
+      {
+        "prompt": "What is Fiona's purpose when she speaks to Tobias on the gallery?",
+        "options": [
+          "To reassure him that the light will be safe.",
+          "To ask him to stay as a technician.",
+          "To criticise the way he ran the lighthouse."
+        ],
+        "answer": 0,
+        "explanation": "She explains that the light will be better watched than ever because she thinks he needs to hear it."
+      },
+      {
+        "prompt": "What finally helps Tobias let go of his promise?",
+        "options": [
+          "Giving a talk at the school.",
+          "Morag telling him nobody ever blamed him.",
+          "Moving to a flat where he cannot see the light."
+        ],
+        "answer": 1,
+        "explanation": "Morag tells him that nobody who loved Donald ever blamed him, and that he has kept the promise long enough."
+      }
     ],
-    "reflection": "¿Hay alguna obligación que te hayas impuesto tú mismo y que quizá ya no tenga sentido mantener?"
+    "reflection": "Is there an obligation you have set yourself that may no longer make sense to keep?"
   }
 ]

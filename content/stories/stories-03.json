@@ -3,9 +3,11 @@
     "id": "s-forty-one-questions",
     "title": "Forty-one questions",
     "level": "B2",
-    "theme": "Trabajo y fracaso",
-    "summary": "Tras cuarenta entrevistas fallidas, un joven decide responder a la pregunta cuarenta y uno con la verdad.",
-    "cover": { "scene": "window" },
+    "theme": "Work and failure",
+    "summary": "After forty failed interviews, a young man decides to answer question forty-one with the truth.",
+    "cover": {
+      "scene": "window"
+    },
     "paragraphs": [
       "By the time Sam Whitlock walked into his forty-first job interview, he had stopped counting the rejections and started counting the questions. It was a habit he had picked up somewhere around interview number twenty, when the emails beginning ‘Thank you for your interest in the role’ had started to arrive so regularly that they no longer hurt. Counting the questions gave him something to do with his nerves. It also, he told himself, made the whole process feel more like research and less like failure.",
       "He had graduated eighteen months earlier with a good degree in economics from a university that people had heard of, and he had assumed, as most of his friends had assumed, that a job would follow. Some of his friends had been right. Two of them were working in banks in London and talked about bonuses. One had joined a consultancy and talked about nothing except how tired she was. Sam had applied for everything: graduate schemes, junior analyst roles, marketing assistant positions, a job writing reports for a think tank, and once, in a moment of desperation, a role selling solar panels door to door. He had got interviews for about a third of them. He had got offers for none.",
@@ -32,33 +34,134 @@
       "‘Can I ask you something slightly unusual?’ he said."
     ],
     "expressions": [
-      { "text": "picked up", "type": "phrasal verb", "definition": "to learn or acquire a habit, skill or idea without much effort", "translation": "adquirir, coger (un hábito)", "example": "She picked up some Italian while working in Milan." },
-      { "text": "graduate schemes", "type": "collocation", "definition": "structured training programmes for new university graduates in a company", "translation": "programas para recién graduados", "example": "Most law firms run graduate schemes." },
-      { "text": "door to door", "type": "idiom", "definition": "going from one house to the next, especially to sell something", "translation": "puerta a puerta", "example": "He spent the summer selling encyclopaedias door to door." },
-      { "text": "came across", "type": "phrasal verb", "definition": "to seem to have particular qualities to other people", "translation": "dar una impresión, parecer", "example": "He came across as confident in the meeting." },
-      { "text": "glaze over", "type": "phrasal verb", "definition": "(of eyes) to show that someone is bored and no longer paying attention", "translation": "poner los ojos vidriosos (de aburrimiento)", "example": "His eyes glazed over when I mentioned tax law." },
-      { "text": "in disguise", "type": "idiom", "definition": "appearing to be something different from what it really is", "translation": "disfrazado, encubierto", "example": "The delay was a blessing in disguise." },
-      { "text": "What exactly do I have to lose", "type": "idiom", "definition": "used when you decide to try something because the situation can't get worse", "translation": "¿qué tengo que perder?", "example": "Apply for it. What have you got to lose?" },
-      { "text": "could not bear", "type": "collocation", "definition": "to be unable to accept or deal with something unpleasant", "translation": "no soportar", "example": "She couldn't bear to tell him the news." },
-      { "text": "stretched", "type": "word", "definition": "having too much work and too few resources", "translation": "al límite (de recursos o fuerzas)", "example": "The team is very stretched this quarter." },
-      { "text": "running out of", "type": "phrasal verb", "definition": "to use all of something so that none is left", "translation": "quedarse sin", "example": "We're running out of time to file the claim." },
-      { "text": "cost you the job", "type": "collocation", "definition": "to cause you to lose the job", "translation": "costarte el puesto", "example": "That mistake could cost you the contract." },
-      { "text": "put down the script", "type": "idiom", "definition": "to stop following a prepared text and speak naturally", "translation": "dejar el guion, hablar con naturalidad", "example": "The best presenters know when to put down the script." }
+      {
+        "text": "picked up",
+        "type": "phrasal verb",
+        "definition": "to learn or acquire a habit, skill or idea without much effort",
+        "translation": "adquirir, coger (un hábito)",
+        "example": "She picked up some Italian while working in Milan."
+      },
+      {
+        "text": "graduate schemes",
+        "type": "collocation",
+        "definition": "structured training programmes for new university graduates in a company",
+        "translation": "programas para recién graduados",
+        "example": "Most law firms run graduate schemes."
+      },
+      {
+        "text": "door to door",
+        "type": "idiom",
+        "definition": "going from one house to the next, especially to sell something",
+        "translation": "puerta a puerta",
+        "example": "He spent the summer selling encyclopaedias door to door."
+      },
+      {
+        "text": "came across",
+        "type": "phrasal verb",
+        "definition": "to seem to have particular qualities to other people",
+        "translation": "dar una impresión, parecer",
+        "example": "He came across as confident in the meeting."
+      },
+      {
+        "text": "glaze over",
+        "type": "phrasal verb",
+        "definition": "(of eyes) to show that someone is bored and no longer paying attention",
+        "translation": "poner los ojos vidriosos (de aburrimiento)",
+        "example": "His eyes glazed over when I mentioned tax law."
+      },
+      {
+        "text": "in disguise",
+        "type": "idiom",
+        "definition": "appearing to be something different from what it really is",
+        "translation": "disfrazado, encubierto",
+        "example": "The delay was a blessing in disguise."
+      },
+      {
+        "text": "What exactly do I have to lose",
+        "type": "idiom",
+        "definition": "used when you decide to try something because the situation can't get worse",
+        "translation": "¿qué tengo que perder?",
+        "example": "Apply for it. What have you got to lose?"
+      },
+      {
+        "text": "could not bear",
+        "type": "collocation",
+        "definition": "to be unable to accept or deal with something unpleasant",
+        "translation": "no soportar",
+        "example": "She couldn't bear to tell him the news."
+      },
+      {
+        "text": "stretched",
+        "type": "word",
+        "definition": "having too much work and too few resources",
+        "translation": "al límite (de recursos o fuerzas)",
+        "example": "The team is very stretched this quarter."
+      },
+      {
+        "text": "running out of",
+        "type": "phrasal verb",
+        "definition": "to use all of something so that none is left",
+        "translation": "quedarse sin",
+        "example": "We're running out of time to file the claim."
+      },
+      {
+        "text": "cost you the job",
+        "type": "collocation",
+        "definition": "to cause you to lose the job",
+        "translation": "costarte el puesto",
+        "example": "That mistake could cost you the contract."
+      },
+      {
+        "text": "put down the script",
+        "type": "idiom",
+        "definition": "to stop following a prepared text and speak naturally",
+        "translation": "dejar el guion, hablar con naturalidad",
+        "example": "The best presenters know when to put down the script."
+      }
     ],
     "questions": [
-      { "prompt": "Why did Sam start counting the questions?", "options": ["To help him deal with his nerves.", "Because a recruiter told him to.", "To prove interviews were too long."], "answer": 0, "explanation": "Contar las preguntas le daba algo que hacer con los nervios y lo convertía en «investigación»." },
-      { "prompt": "Why did Joanna offer Sam the job?", "options": ["His answer about being a perfectionist impressed her.", "He was honest even when it seemed risky.", "He had experience with charities."], "answer": 1, "explanation": "Buscaba a alguien que dijera la verdad aunque fuera incómoda; el resto se puede enseñar." },
-      { "prompt": "What has Sam learnt about his job?", "options": ["Smooth, prepared answers are what clients want.", "Clients respond when you stop following a script.", "He prefers working alone."], "answer": 1, "explanation": "La gente nota cuándo se la «gestiona»; responde cuando dejas el guion." }
+      {
+        "prompt": "Why did Sam start counting the questions?",
+        "options": [
+          "To help him deal with his nerves.",
+          "Because a recruiter told him to.",
+          "To prove interviews were too long."
+        ],
+        "answer": 0,
+        "explanation": "Counting the questions gave him something to do with his nerves and turned it into “research”."
+      },
+      {
+        "prompt": "Why did Joanna offer Sam the job?",
+        "options": [
+          "His answer about being a perfectionist impressed her.",
+          "He was honest even when it seemed risky.",
+          "He had experience with charities."
+        ],
+        "answer": 1,
+        "explanation": "She was looking for someone who would tell the truth even when it was uncomfortable; everything else can be taught."
+      },
+      {
+        "prompt": "What has Sam learnt about his job?",
+        "options": [
+          "Smooth, prepared answers are what clients want.",
+          "Clients respond when you stop following a script.",
+          "He prefers working alone."
+        ],
+        "answer": 1,
+        "explanation": "People can tell when they are being “managed”; they respond when you drop the script."
+      }
     ],
-    "reflection": "¿Te has preparado alguna vez tanto que dejaste de ser tú mismo? ¿Qué pasó?"
+    "reflection": "Have you ever prepared so much that you stopped being yourself? What happened?"
   },
   {
     "id": "s-what-the-river-took",
     "title": "What the river took",
     "level": "C1",
-    "theme": "Comunidad y pérdida",
-    "summary": "Una inundación arrasa un pueblo y obliga a dos vecinos enfrentados durante años a trabajar juntos.",
-    "cover": { "scene": "bridge" },
+    "theme": "Community and loss",
+    "summary": "A flood devastates a village and forces two neighbours who have been feuding for years to work together.",
+    "cover": {
+      "scene": "bridge"
+    },
     "paragraphs": [
       "For twenty-two years, Gwen Pryce and Harold Bevan had not spoken to each other, which in a village of four hundred people required a certain amount of planning. They lived on opposite sides of the river Teme, in the two houses nearest the old stone bridge, and the cause of the dispute was a strip of land about three metres wide that ran along the bank between Gwen’s garden and the water. Harold claimed that his grandfather had been granted a right of way along it to reach his fishing spot. Gwen claimed that the right of way, if it had ever existed, had lapsed when Harold’s grandfather died. The matter had gone to the county court in 2003, and the judge, after hearing evidence for two days, had found in Gwen’s favour. Harold had appealed and lost. Since then, they had communicated only through solicitors, the parish council and, on one memorable occasion, a letter to the local newspaper.",
       "The rest of the village had long since stopped trying to mediate. It had become part of the landscape, like the bridge and the church and the pub that changed hands every few years. Newcomers were warned about it within a week of arriving. You did not invite them both to the same party. You did not sit between them at the harvest supper. If you saw one of them coming down the high street, you checked whether the other was coming up it, and if so, you found a reason to stop and talk to someone for a while until the danger had passed.",
@@ -78,35 +181,148 @@
       "That was five years ago. Harold still lives in Gwen’s spare room. He never did decide what to do. They walk down to the river together most evenings, when the weather is good, and they stand on the strip of land between Gwen’s garden and the water—the land that the court said was hers, and that the river, in the end, took most of anyway. The bank is a metre narrower than it used to be. Harold says this proves that nobody really owns anything near a river. Gwen says that this is exactly the sort of thing a man says when he has lost a court case. And then they go home and have supper, and argue about something else."
     ],
     "expressions": [
-      { "text": "right of way", "type": "legal", "definition": "a legal right to pass across land owned by someone else", "translation": "servidumbre de paso", "example": "The farmer disputed the public right of way across his field." },
-      { "text": "lapsed", "type": "legal", "definition": "(of a right or agreement) to end because it was not used or renewed", "translation": "caducar, extinguirse", "example": "The option lapsed because it was not exercised in time." },
-      { "text": "found in Gwen’s favour", "type": "legal", "definition": "(of a court) to decide that one party is right", "translation": "fallar a favor de Gwen", "example": "The tribunal found in the employee's favour." },
-      { "text": "changed hands", "type": "idiom", "definition": "to pass from one owner to another", "translation": "cambiar de manos/dueño", "example": "The building has changed hands three times since 2010." },
-      { "text": "gave way", "type": "phrasal verb", "definition": "to break or collapse under pressure", "translation": "ceder, desplomarse", "example": "The old floor gave way under the weight." },
-      { "text": "did not occur to her", "type": "collocation", "definition": "to not come into someone's mind", "translation": "no se le pasó por la cabeza", "example": "It never occurred to me to ask for a discount." },
-      { "text": "embellish", "type": "word", "definition": "to make a story more interesting by adding details that are not true", "translation": "adornar, exagerar (un relato)", "example": "He tends to embellish his war stories." },
-      { "text": "What on earth", "type": "idiom", "definition": "used to express surprise or anger in a question", "translation": "¿qué demonios…?", "example": "What on earth were they thinking?" },
-      { "text": "ripping out", "type": "phrasal verb", "definition": "to remove something quickly and violently", "translation": "arrancar", "example": "They ripped out the old kitchen." },
-      { "text": "insurance claims", "type": "collocation", "definition": "formal requests to an insurer for payment after a loss", "translation": "reclamaciones al seguro, partes de siniestro", "example": "Insurance claims rose sharply after the storm." },
-      { "text": "admits to", "type": "phrasal verb", "definition": "to accept that you did something, especially something wrong", "translation": "admitir, reconocer", "example": "Nobody admits to breaking the printer." },
-      { "text": "magistrate’s clerk", "type": "legal", "definition": "a legally qualified official who advises magistrates in court", "translation": "secretario/letrado del juzgado de magistrados", "example": "The magistrate's clerk explained the sentencing options." },
-      { "text": "undermined", "type": "word", "definition": "to weaken something, especially from below; also figuratively", "translation": "socavar, minar", "example": "The scandal undermined confidence in the board." },
-      { "text": "for the time being", "type": "idiom", "definition": "for now, temporarily", "translation": "por ahora, de momento", "example": "For the time being, the old terms still apply." }
+      {
+        "text": "right of way",
+        "type": "legal",
+        "definition": "a legal right to pass across land owned by someone else",
+        "translation": "servidumbre de paso",
+        "example": "The farmer disputed the public right of way across his field."
+      },
+      {
+        "text": "lapsed",
+        "type": "legal",
+        "definition": "(of a right or agreement) to end because it was not used or renewed",
+        "translation": "caducar, extinguirse",
+        "example": "The option lapsed because it was not exercised in time."
+      },
+      {
+        "text": "found in Gwen’s favour",
+        "type": "legal",
+        "definition": "(of a court) to decide that one party is right",
+        "translation": "fallar a favor de Gwen",
+        "example": "The tribunal found in the employee's favour."
+      },
+      {
+        "text": "changed hands",
+        "type": "idiom",
+        "definition": "to pass from one owner to another",
+        "translation": "cambiar de manos/dueño",
+        "example": "The building has changed hands three times since 2010."
+      },
+      {
+        "text": "gave way",
+        "type": "phrasal verb",
+        "definition": "to break or collapse under pressure",
+        "translation": "ceder, desplomarse",
+        "example": "The old floor gave way under the weight."
+      },
+      {
+        "text": "did not occur to her",
+        "type": "collocation",
+        "definition": "to not come into someone's mind",
+        "translation": "no se le pasó por la cabeza",
+        "example": "It never occurred to me to ask for a discount."
+      },
+      {
+        "text": "embellish",
+        "type": "word",
+        "definition": "to make a story more interesting by adding details that are not true",
+        "translation": "adornar, exagerar (un relato)",
+        "example": "He tends to embellish his war stories."
+      },
+      {
+        "text": "What on earth",
+        "type": "idiom",
+        "definition": "used to express surprise or anger in a question",
+        "translation": "¿qué demonios…?",
+        "example": "What on earth were they thinking?"
+      },
+      {
+        "text": "ripping out",
+        "type": "phrasal verb",
+        "definition": "to remove something quickly and violently",
+        "translation": "arrancar",
+        "example": "They ripped out the old kitchen."
+      },
+      {
+        "text": "insurance claims",
+        "type": "collocation",
+        "definition": "formal requests to an insurer for payment after a loss",
+        "translation": "reclamaciones al seguro, partes de siniestro",
+        "example": "Insurance claims rose sharply after the storm."
+      },
+      {
+        "text": "admits to",
+        "type": "phrasal verb",
+        "definition": "to accept that you did something, especially something wrong",
+        "translation": "admitir, reconocer",
+        "example": "Nobody admits to breaking the printer."
+      },
+      {
+        "text": "magistrate’s clerk",
+        "type": "legal",
+        "definition": "a legally qualified official who advises magistrates in court",
+        "translation": "secretario/letrado del juzgado de magistrados",
+        "example": "The magistrate's clerk explained the sentencing options."
+      },
+      {
+        "text": "undermined",
+        "type": "word",
+        "definition": "to weaken something, especially from below; also figuratively",
+        "translation": "socavar, minar",
+        "example": "The scandal undermined confidence in the board."
+      },
+      {
+        "text": "for the time being",
+        "type": "idiom",
+        "definition": "for now, temporarily",
+        "translation": "por ahora, de momento",
+        "example": "For the time being, the old terms still apply."
+      }
     ],
     "questions": [
-      { "prompt": "What was the original cause of the dispute?", "options": ["A fishing licence.", "A claimed right to cross a strip of land.", "Damage caused by an earlier flood."], "answer": 1, "explanation": "Harold reclamaba una servidumbre de paso por una franja de tres metros junto al río." },
-      { "prompt": "Why did the flood become so sudden and dangerous?", "options": ["A bank collapsed on a farm upstream.", "The old bridge fell down.", "The council opened a dam."], "answer": 0, "explanation": "Se rompió un terraplén en una granja río arriba y el agua bajó como un muro." },
-      { "prompt": "How does the story end?", "options": ["They finally agree about the court case.", "They live together but still disagree.", "Harold moves to Australia."], "answer": 1, "explanation": "Harold vive en la habitación de Gwen y siguen discutiendo, aunque ya no se ignoran." }
+      {
+        "prompt": "What was the original cause of the dispute?",
+        "options": [
+          "A fishing licence.",
+          "A claimed right to cross a strip of land.",
+          "Damage caused by an earlier flood."
+        ],
+        "answer": 1,
+        "explanation": "Harold claimed a right of way over a three-metre strip by the river."
+      },
+      {
+        "prompt": "Why did the flood become so sudden and dangerous?",
+        "options": [
+          "A bank collapsed on a farm upstream.",
+          "The old bridge fell down.",
+          "The council opened a dam."
+        ],
+        "answer": 0,
+        "explanation": "An embankment gave way on a farm upstream and the water came down like a wall."
+      },
+      {
+        "prompt": "How does the story end?",
+        "options": [
+          "They finally agree about the court case.",
+          "They live together but still disagree.",
+          "Harold moves to Australia."
+        ],
+        "answer": 1,
+        "explanation": "Harold lives in Gwen's spare room and they still argue, although they no longer ignore each other."
+      }
     ],
-    "reflection": "¿Merece la pena ganar un pleito si se pierde la relación? ¿Hay conflictos que solo una crisis puede desbloquear?"
+    "reflection": "Is it worth winning a lawsuit if you lose the relationship? Are there conflicts that only a crisis can unblock?"
   },
   {
     "id": "s-altitude",
     "title": "Altitude",
     "level": "C2",
-    "theme": "Ambición y renuncia",
-    "summary": "A ochocientos metros de la cima, una alpinista debe decidir si sigue o da la vuelta.",
-    "cover": { "scene": "mountain" },
+    "theme": "Ambition and letting go",
+    "summary": "Eight hundred metres from the summit, a climber has to decide whether to go on or turn back.",
+    "cover": {
+      "scene": "mountain"
+    },
     "paragraphs": [
       "At eight thousand and fifty metres, on the north-east ridge, at twenty past eleven in the morning, Kasia Nowak looked at her watch and understood that she was going to have to turn back. It was not a dramatic realisation. There was no sudden storm, no avalanche, no crisis. The sky was a deep, almost black blue, of the kind you only see at altitude, and the wind had dropped to something that, by the standards of the mountain, was close to calm. Her oxygen was fine. Her hands and feet were fine. The summit, a small white point against the sky, was perhaps three hundred vertical metres above her, and she could see, quite clearly, the route that led to it. It was simply that it was twenty past eleven, and her turnaround time was eleven o’clock, and she had already given herself twenty minutes that she had promised herself, at sea level, in a warm room in Kathmandu, that she would not give.",
       "She had been preparing for this climb for six years. She had given up a job as a structural engineer to do it, and a relationship, although in fairness the relationship had been ending anyway. She had spent the savings she had been putting aside for a flat. She had climbed seven of the fourteen mountains over eight thousand metres, and this was to be the eighth, and the most difficult, and the one that would, if she was honest with herself, finally make people in the climbing world take her seriously. She had a sponsor now: a company that made outdoor clothing and wanted photographs of her on the summit, in their jacket, with their logo clearly visible. She had a contract. The contract had a clause about the summit.",
@@ -128,26 +344,137 @@
       "When people ask her now which of the two climbs she is proudest of, she always says the first one. Most of them assume she is being modest. She is not. Anyone, she says, can keep going. The mountain is full of people who kept going. The hard thing—the thing that takes real strength, at altitude and everywhere else—is to keep a promise to the person you were when you could still think clearly, especially when every part of you is telling you that this time, just this once, it does not apply."
     ],
     "expressions": [
-      { "text": "turn back", "type": "phrasal verb", "definition": "to return the way you came instead of continuing", "translation": "dar la vuelta, volver atrás", "example": "The weather was so bad that we had to turn back." },
-      { "text": "putting aside", "type": "phrasal verb", "definition": "to save money for a particular purpose", "translation": "ahorrar, reservar (dinero)", "example": "They put aside some money every month for a house." },
-      { "text": "take her seriously", "type": "collocation", "definition": "to treat someone as important and worth respecting", "translation": "tomársela en serio", "example": "The board finally began to take her proposals seriously." },
-      { "text": "littered with", "type": "collocation", "definition": "full of (usually unpleasant) things", "translation": "plagado de, lleno de", "example": "The report is littered with errors." },
-      { "text": "race against the clock", "type": "idiom", "definition": "a situation where you must do something very quickly", "translation": "una carrera contrarreloj", "example": "Closing the deal before year-end was a race against the clock." },
-      { "text": "in advance", "type": "collocation", "definition": "before a particular time or event", "translation": "con antelación, de antemano", "example": "Fees must be paid in advance." },
-      { "text": "with the top in sight", "type": "idiom", "definition": "when the goal is very close and visible", "translation": "con la cima a la vista", "example": "It's hard to give up with the finish line in sight." },
-      { "text": "cut through", "type": "phrasal verb", "definition": "to get quickly to the important point despite confusion", "translation": "atravesar, abrirse paso entre", "example": "Her question cut through all the jargon." },
-      { "text": "at my best", "type": "idiom", "definition": "performing as well as you are able to", "translation": "en mi mejor momento/forma", "example": "I'm not at my best first thing in the morning." },
-      { "text": "knew better", "type": "idiom", "definition": "to be wise or experienced enough not to do something", "translation": "saber más, tener más criterio", "example": "He should have known better than to sign without reading." },
-      { "text": "vindicated", "type": "word", "definition": "shown to have been right after doubt or criticism", "translation": "reivindicado, al que se da la razón", "example": "Her cautious strategy was vindicated by the market crash." },
-      { "text": "narrow escape", "type": "collocation", "definition": "a situation in which you only just avoid danger", "translation": "salvarse por los pelos", "example": "It was a narrow escape; the brakes failed seconds later." },
-      { "text": "lost her nerve", "type": "idiom", "definition": "to suddenly become too afraid to do something", "translation": "perder el valor, rajarse", "example": "He lost his nerve just before the presentation." },
-      { "text": "just this once", "type": "idiom", "definition": "only on this one occasion, as an exception", "translation": "solo por esta vez", "example": "I'll let you leave early, just this once." }
+      {
+        "text": "turn back",
+        "type": "phrasal verb",
+        "definition": "to return the way you came instead of continuing",
+        "translation": "dar la vuelta, volver atrás",
+        "example": "The weather was so bad that we had to turn back."
+      },
+      {
+        "text": "putting aside",
+        "type": "phrasal verb",
+        "definition": "to save money for a particular purpose",
+        "translation": "ahorrar, reservar (dinero)",
+        "example": "They put aside some money every month for a house."
+      },
+      {
+        "text": "take her seriously",
+        "type": "collocation",
+        "definition": "to treat someone as important and worth respecting",
+        "translation": "tomársela en serio",
+        "example": "The board finally began to take her proposals seriously."
+      },
+      {
+        "text": "littered with",
+        "type": "collocation",
+        "definition": "full of (usually unpleasant) things",
+        "translation": "plagado de, lleno de",
+        "example": "The report is littered with errors."
+      },
+      {
+        "text": "race against the clock",
+        "type": "idiom",
+        "definition": "a situation where you must do something very quickly",
+        "translation": "una carrera contrarreloj",
+        "example": "Closing the deal before year-end was a race against the clock."
+      },
+      {
+        "text": "in advance",
+        "type": "collocation",
+        "definition": "before a particular time or event",
+        "translation": "con antelación, de antemano",
+        "example": "Fees must be paid in advance."
+      },
+      {
+        "text": "with the top in sight",
+        "type": "idiom",
+        "definition": "when the goal is very close and visible",
+        "translation": "con la cima a la vista",
+        "example": "It's hard to give up with the finish line in sight."
+      },
+      {
+        "text": "cut through",
+        "type": "phrasal verb",
+        "definition": "to get quickly to the important point despite confusion",
+        "translation": "atravesar, abrirse paso entre",
+        "example": "Her question cut through all the jargon."
+      },
+      {
+        "text": "at my best",
+        "type": "idiom",
+        "definition": "performing as well as you are able to",
+        "translation": "en mi mejor momento/forma",
+        "example": "I'm not at my best first thing in the morning."
+      },
+      {
+        "text": "knew better",
+        "type": "idiom",
+        "definition": "to be wise or experienced enough not to do something",
+        "translation": "saber más, tener más criterio",
+        "example": "He should have known better than to sign without reading."
+      },
+      {
+        "text": "vindicated",
+        "type": "word",
+        "definition": "shown to have been right after doubt or criticism",
+        "translation": "reivindicado, al que se da la razón",
+        "example": "Her cautious strategy was vindicated by the market crash."
+      },
+      {
+        "text": "narrow escape",
+        "type": "collocation",
+        "definition": "a situation in which you only just avoid danger",
+        "translation": "salvarse por los pelos",
+        "example": "It was a narrow escape; the brakes failed seconds later."
+      },
+      {
+        "text": "lost her nerve",
+        "type": "idiom",
+        "definition": "to suddenly become too afraid to do something",
+        "translation": "perder el valor, rajarse",
+        "example": "He lost his nerve just before the presentation."
+      },
+      {
+        "text": "just this once",
+        "type": "idiom",
+        "definition": "only on this one occasion, as an exception",
+        "translation": "solo por esta vez",
+        "example": "I'll let you leave early, just this once."
+      }
     ],
     "questions": [
-      { "prompt": "Why do climbers set a turnaround time?", "options": ["Because most deaths happen while descending late in the day.", "Because sponsors require it.", "Because the summit is closed after a certain hour."], "answer": 0, "explanation": "La mayoría de las muertes ocurren al bajar por la tarde, sin fuerzas ni luz." },
-      { "prompt": "What did Kasia realise the turnaround time really was?", "options": ["A rule imposed by the mountain.", "A promise to herself made when she could think clearly.", "A way to avoid danger in bad weather."], "answer": 1, "explanation": "Es una promesa de la persona a nivel del mar a la que estará a 8.000 metros, que no es de fiar." },
-      { "prompt": "Why is Kasia proudest of the first climb?", "options": ["Because the weather was perfect.", "Because turning back took more strength than continuing.", "Because she was younger then."], "answer": 1, "explanation": "Cualquiera puede seguir; lo difícil es cumplir la promesa hecha con la cabeza clara." }
+      {
+        "prompt": "Why do climbers set a turnaround time?",
+        "options": [
+          "Because most deaths happen while descending late in the day.",
+          "Because sponsors require it.",
+          "Because the summit is closed after a certain hour."
+        ],
+        "answer": 0,
+        "explanation": "Most deaths happen on the way down in the afternoon, with no strength or light left."
+      },
+      {
+        "prompt": "What did Kasia realise the turnaround time really was?",
+        "options": [
+          "A rule imposed by the mountain.",
+          "A promise to herself made when she could think clearly.",
+          "A way to avoid danger in bad weather."
+        ],
+        "answer": 1,
+        "explanation": "It is a promise from the person at sea level to the person at 8,000 metres, who cannot be trusted."
+      },
+      {
+        "prompt": "Why is Kasia proudest of the first climb?",
+        "options": [
+          "Because the weather was perfect.",
+          "Because turning back took more strength than continuing.",
+          "Because she was younger then."
+        ],
+        "answer": 1,
+        "explanation": "Anyone can keep going; the hard part is keeping the promise made with a clear head."
+      }
     ],
-    "reflection": "¿Qué «hora de retirada» deberías fijarte por adelantado en tu trabajo o en tu vida, antes de estar demasiado cansado para decidir bien?"
+    "reflection": "What “turnaround time” should you set in advance in your work or your life, before you are too tired to decide well?"
   }
 ]

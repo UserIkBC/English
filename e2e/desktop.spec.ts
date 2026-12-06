@@ -26,6 +26,6 @@ test("a 950px la barra lateral no tapa el contenido", async ({ page }) => {
   await page.setViewportSize({ width: 950, height: 800 });
   await page.goto("/exam");
   const nav = (await page.getByRole("navigation", { name: "Sections" }).boundingBox())!;
-  const first = (await page.getByRole("link", { name: /Textos breves/ }).boundingBox())!;
+  const first = (await page.getByRole("link", { name: /Short texts/ }).boundingBox())!;
   expect(first.x).toBeGreaterThanOrEqual(nav.width);
 });

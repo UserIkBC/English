@@ -3,9 +3,11 @@
     "id": "s-the-interpreter",
     "title": "The interpreter",
     "level": "C1",
-    "theme": "Lenguas y justicia",
-    "summary": "Una intérprete judicial gallega en Londres tiene dos segundos para decidir qué hacer con una frase que, traducida literalmente, puede hundir a una testigo.",
-    "cover": { "scene": "scales" },
+    "theme": "Languages and justice",
+    "summary": "A Galician court interpreter in London has two seconds to decide what to do with a phrase that, translated literally, could sink a witness.",
+    "cover": {
+      "scene": "scales"
+    },
     "paragraphs": [
       "Court 4 at Southwark Crown Court smelled of floor polish and old paper, and Ana Ferreiro had been sitting in it for long enough to know that the smell never changed, whatever the season, whatever the case. She arrived at nine, as she always did, signed in at the front desk, collected her lanyard, and found the usher, who told her that the witness she had been booked for was already in the building and was very nervous. ‘She’s been asking for you,’ the usher said. ‘I told her you’d be along.’",
       "Ana had been a court interpreter for eleven years. Before that she had been a teacher of English in Vigo, and before that a student in Santiago who had spent every summer in Bristol working in hotels and pretending to be less homesick than she was. She had come to London for a year and stayed for twenty. She had a flat in Peckham, a cat called Rosalía, a husband who was a sound engineer, and a professional qualification that allowed her to stand next to people on the worst days of their lives and say, in one language, exactly what they had said in another.",
@@ -29,55 +31,183 @@
       "A month later, a postcard arrived at the court office, addressed to ‘the interpreter from Vigo’. It had a picture of the cathedral in Lugo on the front. On the back, in large, careful handwriting, someone had written a single line in Galician. Ana read it standing in the corridor, then put it in her bag, and she never told anyone what it said."
     ],
     "expressions": [
-      { "text": "signed in", "type": "phrasal verb", "definition": "to write your name or register when you arrive somewhere", "translation": "registrarse, firmar a la entrada", "example": "All visitors must sign in at reception." },
-      { "text": "be along", "type": "phrasal verb", "definition": "to arrive soon", "translation": "llegar enseguida, venir ahora", "example": "Wait here, the doctor will be along in a minute." },
-      { "text": "homesick", "type": "word", "definition": "sad because you are away from home", "translation": "con morriña, que echa de menos su casa", "example": "He was homesick during his first year at university." },
-      { "text": "to that effect", "type": "idiom", "definition": "with that meaning or purpose", "translation": "en ese sentido, a tal efecto", "example": "He said he would resign, or words to that effect." },
-      { "text": "well and faithfully", "type": "legal", "definition": "formula in the interpreter's oath: accurately and honestly", "translation": "bien y fielmente", "example": "I swear that I will well and faithfully interpret the evidence." },
-      { "text": "on trial", "type": "legal", "definition": "being judged in a court for a crime", "translation": "siendo juzgado, en juicio", "example": "Three directors are on trial for fraud." },
-      { "text": "shredded", "type": "word", "definition": "cut paper into small pieces with a machine so it cannot be read", "translation": "triturado (papel)", "example": "He shredded the documents before the police arrived." },
-      { "text": "pang", "type": "word", "definition": "a sudden, short, painful feeling", "translation": "punzada", "example": "She felt a pang of guilt when she saw him." },
-      { "text": "barrister", "type": "legal", "definition": "a lawyer in England and Wales who argues cases in the higher courts", "translation": "abogado litigante (ante tribunales superiores)", "example": "The barrister cross-examined the witness for two hours." },
-      { "text": "catching them out", "type": "phrasal verb", "definition": "to show that someone is lying or has made a mistake", "translation": "pillar, hacer caer en una contradicción", "example": "The examiner tried to catch me out with a trick question." },
-      { "text": "flustered", "type": "word", "definition": "nervous and confused", "translation": "aturullado, nervioso", "example": "He got flustered when the judge interrupted him." },
-      { "text": "heart sink", "type": "idiom", "definition": "to suddenly feel disappointed or worried", "translation": "caérsele a uno el alma a los pies", "example": "My heart sank when I saw the queue." },
-      { "text": "as surely as", "type": "collocation", "definition": "with the same certainty as", "translation": "con la misma seguridad que", "example": "She knew it as surely as she knew her own name." },
-      { "text": "out of the corner of my eye", "type": "idiom", "definition": "seen at the edge of your vision, without looking directly", "translation": "por el rabillo del ojo", "example": "I saw something move out of the corner of my eye." },
-      { "text": "pounce", "type": "word", "definition": "to quickly take advantage of a mistake", "translation": "abalanzarse, lanzarse sobre", "example": "The opposition pounced on the minister's error." },
-      { "text": "Your Honour", "type": "legal", "definition": "the form used to address a judge in court", "translation": "Señoría", "example": "No further questions, Your Honour." },
-      { "text": "counts", "type": "legal", "definition": "separate charges in a criminal case", "translation": "cargos, delitos imputados", "example": "He was found guilty on two counts of theft." },
-      { "text": "sentenced to", "type": "legal", "definition": "officially given a punishment by a court", "translation": "condenado a", "example": "She was sentenced to three years in prison." },
-      { "text": "as it should be", "type": "idiom", "definition": "the correct or proper situation", "translation": "como debe ser", "example": "The press were not allowed in, which is as it should be." }
+      {
+        "text": "signed in",
+        "type": "phrasal verb",
+        "definition": "to write your name or register when you arrive somewhere",
+        "translation": "registrarse, firmar a la entrada",
+        "example": "All visitors must sign in at reception."
+      },
+      {
+        "text": "be along",
+        "type": "phrasal verb",
+        "definition": "to arrive soon",
+        "translation": "llegar enseguida, venir ahora",
+        "example": "Wait here, the doctor will be along in a minute."
+      },
+      {
+        "text": "homesick",
+        "type": "word",
+        "definition": "sad because you are away from home",
+        "translation": "con morriña, que echa de menos su casa",
+        "example": "He was homesick during his first year at university."
+      },
+      {
+        "text": "to that effect",
+        "type": "idiom",
+        "definition": "with that meaning or purpose",
+        "translation": "en ese sentido, a tal efecto",
+        "example": "He said he would resign, or words to that effect."
+      },
+      {
+        "text": "well and faithfully",
+        "type": "legal",
+        "definition": "formula in the interpreter's oath: accurately and honestly",
+        "translation": "bien y fielmente",
+        "example": "I swear that I will well and faithfully interpret the evidence."
+      },
+      {
+        "text": "on trial",
+        "type": "legal",
+        "definition": "being judged in a court for a crime",
+        "translation": "siendo juzgado, en juicio",
+        "example": "Three directors are on trial for fraud."
+      },
+      {
+        "text": "shredded",
+        "type": "word",
+        "definition": "cut paper into small pieces with a machine so it cannot be read",
+        "translation": "triturado (papel)",
+        "example": "He shredded the documents before the police arrived."
+      },
+      {
+        "text": "pang",
+        "type": "word",
+        "definition": "a sudden, short, painful feeling",
+        "translation": "punzada",
+        "example": "She felt a pang of guilt when she saw him."
+      },
+      {
+        "text": "barrister",
+        "type": "legal",
+        "definition": "a lawyer in England and Wales who argues cases in the higher courts",
+        "translation": "abogado litigante (ante tribunales superiores)",
+        "example": "The barrister cross-examined the witness for two hours."
+      },
+      {
+        "text": "catching them out",
+        "type": "phrasal verb",
+        "definition": "to show that someone is lying or has made a mistake",
+        "translation": "pillar, hacer caer en una contradicción",
+        "example": "The examiner tried to catch me out with a trick question."
+      },
+      {
+        "text": "flustered",
+        "type": "word",
+        "definition": "nervous and confused",
+        "translation": "aturullado, nervioso",
+        "example": "He got flustered when the judge interrupted him."
+      },
+      {
+        "text": "heart sink",
+        "type": "idiom",
+        "definition": "to suddenly feel disappointed or worried",
+        "translation": "caérsele a uno el alma a los pies",
+        "example": "My heart sank when I saw the queue."
+      },
+      {
+        "text": "as surely as",
+        "type": "collocation",
+        "definition": "with the same certainty as",
+        "translation": "con la misma seguridad que",
+        "example": "She knew it as surely as she knew her own name."
+      },
+      {
+        "text": "out of the corner of my eye",
+        "type": "idiom",
+        "definition": "seen at the edge of your vision, without looking directly",
+        "translation": "por el rabillo del ojo",
+        "example": "I saw something move out of the corner of my eye."
+      },
+      {
+        "text": "pounce",
+        "type": "word",
+        "definition": "to quickly take advantage of a mistake",
+        "translation": "abalanzarse, lanzarse sobre",
+        "example": "The opposition pounced on the minister's error."
+      },
+      {
+        "text": "Your Honour",
+        "type": "legal",
+        "definition": "the form used to address a judge in court",
+        "translation": "Señoría",
+        "example": "No further questions, Your Honour."
+      },
+      {
+        "text": "counts",
+        "type": "legal",
+        "definition": "separate charges in a criminal case",
+        "translation": "cargos, delitos imputados",
+        "example": "He was found guilty on two counts of theft."
+      },
+      {
+        "text": "sentenced to",
+        "type": "legal",
+        "definition": "officially given a punishment by a court",
+        "translation": "condenado a",
+        "example": "She was sentenced to three years in prison."
+      },
+      {
+        "text": "as it should be",
+        "type": "idiom",
+        "definition": "the correct or proper situation",
+        "translation": "como debe ser",
+        "example": "The press were not allowed in, which is as it should be."
+      }
     ],
     "questions": [
       {
         "prompt": "Why did Carmen relax when she met Ana?",
-        "options": ["Ana spoke her language and came from the same region.", "Ana promised to help her answer.", "The usher told her the case was easy."],
+        "options": [
+          "Ana spoke her language and came from the same region.",
+          "Ana promised to help her answer.",
+          "The usher told her the case was easy."
+        ],
         "answer": 0,
-        "explanation": "Le habla en español y es gallega; Carmen da por hecho que está de su lado, aunque Ana le explica que no."
+        "explanation": "Ana speaks to her in Spanish and is from Galicia; Carmen assumes she is on her side, although Ana explains she is not."
       },
       {
         "prompt": "Why was ‘Lo vi y no lo vi’ a problem?",
-        "options": ["Ana didn’t know what it meant.", "It was impolite to say in court.", "Translated word for word, it would make Carmen sound confused or dishonest."],
+        "options": [
+          "Ana didn’t know what it meant.",
+          "It was impolite to say in court.",
+          "Translated word for word, it would make Carmen sound confused or dishonest."
+        ],
         "answer": 2,
-        "explanation": "Literalmente sonaría a contradicción; en realidad significa «lo vi de reojo»."
+        "explanation": "Literally it would sound like a contradiction; it actually means “I saw it out of the corner of my eye”."
       },
       {
         "prompt": "How did Ana solve the problem?",
-        "options": ["She chose the meaning she thought was correct.", "She interpreted literally and asked the judge to let the witness clarify.", "She refused to interpret the phrase."],
+        "options": [
+          "She chose the meaning she thought was correct.",
+          "She interpreted literally and asked the judge to let the witness clarify.",
+          "She refused to interpret the phrase."
+        ],
         "answer": 1,
-        "explanation": "No elige el significado ella: lo comunica abiertamente al juez y pide que la testigo lo explique."
+        "explanation": "She does not choose the meaning herself: she tells the judge openly and asks for the witness to explain it."
       }
     ],
-    "reflection": "¿Hay expresiones de tu tierra que, traducidas literalmente al inglés, dirían algo muy distinto? Piensa en una y en cómo la explicarías."
+    "reflection": "Are there expressions from where you come from that would say something very different if translated literally into English? Think of one and how you would explain it."
   },
   {
     "id": "s-the-signal",
     "title": "The signal",
     "level": "B2",
-    "theme": "Rescate y confianza",
-    "summary": "Un voluntario de rescate de montaña tiene que convencer por teléfono a una adolescente perdida en la niebla de que haga lo más difícil: quedarse quieta y apagar el móvil.",
-    "cover": { "scene": "mountain" },
+    "theme": "Rescue and trust",
+    "summary": "A mountain rescue volunteer has to persuade a teenager lost in the fog, over the phone, to do the hardest thing: stay still and switch off her phone.",
+    "cover": {
+      "scene": "mountain"
+    },
     "paragraphs": [
       "The call came at ten past four on a Saturday afternoon in November, just as Tom Hale was taking a tray of scones out of the oven. His phone buzzed on the kitchen table with the particular sound he had chosen for the rescue team, a sound his wife said reminded her of a fire alarm in a very small building. He put the tray down, read the message, and was pulling on his boots before he had finished reading it.",
       "Tom was fifty-two and had been a volunteer with the Keswick Mountain Rescue Team for nineteen years. In his normal life he worked for the council, fixing the roads that the winter broke every year. But for about a hundred days a year he was on call, which meant that whenever someone got lost, or fell, or twisted an ankle somewhere on the fells around the town, his phone would buzz and he would drop whatever he was doing. Like everyone else on the team, he was not paid for it. Like everyone else, he could not have explained exactly why he did it.",
@@ -101,44 +231,158 @@
       "Tom has been on hundreds of rescues since then, and he has forgotten most of them. He has not forgotten that one. Whenever new volunteers join the team, he tells them about it, and he tells them the thing he learnt that night, which is not in any of the training manuals. Getting to people is only half the job, he says. The other half is getting them to believe that you will."
     ],
     "expressions": [
-      { "text": "on call", "type": "collocation", "definition": "available to work if you are needed", "translation": "de guardia, localizable", "example": "Doctors are on call every third weekend." },
-      { "text": "fells", "type": "word", "definition": "hills or mountains in the north of England", "translation": "colinas, montes (norte de Inglaterra)", "example": "We spent the day walking on the fells." },
-      { "text": "uses up", "type": "phrasal verb", "definition": "to finish a supply of something", "translation": "gastar, agotar", "example": "The heater uses up a lot of electricity." },
-      { "text": "swore", "type": "word", "definition": "used rude words because you were angry or shocked", "translation": "soltó un taco, maldijo", "example": "He swore when he dropped the hammer on his foot." },
-      { "text": "ridge", "type": "word", "definition": "a long, narrow, high piece of land", "translation": "cresta, arista (de montaña)", "example": "We walked along the ridge to the summit." },
-      { "text": "grunts", "type": "word", "definition": "short low sounds instead of words", "translation": "gruñidos", "example": "My brother answers every question with grunts." },
-      { "text": "run out", "type": "phrasal verb", "definition": "to have none left", "translation": "agotarse, acabarse", "example": "We ran out of milk on Sunday." },
-      { "text": "nine times out of ten", "type": "idiom", "definition": "almost always", "translation": "casi siempre, nueve de cada diez veces", "example": "Nine times out of ten, the problem is a loose cable." },
-      { "text": "set off", "type": "phrasal verb", "definition": "to start a journey", "translation": "ponerse en marcha, salir", "example": "We set off early to avoid the traffic." },
-      { "text": "in single file", "type": "idiom", "definition": "one behind the other in a line", "translation": "en fila india", "example": "The children walked in single file across the bridge." },
-      { "text": "head torches", "type": "word", "definition": "lights you wear on your head", "translation": "linternas frontales", "example": "Bring head torches in case it gets dark." },
-      { "text": "swollen", "type": "word", "definition": "bigger than normal because of an injury", "translation": "hinchado", "example": "Her wrist was swollen after the fall." },
-      { "text": "crouched down", "type": "phrasal verb", "definition": "to bend your knees so your body is close to the ground", "translation": "agacharse, ponerse en cuclillas", "example": "He crouched down to talk to the little boy." },
-      { "text": "burst into tears", "type": "idiom", "definition": "to suddenly start crying", "translation": "echarse a llorar", "example": "When she heard the news, she burst into tears." },
-      { "text": "handed her over", "type": "phrasal verb", "definition": "to give someone to the care or control of another person", "translation": "entregar, pasar a cargo de", "example": "The police handed him over to the border authorities." },
-      { "text": "learnt her lesson", "type": "idiom", "definition": "to understand not to repeat a mistake", "translation": "aprender la lección, escarmentar", "example": "I left my bike unlocked once. I learnt my lesson." },
-      { "text": "kept a promise", "type": "collocation", "definition": "did what you said you would do", "translation": "cumplir una promesa", "example": "He always keeps his promises." }
+      {
+        "text": "on call",
+        "type": "collocation",
+        "definition": "available to work if you are needed",
+        "translation": "de guardia, localizable",
+        "example": "Doctors are on call every third weekend."
+      },
+      {
+        "text": "fells",
+        "type": "word",
+        "definition": "hills or mountains in the north of England",
+        "translation": "colinas, montes (norte de Inglaterra)",
+        "example": "We spent the day walking on the fells."
+      },
+      {
+        "text": "uses up",
+        "type": "phrasal verb",
+        "definition": "to finish a supply of something",
+        "translation": "gastar, agotar",
+        "example": "The heater uses up a lot of electricity."
+      },
+      {
+        "text": "swore",
+        "type": "word",
+        "definition": "used rude words because you were angry or shocked",
+        "translation": "soltó un taco, maldijo",
+        "example": "He swore when he dropped the hammer on his foot."
+      },
+      {
+        "text": "ridge",
+        "type": "word",
+        "definition": "a long, narrow, high piece of land",
+        "translation": "cresta, arista (de montaña)",
+        "example": "We walked along the ridge to the summit."
+      },
+      {
+        "text": "grunts",
+        "type": "word",
+        "definition": "short low sounds instead of words",
+        "translation": "gruñidos",
+        "example": "My brother answers every question with grunts."
+      },
+      {
+        "text": "run out",
+        "type": "phrasal verb",
+        "definition": "to have none left",
+        "translation": "agotarse, acabarse",
+        "example": "We ran out of milk on Sunday."
+      },
+      {
+        "text": "nine times out of ten",
+        "type": "idiom",
+        "definition": "almost always",
+        "translation": "casi siempre, nueve de cada diez veces",
+        "example": "Nine times out of ten, the problem is a loose cable."
+      },
+      {
+        "text": "set off",
+        "type": "phrasal verb",
+        "definition": "to start a journey",
+        "translation": "ponerse en marcha, salir",
+        "example": "We set off early to avoid the traffic."
+      },
+      {
+        "text": "in single file",
+        "type": "idiom",
+        "definition": "one behind the other in a line",
+        "translation": "en fila india",
+        "example": "The children walked in single file across the bridge."
+      },
+      {
+        "text": "head torches",
+        "type": "word",
+        "definition": "lights you wear on your head",
+        "translation": "linternas frontales",
+        "example": "Bring head torches in case it gets dark."
+      },
+      {
+        "text": "swollen",
+        "type": "word",
+        "definition": "bigger than normal because of an injury",
+        "translation": "hinchado",
+        "example": "Her wrist was swollen after the fall."
+      },
+      {
+        "text": "crouched down",
+        "type": "phrasal verb",
+        "definition": "to bend your knees so your body is close to the ground",
+        "translation": "agacharse, ponerse en cuclillas",
+        "example": "He crouched down to talk to the little boy."
+      },
+      {
+        "text": "burst into tears",
+        "type": "idiom",
+        "definition": "to suddenly start crying",
+        "translation": "echarse a llorar",
+        "example": "When she heard the news, she burst into tears."
+      },
+      {
+        "text": "handed her over",
+        "type": "phrasal verb",
+        "definition": "to give someone to the care or control of another person",
+        "translation": "entregar, pasar a cargo de",
+        "example": "The police handed him over to the border authorities."
+      },
+      {
+        "text": "learnt her lesson",
+        "type": "idiom",
+        "definition": "to understand not to repeat a mistake",
+        "translation": "aprender la lección, escarmentar",
+        "example": "I left my bike unlocked once. I learnt my lesson."
+      },
+      {
+        "text": "kept a promise",
+        "type": "collocation",
+        "definition": "did what you said you would do",
+        "translation": "cumplir una promesa",
+        "example": "He always keeps his promises."
+      }
     ],
     "questions": [
       {
         "prompt": "Why did Fiona ask Maya’s mother to stop calling?",
-        "options": ["The calls were using up Maya’s battery.", "Maya didn’t want to talk to her mother.", "The team needed to use the same phone line."],
+        "options": [
+          "The calls were using up Maya’s battery.",
+          "Maya didn’t want to talk to her mother.",
+          "The team needed to use the same phone line."
+        ],
         "answer": 0,
-        "explanation": "«Every call uses up battery»: necesitaban que Maya guardara batería para el equipo."
+        "explanation": "“Every call uses up battery”: they needed Maya to save her battery for the team."
       },
       {
         "prompt": "Why did Tom tell Maya to turn her phone off?",
-        "options": ["Because phones don’t work in fog.", "Because the team already had her position and she needed to save battery.", "So that her mother couldn’t call her."],
+        "options": [
+          "Because phones don’t work in fog.",
+          "Because the team already had her position and she needed to save battery.",
+          "So that her mother couldn’t call her."
+        ],
         "answer": 1,
-        "explanation": "Ya tenían su posición; si no se movía, apagarlo protegía la batería del frío."
+        "explanation": "They already had her position; if she did not move, switching it off protected the battery from the cold."
       },
       {
         "prompt": "According to Maya’s letter, what made her stop being scared?",
-        "options": ["Hearing the team’s whistle.", "Seeing the lights of the head torches.", "Tom keeping his promise to message at five."],
+        "options": [
+          "Hearing the team’s whistle.",
+          "Seeing the lights of the head torches.",
+          "Tom keeping his promise to message at five."
+        ],
         "answer": 2,
-        "explanation": "«Because somebody had kept a promise»: el mensaje de las cinco llegó cuando él dijo."
+        "explanation": "“Because somebody had kept a promise”: the five o'clock message arrived when he said it would."
       }
     ],
-    "reflection": "Quedarse quieto y confiar en que otros vienen puede ser más difícil que actuar. ¿Te ha pasado algo parecido? ¿Qué te ayudó a confiar?"
+    "reflection": "Staying still and trusting that others are coming can be harder than acting. Has anything similar happened to you? What helped you trust?"
   }
 ]

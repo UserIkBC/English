@@ -3,9 +3,11 @@
     "id": "s-tuesday-evenings",
     "title": "Tuesday evenings",
     "level": "C1",
-    "theme": "Vivienda y derecho",
-    "summary": "Una abogada en prácticas española, voluntaria en un centro de asesoría gratuita de Mánchester, ayuda a un jubilado a frenar un desahucio, y aprende qué puede y qué no puede prometer.",
-    "cover": { "scene": "window" },
+    "theme": "Housing and law",
+    "summary": "A Spanish trainee lawyer volunteering at a free advice centre in Manchester helps a pensioner fight an eviction, and learns what she can and cannot promise.",
+    "cover": {
+      "scene": "window"
+    },
     "paragraphs": [
       "The Moss Side Law Centre occupied the ground floor of a former bank, and on Tuesday evenings, when it ran its free advice session, the queue for it went out of the door and round the corner, past the bookmaker’s and the nail bar and the shop that sold mobile phone cases and nothing else. Lucía Ortega had been volunteering there for six weeks. She was twenty-six, from Zaragoza, halfway through a training contract at a large commercial firm in the city centre, and she had started coming on Tuesdays because a partner at the firm had told her it would look good on her CV. She had kept coming for reasons that had nothing to do with her CV.",
       "At the firm, she spent her days on share purchase agreements and due diligence reports, documents of two hundred pages in which the most dramatic event was a missing signature. On Tuesday evenings, people sat down opposite her and told her that they were about to lose their homes, their jobs or their children, and asked her, as if she would know, what they should do. Usually she did not know. Usually she wrote down everything they said, very carefully, and promised to ask one of the qualified solicitors, and went home and lay awake.",
@@ -26,53 +28,169 @@
       "Lucía qualified as a solicitor that autumn. She was offered a permanent job at the commercial firm, in the corporate department, and she accepted it, because the salary was three times what the law centre could have paid and she had a student loan the size of a small house. But she kept going on Tuesday evenings. She is still going now. She has learnt a great deal about housing law in the meantime, and she has learnt, too, that she will rarely be able to give people what they ask for. She tries, instead, to give them what Mr Okafor called the truth and time. Most weeks, it turns out, that is more than they expected."
     ],
     "expressions": [
-      { "text": "training contract", "type": "legal", "definition": "(UK) the period of practical training a future solicitor does at a law firm", "translation": "periodo de prácticas para ser solicitor", "example": "She starts her training contract in September." },
-      { "text": "share purchase agreements", "type": "legal", "definition": "contracts for buying the shares of a company", "translation": "contratos de compraventa de acciones", "example": "The team drafted three share purchase agreements this month." },
-      { "text": "due diligence", "type": "legal", "definition": "a careful investigation of a company or deal before signing", "translation": "auditoría legal previa, due diligence", "example": "Due diligence revealed several unpaid debts." },
-      { "text": "section 21 notice", "type": "legal", "definition": "(England, before 2026) a notice ending a tenancy without giving a reason", "translation": "aviso de fin de alquiler sin causa (sección 21)", "example": "The tenants received a section 21 notice after asking for repairs." },
-      { "text": "serving", "type": "legal", "definition": "officially delivering a legal document to someone", "translation": "notificar (formalmente)", "example": "The claim must be served within four months." },
-      { "text": "no-fault eviction", "type": "legal", "definition": "removing a tenant without the tenant having done anything wrong", "translation": "desahucio sin causa", "example": "The government promised to ban no-fault evictions." },
-      { "text": "caught her eye", "type": "idiom", "definition": "attracted her attention", "translation": "le llamó la atención", "example": "A red dress in the window caught her eye." },
-      { "text": "changed hands", "type": "idiom", "definition": "passed from one owner to another", "translation": "cambiar de manos, de dueño", "example": "The painting has changed hands many times." },
-      { "text": "on paper", "type": "idiom", "definition": "officially or in theory, but not necessarily in reality", "translation": "sobre el papel, en teoría", "example": "On paper, he's the perfect candidate." },
-      { "text": "drawn up", "type": "phrasal verb", "definition": "prepared and written (a document or plan)", "translation": "redactado", "example": "The lawyers have drawn up a new contract." },
-      { "text": "Well spotted", "type": "idiom", "definition": "praise for noticing something others missed", "translation": "bien visto", "example": "There's a typo on page 3. Well spotted!" },
-      { "text": "put things right", "type": "idiom", "definition": "to correct a problem or mistake", "translation": "arreglar las cosas, subsanar", "example": "The company apologised and promised to put things right." },
-      { "text": "where he stood", "type": "idiom", "definition": "what his situation, rights or position really was", "translation": "en qué situación estaba", "example": "I need a clear answer so I know where I stand." },
-      { "text": "entitled to", "type": "legal", "definition": "having the legal right to", "translation": "con derecho a", "example": "You are entitled to a full refund." },
-      { "text": "settle", "type": "legal", "definition": "to end a legal dispute by agreement", "translation": "llegar a un acuerdo (extrajudicial)", "example": "The parties settled out of court." },
-      { "text": "on the spot", "type": "idiom", "definition": "immediately, at that moment", "translation": "en el acto, al momento", "example": "He was offered the job on the spot." },
-      { "text": "sheltered housing", "type": "collocation", "definition": "flats for older people with some support available", "translation": "viviendas tuteladas", "example": "My grandmother moved into sheltered housing last year." }
+      {
+        "text": "training contract",
+        "type": "legal",
+        "definition": "(UK) the period of practical training a future solicitor does at a law firm",
+        "translation": "periodo de prácticas para ser solicitor",
+        "example": "She starts her training contract in September."
+      },
+      {
+        "text": "share purchase agreements",
+        "type": "legal",
+        "definition": "contracts for buying the shares of a company",
+        "translation": "contratos de compraventa de acciones",
+        "example": "The team drafted three share purchase agreements this month."
+      },
+      {
+        "text": "due diligence",
+        "type": "legal",
+        "definition": "a careful investigation of a company or deal before signing",
+        "translation": "auditoría legal previa, due diligence",
+        "example": "Due diligence revealed several unpaid debts."
+      },
+      {
+        "text": "section 21 notice",
+        "type": "legal",
+        "definition": "(England, before 2026) a notice ending a tenancy without giving a reason",
+        "translation": "aviso de fin de alquiler sin causa (sección 21)",
+        "example": "The tenants received a section 21 notice after asking for repairs."
+      },
+      {
+        "text": "serving",
+        "type": "legal",
+        "definition": "officially delivering a legal document to someone",
+        "translation": "notificar (formalmente)",
+        "example": "The claim must be served within four months."
+      },
+      {
+        "text": "no-fault eviction",
+        "type": "legal",
+        "definition": "removing a tenant without the tenant having done anything wrong",
+        "translation": "desahucio sin causa",
+        "example": "The government promised to ban no-fault evictions."
+      },
+      {
+        "text": "caught her eye",
+        "type": "idiom",
+        "definition": "attracted her attention",
+        "translation": "le llamó la atención",
+        "example": "A red dress in the window caught her eye."
+      },
+      {
+        "text": "changed hands",
+        "type": "idiom",
+        "definition": "passed from one owner to another",
+        "translation": "cambiar de manos, de dueño",
+        "example": "The painting has changed hands many times."
+      },
+      {
+        "text": "on paper",
+        "type": "idiom",
+        "definition": "officially or in theory, but not necessarily in reality",
+        "translation": "sobre el papel, en teoría",
+        "example": "On paper, he's the perfect candidate."
+      },
+      {
+        "text": "drawn up",
+        "type": "phrasal verb",
+        "definition": "prepared and written (a document or plan)",
+        "translation": "redactado",
+        "example": "The lawyers have drawn up a new contract."
+      },
+      {
+        "text": "Well spotted",
+        "type": "idiom",
+        "definition": "praise for noticing something others missed",
+        "translation": "bien visto",
+        "example": "There's a typo on page 3. Well spotted!"
+      },
+      {
+        "text": "put things right",
+        "type": "idiom",
+        "definition": "to correct a problem or mistake",
+        "translation": "arreglar las cosas, subsanar",
+        "example": "The company apologised and promised to put things right."
+      },
+      {
+        "text": "where he stood",
+        "type": "idiom",
+        "definition": "what his situation, rights or position really was",
+        "translation": "en qué situación estaba",
+        "example": "I need a clear answer so I know where I stand."
+      },
+      {
+        "text": "entitled to",
+        "type": "legal",
+        "definition": "having the legal right to",
+        "translation": "con derecho a",
+        "example": "You are entitled to a full refund."
+      },
+      {
+        "text": "settle",
+        "type": "legal",
+        "definition": "to end a legal dispute by agreement",
+        "translation": "llegar a un acuerdo (extrajudicial)",
+        "example": "The parties settled out of court."
+      },
+      {
+        "text": "on the spot",
+        "type": "idiom",
+        "definition": "immediately, at that moment",
+        "translation": "en el acto, al momento",
+        "example": "He was offered the job on the spot."
+      },
+      {
+        "text": "sheltered housing",
+        "type": "collocation",
+        "definition": "flats for older people with some support available",
+        "translation": "viviendas tuteladas",
+        "example": "My grandmother moved into sheltered housing last year."
+      }
     ],
     "questions": [
       {
         "prompt": "What was special about a section 21 notice at the time?",
-        "options": ["The landlord didn’t need to give any reason.", "It could only be used when rent was late.", "It gave the tenant a year to leave."],
+        "options": [
+          "The landlord didn’t need to give any reason.",
+          "It could only be used when rent was late.",
+          "It gave the tenant a year to leave."
+        ],
         "answer": 0,
-        "explanation": "Permitía terminar el alquiler «without giving any reason at all», con dos meses de preaviso."
+        "explanation": "It allowed the landlord to end the tenancy “without giving any reason at all”, with two months' notice."
       },
       {
         "prompt": "Why was the notice to Mr Okafor invalid?",
-        "options": ["He had always paid his rent on time.", "The original landlord had died.", "The deposit was not protected and there was no gas safety certificate."],
+        "options": [
+          "He had always paid his rent on time.",
+          "The original landlord had died.",
+          "The deposit was not protected and there was no gas safety certificate."
+        ],
         "answer": 2,
-        "explanation": "Pagar a tiempo no importaba; lo que lo invalidaba eran el depósito sin proteger y la falta de certificado de gas."
+        "explanation": "Paying on time did not matter; what made it invalid was the unprotected deposit and the missing gas certificate."
       },
       {
         "prompt": "According to his card, what did Lucía really give Mr Okafor?",
-        "options": ["A permanent right to stay in the flat.", "The truth and time to say goodbye.", "Enough money to buy a house."],
+        "options": [
+          "A permanent right to stay in the flat.",
+          "The truth and time to say goodbye.",
+          "Enough money to buy a house."
+        ],
         "answer": 1,
-        "explanation": "«You told me the truth, and you gave me time to say goodbye to it.»"
+        "explanation": "“You told me the truth, and you gave me time to say goodbye to it.”"
       }
     ],
-    "reflection": "Lucía decide no suavizar la verdad. Como futuro abogado, ¿cómo darías una noticia que no es la que el cliente quiere oír?"
+    "reflection": "The trainee decides not to soften the truth. As a future lawyer, how would you break news that is not what the client wants to hear?"
   },
   {
     "id": "s-the-hedge",
     "title": "The hedge",
     "level": "C2",
-    "theme": "Mediación y orgullo",
-    "summary": "Una mediadora intenta resolver una guerra de veinticuatro años entre dos vecinos jubilados por un seto de nueve metros. El seto, claro, es lo de menos.",
-    "cover": { "scene": "garden" },
+    "theme": "Mediation and pride",
+    "summary": "A mediator tries to end a twenty-four-year war between two retired neighbours over a nine-metre hedge. The hedge, of course, is the least of it.",
+    "cover": {
+      "scene": "garden"
+    },
     "paragraphs": [
       "Priya Shah had been a mediator for nine years, and in that time she had come to believe that there were only three kinds of dispute in the world: disputes about money, disputes about love, and disputes about hedges. The first two, in her experience, could usually be settled. The third kind could go on for ever.",
       "She had mediated hedges in Surrey and hedges in Kent, hedges that blocked a view of the sea and hedges that blocked a view of a car park, hedges that had divided brothers and hedges that had ended marriages. She had once spent eleven hours in a village hall in Hampshire with two retired headmasters arguing over forty centimetres of privet. By comparison, the commercial disputes she handled during the week, between companies suing each other for millions over late deliveries or defective software, felt almost restful. Companies, at least, knew what they wanted. Neighbours almost never did.",
@@ -91,45 +209,165 @@
       "Priya does not usually find out what happens to the people she mediates for, and on the whole she prefers it that way. But about a year later, driving through the village on her way to another dispute, she found herself taking a detour down Orchard Close. The hedge was lower now, and neatly trimmed. At the far end of the gardens, by the apple tree, the little gate was open. And from somewhere behind the houses, through the open windows of a conservatory, she could hear a piano, and a man’s voice singing Gilbert and Sullivan, slightly out of tune."
     ],
     "expressions": [
-      { "text": "privet", "type": "word", "definition": "a bush with small leaves often used for garden hedges", "translation": "aligustre", "example": "The house was surrounded by a neat privet hedge." },
-      { "text": "defective", "type": "word", "definition": "not working correctly; having a fault", "translation": "defectuoso", "example": "The company recalled thousands of defective cars." },
-      { "text": "run out of patience", "type": "idiom", "definition": "to be no longer willing to wait or tolerate something", "translation": "agotársele la paciencia", "example": "The judge finally ran out of patience with the lawyer." },
-      { "text": "beloved of", "type": "collocation", "definition": "very popular with (a group)", "translation": "muy querido por, predilecto de", "example": "It's a phrase beloved of politicians." },
-      { "text": "loathed", "type": "word", "definition": "hated very much", "translation": "detestado, aborrecido", "example": "He loathed every minute of the meeting." },
-      { "text": "deprived", "type": "word", "definition": "took something important away from someone or something", "translation": "privó", "example": "The noise deprived us of sleep." },
-      { "text": "remedial notice", "type": "legal", "definition": "an official order requiring someone to fix a problem", "translation": "requerimiento de subsanación", "example": "The council issued a remedial notice to cut the trees." },
-      { "text": "cross-referenced", "type": "word", "definition": "with references linking related parts to each other", "translation": "con referencias cruzadas", "example": "All the documents were indexed and cross-referenced." },
-      { "text": "the respondent", "type": "legal", "definition": "the party against whom a claim or appeal is made", "translation": "la parte demandada, recurrida", "example": "The respondent denies all the allegations." },
-      { "text": "formidably", "type": "word", "definition": "in a way that is impressive and slightly frightening", "translation": "imponentemente, temiblemente", "example": "She was formidably intelligent." },
-      { "text": "would sooner die than", "type": "idiom", "definition": "would never, in any circumstances, do something", "translation": "antes muerta que", "example": "He would sooner die than ask for help." },
-      { "text": "grievance", "type": "word", "definition": "a feeling or complaint that you have been treated unfairly", "translation": "agravio, queja, resentimiento", "example": "Workers filed a formal grievance against the manager." },
-      { "text": "conceded", "type": "word", "definition": "admitted or gave up something in an argument", "translation": "concedió, cedió", "example": "She conceded that she might have been wrong." },
-      { "text": "exhibit", "type": "legal", "definition": "an object or document shown as evidence", "translation": "prueba documental, pieza de convicción", "example": "The knife was shown to the jury as Exhibit A." },
-      { "text": "hold a tune", "type": "idiom", "definition": "to sing the right notes", "translation": "afinar, cantar afinado", "example": "I love singing, but I can't hold a tune." },
-      { "text": "to save his life", "type": "idiom", "definition": "(after a negative) not at all, however hard he tried", "translation": "ni a tiros, ni aunque le fuera la vida", "example": "He can't cook to save his life." },
-      { "text": "cleared his throat", "type": "collocation", "definition": "coughed slightly before speaking, often from nervousness", "translation": "carraspeó", "example": "He cleared his throat and began his speech." },
-      { "text": "for the record", "type": "idiom", "definition": "said so that it is officially known or noted", "translation": "que conste", "example": "For the record, I was against this plan from the start." }
+      {
+        "text": "privet",
+        "type": "word",
+        "definition": "a bush with small leaves often used for garden hedges",
+        "translation": "aligustre",
+        "example": "The house was surrounded by a neat privet hedge."
+      },
+      {
+        "text": "defective",
+        "type": "word",
+        "definition": "not working correctly; having a fault",
+        "translation": "defectuoso",
+        "example": "The company recalled thousands of defective cars."
+      },
+      {
+        "text": "run out of patience",
+        "type": "idiom",
+        "definition": "to be no longer willing to wait or tolerate something",
+        "translation": "agotársele la paciencia",
+        "example": "The judge finally ran out of patience with the lawyer."
+      },
+      {
+        "text": "beloved of",
+        "type": "collocation",
+        "definition": "very popular with (a group)",
+        "translation": "muy querido por, predilecto de",
+        "example": "It's a phrase beloved of politicians."
+      },
+      {
+        "text": "loathed",
+        "type": "word",
+        "definition": "hated very much",
+        "translation": "detestado, aborrecido",
+        "example": "He loathed every minute of the meeting."
+      },
+      {
+        "text": "deprived",
+        "type": "word",
+        "definition": "took something important away from someone or something",
+        "translation": "privó",
+        "example": "The noise deprived us of sleep."
+      },
+      {
+        "text": "remedial notice",
+        "type": "legal",
+        "definition": "an official order requiring someone to fix a problem",
+        "translation": "requerimiento de subsanación",
+        "example": "The council issued a remedial notice to cut the trees."
+      },
+      {
+        "text": "cross-referenced",
+        "type": "word",
+        "definition": "with references linking related parts to each other",
+        "translation": "con referencias cruzadas",
+        "example": "All the documents were indexed and cross-referenced."
+      },
+      {
+        "text": "the respondent",
+        "type": "legal",
+        "definition": "the party against whom a claim or appeal is made",
+        "translation": "la parte demandada, recurrida",
+        "example": "The respondent denies all the allegations."
+      },
+      {
+        "text": "formidably",
+        "type": "word",
+        "definition": "in a way that is impressive and slightly frightening",
+        "translation": "imponentemente, temiblemente",
+        "example": "She was formidably intelligent."
+      },
+      {
+        "text": "would sooner die than",
+        "type": "idiom",
+        "definition": "would never, in any circumstances, do something",
+        "translation": "antes muerta que",
+        "example": "He would sooner die than ask for help."
+      },
+      {
+        "text": "grievance",
+        "type": "word",
+        "definition": "a feeling or complaint that you have been treated unfairly",
+        "translation": "agravio, queja, resentimiento",
+        "example": "Workers filed a formal grievance against the manager."
+      },
+      {
+        "text": "conceded",
+        "type": "word",
+        "definition": "admitted or gave up something in an argument",
+        "translation": "concedió, cedió",
+        "example": "She conceded that she might have been wrong."
+      },
+      {
+        "text": "exhibit",
+        "type": "legal",
+        "definition": "an object or document shown as evidence",
+        "translation": "prueba documental, pieza de convicción",
+        "example": "The knife was shown to the jury as Exhibit A."
+      },
+      {
+        "text": "hold a tune",
+        "type": "idiom",
+        "definition": "to sing the right notes",
+        "translation": "afinar, cantar afinado",
+        "example": "I love singing, but I can't hold a tune."
+      },
+      {
+        "text": "to save his life",
+        "type": "idiom",
+        "definition": "(after a negative) not at all, however hard he tried",
+        "translation": "ni a tiros, ni aunque le fuera la vida",
+        "example": "He can't cook to save his life."
+      },
+      {
+        "text": "cleared his throat",
+        "type": "collocation",
+        "definition": "coughed slightly before speaking, often from nervousness",
+        "translation": "carraspeó",
+        "example": "He cleared his throat and began his speech."
+      },
+      {
+        "text": "for the record",
+        "type": "idiom",
+        "definition": "said so that it is officially known or noted",
+        "translation": "que conste",
+        "example": "For the record, I was against this plan from the start."
+      }
     ],
     "questions": [
       {
         "prompt": "Why did the council suggest mediation?",
-        "options": ["It had run out of patience with both neighbours.", "The law required mediation before any appeal.", "Mr Pike had asked for it in one of his letters."],
+        "options": [
+          "It had run out of patience with both neighbours.",
+          "The law required mediation before any appeal.",
+          "Mr Pike had asked for it in one of his letters."
+        ],
         "answer": 0,
-        "explanation": "El ayuntamiento «had run out of patience with both of them»."
+        "explanation": "The council “had run out of patience with both of them”."
       },
       {
         "prompt": "What did Mrs Hollis really fear about cutting the hedge?",
-        "options": ["The cost of the work.", "Being reminded every day that she was alone, next to someone who disliked her.", "Breaking a promise to the council."],
+        "options": [
+          "The cost of the work.",
+          "Being reminded every day that she was alone, next to someone who disliked her.",
+          "Breaking a promise to the council."
+        ],
         "answer": 1,
-        "explanation": "No era el seto: era ver cada día a alguien que creía que la odiaba, sin nadie a su lado."
+        "explanation": "It was not the hedge: it was seeing someone every day who she believed hated her, with nobody beside her."
       },
       {
         "prompt": "What surprised Priya after the coffee break?",
-        "options": ["Mr Pike had gone home.", "Mrs Hollis had agreed to cut the hedge.", "The two neighbours were talking to each other about Frank."],
+        "options": [
+          "Mr Pike had gone home.",
+          "Mrs Hollis had agreed to cut the hedge.",
+          "The two neighbours were talking to each other about Frank."
+        ],
         "answer": 2,
-        "explanation": "Hablaban de Frank y de sus silbidos desafinados: el primer contacto real en 24 años."
+        "explanation": "They talked about Frank and his out-of-tune whistling: the first real contact in 24 years."
       }
     ],
-    "reflection": "Priya cree que en los conflictos largos se olvida la causa original. ¿Qué ayuda más a resolverlos: tener razón legalmente o descubrir qué quiere de verdad cada parte?"
+    "reflection": "Priya believes that in long conflicts people forget the original cause. What helps more to resolve them: being legally right or finding out what each side really wants?"
   }
 ]

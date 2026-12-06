@@ -3,9 +3,11 @@
     "id": "s-night-shift",
     "title": "Night shift",
     "level": "B2",
-    "theme": "Cuidar a otros",
-    "summary": "Una enfermera recién llegada y un paciente insomne se hacen compañía durante las noches de un invierno.",
-    "cover": { "scene": "city" },
+    "theme": "Caring for others",
+    "summary": "A newly arrived nurse and a patient who cannot sleep keep each other company through the nights of one winter.",
+    "cover": {
+      "scene": "city"
+    },
     "paragraphs": [
       "The first thing Grace learnt about working nights on Ward 7 was that hospitals are never quiet. They are only quieter. The lights are dimmed, the visitors go home, the doctors disappear to wherever doctors disappear to, and the long corridors fill with a different kind of sound: the beep of monitors, the squeak of shoes on polished floors, the hum of the vending machine by the lift, and, from behind the curtains, the coughing and sighing and murmuring of thirty people trying, and mostly failing, to sleep.",
       "She was twenty-four and had qualified as a nurse in the summer, after three years of training in Manchester. She had moved to London for the job because it was the only one she had been offered, and because she had wanted, very badly, to live somewhere that was not the town where she had grown up. She shared a flat in Lewisham with two other nurses she barely saw, because they all worked different shifts. She had not made any friends yet. The city, which had looked so exciting from a distance, turned out to be mostly a very long bus journey in the rain.",
@@ -35,33 +37,134 @@
       "He looked at her as though she were mad. Then he went."
     ],
     "expressions": [
-      { "text": "dimmed", "type": "word", "definition": "made less bright", "translation": "atenuado, bajado (la luz)", "example": "The lights were dimmed for the presentation." },
-      { "text": "qualified as", "type": "collocation", "definition": "to complete the training needed for a profession", "translation": "obtener el título de, titularse como", "example": "She qualified as a solicitor in 2019." },
-      { "text": "barely", "type": "word", "definition": "only just; almost not", "translation": "apenas", "example": "I barely had time to read the contract." },
-      { "text": "doing her rounds", "type": "collocation", "definition": "visiting each patient in turn as part of the job", "translation": "hacer la ronda", "example": "The doctor was doing her rounds when the alarm went off." },
-      { "text": "cut out for", "type": "idiom", "definition": "naturally suited to a job or situation", "translation": "hecho para, valer para", "example": "I'm not sure I'm cut out for litigation." },
-      { "text": "didn’t know a soul", "type": "idiom", "definition": "didn't know anyone at all", "translation": "no conocía a nadie", "example": "When I moved to Madrid, I didn't know a soul." },
-      { "text": "Give it time", "type": "idiom", "definition": "be patient; things will improve", "translation": "dale tiempo", "example": "The new system is confusing, but give it time." },
-      { "text": "strictly necessary", "type": "collocation", "definition": "absolutely needed", "translation": "estrictamente necesario", "example": "Only process data that is strictly necessary." },
-      { "text": "all along", "type": "idiom", "definition": "the whole time, from the beginning", "translation": "desde el principio, todo el tiempo", "example": "She knew the answer all along." },
-      { "text": "discharged", "type": "word", "definition": "officially allowed to leave hospital; also released from an obligation", "translation": "dado de alta / liberado (de una obligación)", "example": "He was discharged from hospital on Monday." },
-      { "text": "care package", "type": "collocation", "definition": "a set of health and social services arranged for someone at home", "translation": "plan de asistencia/cuidados a domicilio", "example": "Her care package includes daily visits." },
-      { "text": "first run of", "type": "collocation", "definition": "the first series of something, such as shifts", "translation": "primera tanda de", "example": "It was his first run of night shifts." }
+      {
+        "text": "dimmed",
+        "type": "word",
+        "definition": "made less bright",
+        "translation": "atenuado, bajado (la luz)",
+        "example": "The lights were dimmed for the presentation."
+      },
+      {
+        "text": "qualified as",
+        "type": "collocation",
+        "definition": "to complete the training needed for a profession",
+        "translation": "obtener el título de, titularse como",
+        "example": "She qualified as a solicitor in 2019."
+      },
+      {
+        "text": "barely",
+        "type": "word",
+        "definition": "only just; almost not",
+        "translation": "apenas",
+        "example": "I barely had time to read the contract."
+      },
+      {
+        "text": "doing her rounds",
+        "type": "collocation",
+        "definition": "visiting each patient in turn as part of the job",
+        "translation": "hacer la ronda",
+        "example": "The doctor was doing her rounds when the alarm went off."
+      },
+      {
+        "text": "cut out for",
+        "type": "idiom",
+        "definition": "naturally suited to a job or situation",
+        "translation": "hecho para, valer para",
+        "example": "I'm not sure I'm cut out for litigation."
+      },
+      {
+        "text": "didn’t know a soul",
+        "type": "idiom",
+        "definition": "didn't know anyone at all",
+        "translation": "no conocía a nadie",
+        "example": "When I moved to Madrid, I didn't know a soul."
+      },
+      {
+        "text": "Give it time",
+        "type": "idiom",
+        "definition": "be patient; things will improve",
+        "translation": "dale tiempo",
+        "example": "The new system is confusing, but give it time."
+      },
+      {
+        "text": "strictly necessary",
+        "type": "collocation",
+        "definition": "absolutely needed",
+        "translation": "estrictamente necesario",
+        "example": "Only process data that is strictly necessary."
+      },
+      {
+        "text": "all along",
+        "type": "idiom",
+        "definition": "the whole time, from the beginning",
+        "translation": "desde el principio, todo el tiempo",
+        "example": "She knew the answer all along."
+      },
+      {
+        "text": "discharged",
+        "type": "word",
+        "definition": "officially allowed to leave hospital; also released from an obligation",
+        "translation": "dado de alta / liberado (de una obligación)",
+        "example": "He was discharged from hospital on Monday."
+      },
+      {
+        "text": "care package",
+        "type": "collocation",
+        "definition": "a set of health and social services arranged for someone at home",
+        "translation": "plan de asistencia/cuidados a domicilio",
+        "example": "Her care package includes daily visits."
+      },
+      {
+        "text": "first run of",
+        "type": "collocation",
+        "definition": "the first series of something, such as shifts",
+        "translation": "primera tanda de",
+        "example": "It was his first run of night shifts."
+      }
     ],
     "questions": [
-      { "prompt": "Why couldn't Mr Delaney sleep at night?", "options": ["He was in pain.", "He had worked nights for forty years.", "The ward was too noisy."], "answer": 1, "explanation": "Trabajó cuarenta años de noche en Fleet Street y su cuerpo nunca lo olvidó." },
-      { "prompt": "What advice did Mr Delaney give Grace about London?", "options": ["To go back home.", "To be patient; feeling at home takes time.", "To move to a cheaper area."], "answer": 1, "explanation": "A él le costó dos años sentirse en casa: «Give it time»." },
-      { "prompt": "What does Grace do for the new nurse?", "options": ["She tells him to go home.", "She passes on the same kind of connection she received.", "She finishes his paperwork."], "answer": 1, "explanation": "Le da un crucigrama y le manda a acompañar a una paciente despierta, como le pasó a ella." }
+      {
+        "prompt": "Why couldn't Mr Delaney sleep at night?",
+        "options": [
+          "He was in pain.",
+          "He had worked nights for forty years.",
+          "The ward was too noisy."
+        ],
+        "answer": 1,
+        "explanation": "He worked nights on Fleet Street for forty years and his body never forgot it."
+      },
+      {
+        "prompt": "What advice did Mr Delaney give Grace about London?",
+        "options": [
+          "To go back home.",
+          "To be patient; feeling at home takes time.",
+          "To move to a cheaper area."
+        ],
+        "answer": 1,
+        "explanation": "It took him two years to feel at home: “Give it time.”"
+      },
+      {
+        "prompt": "What does Grace do for the new nurse?",
+        "options": [
+          "She tells him to go home.",
+          "She passes on the same kind of connection she received.",
+          "She finishes his paperwork."
+        ],
+        "answer": 1,
+        "explanation": "She gives him a crossword and sends him to keep a wakeful patient company, just as happened to her."
+      }
     ],
-    "reflection": "¿Quién te hizo sentir en casa cuando llegaste a un sitio nuevo? ¿Has hecho tú lo mismo por alguien?"
+    "reflection": "Who made you feel at home when you arrived somewhere new? Have you done the same for someone?"
   },
   {
     "id": "s-the-founders-letter",
     "title": "The founder’s letter",
     "level": "C1",
-    "theme": "Empresa y ego",
-    "summary": "El consejo pide a la fundadora de una empresa de éxito que deje de ser CEO, y ella tiene una noche para decidir cómo responder.",
-    "cover": { "scene": "desk" },
+    "theme": "Business and ego",
+    "summary": "The board asks the founder of a successful company to step down as CEO, and she has one night to decide how to respond.",
+    "cover": {
+      "scene": "desk"
+    },
     "paragraphs": [
       "The board meeting ended at six forty, and by seven Clara Lindqvist was alone in her office on the fourteenth floor, with the lights off and the city spread out below her like a circuit board, trying to work out whether she had just been fired. Technically, she had not. Nobody had used that word. The chair of the board, a silver-haired former banker called Geoffrey Hale, had been careful, courteous and precise. The board, he had said, had ‘unanimously concluded’ that the company was entering ‘a new phase’ that required ‘a different kind of leadership’. They wished her to remain with the business, in a role to be agreed, perhaps as chief product officer, or as executive chair of a new innovation committee. They proposed to appoint a new chief executive from outside. They would like her response by the board meeting on Monday.",
       "She had founded Verdant eleven years earlier, in a rented room above a bicycle shop in Stockholm, with forty thousand kronor borrowed from her grandmother and an idea about software that would help farmers use less water. It had taken three years to find a single paying customer. It had taken seven to make a profit. Now it had nine hundred employees in six countries, a listing on the Nasdaq Stockholm and a market value that changed by more than her grandmother’s entire life savings every time she sneezed. She had been the chief executive the whole time. It had not occurred to her, until about two hours ago, that she might stop.",
@@ -90,34 +193,141 @@
       "People sometimes ask her whether she misses being in charge. She says that she does, occasionally, in the way that you miss a country you emigrated from: fondly, from a distance, and without any real wish to go back. What she does not say, because it is harder to explain, is that the most important decision she ever made for the company she founded was not to start it, or to grow it, but to recognise the moment when the best thing she could do for it was to get out of its way."
     ],
     "expressions": [
-      { "text": "board meeting", "type": "legal", "definition": "a formal meeting of a company's board of directors", "translation": "reunión del consejo de administración", "example": "The decision was taken at the last board meeting." },
-      { "text": "chair of the board", "type": "legal", "definition": "the person who leads the board of directors", "translation": "presidente/a del consejo de administración", "example": "The chair of the board announced the new strategy." },
-      { "text": "listing", "type": "legal", "definition": "the admission of a company's shares to trading on a stock exchange", "translation": "cotización, admisión a cotización", "example": "The company is preparing for a listing in London." },
-      { "text": "articles of association", "type": "legal", "definition": "a company's constitution, setting out its internal rules", "translation": "estatutos sociales", "example": "The articles of association require unanimous consent for share transfers." },
-      { "text": "extraordinary general meeting", "type": "legal", "definition": "a shareholders' meeting called outside the normal annual meeting", "translation": "junta general extraordinaria", "example": "Shareholders requisitioned an extraordinary general meeting." },
-      { "text": "keep up with", "type": "phrasal verb", "definition": "to move or progress at the same speed as something", "translation": "seguir el ritmo de", "example": "Regulation can't keep up with technology." },
-      { "text": "slide deck", "type": "collocation", "definition": "a set of presentation slides", "translation": "presentación (diapositivas)", "example": "Please send me the slide deck before the call." },
-      { "text": "drove everyone mad", "type": "idiom", "definition": "made everyone extremely annoyed", "translation": "volvía loco a todo el mundo", "example": "His constant changes drove everyone mad." },
-      { "text": "first round of funding", "type": "collocation", "definition": "the first time a start-up raises money from investors", "translation": "primera ronda de financiación", "example": "They closed their first round of funding in 2015." },
-      { "text": "step aside", "type": "phrasal verb", "definition": "to leave a position so someone else can take it", "translation": "hacerse a un lado, dejar el cargo", "example": "The CEO agreed to step aside during the investigation." },
-      { "text": "outgrown", "type": "word", "definition": "to grow too large or mature for something", "translation": "quedarse pequeño, superar", "example": "The firm has outgrown its old offices." },
-      { "text": "lost for words", "type": "idiom", "definition": "so surprised that you don't know what to say", "translation": "sin palabras", "example": "The jury's verdict left him lost for words." },
-      { "text": "get out of its way", "type": "idiom", "definition": "to stop obstructing something so it can progress", "translation": "quitarse de en medio, no estorbar", "example": "Sometimes leaders need to get out of their team's way." }
+      {
+        "text": "board meeting",
+        "type": "legal",
+        "definition": "a formal meeting of a company's board of directors",
+        "translation": "reunión del consejo de administración",
+        "example": "The decision was taken at the last board meeting."
+      },
+      {
+        "text": "chair of the board",
+        "type": "legal",
+        "definition": "the person who leads the board of directors",
+        "translation": "presidente/a del consejo de administración",
+        "example": "The chair of the board announced the new strategy."
+      },
+      {
+        "text": "listing",
+        "type": "legal",
+        "definition": "the admission of a company's shares to trading on a stock exchange",
+        "translation": "cotización, admisión a cotización",
+        "example": "The company is preparing for a listing in London."
+      },
+      {
+        "text": "articles of association",
+        "type": "legal",
+        "definition": "a company's constitution, setting out its internal rules",
+        "translation": "estatutos sociales",
+        "example": "The articles of association require unanimous consent for share transfers."
+      },
+      {
+        "text": "extraordinary general meeting",
+        "type": "legal",
+        "definition": "a shareholders' meeting called outside the normal annual meeting",
+        "translation": "junta general extraordinaria",
+        "example": "Shareholders requisitioned an extraordinary general meeting."
+      },
+      {
+        "text": "keep up with",
+        "type": "phrasal verb",
+        "definition": "to move or progress at the same speed as something",
+        "translation": "seguir el ritmo de",
+        "example": "Regulation can't keep up with technology."
+      },
+      {
+        "text": "slide deck",
+        "type": "collocation",
+        "definition": "a set of presentation slides",
+        "translation": "presentación (diapositivas)",
+        "example": "Please send me the slide deck before the call."
+      },
+      {
+        "text": "drove everyone mad",
+        "type": "idiom",
+        "definition": "made everyone extremely annoyed",
+        "translation": "volvía loco a todo el mundo",
+        "example": "His constant changes drove everyone mad."
+      },
+      {
+        "text": "first round of funding",
+        "type": "collocation",
+        "definition": "the first time a start-up raises money from investors",
+        "translation": "primera ronda de financiación",
+        "example": "They closed their first round of funding in 2015."
+      },
+      {
+        "text": "step aside",
+        "type": "phrasal verb",
+        "definition": "to leave a position so someone else can take it",
+        "translation": "hacerse a un lado, dejar el cargo",
+        "example": "The CEO agreed to step aside during the investigation."
+      },
+      {
+        "text": "outgrown",
+        "type": "word",
+        "definition": "to grow too large or mature for something",
+        "translation": "quedarse pequeño, superar",
+        "example": "The firm has outgrown its old offices."
+      },
+      {
+        "text": "lost for words",
+        "type": "idiom",
+        "definition": "so surprised that you don't know what to say",
+        "translation": "sin palabras",
+        "example": "The jury's verdict left him lost for words."
+      },
+      {
+        "text": "get out of its way",
+        "type": "idiom",
+        "definition": "to stop obstructing something so it can progress",
+        "translation": "quitarse de en medio, no estorbar",
+        "example": "Sometimes leaders need to get out of their team's way."
+      }
     ],
     "questions": [
-      { "prompt": "What did the board ask Clara to do?", "options": ["Sell her shares.", "Step down as chief executive and take another role.", "Move the company to Denmark."], "answer": 1, "explanation": "Querían nombrar un CEO externo y que ella siguiera en otro papel." },
-      { "prompt": "What did her lawyer point out about fighting the board?", "options": ["Clara had no legal right to object.", "She might win, but at a very high cost to the company.", "The pension funds would support her."], "answer": 1, "explanation": "Podría intentarlo, pero sería caro, público y dañaría a la empresa aunque ganara." },
-      { "prompt": "Why did Clara write down her ugly thoughts too?", "options": ["To show them to the board.", "Because unacknowledged thoughts end up making your decisions.", "Her lawyer asked her to."], "answer": 1, "explanation": "Había aprendido que los pensamientos que no escribes son los que deciden por ti." }
+      {
+        "prompt": "What did the board ask Clara to do?",
+        "options": [
+          "Sell her shares.",
+          "Step down as chief executive and take another role.",
+          "Move the company to Denmark."
+        ],
+        "answer": 1,
+        "explanation": "They wanted to appoint an outside CEO and keep her in another role."
+      },
+      {
+        "prompt": "What did her lawyer point out about fighting the board?",
+        "options": [
+          "Clara had no legal right to object.",
+          "She might win, but at a very high cost to the company.",
+          "The pension funds would support her."
+        ],
+        "answer": 1,
+        "explanation": "She could try, but it would be expensive, public and damaging to the company even if she won."
+      },
+      {
+        "prompt": "Why did Clara write down her ugly thoughts too?",
+        "options": [
+          "To show them to the board.",
+          "Because unacknowledged thoughts end up making your decisions.",
+          "Her lawyer asked her to."
+        ],
+        "answer": 1,
+        "explanation": "She had learnt that the thoughts you do not write down are the ones that decide for you."
+      }
     ],
-    "reflection": "¿Has tenido que dejar algo que habías creado tú? ¿Cómo distinguiste entre orgullo y criterio?"
+    "reflection": "Have you ever had to let go of something you created? How did you tell pride from good judgement?"
   },
   {
     "id": "s-low-tide",
     "title": "Low tide",
     "level": "C2",
-    "theme": "Hermanos y secretos",
-    "summary": "Dos hermanos cruzan a pie hasta una isla con marea baja para esparcir las cenizas de su padre y desenterrar una vieja culpa.",
-    "cover": { "scene": "boat" },
+    "theme": "Brothers and secrets",
+    "summary": "Two brothers walk across to an island at low tide to scatter their father's ashes and dig up an old guilt.",
+    "cover": {
+      "scene": "boat"
+    },
     "paragraphs": [
       "The causeway to the island was open for four hours and twenty minutes either side of low water, and the tide tables, which their father had kept pinned to the kitchen wall for fifty years, said that on the ninth of October low water would be at 11.52. So they set off from the car park at a quarter to eleven, which gave them, Patrick calculated, more than enough time to walk across, do what they had come to do, and walk back. Patrick always calculated. It was one of the many things about him that his younger brother, Owen, had spent forty years finding unbearable.",
       "They had not spoken, properly, since the funeral in August, and not very much before it. They had not been estranged, exactly. There had been no single quarrel, no door slammed, nothing anyone could point to. They had simply drifted, the way brothers do when one stays and one leaves, when one becomes a solicitor in the market town ten miles from where they were born and the other becomes a musician in Glasgow who is never quite successful enough to stop being asked what he really does. Patrick had dealt with their father’s decline: the hospital appointments, the power of attorney, the care home, the forms. Owen had sent flowers and phoned on Sundays and come down twice in the last year, both times for less than a day. Neither of them had ever said anything about this. Both of them thought about it constantly.",
@@ -158,24 +368,123 @@
       "They drove back to Patrick’s house, and Patrick’s wife made them change into dry clothes and gave them whisky, and they sat up until three in the morning talking about their father, and about each other, for the first time in a very long time. In the morning, before Owen left, Patrick went into the kitchen of their father’s empty house and took the old tide tables down from the wall. He looked at them for a while. Then he gave them to his brother, without explanation, and Owen took them, and understood."
     ],
     "expressions": [
-      { "text": "set off", "type": "phrasal verb", "definition": "to start a journey", "translation": "ponerse en marcha, salir", "example": "We set off early to avoid the traffic." },
-      { "text": "estranged", "type": "word", "definition": "no longer in contact with a family member, often after a dispute", "translation": "distanciado, alejado", "example": "She is estranged from her father." },
-      { "text": "drifted", "type": "word", "definition": "(of people) gradually became less close", "translation": "distanciarse poco a poco", "example": "We drifted apart after university." },
-      { "text": "power of attorney", "type": "legal", "definition": "a legal document allowing someone to act for another person", "translation": "poder notarial / apoderamiento", "example": "He granted his daughter a lasting power of attorney." },
-      { "text": "talk him out of", "type": "phrasal verb", "definition": "to persuade someone not to do something", "translation": "disuadirle de", "example": "Her lawyer talked her out of suing." },
-      { "text": "pull over", "type": "phrasal verb", "definition": "to move a vehicle to the side of the road and stop", "translation": "detenerse en el arcén, parar", "example": "The police told him to pull over." },
-      { "text": "took turns", "type": "collocation", "definition": "to do something one after another", "translation": "turnarse", "example": "The partners took turns presenting." },
-      { "text": "out of habit", "type": "idiom", "definition": "because you have always done it, without thinking", "translation": "por costumbre", "example": "She still checks her emails at midnight out of habit." },
-      { "text": "something shifted", "type": "collocation", "definition": "a change occurred, often subtle, in a relationship or situation", "translation": "algo cambió", "example": "After that meeting, something shifted in the team." },
-      { "text": "keep pace with", "type": "collocation", "definition": "to move or develop at the same speed as", "translation": "seguir el ritmo de", "example": "Wages have not kept pace with inflation." },
-      { "text": "lapping at", "type": "collocation", "definition": "(of water) touching something gently and repeatedly", "translation": "lamer, bañar (el agua)", "example": "Waves were lapping at the harbour wall." },
-      { "text": "sat up", "type": "phrasal verb", "definition": "to stay awake and not go to bed", "translation": "quedarse despierto (hasta tarde)", "example": "We sat up talking until dawn." }
+      {
+        "text": "set off",
+        "type": "phrasal verb",
+        "definition": "to start a journey",
+        "translation": "ponerse en marcha, salir",
+        "example": "We set off early to avoid the traffic."
+      },
+      {
+        "text": "estranged",
+        "type": "word",
+        "definition": "no longer in contact with a family member, often after a dispute",
+        "translation": "distanciado, alejado",
+        "example": "She is estranged from her father."
+      },
+      {
+        "text": "drifted",
+        "type": "word",
+        "definition": "(of people) gradually became less close",
+        "translation": "distanciarse poco a poco",
+        "example": "We drifted apart after university."
+      },
+      {
+        "text": "power of attorney",
+        "type": "legal",
+        "definition": "a legal document allowing someone to act for another person",
+        "translation": "poder notarial / apoderamiento",
+        "example": "He granted his daughter a lasting power of attorney."
+      },
+      {
+        "text": "talk him out of",
+        "type": "phrasal verb",
+        "definition": "to persuade someone not to do something",
+        "translation": "disuadirle de",
+        "example": "Her lawyer talked her out of suing."
+      },
+      {
+        "text": "pull over",
+        "type": "phrasal verb",
+        "definition": "to move a vehicle to the side of the road and stop",
+        "translation": "detenerse en el arcén, parar",
+        "example": "The police told him to pull over."
+      },
+      {
+        "text": "took turns",
+        "type": "collocation",
+        "definition": "to do something one after another",
+        "translation": "turnarse",
+        "example": "The partners took turns presenting."
+      },
+      {
+        "text": "out of habit",
+        "type": "idiom",
+        "definition": "because you have always done it, without thinking",
+        "translation": "por costumbre",
+        "example": "She still checks her emails at midnight out of habit."
+      },
+      {
+        "text": "something shifted",
+        "type": "collocation",
+        "definition": "a change occurred, often subtle, in a relationship or situation",
+        "translation": "algo cambió",
+        "example": "After that meeting, something shifted in the team."
+      },
+      {
+        "text": "keep pace with",
+        "type": "collocation",
+        "definition": "to move or develop at the same speed as",
+        "translation": "seguir el ritmo de",
+        "example": "Wages have not kept pace with inflation."
+      },
+      {
+        "text": "lapping at",
+        "type": "collocation",
+        "definition": "(of water) touching something gently and repeatedly",
+        "translation": "lamer, bañar (el agua)",
+        "example": "Waves were lapping at the harbour wall."
+      },
+      {
+        "text": "sat up",
+        "type": "phrasal verb",
+        "definition": "to stay awake and not go to bed",
+        "translation": "quedarse despierto (hasta tarde)",
+        "example": "We sat up talking until dawn."
+      }
     ],
     "questions": [
-      { "prompt": "Why did Patrick do all the practical work for their father?", "options": ["Because Owen refused to help.", "Because being busy let him avoid sitting with his father.", "Because the will required it."], "answer": 1, "explanation": "Confiesa que organizaba todo para no tener que sentarse a hablar con él." },
-      { "prompt": "What did Patrick reveal about their father's last days?", "options": ["He had asked for Owen.", "He had changed his will.", "He had forgotten both sons."], "answer": 0, "explanation": "Su padre preguntó por Owen porque era quien le hacía reír, y Patrick no se lo dijo." },
-      { "prompt": "Why did Patrick miscalculate the tide?", "options": ["His watch had stopped.", "He used tide tables from 1987.", "He ignored the warning posts."], "answer": 1, "explanation": "Usó las tablas de mareas de la cocina de su padre, que eran de 1987." }
+      {
+        "prompt": "Why did Patrick do all the practical work for their father?",
+        "options": [
+          "Because Owen refused to help.",
+          "Because being busy let him avoid sitting with his father.",
+          "Because the will required it."
+        ],
+        "answer": 1,
+        "explanation": "He admits he organised everything so he would not have to sit down and talk to him."
+      },
+      {
+        "prompt": "What did Patrick reveal about their father's last days?",
+        "options": [
+          "He had asked for Owen.",
+          "He had changed his will.",
+          "He had forgotten both sons."
+        ],
+        "answer": 0,
+        "explanation": "Their father asked for Owen because he was the one who made him laugh, and Patrick did not tell him."
+      },
+      {
+        "prompt": "Why did Patrick miscalculate the tide?",
+        "options": [
+          "His watch had stopped.",
+          "He used tide tables from 1987.",
+          "He ignored the warning posts."
+        ],
+        "answer": 1,
+        "explanation": "He used the tide tables from his father's kitchen, which dated from 1987."
+      }
     ],
-    "reflection": "¿Hay algo que hagas para estar presente sin estarlo de verdad? ¿Qué conversación llevas tiempo evitando?"
+    "reflection": "Is there something you do to be present without really being there? What conversation have you been avoiding?"
   }
 ]

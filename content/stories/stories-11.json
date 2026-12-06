@@ -3,9 +3,11 @@
     "id": "s-three-small-windows",
     "title": "Three small windows",
     "level": "C1",
-    "theme": "Patrimonio y burocracia",
-    "summary": "Una arquitecta compra las casas del farero de un faro galés y choca con el técnico de urbanismo, hasta que unos viejos cuadernos le explican por qué las ventanas son tan pequeñas.",
-    "cover": { "scene": "lighthouse" },
+    "theme": "Heritage and red tape",
+    "summary": "An architect buys the keepers' cottages of a Welsh lighthouse and clashes with the planning officer, until some old notebooks explain why the windows are so small.",
+    "cover": {
+      "scene": "lighthouse"
+    },
     "paragraphs": [
       "When Rhian Morgan told her friends that she had bought a lighthouse, most of them assumed she was joking, and the rest assumed she had lost her mind. In fact she had bought something slightly less romantic and considerably more complicated: the two keepers’ cottages at the foot of the old lighthouse on Strumble Head, which had stood empty since the light was automated in 1980, together with a slice of windswept cliff, a collapsed stone wall, and what the estate agent described, with heroic optimism, as ‘a project’.",
       "She was thirty-eight, an architect from Cardiff who had spent fifteen years designing office buildings she did not much care for, and she had a plan. She would turn the cottages into a home and a small studio, with one great wall of glass facing the sea, so that she could sit at her desk and watch the weather come in from Ireland. She had already drawn it. She had drawn it, in fact, on the train home from her first viewing, on the back of the brochure, and she had not been able to stop thinking about it since.",
@@ -26,54 +28,176 @@
       "The studio was finished two years later. Rhian works there most days now. It is not the room she imagined on the train, and she sometimes misses that room, the way you miss a person you never actually met. But when the weather comes in from Ireland, as it often does, and the sea throws itself at the cliff, she likes to look across at the cottages, with their three small windows, standing there exactly as they have always stood, quietly refusing to be anything other than what they are."
     ],
     "expressions": [
-      { "text": "lost her mind", "type": "idiom", "definition": "to become crazy (often used humorously)", "translation": "perder la cabeza", "example": "You're quitting your job to sail round the world? Have you lost your mind?" },
-      { "text": "windswept", "type": "word", "definition": "exposed to strong winds", "translation": "azotado por el viento", "example": "They walked along a windswept beach." },
-      { "text": "estate agent", "type": "word", "definition": "(UK) a person whose job is selling or renting houses", "translation": "agente inmobiliario", "example": "The estate agent showed us five flats." },
-      { "text": "Grade II listed", "type": "legal", "definition": "(UK) officially protected because of its historic or architectural interest", "translation": "catalogado, protegido (bien de interés)", "example": "You can't paint the front door of a Grade II listed house without permission." },
-      { "text": "planning authority", "type": "legal", "definition": "the local government body that decides whether building work is allowed", "translation": "autoridad urbanística", "example": "The planning authority rejected the hotel project." },
-      { "text": "see things her way", "type": "idiom", "definition": "to agree with her opinion", "translation": "darle la razón, ver las cosas como ella", "example": "Once he reads the report, he'll see things our way." },
-      { "text": "deep-set", "type": "word", "definition": "placed far back in the surrounding surface", "translation": "hundido, empotrado", "example": "He had small, deep-set eyes." },
-      { "text": "cited", "type": "word", "definition": "mentioned as a reason or example", "translation": "citó, alegó", "example": "The company cited rising costs for the price increase." },
-      { "text": "at length", "type": "collocation", "definition": "for a long time, in detail", "translation": "largo y tendido, extensamente", "example": "She spoke at length about her childhood." },
-      { "text": "appealed", "type": "legal", "definition": "formally asked a higher authority to change a decision", "translation": "recurrió, apeló", "example": "He appealed against the fine." },
-      { "text": "precedents", "type": "legal", "definition": "earlier decisions used as examples for later cases", "translation": "precedentes", "example": "The lawyer found several precedents to support her case." },
-      { "text": "cut off", "type": "phrasal verb", "definition": "isolated, unable to leave or be reached", "translation": "aislado, incomunicado", "example": "The village was cut off by the snow for a week." },
-      { "text": "filled in", "type": "phrasal verb", "definition": "to fill a hole or space completely", "translation": "rellenado, tapiado", "example": "The old well was filled in years ago." },
-      { "text": "withstand", "type": "word", "definition": "to resist damage from something", "translation": "resistir, aguantar", "example": "The building is designed to withstand earthquakes." },
-      { "text": "dismissed", "type": "legal", "definition": "(of an appeal or claim) rejected", "translation": "desestimado", "example": "The claim was dismissed for lack of evidence." },
-      { "text": "grudging respect", "type": "collocation", "definition": "respect that you give unwillingly", "translation": "respeto a regañadientes", "example": "She earned the grudging respect of her rivals." },
-      { "text": "rolled her eyes", "type": "idiom", "definition": "to move your eyes upwards to show you find something silly or annoying", "translation": "poner los ojos en blanco", "example": "When he started his story again, she rolled her eyes." },
-      { "text": "back to the drawing board", "type": "idiom", "definition": "starting again with a new plan after one has failed", "translation": "volver a empezar desde cero", "example": "The investors said no, so it's back to the drawing board." }
+      {
+        "text": "lost her mind",
+        "type": "idiom",
+        "definition": "to become crazy (often used humorously)",
+        "translation": "perder la cabeza",
+        "example": "You're quitting your job to sail round the world? Have you lost your mind?"
+      },
+      {
+        "text": "windswept",
+        "type": "word",
+        "definition": "exposed to strong winds",
+        "translation": "azotado por el viento",
+        "example": "They walked along a windswept beach."
+      },
+      {
+        "text": "estate agent",
+        "type": "word",
+        "definition": "(UK) a person whose job is selling or renting houses",
+        "translation": "agente inmobiliario",
+        "example": "The estate agent showed us five flats."
+      },
+      {
+        "text": "Grade II listed",
+        "type": "legal",
+        "definition": "(UK) officially protected because of its historic or architectural interest",
+        "translation": "catalogado, protegido (bien de interés)",
+        "example": "You can't paint the front door of a Grade II listed house without permission."
+      },
+      {
+        "text": "planning authority",
+        "type": "legal",
+        "definition": "the local government body that decides whether building work is allowed",
+        "translation": "autoridad urbanística",
+        "example": "The planning authority rejected the hotel project."
+      },
+      {
+        "text": "see things her way",
+        "type": "idiom",
+        "definition": "to agree with her opinion",
+        "translation": "darle la razón, ver las cosas como ella",
+        "example": "Once he reads the report, he'll see things our way."
+      },
+      {
+        "text": "deep-set",
+        "type": "word",
+        "definition": "placed far back in the surrounding surface",
+        "translation": "hundido, empotrado",
+        "example": "He had small, deep-set eyes."
+      },
+      {
+        "text": "cited",
+        "type": "word",
+        "definition": "mentioned as a reason or example",
+        "translation": "citó, alegó",
+        "example": "The company cited rising costs for the price increase."
+      },
+      {
+        "text": "at length",
+        "type": "collocation",
+        "definition": "for a long time, in detail",
+        "translation": "largo y tendido, extensamente",
+        "example": "She spoke at length about her childhood."
+      },
+      {
+        "text": "appealed",
+        "type": "legal",
+        "definition": "formally asked a higher authority to change a decision",
+        "translation": "recurrió, apeló",
+        "example": "He appealed against the fine."
+      },
+      {
+        "text": "precedents",
+        "type": "legal",
+        "definition": "earlier decisions used as examples for later cases",
+        "translation": "precedentes",
+        "example": "The lawyer found several precedents to support her case."
+      },
+      {
+        "text": "cut off",
+        "type": "phrasal verb",
+        "definition": "isolated, unable to leave or be reached",
+        "translation": "aislado, incomunicado",
+        "example": "The village was cut off by the snow for a week."
+      },
+      {
+        "text": "filled in",
+        "type": "phrasal verb",
+        "definition": "to fill a hole or space completely",
+        "translation": "rellenado, tapiado",
+        "example": "The old well was filled in years ago."
+      },
+      {
+        "text": "withstand",
+        "type": "word",
+        "definition": "to resist damage from something",
+        "translation": "resistir, aguantar",
+        "example": "The building is designed to withstand earthquakes."
+      },
+      {
+        "text": "dismissed",
+        "type": "legal",
+        "definition": "(of an appeal or claim) rejected",
+        "translation": "desestimado",
+        "example": "The claim was dismissed for lack of evidence."
+      },
+      {
+        "text": "grudging respect",
+        "type": "collocation",
+        "definition": "respect that you give unwillingly",
+        "translation": "respeto a regañadientes",
+        "example": "She earned the grudging respect of her rivals."
+      },
+      {
+        "text": "rolled her eyes",
+        "type": "idiom",
+        "definition": "to move your eyes upwards to show you find something silly or annoying",
+        "translation": "poner los ojos en blanco",
+        "example": "When he started his story again, she rolled her eyes."
+      },
+      {
+        "text": "back to the drawing board",
+        "type": "idiom",
+        "definition": "starting again with a new plan after one has failed",
+        "translation": "volver a empezar desde cero",
+        "example": "The investors said no, so it's back to the drawing board."
+      }
     ],
     "questions": [
       {
         "prompt": "Why couldn’t Rhian simply build her wall of glass?",
-        "options": ["The cottages were legally protected and she needed permission.", "She couldn’t afford the glass.", "The lighthouse authority still owned the cottages."],
+        "options": [
+          "The cottages were legally protected and she needed permission.",
+          "She couldn’t afford the glass.",
+          "The lighthouse authority still owned the cottages."
+        ],
         "answer": 0,
-        "explanation": "Eran Grade II listed: cualquier cambio necesitaba permiso de la autoridad urbanística."
+        "explanation": "They were Grade II listed: any change needed permission from the planning authority."
       },
       {
         "prompt": "What did the logbook entry from 1903 reveal?",
-        "options": ["The keepers had complained about the lack of light.", "The windows had been made smaller after storms broke the glass.", "The cottages were originally built without windows."],
+        "options": [
+          "The keepers had complained about the lack of light.",
+          "The windows had been made smaller after storms broke the glass.",
+          "The cottages were originally built without windows."
+        ],
         "answer": 1,
-        "explanation": "«Windows on sea side made smaller… after the damage of last winter»."
+        "explanation": "“Windows on sea side made smaller… after the damage of last winter.”"
       },
       {
         "prompt": "Why hadn’t Gareth explained the reason for the small windows?",
-        "options": ["He didn’t know the reason.", "The rules didn’t allow him to.", "He thought she would only accept it if she found it herself."],
+        "options": [
+          "He didn’t know the reason.",
+          "The rules didn’t allow him to.",
+          "He thought she would only accept it if she found it herself."
+        ],
         "answer": 2,
-        "explanation": "«You wouldn’t have listened… You had to find it yourself»."
+        "explanation": "“You wouldn’t have listened… You had to find it yourself.”"
       }
     ],
-    "reflection": "¿Alguna vez una norma te pareció absurda hasta que entendiste de dónde venía? ¿Hasta qué punto debe el pasado limitar lo que hacemos con un edificio?"
+    "reflection": "Has a rule ever seemed absurd to you until you understood where it came from? How far should the past limit what we do with a building?"
   },
   {
     "id": "s-the-ghostwriter",
     "title": "The ghostwriter",
     "level": "C2",
-    "theme": "Autoría y verdad",
-    "summary": "Un negro literario que escribe las memorias de una exministra descubre que su famosa dimisión «por principios» no fue exactamente así.",
-    "cover": { "scene": "desk" },
+    "theme": "Authorship and truth",
+    "summary": "A ghostwriter writing a former minister's memoirs discovers that her famous resignation “on principle” was not quite what it seemed.",
+    "cover": {
+      "scene": "desk"
+    },
     "paragraphs": [
       "Nick Albury had written twenty-three books, and his name appeared on none of them. He had written the autobiographies of two footballers, a celebrity chef, a disgraced banker, a reality television star and a woman who had sailed round the world alone and could not, it turned out, write a single sentence that did not begin with the word ‘basically’. He was good at it. He was, according to the literary agents who passed his number around like a well-kept secret, one of the best in London. His particular skill, they said, was that his books did not sound like him. They sounded like the person on the cover, only more so.",
       "He had always found the work oddly restful. Most writers, he thought, were exhausted by the constant effort of being themselves on the page. He had no such problem. For eighteen months at a time he would disappear into someone else’s voice, their habits of speech, their favourite words, their blind spots, and he would come out the other end with a manuscript and a cheque and the faint, pleasant sense of having been on holiday from his own life. The contracts all contained a confidentiality clause. He did not mind. Anonymity was the point.",
@@ -93,46 +217,172 @@
       "Nick read that review on the train and laughed out loud, to the alarm of the man sitting opposite him. It was, he thought, the best review he had ever had, and the only one he could never show to anybody. He has written six more books since then. In each of them, at some point, he finds himself listening very carefully for the place where the voice on the page stops sounding like the person on the cover, and starts, very slightly, to sound like the truth."
     ],
     "expressions": [
-      { "text": "disgraced", "type": "word", "definition": "having lost the respect of others because of bad behaviour", "translation": "caído en desgracia, deshonrado", "example": "The disgraced politician left the country." },
-      { "text": "only more so", "type": "idiom", "definition": "the same, but to a greater degree", "translation": "pero aún más, solo que más", "example": "The sequel is like the first film, only more so." },
-      { "text": "blind spots", "type": "word", "definition": "areas that someone does not understand or notice about themselves", "translation": "puntos ciegos", "example": "Everyone has blind spots about their own family." },
-      { "text": "confidentiality clause", "type": "legal", "definition": "a part of a contract that forbids sharing certain information", "translation": "cláusula de confidencialidad", "example": "The settlement included a strict confidentiality clause." },
-      { "text": "centrepiece", "type": "word", "definition": "the most important or attractive part of something", "translation": "pieza central, plato fuerte", "example": "The new bridge is the centrepiece of the project." },
-      { "text": "meticulous", "type": "word", "definition": "very careful and precise", "translation": "meticuloso", "example": "She keeps meticulous records of every case." },
-      { "text": "unambiguous", "type": "word", "definition": "clear and having only one possible meaning", "translation": "inequívoco", "example": "The contract must be unambiguous about payment dates." },
-      { "text": "of her own accord", "type": "idiom", "definition": "because she chose to, without being forced", "translation": "por voluntad propia", "example": "He left the company of his own accord." },
-      { "text": "conclusive", "type": "word", "definition": "proving something so that there is no doubt", "translation": "concluyente", "example": "There is no conclusive evidence that he was there." },
-      { "text": "agonised", "type": "word", "definition": "worried and thought very hard about a decision", "translation": "le dio mil vueltas, se atormentó", "example": "She agonised for weeks before accepting the offer." },
-      { "text": "hired pen", "type": "collocation", "definition": "a writer paid to write for someone else", "translation": "pluma a sueldo", "example": "The speech was written by a hired pen." },
-      { "text": "closing speeches", "type": "legal", "definition": "the final arguments made by lawyers at the end of a trial", "translation": "alegatos finales, informes finales", "example": "The jury will hear closing speeches tomorrow." },
-      { "text": "bound not to", "type": "legal", "definition": "legally or morally obliged not to do something", "translation": "obligado a no", "example": "As her lawyer, I'm bound not to discuss the case." },
-      { "text": "half-truth", "type": "word", "definition": "a statement that is partly true, used to deceive", "translation": "verdad a medias", "example": "The advert was full of half-truths." },
-      { "text": "lucrative", "type": "word", "definition": "producing a lot of money", "translation": "lucrativo", "example": "She left law for a more lucrative career in finance." },
-      { "text": "evasive", "type": "word", "definition": "avoiding giving a direct answer", "translation": "evasivo", "example": "His answers to the committee were evasive." },
-      { "text": "lurched", "type": "word", "definition": "moved or changed suddenly and unsteadily", "translation": "dio bandazos", "example": "The conversation lurched from politics to football." },
-      { "text": "self-pity", "type": "word", "definition": "feeling too sorry for yourself", "translation": "autocompasión", "example": "He wrote about his illness without self-pity." },
-      { "text": "singled out", "type": "phrasal verb", "definition": "chose one person or thing from a group for special attention", "translation": "destacaron, señalaron", "example": "The report singled out two hospitals for praise." }
+      {
+        "text": "disgraced",
+        "type": "word",
+        "definition": "having lost the respect of others because of bad behaviour",
+        "translation": "caído en desgracia, deshonrado",
+        "example": "The disgraced politician left the country."
+      },
+      {
+        "text": "only more so",
+        "type": "idiom",
+        "definition": "the same, but to a greater degree",
+        "translation": "pero aún más, solo que más",
+        "example": "The sequel is like the first film, only more so."
+      },
+      {
+        "text": "blind spots",
+        "type": "word",
+        "definition": "areas that someone does not understand or notice about themselves",
+        "translation": "puntos ciegos",
+        "example": "Everyone has blind spots about their own family."
+      },
+      {
+        "text": "confidentiality clause",
+        "type": "legal",
+        "definition": "a part of a contract that forbids sharing certain information",
+        "translation": "cláusula de confidencialidad",
+        "example": "The settlement included a strict confidentiality clause."
+      },
+      {
+        "text": "centrepiece",
+        "type": "word",
+        "definition": "the most important or attractive part of something",
+        "translation": "pieza central, plato fuerte",
+        "example": "The new bridge is the centrepiece of the project."
+      },
+      {
+        "text": "meticulous",
+        "type": "word",
+        "definition": "very careful and precise",
+        "translation": "meticuloso",
+        "example": "She keeps meticulous records of every case."
+      },
+      {
+        "text": "unambiguous",
+        "type": "word",
+        "definition": "clear and having only one possible meaning",
+        "translation": "inequívoco",
+        "example": "The contract must be unambiguous about payment dates."
+      },
+      {
+        "text": "of her own accord",
+        "type": "idiom",
+        "definition": "because she chose to, without being forced",
+        "translation": "por voluntad propia",
+        "example": "He left the company of his own accord."
+      },
+      {
+        "text": "conclusive",
+        "type": "word",
+        "definition": "proving something so that there is no doubt",
+        "translation": "concluyente",
+        "example": "There is no conclusive evidence that he was there."
+      },
+      {
+        "text": "agonised",
+        "type": "word",
+        "definition": "worried and thought very hard about a decision",
+        "translation": "le dio mil vueltas, se atormentó",
+        "example": "She agonised for weeks before accepting the offer."
+      },
+      {
+        "text": "hired pen",
+        "type": "collocation",
+        "definition": "a writer paid to write for someone else",
+        "translation": "pluma a sueldo",
+        "example": "The speech was written by a hired pen."
+      },
+      {
+        "text": "closing speeches",
+        "type": "legal",
+        "definition": "the final arguments made by lawyers at the end of a trial",
+        "translation": "alegatos finales, informes finales",
+        "example": "The jury will hear closing speeches tomorrow."
+      },
+      {
+        "text": "bound not to",
+        "type": "legal",
+        "definition": "legally or morally obliged not to do something",
+        "translation": "obligado a no",
+        "example": "As her lawyer, I'm bound not to discuss the case."
+      },
+      {
+        "text": "half-truth",
+        "type": "word",
+        "definition": "a statement that is partly true, used to deceive",
+        "translation": "verdad a medias",
+        "example": "The advert was full of half-truths."
+      },
+      {
+        "text": "lucrative",
+        "type": "word",
+        "definition": "producing a lot of money",
+        "translation": "lucrativo",
+        "example": "She left law for a more lucrative career in finance."
+      },
+      {
+        "text": "evasive",
+        "type": "word",
+        "definition": "avoiding giving a direct answer",
+        "translation": "evasivo",
+        "example": "His answers to the committee were evasive."
+      },
+      {
+        "text": "lurched",
+        "type": "word",
+        "definition": "moved or changed suddenly and unsteadily",
+        "translation": "dio bandazos",
+        "example": "The conversation lurched from politics to football."
+      },
+      {
+        "text": "self-pity",
+        "type": "word",
+        "definition": "feeling too sorry for yourself",
+        "translation": "autocompasión",
+        "example": "He wrote about his illness without self-pity."
+      },
+      {
+        "text": "singled out",
+        "type": "phrasal verb",
+        "definition": "chose one person or thing from a group for special attention",
+        "translation": "destacaron, señalaron",
+        "example": "The report singled out two hospitals for praise."
+      }
     ],
     "questions": [
       {
         "prompt": "What did the memo in the archives suggest?",
-        "options": ["Helen had written her speech with the Prime Minister’s help.", "Helen was going to be removed anyway, over a lost disc.", "The prison cuts had been cancelled before she resigned."],
+        "options": [
+          "Helen had written her speech with the Prime Minister’s help.",
+          "Helen was going to be removed anyway, over a lost disc.",
+          "The prison cuts had been cancelled before she resigned."
+        ],
         "answer": 1,
-        "explanation": "Iban a echarla por el disco perdido; se le permitió irse «por voluntad propia» y dar el discurso."
+        "explanation": "She was going to be sacked over the lost disk; she was allowed to leave “of her own accord” and give the speech."
       },
       {
         "prompt": "Why did Nick refuse to write the resignation chapter as planned?",
-        "options": ["He did not want to put his words behind a half-truth.", "His confidentiality clause prevented it.", "Helen had asked him to stop working."],
+        "options": [
+          "He did not want to put his words behind a half-truth.",
+          "His confidentiality clause prevented it.",
+          "Helen had asked him to stop working."
+        ],
         "answer": 0,
-        "explanation": "No iba a revelar nada, pero tampoco a escribir una versión que sabía que era una verdad a medias."
+        "explanation": "He was not going to reveal anything, but he would not write a version he knew was a half-truth either."
       },
       {
         "prompt": "What did reviewers notice about the resignation chapter?",
-        "options": ["It was the funniest chapter in the book.", "It was obviously written by a professional.", "Its voice was rawer and more honest than the rest."],
+        "options": [
+          "It was the funniest chapter in the book.",
+          "It was obviously written by a professional.",
+          "Its voice was rawer and more honest than the rest."
+        ],
         "answer": 2,
-        "explanation": "Lo escribió ella misma, sin pulir: los críticos notaron que sonaba distinto, más verdadero."
+        "explanation": "She wrote it herself, unpolished: critics noticed it sounded different, more truthful."
       }
     ],
-    "reflection": "«Memoirs aren’t evidence. They’re closing speeches.» Como futuro abogado, ¿dónde pondrías tú el límite entre defender bien un caso y contar una verdad a medias?"
+    "reflection": "“Memoirs aren’t evidence. They’re closing speeches.” As a future lawyer, where would you draw the line between arguing a case well and telling a half-truth?"
   }
 ]

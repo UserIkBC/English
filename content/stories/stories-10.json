@@ -3,9 +3,11 @@
     "id": "s-the-sleeper",
     "title": "The sleeper",
     "level": "C2",
-    "theme": "Error y reparación",
-    "summary": "Una jueza jubilada viaja en tren nocturno a Escocia para asistir al funeral de un hombre al que condenó por un crimen que no cometió.",
-    "cover": { "scene": "train" },
+    "theme": "Error and repair",
+    "summary": "A retired judge takes the night train to Scotland to attend the funeral of a man she convicted of a crime he did not commit.",
+    "cover": {
+      "scene": "train"
+    },
     "paragraphs": [
       "The Caledonian Sleeper leaves Euston a little before nine in the evening, and for the first hour, while it crawls through the suburbs of north London, it is possible to pretend that it is an ordinary train. Margaret Ashdown had booked a single cabin, which turned out to be roughly the size of a wardrobe, with a narrow bed, a basin that folded into the wall, and a window through which, at present, she could see nothing but her own reflection: an old woman in a good coat, sitting very upright, as if she were still on the bench.",
       "She had been a judge for twenty-six years and retired for twelve, and she had long since stopped expecting the habits of the first period to fade during the second. She still read every newspaper with a pencil in her hand. She still could not sit through a television drama set in a courtroom without muttering at the screen. And she still, on certain nights, lay awake rehearsing judgments she had delivered decades earlier, testing each sentence for the flaw she had missed at the time, the way a tongue keeps returning to a broken tooth.",
@@ -28,55 +30,183 @@
       "That night, for the first time in three weeks, she slept all the way to Crewe."
     ],
     "expressions": [
-      { "text": "the bench", "type": "legal", "definition": "the judge's seat in court; judges as a group", "translation": "el estrado; la judicatura", "example": "She was appointed to the bench in 1998." },
-      { "text": "rehearsing", "type": "word", "definition": "repeating something in your mind to prepare or relive it", "translation": "ensayando, repasando mentalmente", "example": "He kept rehearsing what he would say to her." },
-      { "text": "grudge", "type": "word", "definition": "a feeling of anger towards someone because of a past wrong", "translation": "rencor, resentimiento", "example": "She still holds a grudge against her old boss." },
-      { "text": "worth the name", "type": "idiom", "definition": "good enough to be called that", "translation": "digno de tal nombre", "example": "There was no public transport worth the name." },
-      { "text": "minimum term", "type": "legal", "definition": "the time a life prisoner must serve before parole can be considered", "translation": "periodo mínimo de cumplimiento", "example": "The judge set a minimum term of twenty years." },
-      { "text": "quashed", "type": "legal", "definition": "officially cancelled a court decision", "translation": "anuló (una condena o resolución)", "example": "The Supreme Court quashed the decision." },
-      { "text": "unsafe", "type": "legal", "definition": "(of a conviction) not reliable enough to stand", "translation": "no fundada, insegura (condena)", "example": "The conviction was declared unsafe on appeal." },
-      { "text": "discredited", "type": "word", "definition": "shown to be wrong or not trustworthy", "translation": "desacreditado", "example": "The theory has been completely discredited." },
-      { "text": "miscarriage of justice", "type": "legal", "definition": "a situation in which an innocent person is punished", "translation": "error judicial", "example": "The case is one of the worst miscarriages of justice in British history." },
-      { "text": "care of", "type": "collocation", "definition": "used in addresses to send a letter through another person or organisation", "translation": "a la atención de, por mediación de (c/o)", "example": "Write to him care of his publisher." },
-      { "text": "shuddered", "type": "word", "definition": "shook suddenly and violently", "translation": "se sacudió, dio una sacudida", "example": "The old lift shuddered and stopped." },
-      { "text": "demeanour", "type": "word", "definition": "the way a person looks and behaves", "translation": "actitud, porte, comportamiento", "example": "Her calm demeanour hid her nerves." },
-      { "text": "the game was up", "type": "idiom", "definition": "a secret or crime had been discovered and could not continue", "translation": "se había acabado el juego, lo habían pillado", "example": "When the police arrived, he knew the game was up." },
-      { "text": "found wanting", "type": "idiom", "definition": "judged and shown to be not good enough", "translation": "considerado insuficiente, no estar a la altura", "example": "The plan was tested and found wanting." },
-      { "text": "drizzle", "type": "word", "definition": "light, fine rain", "translation": "llovizna, calabobos", "example": "We walked home in the drizzle." },
-      { "text": "measured", "type": "word", "definition": "careful and controlled", "translation": "mesurado, comedido", "example": "She gave a measured response to the criticism." },
-      { "text": "decency", "type": "word", "definition": "behaviour that is honest, moral and respectful", "translation": "decencia", "example": "He didn't even have the decency to apologise." },
-      { "text": "the last word", "type": "idiom", "definition": "the final comment in a discussion or argument", "translation": "la última palabra", "example": "She always has to have the last word." },
-      { "text": "lenient", "type": "word", "definition": "less severe than expected in punishing", "translation": "indulgente, benévolo", "example": "Critics said the sentence was too lenient." }
+      {
+        "text": "the bench",
+        "type": "legal",
+        "definition": "the judge's seat in court; judges as a group",
+        "translation": "el estrado; la judicatura",
+        "example": "She was appointed to the bench in 1998."
+      },
+      {
+        "text": "rehearsing",
+        "type": "word",
+        "definition": "repeating something in your mind to prepare or relive it",
+        "translation": "ensayando, repasando mentalmente",
+        "example": "He kept rehearsing what he would say to her."
+      },
+      {
+        "text": "grudge",
+        "type": "word",
+        "definition": "a feeling of anger towards someone because of a past wrong",
+        "translation": "rencor, resentimiento",
+        "example": "She still holds a grudge against her old boss."
+      },
+      {
+        "text": "worth the name",
+        "type": "idiom",
+        "definition": "good enough to be called that",
+        "translation": "digno de tal nombre",
+        "example": "There was no public transport worth the name."
+      },
+      {
+        "text": "minimum term",
+        "type": "legal",
+        "definition": "the time a life prisoner must serve before parole can be considered",
+        "translation": "periodo mínimo de cumplimiento",
+        "example": "The judge set a minimum term of twenty years."
+      },
+      {
+        "text": "quashed",
+        "type": "legal",
+        "definition": "officially cancelled a court decision",
+        "translation": "anuló (una condena o resolución)",
+        "example": "The Supreme Court quashed the decision."
+      },
+      {
+        "text": "unsafe",
+        "type": "legal",
+        "definition": "(of a conviction) not reliable enough to stand",
+        "translation": "no fundada, insegura (condena)",
+        "example": "The conviction was declared unsafe on appeal."
+      },
+      {
+        "text": "discredited",
+        "type": "word",
+        "definition": "shown to be wrong or not trustworthy",
+        "translation": "desacreditado",
+        "example": "The theory has been completely discredited."
+      },
+      {
+        "text": "miscarriage of justice",
+        "type": "legal",
+        "definition": "a situation in which an innocent person is punished",
+        "translation": "error judicial",
+        "example": "The case is one of the worst miscarriages of justice in British history."
+      },
+      {
+        "text": "care of",
+        "type": "collocation",
+        "definition": "used in addresses to send a letter through another person or organisation",
+        "translation": "a la atención de, por mediación de (c/o)",
+        "example": "Write to him care of his publisher."
+      },
+      {
+        "text": "shuddered",
+        "type": "word",
+        "definition": "shook suddenly and violently",
+        "translation": "se sacudió, dio una sacudida",
+        "example": "The old lift shuddered and stopped."
+      },
+      {
+        "text": "demeanour",
+        "type": "word",
+        "definition": "the way a person looks and behaves",
+        "translation": "actitud, porte, comportamiento",
+        "example": "Her calm demeanour hid her nerves."
+      },
+      {
+        "text": "the game was up",
+        "type": "idiom",
+        "definition": "a secret or crime had been discovered and could not continue",
+        "translation": "se había acabado el juego, lo habían pillado",
+        "example": "When the police arrived, he knew the game was up."
+      },
+      {
+        "text": "found wanting",
+        "type": "idiom",
+        "definition": "judged and shown to be not good enough",
+        "translation": "considerado insuficiente, no estar a la altura",
+        "example": "The plan was tested and found wanting."
+      },
+      {
+        "text": "drizzle",
+        "type": "word",
+        "definition": "light, fine rain",
+        "translation": "llovizna, calabobos",
+        "example": "We walked home in the drizzle."
+      },
+      {
+        "text": "measured",
+        "type": "word",
+        "definition": "careful and controlled",
+        "translation": "mesurado, comedido",
+        "example": "She gave a measured response to the criticism."
+      },
+      {
+        "text": "decency",
+        "type": "word",
+        "definition": "behaviour that is honest, moral and respectful",
+        "translation": "decencia",
+        "example": "He didn't even have the decency to apologise."
+      },
+      {
+        "text": "the last word",
+        "type": "idiom",
+        "definition": "the final comment in a discussion or argument",
+        "translation": "la última palabra",
+        "example": "She always has to have the last word."
+      },
+      {
+        "text": "lenient",
+        "type": "word",
+        "definition": "less severe than expected in punishing",
+        "translation": "indulgente, benévolo",
+        "example": "Critics said the sentence was too lenient."
+      }
     ],
     "questions": [
       {
         "prompt": "Why was Daniel Rourke’s conviction quashed?",
-        "options": ["New witnesses came forward.", "The expert evidence about the fire was discredited.", "Margaret admitted she had made a legal error."],
+        "options": [
+          "New witnesses came forward.",
+          "The expert evidence about the fire was discredited.",
+          "Margaret admitted she had made a legal error."
+        ],
         "answer": 1,
-        "explanation": "El perito que afirmó que el fuego fue provocado quedó totalmente desacreditado."
+        "explanation": "The expert who claimed the fire was started deliberately was completely discredited."
       },
       {
         "prompt": "What does Margaret now think about the young man’s behaviour in the dock?",
-        "options": ["It may have been fear, not guilt.", "It clearly showed he was guilty.", "It was irrelevant to the case."],
+        "options": [
+          "It may have been fear, not guilt.",
+          "It clearly showed he was guilty.",
+          "It was irrelevant to the case."
+        ],
         "answer": 0,
-        "explanation": "Entonces lo leyó como culpa; ahora piensa que podía ser miedo de alguien a quien nadie creía."
+        "explanation": "At the time she read it as guilt; now she thinks it may have been the fear of someone nobody believed."
       },
       {
         "prompt": "Why doesn’t Margaret give Karen her own unsent letter?",
-        "options": ["She is afraid of Karen’s reaction.", "She wants to keep it as evidence.", "She feels that insisting on the last word would be vanity."],
+        "options": [
+          "She is afraid of Karen’s reaction.",
+          "She wants to keep it as evidence.",
+          "She feels that insisting on the last word would be vanity."
+        ],
         "answer": 2,
-        "explanation": "Piensa que su carta llega tarde y que querer tener la última palabra sería vanidad."
+        "explanation": "She thinks her letter comes too late and that wanting the last word would be vanity."
       }
     ],
-    "reflection": "Daniel distingue entre perdonar y dejar de odiar. ¿Estás de acuerdo en que son cosas distintas? ¿Qué te parece la decisión de Margaret?"
+    "reflection": "Daniel distinguishes between forgiving and no longer hating. Do you agree that they are different? What do you think of Margaret's decision?"
   },
   {
     "id": "s-forest-school",
     "title": "Forest school",
     "level": "B2",
-    "theme": "Educar al aire libre",
-    "summary": "Una maestra quemada deja la ciudad para dar clase en un bosque, donde un niño que no habla con adultos acaba enseñándole a encender fuego.",
-    "cover": { "scene": "forest" },
+    "theme": "Learning outdoors",
+    "summary": "A burnt-out teacher leaves the city to teach in a forest, where a boy who does not talk to adults ends up teaching her to light a fire.",
+    "cover": {
+      "scene": "forest"
+    },
     "paragraphs": [
       "On her last day at Brookfield Primary, Jess Marsh cleared out her classroom in forty minutes. Nine years of teaching fitted into three cardboard boxes: some books, a mug that said World’s Okayest Teacher, a plant that had been dying slowly since 2019, and a drawer full of cards from children, which she did not read, because she knew that if she started she would cry, and if she cried she might change her mind.",
       "She was thirty-one and she was exhausted in a way that sleep did not fix. She had loved teaching once. She still loved the children. What she could no longer bear was everything else: the tests, the data, the endless forms, the inspections, the feeling that she spent more time proving that she was teaching than actually teaching. Her doctor had used the word burnout. Her mother had used the word quitter. Jess had not argued with either of them.",
@@ -97,45 +227,165 @@
       "Years later, she received a message on social media from a young man with a beard and a forestry company logo on his jacket. Remember me? it said. I still light the fire every morning. At work now. They pay me for it. Under it was a photograph of a small, neat fire burning in a clearing, with a flint and steel lying beside it on a log."
     ],
     "expressions": [
-      { "text": "cleared out", "type": "phrasal verb", "definition": "to empty a place by removing things", "translation": "vaciar, despejar", "example": "We cleared out the garage at the weekend." },
-      { "text": "burnout", "type": "word", "definition": "extreme tiredness caused by working too hard for too long", "translation": "agotamiento laboral, estar quemado", "example": "Many nurses are suffering from burnout." },
-      { "text": "quitter", "type": "word", "definition": "someone who gives up easily", "translation": "alguien que se rinde, rajado", "example": "I'm not a quitter. I'll finish the race." },
-      { "text": "wellies", "type": "word", "definition": "rubber boots that keep your feet dry (informal)", "translation": "botas de agua", "example": "Bring your wellies, it's muddy." },
-      { "text": "humbling", "type": "word", "definition": "making you realise you are less important or skilled than you thought", "translation": "que te baja los humos, aleccionador", "example": "Losing to a ten-year-old at chess was humbling." },
-      { "text": "whittle", "type": "word", "definition": "to cut small pieces from wood to shape it", "translation": "tallar (madera con navaja)", "example": "My grandfather whittled spoons by the fire." },
-      { "text": "excluded", "type": "word", "definition": "(UK, school) officially not allowed to attend because of bad behaviour", "translation": "expulsado (del colegio)", "example": "He was excluded for fighting." },
-      { "text": "join in", "type": "phrasal verb", "definition": "to take part in an activity with others", "translation": "unirse, participar", "example": "Everyone joined in the singing." },
-      { "text": "Leave him be", "type": "idiom", "definition": "don't disturb or bother him", "translation": "déjalo en paz, déjalo estar", "example": "She's upset. Just leave her be for a while." },
-      { "text": "scornful", "type": "word", "definition": "showing that you think something is stupid or worthless", "translation": "desdeñoso, burlón", "example": "She gave a scornful laugh." },
-      { "text": "not in a straight line", "type": "idiom", "definition": "with progress that goes forward and back", "translation": "no de forma lineal, con altibajos", "example": "Recovery doesn't happen in a straight line." },
-      { "text": "copying in", "type": "phrasal verb", "definition": "to send a copy of an email to another person", "translation": "poner en copia", "example": "Please copy me in on your reply." },
-      { "text": "risk assessment", "type": "collocation", "definition": "an official check of the possible dangers of an activity", "translation": "evaluación de riesgos", "example": "We need a risk assessment before the school trip." },
-      { "text": "arms folded", "type": "collocation", "definition": "with your arms crossed over your chest", "translation": "de brazos cruzados", "example": "He stood by the door with his arms folded." },
-      { "text": "three points of contact", "type": "collocation", "definition": "a climbing rule: always have two hands and a foot, or two feet and a hand, holding on", "translation": "tres puntos de apoyo", "example": "Keep three points of contact on the ladder." },
-      { "text": "went red", "type": "idiom", "definition": "to blush because you are embarrassed", "translation": "ponerse rojo", "example": "He went red when she said his name." },
-      { "text": "take it any further", "type": "idiom", "definition": "to continue with a complaint or legal action", "translation": "llevarlo más lejos, seguir adelante (con una queja)", "example": "They apologised, so I decided not to take it any further." },
-      { "text": "lost interest", "type": "collocation", "definition": "stopped being interested", "translation": "perder el interés", "example": "The kids lost interest after ten minutes." }
+      {
+        "text": "cleared out",
+        "type": "phrasal verb",
+        "definition": "to empty a place by removing things",
+        "translation": "vaciar, despejar",
+        "example": "We cleared out the garage at the weekend."
+      },
+      {
+        "text": "burnout",
+        "type": "word",
+        "definition": "extreme tiredness caused by working too hard for too long",
+        "translation": "agotamiento laboral, estar quemado",
+        "example": "Many nurses are suffering from burnout."
+      },
+      {
+        "text": "quitter",
+        "type": "word",
+        "definition": "someone who gives up easily",
+        "translation": "alguien que se rinde, rajado",
+        "example": "I'm not a quitter. I'll finish the race."
+      },
+      {
+        "text": "wellies",
+        "type": "word",
+        "definition": "rubber boots that keep your feet dry (informal)",
+        "translation": "botas de agua",
+        "example": "Bring your wellies, it's muddy."
+      },
+      {
+        "text": "humbling",
+        "type": "word",
+        "definition": "making you realise you are less important or skilled than you thought",
+        "translation": "que te baja los humos, aleccionador",
+        "example": "Losing to a ten-year-old at chess was humbling."
+      },
+      {
+        "text": "whittle",
+        "type": "word",
+        "definition": "to cut small pieces from wood to shape it",
+        "translation": "tallar (madera con navaja)",
+        "example": "My grandfather whittled spoons by the fire."
+      },
+      {
+        "text": "excluded",
+        "type": "word",
+        "definition": "(UK, school) officially not allowed to attend because of bad behaviour",
+        "translation": "expulsado (del colegio)",
+        "example": "He was excluded for fighting."
+      },
+      {
+        "text": "join in",
+        "type": "phrasal verb",
+        "definition": "to take part in an activity with others",
+        "translation": "unirse, participar",
+        "example": "Everyone joined in the singing."
+      },
+      {
+        "text": "Leave him be",
+        "type": "idiom",
+        "definition": "don't disturb or bother him",
+        "translation": "déjalo en paz, déjalo estar",
+        "example": "She's upset. Just leave her be for a while."
+      },
+      {
+        "text": "scornful",
+        "type": "word",
+        "definition": "showing that you think something is stupid or worthless",
+        "translation": "desdeñoso, burlón",
+        "example": "She gave a scornful laugh."
+      },
+      {
+        "text": "not in a straight line",
+        "type": "idiom",
+        "definition": "with progress that goes forward and back",
+        "translation": "no de forma lineal, con altibajos",
+        "example": "Recovery doesn't happen in a straight line."
+      },
+      {
+        "text": "copying in",
+        "type": "phrasal verb",
+        "definition": "to send a copy of an email to another person",
+        "translation": "poner en copia",
+        "example": "Please copy me in on your reply."
+      },
+      {
+        "text": "risk assessment",
+        "type": "collocation",
+        "definition": "an official check of the possible dangers of an activity",
+        "translation": "evaluación de riesgos",
+        "example": "We need a risk assessment before the school trip."
+      },
+      {
+        "text": "arms folded",
+        "type": "collocation",
+        "definition": "with your arms crossed over your chest",
+        "translation": "de brazos cruzados",
+        "example": "He stood by the door with his arms folded."
+      },
+      {
+        "text": "three points of contact",
+        "type": "collocation",
+        "definition": "a climbing rule: always have two hands and a foot, or two feet and a hand, holding on",
+        "translation": "tres puntos de apoyo",
+        "example": "Keep three points of contact on the ladder."
+      },
+      {
+        "text": "went red",
+        "type": "idiom",
+        "definition": "to blush because you are embarrassed",
+        "translation": "ponerse rojo",
+        "example": "He went red when she said his name."
+      },
+      {
+        "text": "take it any further",
+        "type": "idiom",
+        "definition": "to continue with a complaint or legal action",
+        "translation": "llevarlo más lejos, seguir adelante (con una queja)",
+        "example": "They apologised, so I decided not to take it any further."
+      },
+      {
+        "text": "lost interest",
+        "type": "collocation",
+        "definition": "stopped being interested",
+        "translation": "perder el interés",
+        "example": "The kids lost interest after ten minutes."
+      }
     ],
     "questions": [
       {
         "prompt": "Why did Jess leave her old school?",
-        "options": ["She was exhausted by tests, data and paperwork.", "She didn’t like the children any more.", "She was dismissed after an inspection."],
+        "options": [
+          "She was exhausted by tests, data and paperwork.",
+          "She didn’t like the children any more.",
+          "She was dismissed after an inspection."
+        ],
         "answer": 0,
-        "explanation": "Seguía queriendo a los niños; lo que no soportaba eran los exámenes, datos y formularios."
+        "explanation": "She still loved the children; what she could not stand were the tests, data and forms."
       },
       {
         "prompt": "How did Jess finally connect with Leo?",
-        "options": ["She ordered him to help with the fire.", "She made him join the dam building.", "He corrected her while she was trying to light the fire."],
+        "options": [
+          "She ordered him to help with the fire.",
+          "She made him join the dam building.",
+          "He corrected her while she was trying to light the fire."
+        ],
         "answer": 2,
-        "explanation": "«You’re doing it wrong»: él se acercó por iniciativa propia para enseñarle."
+        "explanation": "“You’re doing it wrong”: he came over on his own initiative to show her."
       },
       {
         "prompt": "How did Bridget respond to the complaint?",
-        "options": ["She apologised and banned tree climbing.", "She invited the mother to see the rules and watch Leo climb.", "She ignored the email."],
+        "options": [
+          "She apologised and banned tree climbing.",
+          "She invited the mother to see the rules and watch Leo climb.",
+          "She ignored the email."
+        ],
         "answer": 1,
-        "explanation": "La invitó a pasar un día, le enseñó la evaluación de riesgos y le pidió a Leo que trepara."
+        "explanation": "She invited his mother to spend a day, showed her the risk assessment and asked Leo to climb."
       }
     ],
-    "reflection": "«You cannot make a child trust you. You can only make it safe for them to try.» ¿Recuerdas a alguien que te dejó intentarlo en vez de obligarte?"
+    "reflection": "“You cannot make a child trust you. You can only make it safe for them to try.” Do you remember someone who let you try instead of forcing you?"
   }
 ]

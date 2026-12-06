@@ -3,9 +3,11 @@
     "id": "s-the-clause",
     "title": "The clause nobody read",
     "level": "C1",
-    "theme": "Derecho y valentía",
-    "summary": "La noche antes de una gran firma, una abogada júnior descubre un error que nadie quiere oír.",
-    "cover": { "scene": "desk" },
+    "theme": "Law and courage",
+    "summary": "The night before a big signing, a junior lawyer finds a mistake nobody wants to hear about.",
+    "cover": {
+      "scene": "desk"
+    },
     "paragraphs": [
       "At eleven forty-three on the night before the signing, Hannah Okafor found the mistake, and her first feeling was not triumph but a kind of nausea. She was in her second year at Calloway Price, a firm that liked to describe itself as ‘mid-sized but ambitious’, and she had been on the Harrington deal for four months. The deal was simple enough in outline: a family-owned packaging company in the Midlands was being sold to a private equity fund for a little under ninety million pounds. Calloway Price acted for the sellers. The signing was at ten the next morning, in the fund’s offices in Mayfair, and the champagne, she happened to know, had already been ordered.",
       "Her job that night was the kind of job that second-year associates are given precisely because nobody else wants it. She was proofreading the final version of the share purchase agreement against the previous draft, line by line, to make sure that every change the two sides had agreed was in, and that nothing else had crept in alongside it. It was dull, mechanical work, and she had been doing it for six hours, and somewhere around page ninety-four her eyes had started to slide over the text without really reading it. Which was, she thought afterwards, exactly why she had almost missed it.",
@@ -29,35 +31,148 @@
       "Hannah still proofreads her own documents, even now, when she is senior enough to give that work to someone else. She tells the trainees it is because she does not trust anyone else to do it properly, which is partly true. The rest of the truth is harder to explain. It is something to do with that moment at midnight, alone in an empty office with the vacuum cleaner rising and falling down the corridor, when she understood that the most important decisions in a career are rarely made in meetings. They are made by tired people, late at night, when nobody is watching, and when the easy thing and the right thing have quietly come apart."
     ],
     "expressions": [
-      { "text": "share purchase agreement", "type": "legal", "definition": "the main contract in which a buyer agrees to buy the shares of a company", "translation": "contrato de compraventa de acciones/participaciones (SPA)", "example": "The share purchase agreement contains extensive warranties." },
-      { "text": "crept in", "type": "phrasal verb", "definition": "to enter gradually or without being noticed", "translation": "colarse, introducirse sin que se note", "example": "A few errors have crept into the final draft." },
-      { "text": "Leakage", "type": "legal", "definition": "in a locked-box deal, value transferred out of the target to the sellers after the price is fixed", "translation": "fuga de valor (leakage) en una operación de 'locked box'", "example": "The sellers indemnified the buyer for any leakage." },
-      { "text": "pound for pound", "type": "idiom", "definition": "in exactly the same amount; on a one-for-one basis", "translation": "libra por libra, en la misma cuantía", "example": "Any loss will be reimbursed pound for pound." },
-      { "text": "mark-up", "type": "legal", "definition": "a version of a document showing the changes one party proposes", "translation": "versión con cambios marcados, comentarios al borrador", "example": "We received their mark-up of the term sheet this morning." },
-      { "text": "covering email", "type": "collocation", "definition": "an email that accompanies and explains attached documents", "translation": "correo de acompañamiento", "example": "Please summarise the main changes in the covering email." },
-      { "text": "make partner", "type": "collocation", "definition": "to be promoted to partner in a professional firm", "translation": "llegar a socio", "example": "Few associates make partner before forty." },
-      { "text": "waved through", "type": "phrasal verb", "definition": "to approve something quickly without checking it properly", "translation": "dar el visto bueno sin examinarlo", "example": "The amendment was waved through by the board." },
-      { "text": "in the abstract", "type": "idiom", "definition": "in general terms, without reference to a specific situation", "translation": "en abstracto", "example": "It's easy to talk about ethics in the abstract." },
-      { "text": "flag", "type": "word", "definition": "to draw attention to a possible problem", "translation": "señalar, advertir de", "example": "I just wanted to flag a possible conflict of interest." },
-      { "text": "make excuses", "type": "collocation", "definition": "to give reasons to justify a mistake or failure", "translation": "poner excusas", "example": "Don't make excuses; just fix the error." },
-      { "text": "prompt attention", "type": "collocation", "definition": "quick action in response to a request", "translation": "pronta atención, rápida respuesta", "example": "Thank you for your prompt attention to this matter." },
-      { "text": "stopped by", "type": "phrasal verb", "definition": "to make a short visit somewhere", "translation": "pasar por (un sitio)", "example": "The partner stopped by to wish us luck." },
-      { "text": "come apart", "type": "phrasal verb", "definition": "to separate or break into pieces", "translation": "separarse, desunirse", "example": "Their partnership came apart after the dispute." }
+      {
+        "text": "share purchase agreement",
+        "type": "legal",
+        "definition": "the main contract in which a buyer agrees to buy the shares of a company",
+        "translation": "contrato de compraventa de acciones/participaciones (SPA)",
+        "example": "The share purchase agreement contains extensive warranties."
+      },
+      {
+        "text": "crept in",
+        "type": "phrasal verb",
+        "definition": "to enter gradually or without being noticed",
+        "translation": "colarse, introducirse sin que se note",
+        "example": "A few errors have crept into the final draft."
+      },
+      {
+        "text": "Leakage",
+        "type": "legal",
+        "definition": "in a locked-box deal, value transferred out of the target to the sellers after the price is fixed",
+        "translation": "fuga de valor (leakage) en una operación de 'locked box'",
+        "example": "The sellers indemnified the buyer for any leakage."
+      },
+      {
+        "text": "pound for pound",
+        "type": "idiom",
+        "definition": "in exactly the same amount; on a one-for-one basis",
+        "translation": "libra por libra, en la misma cuantía",
+        "example": "Any loss will be reimbursed pound for pound."
+      },
+      {
+        "text": "mark-up",
+        "type": "legal",
+        "definition": "a version of a document showing the changes one party proposes",
+        "translation": "versión con cambios marcados, comentarios al borrador",
+        "example": "We received their mark-up of the term sheet this morning."
+      },
+      {
+        "text": "covering email",
+        "type": "collocation",
+        "definition": "an email that accompanies and explains attached documents",
+        "translation": "correo de acompañamiento",
+        "example": "Please summarise the main changes in the covering email."
+      },
+      {
+        "text": "make partner",
+        "type": "collocation",
+        "definition": "to be promoted to partner in a professional firm",
+        "translation": "llegar a socio",
+        "example": "Few associates make partner before forty."
+      },
+      {
+        "text": "waved through",
+        "type": "phrasal verb",
+        "definition": "to approve something quickly without checking it properly",
+        "translation": "dar el visto bueno sin examinarlo",
+        "example": "The amendment was waved through by the board."
+      },
+      {
+        "text": "in the abstract",
+        "type": "idiom",
+        "definition": "in general terms, without reference to a specific situation",
+        "translation": "en abstracto",
+        "example": "It's easy to talk about ethics in the abstract."
+      },
+      {
+        "text": "flag",
+        "type": "word",
+        "definition": "to draw attention to a possible problem",
+        "translation": "señalar, advertir de",
+        "example": "I just wanted to flag a possible conflict of interest."
+      },
+      {
+        "text": "make excuses",
+        "type": "collocation",
+        "definition": "to give reasons to justify a mistake or failure",
+        "translation": "poner excusas",
+        "example": "Don't make excuses; just fix the error."
+      },
+      {
+        "text": "prompt attention",
+        "type": "collocation",
+        "definition": "quick action in response to a request",
+        "translation": "pronta atención, rápida respuesta",
+        "example": "Thank you for your prompt attention to this matter."
+      },
+      {
+        "text": "stopped by",
+        "type": "phrasal verb",
+        "definition": "to make a short visit somewhere",
+        "translation": "pasar por (un sitio)",
+        "example": "The partner stopped by to wish us luck."
+      },
+      {
+        "text": "come apart",
+        "type": "phrasal verb",
+        "definition": "to separate or break into pieces",
+        "translation": "separarse, desunirse",
+        "example": "Their partnership came apart after the dispute."
+      }
     ],
     "questions": [
-      { "prompt": "What was the effect of the change Hannah found?", "options": ["The sellers would have to repay about two million pounds.", "The signing would have to be delayed.", "The managers would lose their bonuses."], "answer": 0, "explanation": "Al eliminar los bonus de la lista de 'leakage' permitida, los vendedores tendrían que devolver unos dos millones." },
-      { "prompt": "Why did Hannah decide not to correct the clause quietly herself?", "options": ["She was afraid Richard would find out.", "It would be dishonest and could ruin her career.", "The partner had told her never to change documents."], "answer": 1, "explanation": "Cambiar un documento acordado sin avisar sería el mismo truco a la inversa y podría acabar con su carrera." },
-      { "prompt": "What does Richard admit to Hannah in the lift?", "options": ["That he had seen the change but ignored it.", "That his first reaction was to check if others knew.", "That he resented her for finding the mistake."], "answer": 1, "explanation": "Lo peor fue que su primer instinto fue averiguar si alguien más lo sabía." }
+      {
+        "prompt": "What was the effect of the change Hannah found?",
+        "options": [
+          "The sellers would have to repay about two million pounds.",
+          "The signing would have to be delayed.",
+          "The managers would lose their bonuses."
+        ],
+        "answer": 0,
+        "explanation": "By removing the bonuses from the list of permitted leakage, the sellers would have to pay back about two million."
+      },
+      {
+        "prompt": "Why did Hannah decide not to correct the clause quietly herself?",
+        "options": [
+          "She was afraid Richard would find out.",
+          "It would be dishonest and could ruin her career.",
+          "The partner had told her never to change documents."
+        ],
+        "answer": 1,
+        "explanation": "Changing an agreed document without telling anyone would be the same trick in reverse and could end her career."
+      },
+      {
+        "prompt": "What does Richard admit to Hannah in the lift?",
+        "options": [
+          "That he had seen the change but ignored it.",
+          "That his first reaction was to check if others knew.",
+          "That he resented her for finding the mistake."
+        ],
+        "answer": 1,
+        "explanation": "The worst part was that her first instinct was to find out whether anyone else knew."
+      }
     ],
-    "reflection": "Las decisiones importantes, dice la historia, se toman de noche y sin testigos. ¿Qué harías tú si nadie fuera a enterarse nunca?"
+    "reflection": "Important decisions, the story says, are made at night with no witnesses. What would you do if nobody would ever find out?"
   },
   {
     "id": "s-second-hand",
     "title": "Second-hand",
     "level": "B2",
-    "theme": "Soledad y amabilidad",
-    "summary": "Un anciano visita cada jueves una librería de viejo sin comprar nunca nada.",
-    "cover": { "scene": "city" },
+    "theme": "Loneliness and kindness",
+    "summary": "An old man visits a second-hand bookshop every Thursday and never buys anything.",
+    "cover": {
+      "scene": "city"
+    },
     "paragraphs": [
       "The old man came into the shop every Thursday at half past three, and he never bought anything. Priya had noticed him in her first month, when the bookshop was still new to her and every customer was a small event. He was tall and thin, with a grey wool coat that was too warm for most of the year and a flat cap that he took off as he came through the door, as if he were entering a church. He would nod to her, say ‘Good afternoon’ in a careful, old-fashioned voice, and then walk slowly to the back of the shop, to the poetry section, where he would stay for exactly an hour.",
       "She had taken over the shop the previous spring from her uncle, who had run it for thirty years and had finally admitted that his knees could no longer manage the stairs to the basement. Everyone had told her she was mad. Nobody bought second-hand books any more, they said. People read on their phones. The rent was going up. The street was full of coffee chains and phone shops, and a dusty little bookshop with a hand-painted sign was, as her brother put it, ‘a museum with a till’. She had taken it anyway, partly because she loved it, and partly because she had spent eight years working in insurance and could no longer remember why.",
@@ -82,33 +197,134 @@
       "The shop is still open. The chair is still at the back, in the poetry section. Arthur still comes in on Thursdays, though now he sits down and reads, and sometimes, when the shop is quiet, he reads aloud, and Priya leaves the till and goes to listen."
     ],
     "expressions": [
-      { "text": "taken over", "type": "phrasal verb", "definition": "to take control of a business or responsibility from someone", "translation": "hacerse cargo de, coger (un negocio)", "example": "She took over the family firm at twenty-five." },
-      { "text": "browser", "type": "word", "definition": "someone who looks at goods in a shop without intending to buy", "translation": "persona que mira sin comprar", "example": "Most of the visitors were browsers, not buyers." },
-      { "text": "get to you", "type": "phrasal verb", "definition": "to upset or annoy you", "translation": "afectarte, sacarte de quicio", "example": "Don't let the criticism get to you." },
-      { "text": "raise his hopes", "type": "collocation", "definition": "to make someone think that something good may happen", "translation": "darle esperanzas", "example": "I don't want to raise your hopes, but there may be a solution." },
-      { "text": "struggling", "type": "word", "definition": "having serious difficulties, especially financial ones", "translation": "con dificultades, pasándolo mal", "example": "Many small businesses are struggling this year." },
-      { "text": "go through", "type": "phrasal verb", "definition": "to examine something carefully, one item at a time", "translation": "revisar, repasar", "example": "We need to go through the documents before Friday." },
-      { "text": "for the lot", "type": "idiom", "definition": "for everything together, as one group", "translation": "por todo el lote", "example": "He offered fifty pounds for the lot." },
-      { "text": "found its way back", "type": "collocation", "definition": "to return to a place, often by chance or after a long time", "translation": "encontrar el camino de vuelta, volver", "example": "The stolen painting eventually found its way back to the museum." },
-      { "text": "recovered", "type": "false friend", "definition": "to become calm or well again after a shock or illness", "translation": "reponerse, recuperarse (no 'recobrar un objeto' en este sentido)", "example": "It took her a few minutes to recover from the news." },
-      { "text": "solicitors", "type": "legal", "definition": "in England, lawyers who advise clients and prepare legal documents", "translation": "abogados (solicitors, en Inglaterra)", "example": "Please contact my solicitors about the lease." },
-      { "text": "on condition that", "type": "collocation", "definition": "only if a particular thing is done", "translation": "con la condición de que", "example": "The loan was approved on condition that it is repaid within a year." },
-      { "text": "running costs", "type": "collocation", "definition": "the money needed to operate a business, vehicle, etc.", "translation": "gastos de funcionamiento", "example": "Energy prices have pushed up our running costs." }
+      {
+        "text": "taken over",
+        "type": "phrasal verb",
+        "definition": "to take control of a business or responsibility from someone",
+        "translation": "hacerse cargo de, coger (un negocio)",
+        "example": "She took over the family firm at twenty-five."
+      },
+      {
+        "text": "browser",
+        "type": "word",
+        "definition": "someone who looks at goods in a shop without intending to buy",
+        "translation": "persona que mira sin comprar",
+        "example": "Most of the visitors were browsers, not buyers."
+      },
+      {
+        "text": "get to you",
+        "type": "phrasal verb",
+        "definition": "to upset or annoy you",
+        "translation": "afectarte, sacarte de quicio",
+        "example": "Don't let the criticism get to you."
+      },
+      {
+        "text": "raise his hopes",
+        "type": "collocation",
+        "definition": "to make someone think that something good may happen",
+        "translation": "darle esperanzas",
+        "example": "I don't want to raise your hopes, but there may be a solution."
+      },
+      {
+        "text": "struggling",
+        "type": "word",
+        "definition": "having serious difficulties, especially financial ones",
+        "translation": "con dificultades, pasándolo mal",
+        "example": "Many small businesses are struggling this year."
+      },
+      {
+        "text": "go through",
+        "type": "phrasal verb",
+        "definition": "to examine something carefully, one item at a time",
+        "translation": "revisar, repasar",
+        "example": "We need to go through the documents before Friday."
+      },
+      {
+        "text": "for the lot",
+        "type": "idiom",
+        "definition": "for everything together, as one group",
+        "translation": "por todo el lote",
+        "example": "He offered fifty pounds for the lot."
+      },
+      {
+        "text": "found its way back",
+        "type": "collocation",
+        "definition": "to return to a place, often by chance or after a long time",
+        "translation": "encontrar el camino de vuelta, volver",
+        "example": "The stolen painting eventually found its way back to the museum."
+      },
+      {
+        "text": "recovered",
+        "type": "false friend",
+        "definition": "to become calm or well again after a shock or illness",
+        "translation": "reponerse, recuperarse (no 'recobrar un objeto' en este sentido)",
+        "example": "It took her a few minutes to recover from the news."
+      },
+      {
+        "text": "solicitors",
+        "type": "legal",
+        "definition": "in England, lawyers who advise clients and prepare legal documents",
+        "translation": "abogados (solicitors, en Inglaterra)",
+        "example": "Please contact my solicitors about the lease."
+      },
+      {
+        "text": "on condition that",
+        "type": "collocation",
+        "definition": "only if a particular thing is done",
+        "translation": "con la condición de que",
+        "example": "The loan was approved on condition that it is repaid within a year."
+      },
+      {
+        "text": "running costs",
+        "type": "collocation",
+        "definition": "the money needed to operate a business, vehicle, etc.",
+        "translation": "gastos de funcionamiento",
+        "example": "Energy prices have pushed up our running costs."
+      }
     ],
     "questions": [
-      { "prompt": "Why had Arthur been visiting the shop every week?", "options": ["He was looking for a particular book.", "He wanted to buy the shop.", "He was a friend of Priya's brother."], "answer": 0, "explanation": "Llevaba once años buscando el libro de poemas de su mujer." },
-      { "prompt": "Why didn't Priya tell Arthur she was searching for the book?", "options": ["She wanted to sell it to him.", "She didn't want to give him false hope.", "She thought he would be angry."], "answer": 1, "explanation": "No quería darle esperanzas («raise his hopes»)." },
-      { "prompt": "What condition did Arthur attach to his gift?", "options": ["That Priya sell more poetry.", "That the chair at the back stay available for customers.", "That the shop stay open for at least ten years."], "answer": 1, "explanation": "Que siguiera siendo una librería y que la silla del fondo estuviera siempre disponible." }
+      {
+        "prompt": "Why had Arthur been visiting the shop every week?",
+        "options": [
+          "He was looking for a particular book.",
+          "He wanted to buy the shop.",
+          "He was a friend of Priya's brother."
+        ],
+        "answer": 0,
+        "explanation": "He had spent eleven years looking for his wife's book of poems."
+      },
+      {
+        "prompt": "Why didn't Priya tell Arthur she was searching for the book?",
+        "options": [
+          "She wanted to sell it to him.",
+          "She didn't want to give him false hope.",
+          "She thought he would be angry."
+        ],
+        "answer": 1,
+        "explanation": "She did not want to “raise his hopes”."
+      },
+      {
+        "prompt": "What condition did Arthur attach to his gift?",
+        "options": [
+          "That Priya sell more poetry.",
+          "That the chair at the back stay available for customers.",
+          "That the shop stay open for at least ten years."
+        ],
+        "answer": 1,
+        "explanation": "That it should stay a bookshop and that the chair at the back should always be free."
+      }
     ],
-    "reflection": "¿Qué gesto pequeño ha tenido alguien contigo que acabó siendo muy grande?"
+    "reflection": "What small gesture has someone made for you that turned out to be very big?"
   },
   {
     "id": "s-last-train",
     "title": "The last train from Ventimiglia",
     "level": "C2",
-    "theme": "Fronteras y pertenencia",
-    "summary": "En un tren nocturno, una traductora jubilada y un joven sin papeles comparten un trayecto y una mentira.",
-    "cover": { "scene": "train" },
+    "theme": "Borders and belonging",
+    "summary": "On a night train, a retired translator and an undocumented young man share a journey and a lie.",
+    "cover": {
+      "scene": "train"
+    },
     "paragraphs": [
       "The train was late, which in Ventimiglia surprised nobody, and by the time it finally drew in, a little after eleven, the platform had filled with the particular kind of people who travel at that hour: a group of teenagers returning from a concert in Nice, still loud and sweating; two nuns with a cool box; a man in a suit who had clearly missed something earlier and was furious about it; and, at the far end of the platform, where the lights did not quite reach, a scattering of young men with rucksacks who did not look at anyone and whom nobody looked at either.",
       "Elena Vasari had been a translator for forty-one years, and in that time she had developed what her late husband used to call her ‘invisible ear’—the ability to follow three conversations at once in four languages while appearing to read a novel. She was seventy-three now and retired, more or less, and she was travelling back to Genoa after a week with her sister in Menton, a week that had consisted largely of being told what she was doing wrong with her life. She was tired and slightly cross, and she wanted nothing more than a seat by the window and the dark sliding past.",
@@ -139,26 +355,137 @@
       "And yet, walking home through the empty streets of the old town, she felt something she had not felt in years, and it took her almost until her own front door to recognise it. It was not pride, exactly, and it was certainly not certainty. It was the feeling, after a lifetime of carrying other people’s words faithfully from one side of a room to the other, of having finally said something of her own."
     ],
     "expressions": [
-      { "text": "drew in", "type": "phrasal verb", "definition": "(of a train) to arrive at a station", "translation": "entrar (en la estación), llegar", "example": "The train drew in twenty minutes late." },
-      { "text": "more or less", "type": "idiom", "definition": "approximately; almost", "translation": "más o menos", "example": "The negotiations are more or less finished." },
-      { "text": "gave up", "type": "phrasal verb", "definition": "to stop trying to do something", "translation": "rendirse, dejarlo", "example": "He gave up trying to persuade them." },
-      { "text": "work their way", "type": "collocation", "definition": "to move gradually through a place or a task", "translation": "ir avanzando poco a poco", "example": "The auditors worked their way through every invoice." },
-      { "text": "asylum hearings", "type": "legal", "definition": "official hearings where a claim for protection as a refugee is examined", "translation": "audiencias/vistas de asilo", "example": "Interpreters are essential at asylum hearings." },
-      { "text": "worried sick", "type": "idiom", "definition": "extremely worried", "translation": "muerto de preocupación", "example": "Her parents were worried sick when she didn't call." },
-      { "text": "every ounce", "type": "idiom", "definition": "all of a quality that someone has", "translation": "hasta la última gota de, con todas sus fuerzas", "example": "It took every ounce of patience I had." },
-      { "text": "catching on", "type": "phrasal verb", "definition": "to begin to understand a situation", "translation": "darse cuenta, pillarlo", "example": "It took the jury a while to catch on." },
-      { "text": "rummaging", "type": "word", "definition": "searching for something by moving things around carelessly", "translation": "rebuscar, revolver", "example": "She was rummaging in her drawer for a pen." },
-      { "text": "sullen", "type": "word", "definition": "bad-tempered and unwilling to talk or smile", "translation": "hosco, malhumorado", "example": "The witness gave sullen one-word answers." },
-      { "text": "more trouble than it is worth", "type": "idiom", "definition": "causing so many problems that it is not worth doing", "translation": "dar más problemas de lo que vale la pena", "example": "Suing them would be more trouble than it's worth." },
-      { "text": "scrupulously", "type": "word", "definition": "in an extremely careful, exact and honest way", "translation": "escrupulosamente", "example": "The firm is scrupulously fair in its billing." },
-      { "text": "press him", "type": "collocation", "definition": "to try hard to make someone tell you something", "translation": "insistirle, presionarle", "example": "When I pressed him, he admitted the mistake." },
-      { "text": "concluding a treaty", "type": "legal", "definition": "formally agreeing and signing an international agreement", "translation": "concluir/celebrar un tratado", "example": "The two states concluded a treaty on fishing rights." }
+      {
+        "text": "drew in",
+        "type": "phrasal verb",
+        "definition": "(of a train) to arrive at a station",
+        "translation": "entrar (en la estación), llegar",
+        "example": "The train drew in twenty minutes late."
+      },
+      {
+        "text": "more or less",
+        "type": "idiom",
+        "definition": "approximately; almost",
+        "translation": "más o menos",
+        "example": "The negotiations are more or less finished."
+      },
+      {
+        "text": "gave up",
+        "type": "phrasal verb",
+        "definition": "to stop trying to do something",
+        "translation": "rendirse, dejarlo",
+        "example": "He gave up trying to persuade them."
+      },
+      {
+        "text": "work their way",
+        "type": "collocation",
+        "definition": "to move gradually through a place or a task",
+        "translation": "ir avanzando poco a poco",
+        "example": "The auditors worked their way through every invoice."
+      },
+      {
+        "text": "asylum hearings",
+        "type": "legal",
+        "definition": "official hearings where a claim for protection as a refugee is examined",
+        "translation": "audiencias/vistas de asilo",
+        "example": "Interpreters are essential at asylum hearings."
+      },
+      {
+        "text": "worried sick",
+        "type": "idiom",
+        "definition": "extremely worried",
+        "translation": "muerto de preocupación",
+        "example": "Her parents were worried sick when she didn't call."
+      },
+      {
+        "text": "every ounce",
+        "type": "idiom",
+        "definition": "all of a quality that someone has",
+        "translation": "hasta la última gota de, con todas sus fuerzas",
+        "example": "It took every ounce of patience I had."
+      },
+      {
+        "text": "catching on",
+        "type": "phrasal verb",
+        "definition": "to begin to understand a situation",
+        "translation": "darse cuenta, pillarlo",
+        "example": "It took the jury a while to catch on."
+      },
+      {
+        "text": "rummaging",
+        "type": "word",
+        "definition": "searching for something by moving things around carelessly",
+        "translation": "rebuscar, revolver",
+        "example": "She was rummaging in her drawer for a pen."
+      },
+      {
+        "text": "sullen",
+        "type": "word",
+        "definition": "bad-tempered and unwilling to talk or smile",
+        "translation": "hosco, malhumorado",
+        "example": "The witness gave sullen one-word answers."
+      },
+      {
+        "text": "more trouble than it is worth",
+        "type": "idiom",
+        "definition": "causing so many problems that it is not worth doing",
+        "translation": "dar más problemas de lo que vale la pena",
+        "example": "Suing them would be more trouble than it's worth."
+      },
+      {
+        "text": "scrupulously",
+        "type": "word",
+        "definition": "in an extremely careful, exact and honest way",
+        "translation": "escrupulosamente",
+        "example": "The firm is scrupulously fair in its billing."
+      },
+      {
+        "text": "press him",
+        "type": "collocation",
+        "definition": "to try hard to make someone tell you something",
+        "translation": "insistirle, presionarle",
+        "example": "When I pressed him, he admitted the mistake."
+      },
+      {
+        "text": "concluding a treaty",
+        "type": "legal",
+        "definition": "formally agreeing and signing an international agreement",
+        "translation": "concluir/celebrar un tratado",
+        "example": "The two states concluded a treaty on fishing rights."
+      }
     ],
     "questions": [
-      { "prompt": "How did Elena know the young man was afraid of the police?", "options": ["He told her so in French.", "She noticed small changes in his body.", "He tried to leave the carriage."], "answer": 1, "explanation": "Notó que se le tensaron los hombros y cerró los ojos en el reflejo." },
-      { "prompt": "Why did the officer finally move on?", "options": ["Elena showed him valid documents for both of them.", "Questioning them further seemed not worth the trouble.", "Ibrahima convinced him in Italian."], "answer": 1, "explanation": "Se encogió de hombros en el momento en que la decisión «se vuelve más problemática de lo que vale»." },
-      { "prompt": "What did Elena feel as she walked home?", "options": ["Certainty that she had saved Ibrahima.", "Regret for acting illegally.", "That she had finally said something of her own."], "answer": 2, "explanation": "Tras una vida trasladando las palabras de otros, sintió que por fin había dicho algo propio." }
+      {
+        "prompt": "How did Elena know the young man was afraid of the police?",
+        "options": [
+          "He told her so in French.",
+          "She noticed small changes in his body.",
+          "He tried to leave the carriage."
+        ],
+        "answer": 1,
+        "explanation": "She noticed his shoulders tense and saw him close his eyes in the reflection."
+      },
+      {
+        "prompt": "Why did the officer finally move on?",
+        "options": [
+          "Elena showed him valid documents for both of them.",
+          "Questioning them further seemed not worth the trouble.",
+          "Ibrahima convinced him in Italian."
+        ],
+        "answer": 1,
+        "explanation": "He shrugged at the point where the decision “becomes more trouble than it is worth”."
+      },
+      {
+        "prompt": "What did Elena feel as she walked home?",
+        "options": [
+          "Certainty that she had saved Ibrahima.",
+          "Regret for acting illegally.",
+          "That she had finally said something of her own."
+        ],
+        "answer": 2,
+        "explanation": "After a lifetime of carrying other people's words, she felt she had finally said something of her own."
+      }
     ],
-    "reflection": "Elena pasó cuarenta años siendo neutral por profesión. ¿Cuándo crees que la neutralidad deja de ser una virtud?"
+    "reflection": "Elena spent forty years being neutral for a living. When do you think neutrality stops being a virtue?"
   }
 ]

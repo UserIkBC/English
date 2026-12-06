@@ -3,9 +3,11 @@
     "id": "s-negotiators-daughter",
     "title": "The negotiator’s daughter",
     "level": "C1",
-    "theme": "Negociar y escuchar",
-    "summary": "Una adolescente descubre que su padre, famoso negociador, gana porque escucha más de lo que habla.",
-    "cover": { "scene": "garden" },
+    "theme": "Negotiating and listening",
+    "summary": "A teenager discovers that her father, a famous negotiator, wins because he listens more than he talks.",
+    "cover": {
+      "scene": "garden"
+    },
     "paragraphs": [
       "Everyone said that Lucy’s father was the best negotiator in London, and for most of her childhood Lucy assumed this meant he was very good at arguing. It seemed the obvious conclusion. He was a lawyer who did deals—enormous deals, the kind that appeared in the business pages of newspapers with numbers ending in ‘billion’—and he was always on the phone, and when he came home late, as he usually did, he would sometimes say things like ‘They folded at two in the morning’ or ‘We got everything we wanted on the warranties,’ in a tone of quiet satisfaction that suggested a battle had been won. So Lucy imagined him in a room full of men in suits, banging the table and talking faster and louder than everyone else until they gave in.",
       "She was fifteen before she discovered how wrong she had been, and it happened because of a goat.",
@@ -37,34 +39,141 @@
       "Lucy is twenty-six now, and she is a mediator, which surprises nobody who knew her as a teenager except Lucy herself. She works mostly on commercial disputes—companies that have fallen out with their suppliers, partners who can no longer stand to be in the same room. The sums involved are sometimes very large. But when people ask her how she got into it, she does not talk about law school or her father’s career. She tells them about a goat called Gloria, and an hour in which a famous negotiator said almost nothing at all, and the moment when she understood that the most powerful thing you can do in a difficult conversation is not to speak, but to be genuinely, patiently curious about the person on the other side."
     ],
     "expressions": [
-      { "text": "folded", "type": "word", "definition": "(of a person in a negotiation) to give up and accept the other side's terms", "translation": "ceder, rendirse (en una negociación)", "example": "The other side folded after midnight." },
-      { "text": "warranties", "type": "legal", "definition": "contractual statements by a seller about the state of a business, giving a claim if untrue", "translation": "manifestaciones y garantías (warranties)", "example": "The warranties survive completion for two years." },
-      { "text": "broken down", "type": "phrasal verb", "definition": "(of a relationship or talks) to fail completely", "translation": "romperse, fracasar", "example": "Talks broke down over the price." },
-      { "text": "sort it out", "type": "phrasal verb", "definition": "to deal with a problem successfully", "translation": "solucionarlo, arreglarlo", "example": "Leave it with me and I'll sort it out." },
-      { "text": "in action", "type": "idiom", "definition": "while doing the thing they are known for", "translation": "en acción", "example": "I'd love to see her in action in court." },
-      { "text": "sit up", "type": "phrasal verb", "definition": "to suddenly start paying attention", "translation": "prestar atención de repente, espabilarse", "example": "The investors sat up when they saw the figures." },
-      { "text": "cope", "type": "word", "definition": "to deal successfully with a difficult situation", "translation": "arreglárselas, poder con algo", "example": "The team couldn't cope with the extra work." },
-      { "text": "left over", "type": "phrasal verb", "definition": "remaining after the rest has been used", "translation": "sobrante, que sobró", "example": "There's some budget left over for training." },
-      { "text": "put it", "type": "collocation", "definition": "to express something in words", "translation": "expresarlo, decirlo", "example": "How can I put this politely?" },
-      { "text": "on the table", "type": "idiom", "definition": "being discussed or offered in a negotiation", "translation": "sobre la mesa", "example": "Their offer is still on the table." },
-      { "text": "walk away", "type": "phrasal verb", "definition": "to leave a situation, often a negotiation, with a particular result", "translation": "salir (de una negociación), irse", "example": "We were prepared to walk away from the deal." },
-      { "text": "fallen out with", "type": "phrasal verb", "definition": "to have an argument and stop being friendly with someone", "translation": "enemistarse con, pelearse con", "example": "He fell out with his co-founder over strategy." },
-      { "text": "commercial disputes", "type": "legal", "definition": "legal conflicts between businesses", "translation": "litigios/conflictos mercantiles", "example": "She specialises in commercial disputes and arbitration." }
+      {
+        "text": "folded",
+        "type": "word",
+        "definition": "(of a person in a negotiation) to give up and accept the other side's terms",
+        "translation": "ceder, rendirse (en una negociación)",
+        "example": "The other side folded after midnight."
+      },
+      {
+        "text": "warranties",
+        "type": "legal",
+        "definition": "contractual statements by a seller about the state of a business, giving a claim if untrue",
+        "translation": "manifestaciones y garantías (warranties)",
+        "example": "The warranties survive completion for two years."
+      },
+      {
+        "text": "broken down",
+        "type": "phrasal verb",
+        "definition": "(of a relationship or talks) to fail completely",
+        "translation": "romperse, fracasar",
+        "example": "Talks broke down over the price."
+      },
+      {
+        "text": "sort it out",
+        "type": "phrasal verb",
+        "definition": "to deal with a problem successfully",
+        "translation": "solucionarlo, arreglarlo",
+        "example": "Leave it with me and I'll sort it out."
+      },
+      {
+        "text": "in action",
+        "type": "idiom",
+        "definition": "while doing the thing they are known for",
+        "translation": "en acción",
+        "example": "I'd love to see her in action in court."
+      },
+      {
+        "text": "sit up",
+        "type": "phrasal verb",
+        "definition": "to suddenly start paying attention",
+        "translation": "prestar atención de repente, espabilarse",
+        "example": "The investors sat up when they saw the figures."
+      },
+      {
+        "text": "cope",
+        "type": "word",
+        "definition": "to deal successfully with a difficult situation",
+        "translation": "arreglárselas, poder con algo",
+        "example": "The team couldn't cope with the extra work."
+      },
+      {
+        "text": "left over",
+        "type": "phrasal verb",
+        "definition": "remaining after the rest has been used",
+        "translation": "sobrante, que sobró",
+        "example": "There's some budget left over for training."
+      },
+      {
+        "text": "put it",
+        "type": "collocation",
+        "definition": "to express something in words",
+        "translation": "expresarlo, decirlo",
+        "example": "How can I put this politely?"
+      },
+      {
+        "text": "on the table",
+        "type": "idiom",
+        "definition": "being discussed or offered in a negotiation",
+        "translation": "sobre la mesa",
+        "example": "Their offer is still on the table."
+      },
+      {
+        "text": "walk away",
+        "type": "phrasal verb",
+        "definition": "to leave a situation, often a negotiation, with a particular result",
+        "translation": "salir (de una negociación), irse",
+        "example": "We were prepared to walk away from the deal."
+      },
+      {
+        "text": "fallen out with",
+        "type": "phrasal verb",
+        "definition": "to have an argument and stop being friendly with someone",
+        "translation": "enemistarse con, pelearse con",
+        "example": "He fell out with his co-founder over strategy."
+      },
+      {
+        "text": "commercial disputes",
+        "type": "legal",
+        "definition": "legal conflicts between businesses",
+        "translation": "litigios/conflictos mercantiles",
+        "example": "She specialises in commercial disputes and arbitration."
+      }
     ],
     "questions": [
-      { "prompt": "What did Lucy originally think made her father a good negotiator?", "options": ["Being better at arguing than everyone else.", "Being patient and asking questions.", "Knowing a lot of law."], "answer": 0, "explanation": "Lo imaginaba golpeando la mesa y hablando más rápido y más alto que nadie." },
-      { "prompt": "What was the real problem behind the goat dispute?", "options": ["The hedge belonged to nobody.", "Mrs Adeyemi felt unable to cope and was too proud to say so.", "Lucy's grandmother wanted to buy the goat."], "answer": 1, "explanation": "No podía arreglar la valla ni pagar a alguien y sintió que las notas la acusaban de no poder con todo." },
-      { "prompt": "According to her father, what makes a good deal?", "options": ["Beating the other side clearly.", "Both sides feeling they did well.", "Finishing quickly."], "answer": 1, "explanation": "Los mejores acuerdos son aquellos en que ambas partes salen pensando que les ha ido bien." }
+      {
+        "prompt": "What did Lucy originally think made her father a good negotiator?",
+        "options": [
+          "Being better at arguing than everyone else.",
+          "Being patient and asking questions.",
+          "Knowing a lot of law."
+        ],
+        "answer": 0,
+        "explanation": "She imagined him banging the table and talking faster and louder than anyone."
+      },
+      {
+        "prompt": "What was the real problem behind the goat dispute?",
+        "options": [
+          "The hedge belonged to nobody.",
+          "Mrs Adeyemi felt unable to cope and was too proud to say so.",
+          "Lucy's grandmother wanted to buy the goat."
+        ],
+        "answer": 1,
+        "explanation": "She could neither fix the fence nor pay someone to do it, and she felt the notes accused her of not coping."
+      },
+      {
+        "prompt": "According to her father, what makes a good deal?",
+        "options": [
+          "Beating the other side clearly.",
+          "Both sides feeling they did well.",
+          "Finishing quickly."
+        ],
+        "answer": 1,
+        "explanation": "The best deals are the ones where both sides leave thinking they did well."
+      }
     ],
-    "reflection": "Piensa en tu último desacuerdo importante. ¿Qué necesitaba de verdad la otra persona, más allá de lo que pedía?"
+    "reflection": "Think of your last important disagreement. What did the other person really need, beyond what they were asking for?"
   },
   {
     "id": "s-number-nine",
     "title": "The number nine",
     "level": "B2",
-    "theme": "Trabajo invisible",
-    "summary": "Un conductor de autobús conoce a todos sus pasajeros; cuando cancelan la línea, ellos deciden devolverle el favor.",
-    "cover": { "scene": "road" },
+    "theme": "Invisible work",
+    "summary": "A bus driver knows all his passengers; when the route is cancelled, they decide to return the favour.",
+    "cover": {
+      "scene": "road"
+    },
     "paragraphs": [
       "Dennis had been driving the number nine bus for nineteen years, and in that time he had learnt a great deal about the people of Eastfield that they did not know he knew. He knew that the woman who got on at the hospital at seven-fifteen every weekday was a cleaner on the cancer ward, and that her son had just started university, because she had shown him the photograph. He knew that the two teenage boys who sat at the back on Tuesdays and Thursdays were not, as everyone assumed, skipping school, but going to the library on Marsh Road because there was no internet at home. He knew which of the old ladies needed a little more time to get to their seats before he pulled away, and which of them would be offended if he waited.",
       "The number nine was not an important route. It went in a long, slow loop from the bus station, past the hospital, through two estates and a village that had almost become a suburb, and back again, taking just under an hour. It was never full. On a good day, perhaps two hundred people used it. On a bad day, in the rain, Dennis sometimes drove a whole loop with only three or four passengers, and he would talk to them, if they wanted to talk, and leave them alone if they did not.",
@@ -83,34 +192,141 @@
       "He opened the doors. They got on, one by one, and paid their fares, and sat down. Nobody made a speech. Then he checked his mirrors, waited until the last old lady had reached her seat, and pulled away from the kerb, exactly on time."
     ],
     "expressions": [
-      { "text": "pulled away", "type": "phrasal verb", "definition": "(of a vehicle) to start moving away from a place", "translation": "arrancar, salir (un vehículo)", "example": "The taxi pulled away before I could get in." },
-      { "text": "set out", "type": "phrasal verb", "definition": "to start doing something with a particular aim", "translation": "proponerse, empezar con la intención de", "example": "She didn't set out to become a manager." },
-      { "text": "closed down", "type": "phrasal verb", "definition": "(of a business) to stop operating permanently", "translation": "cerrar (definitivamente)", "example": "The plant closed down in 2009." },
-      { "text": "get involved", "type": "collocation", "definition": "to take part in or become connected with something", "translation": "implicarse, meterse", "example": "I'd rather not get involved in their dispute." },
-      { "text": "looking at people instead of through them", "type": "idiom", "definition": "really noticing people rather than ignoring them", "translation": "mirar a la gente en vez de ignorarla", "example": "Good managers look at people, not through them." },
-      { "text": "owing to", "type": "collocation", "definition": "because of (formal)", "translation": "debido a", "example": "The hearing was postponed owing to illness." },
-      { "text": "withdrawn", "type": "word", "definition": "(of a service or offer) removed or stopped", "translation": "retirado, suprimido", "example": "The offer was withdrawn before acceptance." },
-      { "text": "half believed", "type": "collocation", "definition": "to partly believe something", "translation": "creer a medias", "example": "I half believed his excuse." },
-      { "text": "set up", "type": "phrasal verb", "definition": "to create or establish something", "translation": "crear, montar", "example": "They set up a subsidiary in Madrid." },
-      { "text": "turned out", "type": "phrasal verb", "definition": "to be discovered to be; to happen in a particular way", "translation": "resultar", "example": "The witness turned out to be lying." },
-      { "text": "ended up", "type": "phrasal verb", "definition": "to finally be in a particular place or situation", "translation": "acabar (en/por)", "example": "We ended up settling out of court." },
-      { "text": "trial period", "type": "collocation", "definition": "a limited time during which something is tested", "translation": "periodo de prueba", "example": "The contract includes a six-month trial period." },
-      { "text": "swapped her shift", "type": "collocation", "definition": "to exchange working hours with a colleague", "translation": "cambiar el turno", "example": "He swapped his shift to attend the wedding." }
+      {
+        "text": "pulled away",
+        "type": "phrasal verb",
+        "definition": "(of a vehicle) to start moving away from a place",
+        "translation": "arrancar, salir (un vehículo)",
+        "example": "The taxi pulled away before I could get in."
+      },
+      {
+        "text": "set out",
+        "type": "phrasal verb",
+        "definition": "to start doing something with a particular aim",
+        "translation": "proponerse, empezar con la intención de",
+        "example": "She didn't set out to become a manager."
+      },
+      {
+        "text": "closed down",
+        "type": "phrasal verb",
+        "definition": "(of a business) to stop operating permanently",
+        "translation": "cerrar (definitivamente)",
+        "example": "The plant closed down in 2009."
+      },
+      {
+        "text": "get involved",
+        "type": "collocation",
+        "definition": "to take part in or become connected with something",
+        "translation": "implicarse, meterse",
+        "example": "I'd rather not get involved in their dispute."
+      },
+      {
+        "text": "looking at people instead of through them",
+        "type": "idiom",
+        "definition": "really noticing people rather than ignoring them",
+        "translation": "mirar a la gente en vez de ignorarla",
+        "example": "Good managers look at people, not through them."
+      },
+      {
+        "text": "owing to",
+        "type": "collocation",
+        "definition": "because of (formal)",
+        "translation": "debido a",
+        "example": "The hearing was postponed owing to illness."
+      },
+      {
+        "text": "withdrawn",
+        "type": "word",
+        "definition": "(of a service or offer) removed or stopped",
+        "translation": "retirado, suprimido",
+        "example": "The offer was withdrawn before acceptance."
+      },
+      {
+        "text": "half believed",
+        "type": "collocation",
+        "definition": "to partly believe something",
+        "translation": "creer a medias",
+        "example": "I half believed his excuse."
+      },
+      {
+        "text": "set up",
+        "type": "phrasal verb",
+        "definition": "to create or establish something",
+        "translation": "crear, montar",
+        "example": "They set up a subsidiary in Madrid."
+      },
+      {
+        "text": "turned out",
+        "type": "phrasal verb",
+        "definition": "to be discovered to be; to happen in a particular way",
+        "translation": "resultar",
+        "example": "The witness turned out to be lying."
+      },
+      {
+        "text": "ended up",
+        "type": "phrasal verb",
+        "definition": "to finally be in a particular place or situation",
+        "translation": "acabar (en/por)",
+        "example": "We ended up settling out of court."
+      },
+      {
+        "text": "trial period",
+        "type": "collocation",
+        "definition": "a limited time during which something is tested",
+        "translation": "periodo de prueba",
+        "example": "The contract includes a six-month trial period."
+      },
+      {
+        "text": "swapped her shift",
+        "type": "collocation",
+        "definition": "to exchange working hours with a colleague",
+        "translation": "cambiar el turno",
+        "example": "He swapped his shift to attend the wedding."
+      }
     ],
     "questions": [
-      { "prompt": "Why did Dennis start paying attention to his passengers?", "options": ["His company trained him to do it.", "Noticing a missing passenger once helped save a man.", "He wanted to become a social worker."], "answer": 1, "explanation": "Al notar que Mr Kowalski faltaba, lo encontraron en el suelo de su cocina tras una caída." },
-      { "prompt": "What argument convinced the council?", "options": ["The route made a small profit.", "Cutting it could cost more in care and health services.", "Dennis threatened to resign."], "answer": 1, "explanation": "La quiosquera calculó que la atención sanitaria y domiciliaria costaría más que el autobús." },
-      { "prompt": "Why did the banner thank the bus and not the driver?", "options": ["Nobody knew Dennis's name.", "It was the only way Dennis would accept it.", "The company did not allow it."], "answer": 1, "explanation": "Dennis sospechaba que era idea de la quiosquera, que sabía que solo así lo aceptaría." }
+      {
+        "prompt": "Why did Dennis start paying attention to his passengers?",
+        "options": [
+          "His company trained him to do it.",
+          "Noticing a missing passenger once helped save a man.",
+          "He wanted to become a social worker."
+        ],
+        "answer": 1,
+        "explanation": "When they noticed Mr Kowalski was missing, they found him on his kitchen floor after a fall."
+      },
+      {
+        "prompt": "What argument convinced the council?",
+        "options": [
+          "The route made a small profit.",
+          "Cutting it could cost more in care and health services.",
+          "Dennis threatened to resign."
+        ],
+        "answer": 1,
+        "explanation": "The newsagent worked out that health and home care would cost more than the bus."
+      },
+      {
+        "prompt": "Why did the banner thank the bus and not the driver?",
+        "options": [
+          "Nobody knew Dennis's name.",
+          "It was the only way Dennis would accept it.",
+          "The company did not allow it."
+        ],
+        "answer": 1,
+        "explanation": "Dennis suspected it was the newsagent's idea, since she knew it was the only way he would accept it."
+      }
     ],
-    "reflection": "¿Qué trabajos invisibles sostienen tu barrio o tu empresa sin que nadie lo note?"
+    "reflection": "What invisible work keeps your neighbourhood or your company going without anyone noticing?"
   },
   {
     "id": "s-terms-and-conditions",
     "title": "Terms and conditions",
     "level": "C2",
-    "theme": "Tecnología y consentimiento",
-    "summary": "Un hombre decide leer todas las condiciones que acepta durante un año, y el experimento se le va de las manos.",
-    "cover": { "scene": "scales" },
+    "theme": "Technology and consent",
+    "summary": "A man decides to read every set of terms he accepts for a year, and the experiment gets out of hand.",
+    "cover": {
+      "scene": "scales"
+    },
     "paragraphs": [
       "It began, as so many ill-advised projects do, with a remark made at a dinner party. Someone—Martin could never afterwards remember who—said that nobody in the history of the world had ever read the terms and conditions of anything, and everybody laughed, and Martin, who had drunk slightly more than was wise and was feeling contrary, said that he had. Everybody stopped laughing. ‘All of them?’ asked his sister-in-law, who was a solicitor and therefore professionally sceptical. ‘Every word,’ said Martin, which was a lie. ‘Prove it,’ she said. And so, the following morning, nursing a headache and a growing sense of regret, he made a resolution: for one year, he would read, in full, every set of terms he agreed to, and he would keep a record.",
       "He lasted, in the strict sense, about four days.",
@@ -138,26 +354,137 @@
       "She laughed, and so did everyone else at the table. But he noticed that, before she put the spreadsheet in her bag, she read the small print at the bottom, where he had written, in very small letters, that it could be used for any purpose whatsoever, provided she bought the next bottle of wine."
     ],
     "expressions": [
-      { "text": "ill-advised", "type": "word", "definition": "unwise; likely to have bad results", "translation": "imprudente, desacertado", "example": "It was an ill-advised decision to sign without legal advice." },
-      { "text": "nursing a headache", "type": "collocation", "definition": "suffering from a headache, especially after drinking", "translation": "con dolor de cabeza (tras beber), curándose la resaca", "example": "He spent Sunday nursing a hangover." },
-      { "text": "disclaiming liability", "type": "legal", "definition": "stating formally that you are not legally responsible for something", "translation": "excluir/negar la responsabilidad", "example": "The website disclaims liability for third-party content." },
-      { "text": "loyalty scheme", "type": "collocation", "definition": "a programme that rewards customers for buying repeatedly", "translation": "programa de fidelización", "example": "The airline's loyalty scheme has ten million members." },
-      { "text": "contract of adhesion", "type": "legal", "definition": "a standard-form contract offered on a take-it-or-leave-it basis", "translation": "contrato de adhesión", "example": "Most insurance policies are contracts of adhesion." },
-      { "text": "Take it or leave it", "type": "idiom", "definition": "used to say an offer will not be changed", "translation": "lo tomas o lo dejas", "example": "That's our final price: take it or leave it." },
-      { "text": "struck down", "type": "phrasal verb", "definition": "(of a court) to declare a law or term invalid", "translation": "anular, declarar nulo", "example": "The court struck down the non-compete clause." },
-      { "text": "onerous", "type": "legal", "definition": "involving heavy obligations or burdens", "translation": "oneroso, gravoso", "example": "Onerous terms must be fairly brought to the customer's attention." },
-      { "text": "Broadly speaking", "type": "collocation", "definition": "in general, without considering details", "translation": "en términos generales", "example": "Broadly speaking, the deal is favourable to us." },
-      { "text": "automatic renewal", "type": "legal", "definition": "a term under which a contract continues for a new period unless cancelled", "translation": "renovación automática / prórroga tácita", "example": "Check the automatic renewal clause before the deadline." },
-      { "text": "binding arbitration", "type": "legal", "definition": "arbitration whose decision the parties must accept and cannot appeal on the merits", "translation": "arbitraje vinculante", "example": "All disputes shall be resolved by binding arbitration in London." },
-      { "text": "in black and white", "type": "idiom", "definition": "clearly written down", "translation": "por escrito, negro sobre blanco", "example": "The obligation is there in black and white." },
-      { "text": "under no illusion", "type": "idiom", "definition": "completely aware of the true situation", "translation": "sin hacerse ilusiones", "example": "We are under no illusion that this will be easy." },
-      { "text": "small print", "type": "idiom", "definition": "the detailed conditions of a contract, often in small text and easily missed", "translation": "la letra pequeña", "example": "Always read the small print before you sign." }
+      {
+        "text": "ill-advised",
+        "type": "word",
+        "definition": "unwise; likely to have bad results",
+        "translation": "imprudente, desacertado",
+        "example": "It was an ill-advised decision to sign without legal advice."
+      },
+      {
+        "text": "nursing a headache",
+        "type": "collocation",
+        "definition": "suffering from a headache, especially after drinking",
+        "translation": "con dolor de cabeza (tras beber), curándose la resaca",
+        "example": "He spent Sunday nursing a hangover."
+      },
+      {
+        "text": "disclaiming liability",
+        "type": "legal",
+        "definition": "stating formally that you are not legally responsible for something",
+        "translation": "excluir/negar la responsabilidad",
+        "example": "The website disclaims liability for third-party content."
+      },
+      {
+        "text": "loyalty scheme",
+        "type": "collocation",
+        "definition": "a programme that rewards customers for buying repeatedly",
+        "translation": "programa de fidelización",
+        "example": "The airline's loyalty scheme has ten million members."
+      },
+      {
+        "text": "contract of adhesion",
+        "type": "legal",
+        "definition": "a standard-form contract offered on a take-it-or-leave-it basis",
+        "translation": "contrato de adhesión",
+        "example": "Most insurance policies are contracts of adhesion."
+      },
+      {
+        "text": "Take it or leave it",
+        "type": "idiom",
+        "definition": "used to say an offer will not be changed",
+        "translation": "lo tomas o lo dejas",
+        "example": "That's our final price: take it or leave it."
+      },
+      {
+        "text": "struck down",
+        "type": "phrasal verb",
+        "definition": "(of a court) to declare a law or term invalid",
+        "translation": "anular, declarar nulo",
+        "example": "The court struck down the non-compete clause."
+      },
+      {
+        "text": "onerous",
+        "type": "legal",
+        "definition": "involving heavy obligations or burdens",
+        "translation": "oneroso, gravoso",
+        "example": "Onerous terms must be fairly brought to the customer's attention."
+      },
+      {
+        "text": "Broadly speaking",
+        "type": "collocation",
+        "definition": "in general, without considering details",
+        "translation": "en términos generales",
+        "example": "Broadly speaking, the deal is favourable to us."
+      },
+      {
+        "text": "automatic renewal",
+        "type": "legal",
+        "definition": "a term under which a contract continues for a new period unless cancelled",
+        "translation": "renovación automática / prórroga tácita",
+        "example": "Check the automatic renewal clause before the deadline."
+      },
+      {
+        "text": "binding arbitration",
+        "type": "legal",
+        "definition": "arbitration whose decision the parties must accept and cannot appeal on the merits",
+        "translation": "arbitraje vinculante",
+        "example": "All disputes shall be resolved by binding arbitration in London."
+      },
+      {
+        "text": "in black and white",
+        "type": "idiom",
+        "definition": "clearly written down",
+        "translation": "por escrito, negro sobre blanco",
+        "example": "The obligation is there in black and white."
+      },
+      {
+        "text": "under no illusion",
+        "type": "idiom",
+        "definition": "completely aware of the true situation",
+        "translation": "sin hacerse ilusiones",
+        "example": "We are under no illusion that this will be easy."
+      },
+      {
+        "text": "small print",
+        "type": "idiom",
+        "definition": "the detailed conditions of a contract, often in small text and easily missed",
+        "translation": "la letra pequeña",
+        "example": "Always read the small print before you sign."
+      }
     ],
     "questions": [
-      { "prompt": "Why did Martin start reading terms and conditions?", "options": ["His employer required it.", "He claimed at a dinner that he did, and was challenged.", "He wanted to sue a technology company."], "answer": 1, "explanation": "Mintió en una cena diciendo que las leía y su cuñada le retó a demostrarlo." },
-      { "prompt": "What troubled Martin most about the terms?", "options": ["They were full of spelling mistakes.", "Agreeing to them involved no real choice.", "They were illegal."], "answer": 1, "explanation": "Solo había un botón posible: el consentimiento no implicaba elección real." },
-      { "prompt": "According to his sister-in-law, what protects consumers?", "options": ["Reading every contract carefully.", "Courts and regulators controlling unfair terms.", "Negotiating with companies directly."], "answer": 1, "explanation": "Los tribunales y reguladores «leen por ti»: las cláusulas abusivas pueden anularse." }
+      {
+        "prompt": "Why did Martin start reading terms and conditions?",
+        "options": [
+          "His employer required it.",
+          "He claimed at a dinner that he did, and was challenged.",
+          "He wanted to sue a technology company."
+        ],
+        "answer": 1,
+        "explanation": "He lied at a dinner, saying he read them, and his sister-in-law challenged him to prove it."
+      },
+      {
+        "prompt": "What troubled Martin most about the terms?",
+        "options": [
+          "They were full of spelling mistakes.",
+          "Agreeing to them involved no real choice.",
+          "They were illegal."
+        ],
+        "answer": 1,
+        "explanation": "There was only one button: consent did not involve any real choice."
+      },
+      {
+        "prompt": "According to his sister-in-law, what protects consumers?",
+        "options": [
+          "Reading every contract carefully.",
+          "Courts and regulators controlling unfair terms.",
+          "Negotiating with companies directly."
+        ],
+        "answer": 1,
+        "explanation": "Courts and regulators “read for you”: unfair terms can be struck out."
+      }
     ],
-    "reflection": "¿Qué has aceptado esta semana sin leer? ¿Te importaría saber qué decía?"
+    "reflection": "What have you agreed to this week without reading it? Would you care to know what it said?"
   }
 ]

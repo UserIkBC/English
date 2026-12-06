@@ -3,9 +3,11 @@
     "id": "s-the-recipe",
     "title": "The recipe",
     "level": "B2",
-    "theme": "Comida y memoria",
-    "summary": "Una mujer intenta recrear el guiso de su madre a partir de una receta incompleta y descubre por qué faltaban pasos.",
-    "cover": { "scene": "window" },
+    "theme": "Food and memory",
+    "summary": "A woman tries to recreate her mother's stew from an incomplete recipe and discovers why steps were missing.",
+    "cover": {
+      "scene": "window"
+    },
     "paragraphs": [
       "The recipe was written on the back of an electricity bill from 1994, in pencil, in a mixture of English and Urdu, and it was missing almost everything that would have made it useful. Amira found it in the drawer of her mother’s kitchen table, three weeks after the funeral, while she and her brother were sorting through the house. It was folded in four and tucked inside an old cookery book that her mother had never, as far as Amira knew, opened. At the top, in her mother’s careful, slanting handwriting, it said ‘Nihari – for Sunday’. Below that was a list of ingredients with no quantities, and four lines of instructions, the last of which simply said: ‘Then wait.’",
       "Nihari was the dish of Amira’s childhood. It was a slow-cooked beef stew, rich and dark and fragrant with spices, and her mother had made it every Sunday for as long as Amira could remember. The smell of it had filled the small terraced house in Bradford from early morning, so that Amira and her brother, Bilal, would wake up to it and lie in bed guessing how long it would be until lunch. Their father, who had died when they were teenagers, used to say that he had married their mother for her nihari, and their mother used to say that this was the only true thing he had ever told her.",
@@ -33,33 +35,134 @@
       "She has kept the electricity bill. It is in a frame now, on her kitchen wall, next to a photograph of her mother in a red coat in the snow. Underneath both of them, on a small card, in her own handwriting, she has written the only instruction that turned out to matter: ‘Then wait.’"
     ],
     "expressions": [
-      { "text": "sorting through", "type": "phrasal verb", "definition": "to look at a group of things and organise or decide about them", "translation": "revisar, ordenar", "example": "We spent the weekend sorting through old files." },
-      { "text": "for as long as Amira could remember", "type": "idiom", "definition": "for a very long time, since the earliest memories", "translation": "desde que Amira tenía memoria", "example": "He has worked there for as long as I can remember." },
-      { "text": "terraced house", "type": "collocation", "definition": "a house that is one of a row of houses joined together", "translation": "casa adosada (en hilera)", "example": "They grew up in a small terraced house in Leeds." },
-      { "text": "fill in the gaps", "type": "idiom", "definition": "to provide information or things that are missing", "translation": "llenar los huecos", "example": "Can you fill in the gaps in the timeline?" },
-      { "text": "as a rule", "type": "idiom", "definition": "usually, generally", "translation": "por norma general", "example": "As a rule, we don't work on Sundays." },
-      { "text": "laughed out loud", "type": "collocation", "definition": "to laugh so that others can hear", "translation": "reírse a carcajadas", "example": "She laughed out loud at his suggestion." },
-      { "text": "could not be bothered", "type": "idiom", "definition": "to be too lazy or uninterested to do something", "translation": "no tener ganas de molestarse", "example": "He couldn't be bothered to check the figures." },
-      { "text": "look forward to", "type": "phrasal verb", "definition": "to feel happy about something that will happen", "translation": "esperar con ilusión", "example": "I look forward to hearing from you." },
-      { "text": "aiming for", "type": "phrasal verb", "definition": "to try to achieve something", "translation": "aspirar a, buscar", "example": "We're aiming for a settlement before trial." },
-      { "text": "thought to ask", "type": "collocation", "definition": "to remember or have the idea to ask", "translation": "ocurrírsele preguntar", "example": "Nobody thought to ask the client." },
-      { "text": "hold on to", "type": "phrasal verb", "definition": "to hold something tightly for support", "translation": "agarrarse a", "example": "Hold on to the rail." },
-      { "text": "get it right", "type": "collocation", "definition": "to do something correctly", "translation": "hacerlo bien, acertar", "example": "It took three drafts to get it right." }
+      {
+        "text": "sorting through",
+        "type": "phrasal verb",
+        "definition": "to look at a group of things and organise or decide about them",
+        "translation": "revisar, ordenar",
+        "example": "We spent the weekend sorting through old files."
+      },
+      {
+        "text": "for as long as Amira could remember",
+        "type": "idiom",
+        "definition": "for a very long time, since the earliest memories",
+        "translation": "desde que Amira tenía memoria",
+        "example": "He has worked there for as long as I can remember."
+      },
+      {
+        "text": "terraced house",
+        "type": "collocation",
+        "definition": "a house that is one of a row of houses joined together",
+        "translation": "casa adosada (en hilera)",
+        "example": "They grew up in a small terraced house in Leeds."
+      },
+      {
+        "text": "fill in the gaps",
+        "type": "idiom",
+        "definition": "to provide information or things that are missing",
+        "translation": "llenar los huecos",
+        "example": "Can you fill in the gaps in the timeline?"
+      },
+      {
+        "text": "as a rule",
+        "type": "idiom",
+        "definition": "usually, generally",
+        "translation": "por norma general",
+        "example": "As a rule, we don't work on Sundays."
+      },
+      {
+        "text": "laughed out loud",
+        "type": "collocation",
+        "definition": "to laugh so that others can hear",
+        "translation": "reírse a carcajadas",
+        "example": "She laughed out loud at his suggestion."
+      },
+      {
+        "text": "could not be bothered",
+        "type": "idiom",
+        "definition": "to be too lazy or uninterested to do something",
+        "translation": "no tener ganas de molestarse",
+        "example": "He couldn't be bothered to check the figures."
+      },
+      {
+        "text": "look forward to",
+        "type": "phrasal verb",
+        "definition": "to feel happy about something that will happen",
+        "translation": "esperar con ilusión",
+        "example": "I look forward to hearing from you."
+      },
+      {
+        "text": "aiming for",
+        "type": "phrasal verb",
+        "definition": "to try to achieve something",
+        "translation": "aspirar a, buscar",
+        "example": "We're aiming for a settlement before trial."
+      },
+      {
+        "text": "thought to ask",
+        "type": "collocation",
+        "definition": "to remember or have the idea to ask",
+        "translation": "ocurrírsele preguntar",
+        "example": "Nobody thought to ask the client."
+      },
+      {
+        "text": "hold on to",
+        "type": "phrasal verb",
+        "definition": "to hold something tightly for support",
+        "translation": "agarrarse a",
+        "example": "Hold on to the rail."
+      },
+      {
+        "text": "get it right",
+        "type": "collocation",
+        "definition": "to do something correctly",
+        "translation": "hacerlo bien, acertar",
+        "example": "It took three drafts to get it right."
+      }
     ],
     "questions": [
-      { "prompt": "Why was the written recipe so incomplete?", "options": ["Amira's mother wanted to keep it secret.", "It was written for her husband, who already knew the basics.", "Part of it had been lost."], "answer": 1, "explanation": "Era una nota para el padre cuando ella se fue a Karachi; ella nunca escribía recetas." },
-      { "prompt": "According to Auntie Farida, what can't be written down?", "options": ["The quantities of spices.", "The sense of what the dish should taste like.", "The name of the butcher."], "answer": 1, "explanation": "Hay que saber a qué se aspira, y eso solo se sabe habiéndolo comido mil veces." },
-      { "prompt": "What else did Amira gain from the day with Auntie Farida?", "options": ["A job in a restaurant.", "Stories and photographs of her mother's life.", "Her mother's cookery book."], "answer": 1, "explanation": "Conoció historias y fotos de su madre que nunca había visto ni había pensado preguntar." }
+      {
+        "prompt": "Why was the written recipe so incomplete?",
+        "options": [
+          "Amira's mother wanted to keep it secret.",
+          "It was written for her husband, who already knew the basics.",
+          "Part of it had been lost."
+        ],
+        "answer": 1,
+        "explanation": "It was a note for her father when her mother went to Karachi; her mother never wrote recipes down."
+      },
+      {
+        "prompt": "According to Auntie Farida, what can't be written down?",
+        "options": [
+          "The quantities of spices.",
+          "The sense of what the dish should taste like.",
+          "The name of the butcher."
+        ],
+        "answer": 1,
+        "explanation": "You have to know what you are aiming for, and you only know that if you have eaten it a thousand times."
+      },
+      {
+        "prompt": "What else did Amira gain from the day with Auntie Farida?",
+        "options": [
+          "A job in a restaurant.",
+          "Stories and photographs of her mother's life.",
+          "Her mother's cookery book."
+        ],
+        "answer": 1,
+        "explanation": "She came across stories and photos of her mother that she had never seen or thought to ask about."
+      }
     ],
-    "reflection": "¿Qué saberes de tu familia se perderán si nadie los aprende a tiempo?"
+    "reflection": "What family knowledge will be lost if nobody learns it in time?"
   },
   {
     "id": "s-the-chess-player",
     "title": "The chess player",
     "level": "C1",
-    "theme": "Perder y aprender",
-    "summary": "Un viejo jugador de ajedrez en un parque enseña a una niña competitiva que perder bien es una habilidad.",
-    "cover": { "scene": "bridge" },
+    "theme": "Losing and learning",
+    "summary": "An old chess player in a park teaches a competitive girl that losing well is a skill.",
+    "cover": {
+      "scene": "bridge"
+    },
     "paragraphs": [
       "Everybody in the park knew Mr Okonkwo, and nobody knew anything about him. He arrived every afternoon at two o’clock, carrying a folding table, two folding chairs and a wooden chess set in a battered leather case, and he set them up in the same place, under the plane tree by the river, where the path bent towards the footbridge. He played anyone who sat down. He charged nothing. He almost never lost. And at six o’clock, regardless of the weather or the state of the game, he packed everything away and walked off towards the station, and nobody had ever seen where he went.",
       "Chloe was eleven the summer she first sat down opposite him, and she sat down because she was furious. She had just lost in the second round of the county junior championship, to a boy she had beaten twice before, and she had been so angry that she had knocked her king over with enough force to send it off the table and across the floor of the community hall, which had earned her a formal warning and a lecture from her coach about sportsmanship. Her mother, who was a doctor and did not understand chess but understood her daughter, had taken her for a walk by the river to calm down. They had passed the plane tree. Chloe had seen the board. And she had decided, with the kind of logic that makes sense only to angry eleven-year-olds, that the best way to feel better about losing would be to beat an old man in a park.",
@@ -86,34 +189,141 @@
       "She still plays chess occasionally, in the park by the river, under the plane tree where the path bends towards the footbridge. She brings a folding table and a wooden set. She plays anyone who sits down. And when a child loses and reaches for the king, she says, quietly, without looking up from the board: ‘Choose.’"
     ],
     "expressions": [
-      { "text": "regardless of", "type": "collocation", "definition": "without being affected by something", "translation": "independientemente de, sin importar", "example": "The fee is payable regardless of the outcome." },
-      { "text": "packed everything away", "type": "phrasal verb", "definition": "to put things into a box or bag to store them", "translation": "recoger todo, guardarlo", "example": "She packed away the decorations." },
-      { "text": "work out", "type": "phrasal verb", "definition": "to understand or find the answer to something", "translation": "entender, averiguar", "example": "I can't work out why the numbers don't match." },
-      { "text": "resign", "type": "false friend", "definition": "(in chess) to accept defeat before the end; (at work) to leave a job", "translation": "abandonar (partida) / dimitir (NO 'resignarse')", "example": "The director resigned after the scandal." },
-      { "text": "dropped off", "type": "phrasal verb", "definition": "to take someone to a place by car and leave them there", "translation": "dejar (a alguien en un sitio)", "example": "I'll drop you off at the station." },
-      { "text": "picked up", "type": "phrasal verb", "definition": "to collect someone from a place, usually by car", "translation": "recoger (a alguien)", "example": "Can you pick me up at six?" },
-      { "text": "in the space of", "type": "collocation", "definition": "within a particular period of time", "translation": "en el plazo de, en cuestión de", "example": "Prices doubled in the space of a year." },
-      { "text": "filed it away", "type": "phrasal verb", "definition": "to remember a piece of information for later use", "translation": "guardarlo en la memoria, tomar nota mental", "example": "She filed the information away for future negotiations." },
-      { "text": "as if she had grown a second head", "type": "idiom", "definition": "with great surprise at someone's unexpected behaviour", "translation": "como si le hubiera salido otra cabeza (con total asombro)", "example": "He looked at me as if I'd grown a second head." },
-      { "text": "Court of Appeal", "type": "legal", "definition": "a higher court that hears appeals against decisions of lower courts", "translation": "tribunal de apelación", "example": "The Court of Appeal overturned the judgment." },
-      { "text": "ruling against", "type": "legal", "definition": "(of a judge) deciding that a party is wrong", "translation": "fallar en contra de", "example": "The judge ruled against the claimant." },
-      { "text": "survived by", "type": "collocation", "definition": "(in death notices) having relatives who are still alive", "translation": "le sobrevive(n)", "example": "He is survived by his wife and two sons." },
-      { "text": "registrar", "type": "false friend", "definition": "(UK) a hospital doctor training to become a consultant; also an official keeping records", "translation": "médico residente de nivel superior (no 'registrar')", "example": "The registrar examined the patient." }
+      {
+        "text": "regardless of",
+        "type": "collocation",
+        "definition": "without being affected by something",
+        "translation": "independientemente de, sin importar",
+        "example": "The fee is payable regardless of the outcome."
+      },
+      {
+        "text": "packed everything away",
+        "type": "phrasal verb",
+        "definition": "to put things into a box or bag to store them",
+        "translation": "recoger todo, guardarlo",
+        "example": "She packed away the decorations."
+      },
+      {
+        "text": "work out",
+        "type": "phrasal verb",
+        "definition": "to understand or find the answer to something",
+        "translation": "entender, averiguar",
+        "example": "I can't work out why the numbers don't match."
+      },
+      {
+        "text": "resign",
+        "type": "false friend",
+        "definition": "(in chess) to accept defeat before the end; (at work) to leave a job",
+        "translation": "abandonar (partida) / dimitir (NO 'resignarse')",
+        "example": "The director resigned after the scandal."
+      },
+      {
+        "text": "dropped off",
+        "type": "phrasal verb",
+        "definition": "to take someone to a place by car and leave them there",
+        "translation": "dejar (a alguien en un sitio)",
+        "example": "I'll drop you off at the station."
+      },
+      {
+        "text": "picked up",
+        "type": "phrasal verb",
+        "definition": "to collect someone from a place, usually by car",
+        "translation": "recoger (a alguien)",
+        "example": "Can you pick me up at six?"
+      },
+      {
+        "text": "in the space of",
+        "type": "collocation",
+        "definition": "within a particular period of time",
+        "translation": "en el plazo de, en cuestión de",
+        "example": "Prices doubled in the space of a year."
+      },
+      {
+        "text": "filed it away",
+        "type": "phrasal verb",
+        "definition": "to remember a piece of information for later use",
+        "translation": "guardarlo en la memoria, tomar nota mental",
+        "example": "She filed the information away for future negotiations."
+      },
+      {
+        "text": "as if she had grown a second head",
+        "type": "idiom",
+        "definition": "with great surprise at someone's unexpected behaviour",
+        "translation": "como si le hubiera salido otra cabeza (con total asombro)",
+        "example": "He looked at me as if I'd grown a second head."
+      },
+      {
+        "text": "Court of Appeal",
+        "type": "legal",
+        "definition": "a higher court that hears appeals against decisions of lower courts",
+        "translation": "tribunal de apelación",
+        "example": "The Court of Appeal overturned the judgment."
+      },
+      {
+        "text": "ruling against",
+        "type": "legal",
+        "definition": "(of a judge) deciding that a party is wrong",
+        "translation": "fallar en contra de",
+        "example": "The judge ruled against the claimant."
+      },
+      {
+        "text": "survived by",
+        "type": "collocation",
+        "definition": "(in death notices) having relatives who are still alive",
+        "translation": "le sobrevive(n)",
+        "example": "He is survived by his wife and two sons."
+      },
+      {
+        "text": "registrar",
+        "type": "false friend",
+        "definition": "(UK) a hospital doctor training to become a consultant; also an official keeping records",
+        "translation": "médico residente de nivel superior (no 'registrar')",
+        "example": "The registrar examined the patient."
+      }
     ],
     "questions": [
-      { "prompt": "Why did Chloe first sit down to play Mr Okonkwo?", "options": ["Her coach sent her.", "She wanted to feel better after losing by beating him.", "Her mother wanted to learn chess."], "answer": 1, "explanation": "Pensó, con lógica de niña enfadada, que ganar a un anciano la haría sentirse mejor." },
-      { "prompt": "What did Mr Okonkwo mean by 'refusing to lose'?", "options": ["Playing until the very end.", "Reacting with anger instead of accepting and learning.", "Never resigning a game."], "answer": 1, "explanation": "Tirar el rey con rabia es negarse a perder; perder bien se puede aprender." },
-      { "prompt": "How does Chloe use the lesson as a doctor?", "options": ["She avoids difficult cases.", "She reviews bad shifts calmly to learn from them.", "She plays chess to relax after work."], "answer": 1, "explanation": "Tras un mal turno repasa con calma dónde fue mal, si es que algo fue mal." }
+      {
+        "prompt": "Why did Chloe first sit down to play Mr Okonkwo?",
+        "options": [
+          "Her coach sent her.",
+          "She wanted to feel better after losing by beating him.",
+          "Her mother wanted to learn chess."
+        ],
+        "answer": 1,
+        "explanation": "With an angry child's logic, she thought beating an old man would make her feel better."
+      },
+      {
+        "prompt": "What did Mr Okonkwo mean by 'refusing to lose'?",
+        "options": [
+          "Playing until the very end.",
+          "Reacting with anger instead of accepting and learning.",
+          "Never resigning a game."
+        ],
+        "answer": 1,
+        "explanation": "Knocking the king over in anger is refusing to lose; losing well can be learnt."
+      },
+      {
+        "prompt": "How does Chloe use the lesson as a doctor?",
+        "options": [
+          "She avoids difficult cases.",
+          "She reviews bad shifts calmly to learn from them.",
+          "She plays chess to relax after work."
+        ],
+        "answer": 1,
+        "explanation": "After a bad shift she calmly goes over where things went wrong, if anything did."
+      }
     ],
-    "reflection": "¿Cómo reaccionas cuando pierdes? ¿Sabes distinguir entre perder y negarte a perder?"
+    "reflection": "How do you react when you lose? Can you tell the difference between losing and refusing to lose?"
   },
   {
     "id": "s-trap-street",
     "title": "Trap street",
     "level": "C2",
-    "theme": "Verdad y ficción",
-    "summary": "Un cartógrafo inventa una calle falsa para detectar plagios, y la calle acaba existiendo.",
-    "cover": { "scene": "road" },
+    "theme": "Truth and fiction",
+    "summary": "A mapmaker invents a fake street to catch copiers, and the street ends up existing.",
+    "cover": {
+      "scene": "road"
+    },
     "paragraphs": [
       "Every map is a lie, but some are more deliberate than others. When Arthur Penhallow joined the Ordnance Gazette Company in 1971, at the age of twenty-two, he was taught this on his first afternoon by a senior draughtsman called Miss Pym, who had been drawing maps of Cornwall since before the war and who regarded the entire county as a personal possession that she was graciously prepared to share. She sat him down at a slanting desk under a north-facing window, unrolled a sheet of the firm’s one-inch map of the area around Truro, and asked him to find the mistake.",
       "It took him forty minutes. It was a lane—a short, unremarkable lane, branching off a B-road and curving round a field to rejoin it a few hundred yards further on. It had a name, Treliske Close, printed in tiny italic capitals. It looked exactly like a hundred other lanes on the same sheet. But Arthur had grown up four miles away, and he had cycled along that B-road a thousand times, and he knew that there was nothing there but a hedge and a field of cows.",
@@ -135,24 +345,123 @@
       "He keeps the original sheet, with his five black squares on it, framed on the wall of his study. Next to it is a photograph he took that day of the five real buildings in the hollow above the cove. Visitors usually assume the photograph came first."
     ],
     "expressions": [
-      { "text": "draughtsman", "type": "word", "definition": "a person whose job is to make detailed technical drawings", "translation": "delineante, dibujante técnico", "example": "The draughtsman prepared the building plans." },
-      { "text": "lack of scruples", "type": "collocation", "definition": "willingness to do dishonest or immoral things", "translation": "falta de escrúpulos", "example": "His lack of scruples made him a dangerous partner." },
-      { "text": "Copyright law", "type": "legal", "definition": "the law protecting the creators of original works from unauthorised copying", "translation": "derecho de autor, propiedad intelectual", "example": "Copyright law protects maps as artistic works." },
-      { "text": "turned up", "type": "phrasal verb", "definition": "to appear, especially unexpectedly", "translation": "aparecer", "example": "The missing invoice turned up in a drawer." },
-      { "text": "settled", "type": "legal", "definition": "(of a legal case) ended by agreement between the parties", "translation": "resolverse mediante acuerdo / transacción", "example": "The case was settled before trial." },
-      { "text": "out of court", "type": "legal", "definition": "by agreement, without a judge deciding the case", "translation": "extrajudicialmente", "example": "They reached an out-of-court settlement." },
-      { "text": "holiday lets", "type": "collocation", "definition": "houses or flats rented to tourists for short periods", "translation": "alquileres vacacionales", "example": "Half the village is now holiday lets." },
-      { "text": "a steady trickle", "type": "collocation", "definition": "a small but continuous number of people or things", "translation": "un goteo constante", "example": "There was a steady trickle of complaints." },
-      { "text": "planning application", "type": "legal", "definition": "a formal request to the local authority for permission to build", "translation": "solicitud de licencia urbanística", "example": "The planning application was refused." },
-      { "text": "work out", "type": "phrasal verb", "definition": "to think about something until you know what to do or say", "translation": "decidir, averiguar", "example": "We need to work out a strategy." },
-      { "text": "run the other way", "type": "idiom", "definition": "to work in the opposite direction", "translation": "funcionar en sentido contrario", "example": "Sometimes influence runs the other way." },
-      { "text": "for a living", "type": "idiom", "definition": "as a job, to earn money", "translation": "para ganarse la vida", "example": "What does she do for a living?" }
+      {
+        "text": "draughtsman",
+        "type": "word",
+        "definition": "a person whose job is to make detailed technical drawings",
+        "translation": "delineante, dibujante técnico",
+        "example": "The draughtsman prepared the building plans."
+      },
+      {
+        "text": "lack of scruples",
+        "type": "collocation",
+        "definition": "willingness to do dishonest or immoral things",
+        "translation": "falta de escrúpulos",
+        "example": "His lack of scruples made him a dangerous partner."
+      },
+      {
+        "text": "Copyright law",
+        "type": "legal",
+        "definition": "the law protecting the creators of original works from unauthorised copying",
+        "translation": "derecho de autor, propiedad intelectual",
+        "example": "Copyright law protects maps as artistic works."
+      },
+      {
+        "text": "turned up",
+        "type": "phrasal verb",
+        "definition": "to appear, especially unexpectedly",
+        "translation": "aparecer",
+        "example": "The missing invoice turned up in a drawer."
+      },
+      {
+        "text": "settled",
+        "type": "legal",
+        "definition": "(of a legal case) ended by agreement between the parties",
+        "translation": "resolverse mediante acuerdo / transacción",
+        "example": "The case was settled before trial."
+      },
+      {
+        "text": "out of court",
+        "type": "legal",
+        "definition": "by agreement, without a judge deciding the case",
+        "translation": "extrajudicialmente",
+        "example": "They reached an out-of-court settlement."
+      },
+      {
+        "text": "holiday lets",
+        "type": "collocation",
+        "definition": "houses or flats rented to tourists for short periods",
+        "translation": "alquileres vacacionales",
+        "example": "Half the village is now holiday lets."
+      },
+      {
+        "text": "a steady trickle",
+        "type": "collocation",
+        "definition": "a small but continuous number of people or things",
+        "translation": "un goteo constante",
+        "example": "There was a steady trickle of complaints."
+      },
+      {
+        "text": "planning application",
+        "type": "legal",
+        "definition": "a formal request to the local authority for permission to build",
+        "translation": "solicitud de licencia urbanística",
+        "example": "The planning application was refused."
+      },
+      {
+        "text": "work out",
+        "type": "phrasal verb",
+        "definition": "to think about something until you know what to do or say",
+        "translation": "decidir, averiguar",
+        "example": "We need to work out a strategy."
+      },
+      {
+        "text": "run the other way",
+        "type": "idiom",
+        "definition": "to work in the opposite direction",
+        "translation": "funcionar en sentido contrario",
+        "example": "Sometimes influence runs the other way."
+      },
+      {
+        "text": "for a living",
+        "type": "idiom",
+        "definition": "as a job, to earn money",
+        "translation": "para ganarse la vida",
+        "example": "What does she do for a living?"
+      }
     ],
     "questions": [
-      { "prompt": "What is the purpose of a trap street?", "options": ["To test new draughtsmen.", "To prove that a rival has copied a map.", "To confuse tourists."], "answer": 1, "explanation": "Si el elemento inventado aparece en otro mapa, prueba la copia." },
-      { "prompt": "How did Polgrean start to become real?", "options": ["The company built houses there.", "People went looking for it, and a farmer responded to them.", "The council decided to create a village."], "answer": 1, "explanation": "Los turistas lo buscaban; la granjera abrió un salón de té y le dio ese nombre como dirección." },
-      { "prompt": "What did Arthur conclude from the experience?", "options": ["Maps should never contain errors.", "Descriptions can also create what they describe.", "He should have told Jenny the truth."], "answer": 1, "explanation": "La relación entre mapa y mundo puede ir en ambos sentidos: buscar un lugar puede crearlo." }
+      {
+        "prompt": "What is the purpose of a trap street?",
+        "options": [
+          "To test new draughtsmen.",
+          "To prove that a rival has copied a map.",
+          "To confuse tourists."
+        ],
+        "answer": 1,
+        "explanation": "If the invented feature appears on another map, it proves the map was copied."
+      },
+      {
+        "prompt": "How did Polgrean start to become real?",
+        "options": [
+          "The company built houses there.",
+          "People went looking for it, and a farmer responded to them.",
+          "The council decided to create a village."
+        ],
+        "answer": 1,
+        "explanation": "Tourists went looking for it; the farmer opened a tea room and used the name as its address."
+      },
+      {
+        "prompt": "What did Arthur conclude from the experience?",
+        "options": [
+          "Maps should never contain errors.",
+          "Descriptions can also create what they describe.",
+          "He should have told Jenny the truth."
+        ],
+        "answer": 1,
+        "explanation": "The relationship between map and world can work both ways: looking for a place can create it."
+      }
     ],
-    "reflection": "¿Conoces algún ejemplo en que una etiqueta o un nombre acabó convirtiéndose en realidad?"
+    "reflection": "Do you know an example of a label or a name that ended up becoming real?"
   }
 ]

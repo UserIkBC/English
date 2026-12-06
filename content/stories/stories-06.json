@@ -3,9 +3,11 @@
     "id": "s-the-orchard",
     "title": "The orchard",
     "level": "B2",
-    "theme": "Herencias y familia",
-    "summary": "Tres hermanos heredan el huerto de manzanos de su abuela y no se ponen de acuerdo sobre qué hacer con él.",
-    "cover": { "scene": "garden" },
+    "theme": "Inheritance and family",
+    "summary": "Three siblings inherit their grandmother's apple orchard and cannot agree on what to do with it.",
+    "cover": {
+      "scene": "garden"
+    },
     "paragraphs": [
       "Their grandmother had left them the orchard in equal shares, which everyone agreed was fair and which turned out to be the cause of all the trouble. There were three of them: Ruth, who was the eldest and a dentist in Bristol; Callum, who was in the middle and nobody was quite sure what he did, although it involved a lot of travelling and a laptop; and Jess, the youngest, who had stayed in the village, married a farmer’s son and opened a café in what used to be the post office. The orchard was eleven acres of old apple trees on a south-facing slope above the river, with a stone barn at the bottom and a view that people stopped their cars to photograph. Their grandmother had planted half the trees herself, in the 1960s, and had spent the last forty years of her life looking after them.",
       "The will was read in the solicitor’s office in the market town, a small room with a large clock that ticked very loudly. It was short and clear. The house went to their mother, who had died two years earlier, so it now passed to the three of them along with everything else. The orchard was mentioned separately, in a single sentence: ‘I leave my orchard at Holly Bank to my grandchildren Ruth, Callum and Jessica in equal shares, in the hope that they will look after it as I have.’ The solicitor read this sentence twice, slowly, and then looked at them over his glasses as if to make sure they had heard it.",
@@ -35,34 +37,141 @@
       "The tree with the initials is still there, in the oldest row by the barn. Jess has put a small wooden sign beside it. It says, simply, ‘Planted 1962’. She did not want to say any more than that. She thinks their grandmother would have disapproved."
     ],
     "expressions": [
-      { "text": "in equal shares", "type": "legal", "definition": "divided so that each person receives the same amount", "translation": "a partes iguales", "example": "The estate was divided in equal shares between the children." },
-      { "text": "will", "type": "legal", "definition": "a legal document stating who receives a person's property after they die", "translation": "testamento", "example": "She made a new will after her divorce." },
-      { "text": "been in touch", "type": "collocation", "definition": "to have contacted someone", "translation": "ponerse en contacto", "example": "The buyer's lawyers have been in touch about the timetable." },
-      { "text": "local plan", "type": "legal", "definition": "in England, the council's official plan for land use and development", "translation": "plan urbanístico municipal (similar al PGOU)", "example": "The site is allocated for housing in the local plan." },
-      { "text": "go along with", "type": "phrasal verb", "definition": "to agree with or accept a decision or idea", "translation": "seguir la corriente, aceptar", "example": "The board went along with the CEO's proposal." },
-      { "text": "buy us out", "type": "phrasal verb", "definition": "to pay someone for their share of something so you own all of it", "translation": "comprarnos nuestra parte", "example": "She bought out her business partner in 2020." },
-      { "text": "co-owners", "type": "legal", "definition": "people who own something together", "translation": "copropietarios", "example": "The co-owners could not agree on the sale." },
-      { "text": "order for sale", "type": "legal", "definition": "a court order requiring jointly owned property to be sold", "translation": "orden judicial de venta (división de la cosa común)", "example": "The bank applied for an order for sale of the house." },
-      { "text": "It got worse before it got better", "type": "idiom", "definition": "a situation became more difficult before it improved", "translation": "fue a peor antes de mejorar", "example": "The negotiations got worse before they got better." },
-      { "text": "came out in pieces", "type": "idiom", "definition": "(of a story or feeling) to be expressed gradually and in fragments", "translation": "fue saliendo a trozos", "example": "The whole truth came out in pieces over several weeks." },
-      { "text": "housing association", "type": "collocation", "definition": "a non-profit organisation that provides affordable homes", "translation": "asociación/entidad de vivienda social", "example": "The housing association manages two thousand flats." },
-      { "text": "paid off", "type": "phrasal verb", "definition": "to finish paying a debt", "translation": "saldar, liquidar (una deuda)", "example": "They paid off the loan early." },
-      { "text": "managing director", "type": "collocation", "definition": "the person in charge of running a company", "translation": "director/a general, consejero/a delegado/a", "example": "She was appointed managing director last year." }
+      {
+        "text": "in equal shares",
+        "type": "legal",
+        "definition": "divided so that each person receives the same amount",
+        "translation": "a partes iguales",
+        "example": "The estate was divided in equal shares between the children."
+      },
+      {
+        "text": "will",
+        "type": "legal",
+        "definition": "a legal document stating who receives a person's property after they die",
+        "translation": "testamento",
+        "example": "She made a new will after her divorce."
+      },
+      {
+        "text": "been in touch",
+        "type": "collocation",
+        "definition": "to have contacted someone",
+        "translation": "ponerse en contacto",
+        "example": "The buyer's lawyers have been in touch about the timetable."
+      },
+      {
+        "text": "local plan",
+        "type": "legal",
+        "definition": "in England, the council's official plan for land use and development",
+        "translation": "plan urbanístico municipal (similar al PGOU)",
+        "example": "The site is allocated for housing in the local plan."
+      },
+      {
+        "text": "go along with",
+        "type": "phrasal verb",
+        "definition": "to agree with or accept a decision or idea",
+        "translation": "seguir la corriente, aceptar",
+        "example": "The board went along with the CEO's proposal."
+      },
+      {
+        "text": "buy us out",
+        "type": "phrasal verb",
+        "definition": "to pay someone for their share of something so you own all of it",
+        "translation": "comprarnos nuestra parte",
+        "example": "She bought out her business partner in 2020."
+      },
+      {
+        "text": "co-owners",
+        "type": "legal",
+        "definition": "people who own something together",
+        "translation": "copropietarios",
+        "example": "The co-owners could not agree on the sale."
+      },
+      {
+        "text": "order for sale",
+        "type": "legal",
+        "definition": "a court order requiring jointly owned property to be sold",
+        "translation": "orden judicial de venta (división de la cosa común)",
+        "example": "The bank applied for an order for sale of the house."
+      },
+      {
+        "text": "It got worse before it got better",
+        "type": "idiom",
+        "definition": "a situation became more difficult before it improved",
+        "translation": "fue a peor antes de mejorar",
+        "example": "The negotiations got worse before they got better."
+      },
+      {
+        "text": "came out in pieces",
+        "type": "idiom",
+        "definition": "(of a story or feeling) to be expressed gradually and in fragments",
+        "translation": "fue saliendo a trozos",
+        "example": "The whole truth came out in pieces over several weeks."
+      },
+      {
+        "text": "housing association",
+        "type": "collocation",
+        "definition": "a non-profit organisation that provides affordable homes",
+        "translation": "asociación/entidad de vivienda social",
+        "example": "The housing association manages two thousand flats."
+      },
+      {
+        "text": "paid off",
+        "type": "phrasal verb",
+        "definition": "to finish paying a debt",
+        "translation": "saldar, liquidar (una deuda)",
+        "example": "They paid off the loan early."
+      },
+      {
+        "text": "managing director",
+        "type": "collocation",
+        "definition": "the person in charge of running a company",
+        "translation": "director/a general, consejero/a delegado/a",
+        "example": "She was appointed managing director last year."
+      }
     ],
     "questions": [
-      { "prompt": "How did Jess understand her grandmother's will?", "options": ["As permission to sell.", "As a promise to keep the orchard.", "As a joke."], "answer": 1, "explanation": "Ruth lo entendió como un deseo, Callum como una broma y Jess como una promesa." },
-      { "prompt": "What did the old solicitor suggest?", "options": ["That Jess should go to court immediately.", "That the dispute was probably about something other than property.", "That Jess should accept the developer's offer."], "answer": 1, "explanation": "Nunca había visto un pleito de herencias que fuera realmente sobre el bien." },
-      { "prompt": "What was the final arrangement?", "options": ["They sold everything to the developer.", "They sold one field for affordable housing and kept the rest together.", "Jess bought out her siblings."], "answer": 1, "explanation": "Vendieron el campo de abajo a una asociación de vivienda y crearon una sociedad para el resto." }
+      {
+        "prompt": "How did Jess understand her grandmother's will?",
+        "options": [
+          "As permission to sell.",
+          "As a promise to keep the orchard.",
+          "As a joke."
+        ],
+        "answer": 1,
+        "explanation": "Ruth took it as a wish, Callum as a joke and Jess as a promise."
+      },
+      {
+        "prompt": "What did the old solicitor suggest?",
+        "options": [
+          "That Jess should go to court immediately.",
+          "That the dispute was probably about something other than property.",
+          "That Jess should accept the developer's offer."
+        ],
+        "answer": 1,
+        "explanation": "He had never seen an inheritance dispute that was really about the property."
+      },
+      {
+        "prompt": "What was the final arrangement?",
+        "options": [
+          "They sold everything to the developer.",
+          "They sold one field for affordable housing and kept the rest together.",
+          "Jess bought out her siblings."
+        ],
+        "answer": 1,
+        "explanation": "They sold the bottom field to a housing association and set up a company for the rest."
+      }
     ],
-    "reflection": "En las herencias, dice el abogado, casi nunca se discute por el bien. ¿Por qué crees que es así?"
+    "reflection": "In inheritance disputes, the lawyer says, people almost never fight about the property. Why do you think that is?"
   },
   {
     "id": "s-due-diligence",
     "title": "Due diligence",
     "level": "C1",
-    "theme": "M&A y ética",
-    "summary": "Revisando la data room de una start-up, un asociado descubre algo que el fundador no ha contado.",
-    "cover": { "scene": "city" },
+    "theme": "M&A and ethics",
+    "summary": "Going through a start-up's data room, an associate discovers something the founder has not mentioned.",
+    "cover": {
+      "scene": "city"
+    },
     "paragraphs": [
       "The data room contained four thousand, two hundred and eleven documents, and Tom Asante had been assigned the eight hundred or so that fell under the heading ‘Intellectual Property’. It was, everyone agreed, the most important part of the due diligence. The target was a four-year-old start-up in Shoreditch called Lumen, which had developed a piece of software that could read a commercial lease in under a minute and identify every clause that might cause a tenant problems. The buyer was a large American legal publisher that wanted to bolt Lumen onto its existing products, and it was prepared to pay a hundred and forty million dollars to do so. Almost all of that value lay in the software. If Lumen did not own its code—cleanly, completely, without any doubt—the deal made no sense.",
       "Tom was twenty-nine and a fourth-year associate at the London office of the buyer’s law firm, and he had done enough due diligence to know that it was mostly a matter of stamina. You opened a document. You read it. You noted anything unusual in a spreadsheet, under the right heading, with a reference. You opened the next one. Occasionally you found something that mattered—a change of control clause in a key customer contract, a licence that had expired, a dispute nobody had mentioned. Usually you did not. The skill, such as it was, lay in staying alert enough to notice the one sentence in eight hundred documents that changed everything.",
@@ -85,36 +194,155 @@
       "He still does due diligence, though he is a senior associate now and mostly reviews other people’s spreadsheets. When he trains new trainees, he tells them that the most important documents are often in the folders labelled ‘Miscellaneous’ or ‘Early’ or ‘Old’, because that is where companies put the things they would rather not think about. And he tells them to pay particular attention to the phrase ‘as discussed’. ‘It means,’ he says, ‘that something important was agreed and nobody wrote it down. Your job is to find out what.’"
     ],
     "expressions": [
-      { "text": "data room", "type": "legal", "definition": "a secure (usually online) store of documents made available to a buyer during due diligence", "translation": "data room, sala de datos", "example": "The sellers uploaded the contracts to the data room." },
-      { "text": "due diligence", "type": "legal", "definition": "the detailed investigation of a company before buying it", "translation": "due diligence, auditoría legal/financiera previa", "example": "Due diligence revealed several unpaid taxes." },
-      { "text": "bolt Lumen onto", "type": "phrasal verb", "definition": "to add a business or product to an existing one", "translation": "añadir/integrar (una empresa) a", "example": "They bolted the start-up onto their existing platform." },
-      { "text": "change of control clause", "type": "legal", "definition": "a contract term giving rights (e.g. to terminate) if ownership of a party changes", "translation": "cláusula de cambio de control", "example": "The key customer contract contains a change of control clause." },
-      { "text": "misfiled", "type": "word", "definition": "put in the wrong place in a filing system", "translation": "mal archivado", "example": "The signed copy had been misfiled." },
-      { "text": "up and running", "type": "idiom", "definition": "operating fully", "translation": "en marcha, funcionando", "example": "The new system should be up and running by May." },
-      { "text": "assigning the intellectual property", "type": "legal", "definition": "transferring ownership of IP rights to another person", "translation": "ceder la propiedad intelectual", "example": "The contract assigns all intellectual property to the client." },
-      { "text": "Leave it with me", "type": "idiom", "definition": "used to say you will deal with something", "translation": "déjalo de mi cuenta, yo me encargo", "example": "Leave it with me and I'll call them tomorrow." },
-      { "text": "helped out", "type": "phrasal verb", "definition": "to help someone, especially in a small or informal way", "translation": "echar una mano", "example": "My brother helped out in the shop at weekends." },
-      { "text": "drag her into", "type": "phrasal verb", "definition": "to involve someone in an unpleasant situation they want to avoid", "translation": "meterla en, arrastrarla a", "example": "I don't want to drag the children into this." },
-      { "text": "deed of assignment", "type": "legal", "definition": "a formal document transferring rights from one person to another", "translation": "escritura/contrato de cesión", "example": "The deed of assignment was executed on completion." },
-      { "text": "specific indemnity", "type": "legal", "definition": "a promise to compensate pound for pound for a particular identified risk", "translation": "indemnidad específica", "example": "The buyer required a specific indemnity for the tax claim." },
-      { "text": "escrow account", "type": "legal", "definition": "an account held by a third party until certain conditions are met", "translation": "cuenta de depósito en garantía (escrow)", "example": "Ten per cent of the price was paid into an escrow account." },
-      { "text": "off the record", "type": "idiom", "definition": "said unofficially and not to be repeated publicly", "translation": "extraoficialmente, en confianza", "example": "Off the record, they're willing to settle." },
-      { "text": "written out of", "type": "phrasal verb", "definition": "to be removed from a story or record, as if you were never part of it", "translation": "borrado de, eliminado de (la historia)", "example": "She was written out of the company's history." }
+      {
+        "text": "data room",
+        "type": "legal",
+        "definition": "a secure (usually online) store of documents made available to a buyer during due diligence",
+        "translation": "data room, sala de datos",
+        "example": "The sellers uploaded the contracts to the data room."
+      },
+      {
+        "text": "due diligence",
+        "type": "legal",
+        "definition": "the detailed investigation of a company before buying it",
+        "translation": "due diligence, auditoría legal/financiera previa",
+        "example": "Due diligence revealed several unpaid taxes."
+      },
+      {
+        "text": "bolt Lumen onto",
+        "type": "phrasal verb",
+        "definition": "to add a business or product to an existing one",
+        "translation": "añadir/integrar (una empresa) a",
+        "example": "They bolted the start-up onto their existing platform."
+      },
+      {
+        "text": "change of control clause",
+        "type": "legal",
+        "definition": "a contract term giving rights (e.g. to terminate) if ownership of a party changes",
+        "translation": "cláusula de cambio de control",
+        "example": "The key customer contract contains a change of control clause."
+      },
+      {
+        "text": "misfiled",
+        "type": "word",
+        "definition": "put in the wrong place in a filing system",
+        "translation": "mal archivado",
+        "example": "The signed copy had been misfiled."
+      },
+      {
+        "text": "up and running",
+        "type": "idiom",
+        "definition": "operating fully",
+        "translation": "en marcha, funcionando",
+        "example": "The new system should be up and running by May."
+      },
+      {
+        "text": "assigning the intellectual property",
+        "type": "legal",
+        "definition": "transferring ownership of IP rights to another person",
+        "translation": "ceder la propiedad intelectual",
+        "example": "The contract assigns all intellectual property to the client."
+      },
+      {
+        "text": "Leave it with me",
+        "type": "idiom",
+        "definition": "used to say you will deal with something",
+        "translation": "déjalo de mi cuenta, yo me encargo",
+        "example": "Leave it with me and I'll call them tomorrow."
+      },
+      {
+        "text": "helped out",
+        "type": "phrasal verb",
+        "definition": "to help someone, especially in a small or informal way",
+        "translation": "echar una mano",
+        "example": "My brother helped out in the shop at weekends."
+      },
+      {
+        "text": "drag her into",
+        "type": "phrasal verb",
+        "definition": "to involve someone in an unpleasant situation they want to avoid",
+        "translation": "meterla en, arrastrarla a",
+        "example": "I don't want to drag the children into this."
+      },
+      {
+        "text": "deed of assignment",
+        "type": "legal",
+        "definition": "a formal document transferring rights from one person to another",
+        "translation": "escritura/contrato de cesión",
+        "example": "The deed of assignment was executed on completion."
+      },
+      {
+        "text": "specific indemnity",
+        "type": "legal",
+        "definition": "a promise to compensate pound for pound for a particular identified risk",
+        "translation": "indemnidad específica",
+        "example": "The buyer required a specific indemnity for the tax claim."
+      },
+      {
+        "text": "escrow account",
+        "type": "legal",
+        "definition": "an account held by a third party until certain conditions are met",
+        "translation": "cuenta de depósito en garantía (escrow)",
+        "example": "Ten per cent of the price was paid into an escrow account."
+      },
+      {
+        "text": "off the record",
+        "type": "idiom",
+        "definition": "said unofficially and not to be repeated publicly",
+        "translation": "extraoficialmente, en confianza",
+        "example": "Off the record, they're willing to settle."
+      },
+      {
+        "text": "written out of",
+        "type": "phrasal verb",
+        "definition": "to be removed from a story or record, as if you were never part of it",
+        "translation": "borrado de, eliminado de (la historia)",
+        "example": "She was written out of the company's history."
+      }
     ],
     "questions": [
-      { "prompt": "Why was the email about Inês so important?", "options": ["It showed the company had unpaid taxes.", "It suggested Lumen might not own the core of its software.", "It revealed Daniel Reyes planned to resign."], "answer": 1, "explanation": "Si ella escribió el motor como contratista sin cesión por escrito, podría ser la titular de los derechos." },
-      { "prompt": "Why did Helen reject the idea of using a warranty?", "options": ["Warranties are for unknown risks, and this was known.", "Warranties are not valid in English law.", "The sellers had no money to pay a claim."], "answer": 0, "explanation": "Las warranties cubren riesgos desconocidos; este ya se conocía y exigía otra solución." },
-      { "prompt": "What did Tom learn from the deal?", "options": ["Due diligence is purely technical.", "Problems found in documents often involve real people.", "Charm is the most important skill in M&A."], "answer": 1, "explanation": "Detrás de cada correo mal archivado suele haber una persona." }
+      {
+        "prompt": "Why was the email about Inês so important?",
+        "options": [
+          "It showed the company had unpaid taxes.",
+          "It suggested Lumen might not own the core of its software.",
+          "It revealed Daniel Reyes planned to resign."
+        ],
+        "answer": 1,
+        "explanation": "If she wrote the engine as a contractor with no written assignment, she might own the rights."
+      },
+      {
+        "prompt": "Why did Helen reject the idea of using a warranty?",
+        "options": [
+          "Warranties are for unknown risks, and this was known.",
+          "Warranties are not valid in English law.",
+          "The sellers had no money to pay a claim."
+        ],
+        "answer": 0,
+        "explanation": "Warranties cover unknown risks; this one was already known and needed a different solution."
+      },
+      {
+        "prompt": "What did Tom learn from the deal?",
+        "options": [
+          "Due diligence is purely technical.",
+          "Problems found in documents often involve real people.",
+          "Charm is the most important skill in M&A."
+        ],
+        "answer": 1,
+        "explanation": "Behind every misfiled email there is usually a person."
+      }
     ],
-    "reflection": "¿Qué significa para ti hacer bien tu trabajo cuando descubres algo que perjudica a alguien que no es tu cliente?"
+    "reflection": "What does doing your job well mean to you when you discover something that hurts someone who is not your client?"
   },
   {
     "id": "s-off-the-record",
     "title": "Off the record",
     "level": "C2",
-    "theme": "Periodismo y lealtad",
-    "summary": "Una periodista veterana debe elegir entre publicar la noticia de su vida y proteger a la fuente que se la dio.",
-    "cover": { "scene": "window" },
+    "theme": "Journalism and loyalty",
+    "summary": "A veteran journalist must choose between publishing the story of her life and protecting the source who gave it to her.",
+    "cover": {
+      "scene": "window"
+    },
     "paragraphs": [
       "In thirty years of journalism, Margaret Ellery had broken perhaps a dozen stories that mattered, and every one of them had begun with somebody who should not have been talking to her. That was the nature of the work. Institutions do not volunteer their secrets. Someone inside them has to decide—out of anger or conscience or ambition or loneliness, and usually some combination of all four—that the secret is worse than the consequences of telling it. And then that person has to find a journalist they trust, and the journalist has to be worthy of the trust, which is a great deal harder than it sounds.",
       "Her source in the Holloway affair was a mid-ranking civil servant in the Department for Health whom she had met, years before, at a conference on procurement policy—the kind of event so tedious that the only people who attend are those who are paid to and those who are genuinely, incurably interested. He was the second kind. She called him, in her notes and in her own head, ‘the Accountant’, because he was not an accountant and because the nickname amused him.",
@@ -138,26 +366,137 @@
       "People who know the story sometimes ask Margaret whether she was right to publish. She always gives the same answer, which is that it was not her decision to make. The craft of protecting a source, she says, is not only about hiding a name. It is about remembering that the information was never really yours. Somebody gave it to you at enormous cost, and they gave it for a reason, and the deepest form of loyalty you can show them is not always to keep them safe. Sometimes it is to let them be brave."
     ],
     "expressions": [
-      { "text": "broken", "type": "word", "definition": "(of a journalist) to be the first to publish a news story", "translation": "dar (una noticia) en primicia", "example": "The paper broke the story on Sunday." },
-      { "text": "competitive tender", "type": "legal", "definition": "a process in which several suppliers bid for a public or private contract", "translation": "licitación/concurso público", "example": "The contract was awarded without a competitive tender." },
-      { "text": "offshore structures", "type": "collocation", "definition": "companies or trusts set up in low-tax foreign jurisdictions", "translation": "estructuras societarias en paraísos fiscales", "example": "The assets were hidden through offshore structures." },
-      { "text": "Official Secrets Act", "type": "legal", "definition": "UK law that makes it a crime to disclose certain government information", "translation": "Ley de Secretos Oficiales (Reino Unido)", "example": "He was charged under the Official Secrets Act." },
-      { "text": "painstaking", "type": "word", "definition": "done with great care and attention to detail", "translation": "minucioso, concienzudo", "example": "The audit required painstaking work." },
-      { "text": "company filings", "type": "legal", "definition": "documents a company must submit to an official registry", "translation": "documentación depositada en el registro mercantil", "example": "Company filings show a change of directors." },
-      { "text": "on the record", "type": "idiom", "definition": "said officially and able to be published with the speaker's name", "translation": "oficialmente, de forma citable", "example": "The CEO refused to comment on the record." },
-      { "text": "freedom of information requests", "type": "legal", "definition": "formal requests to public bodies for information they hold", "translation": "solicitudes de acceso a la información pública", "example": "Several freedom of information requests were refused." },
-      { "text": "defamation", "type": "legal", "definition": "the act of damaging someone's reputation by saying or writing false things", "translation": "difamación", "example": "The newspaper was sued for defamation." },
-      { "text": "tipped off", "type": "phrasal verb", "definition": "to give someone secret information or a warning", "translation": "dar el soplo, avisar", "example": "The police were tipped off about the meeting." },
-      { "text": "special adviser", "type": "collocation", "definition": "in the UK, a political appointee who advises a minister", "translation": "asesor político (de un ministro)", "example": "The special adviser drafted the minister's speech." },
-      { "text": "with a grudge", "type": "idiom", "definition": "having a feeling of resentment against someone", "translation": "resentido, con rencor", "example": "The leak was dismissed as the work of an employee with a grudge." },
-      { "text": "spoiler", "type": "word", "definition": "(in journalism) a rival story published to reduce the impact of another", "translation": "contraexclusiva, noticia para reventar otra", "example": "The rival paper ran a spoiler the night before." },
-      { "text": "sit on it", "type": "phrasal verb", "definition": "to delay dealing with or revealing something", "translation": "guardárselo, no hacer nada con ello", "example": "They sat on the report for months." }
+      {
+        "text": "broken",
+        "type": "word",
+        "definition": "(of a journalist) to be the first to publish a news story",
+        "translation": "dar (una noticia) en primicia",
+        "example": "The paper broke the story on Sunday."
+      },
+      {
+        "text": "competitive tender",
+        "type": "legal",
+        "definition": "a process in which several suppliers bid for a public or private contract",
+        "translation": "licitación/concurso público",
+        "example": "The contract was awarded without a competitive tender."
+      },
+      {
+        "text": "offshore structures",
+        "type": "collocation",
+        "definition": "companies or trusts set up in low-tax foreign jurisdictions",
+        "translation": "estructuras societarias en paraísos fiscales",
+        "example": "The assets were hidden through offshore structures."
+      },
+      {
+        "text": "Official Secrets Act",
+        "type": "legal",
+        "definition": "UK law that makes it a crime to disclose certain government information",
+        "translation": "Ley de Secretos Oficiales (Reino Unido)",
+        "example": "He was charged under the Official Secrets Act."
+      },
+      {
+        "text": "painstaking",
+        "type": "word",
+        "definition": "done with great care and attention to detail",
+        "translation": "minucioso, concienzudo",
+        "example": "The audit required painstaking work."
+      },
+      {
+        "text": "company filings",
+        "type": "legal",
+        "definition": "documents a company must submit to an official registry",
+        "translation": "documentación depositada en el registro mercantil",
+        "example": "Company filings show a change of directors."
+      },
+      {
+        "text": "on the record",
+        "type": "idiom",
+        "definition": "said officially and able to be published with the speaker's name",
+        "translation": "oficialmente, de forma citable",
+        "example": "The CEO refused to comment on the record."
+      },
+      {
+        "text": "freedom of information requests",
+        "type": "legal",
+        "definition": "formal requests to public bodies for information they hold",
+        "translation": "solicitudes de acceso a la información pública",
+        "example": "Several freedom of information requests were refused."
+      },
+      {
+        "text": "defamation",
+        "type": "legal",
+        "definition": "the act of damaging someone's reputation by saying or writing false things",
+        "translation": "difamación",
+        "example": "The newspaper was sued for defamation."
+      },
+      {
+        "text": "tipped off",
+        "type": "phrasal verb",
+        "definition": "to give someone secret information or a warning",
+        "translation": "dar el soplo, avisar",
+        "example": "The police were tipped off about the meeting."
+      },
+      {
+        "text": "special adviser",
+        "type": "collocation",
+        "definition": "in the UK, a political appointee who advises a minister",
+        "translation": "asesor político (de un ministro)",
+        "example": "The special adviser drafted the minister's speech."
+      },
+      {
+        "text": "with a grudge",
+        "type": "idiom",
+        "definition": "having a feeling of resentment against someone",
+        "translation": "resentido, con rencor",
+        "example": "The leak was dismissed as the work of an employee with a grudge."
+      },
+      {
+        "text": "spoiler",
+        "type": "word",
+        "definition": "(in journalism) a rival story published to reduce the impact of another",
+        "translation": "contraexclusiva, noticia para reventar otra",
+        "example": "The rival paper ran a spoiler the night before."
+      },
+      {
+        "text": "sit on it",
+        "type": "phrasal verb",
+        "definition": "to delay dealing with or revealing something",
+        "translation": "guardárselo, no hacer nada con ello",
+        "example": "They sat on the report for months."
+      }
     ],
     "questions": [
-      { "prompt": "Why did Margaret need to find every fact independently?", "options": ["Her editor did not trust the Accountant.", "So that the story could not be traced back to her source.", "Because the documents were forged."], "answer": 1, "explanation": "Si usaba lo que solo él conocía, el círculo de sospechosos sería mínimo." },
-      { "prompt": "What did the special adviser's final comment suggest?", "options": ["The minister wanted to resign.", "The government might blame the story on a leak.", "The company was willing to repay the money."], "answer": 1, "explanation": "Insinuó que conocían la filtración y que la historia parecería basada en material robado." },
-      { "prompt": "Why did the Accountant ask her to publish?", "options": ["He wanted money from the newspaper.", "He could not live with the story being suppressed to protect him.", "He was sure he would not be found out."], "answer": 1, "explanation": "Acudió a ella porque no podía vivir sabiéndolo sin hacer nada; ocultarlo por él sería peor." }
+      {
+        "prompt": "Why did Margaret need to find every fact independently?",
+        "options": [
+          "Her editor did not trust the Accountant.",
+          "So that the story could not be traced back to her source.",
+          "Because the documents were forged."
+        ],
+        "answer": 1,
+        "explanation": "If she used what only he knew, the circle of suspects would be tiny."
+      },
+      {
+        "prompt": "What did the special adviser's final comment suggest?",
+        "options": [
+          "The minister wanted to resign.",
+          "The government might blame the story on a leak.",
+          "The company was willing to repay the money."
+        ],
+        "answer": 1,
+        "explanation": "They hinted that they knew about the leak and that the story would look as if it were based on stolen material."
+      },
+      {
+        "prompt": "Why did the Accountant ask her to publish?",
+        "options": [
+          "He wanted money from the newspaper.",
+          "He could not live with the story being suppressed to protect him.",
+          "He was sure he would not be found out."
+        ],
+        "answer": 1,
+        "explanation": "He came to her because he could not live with knowing and doing nothing; hiding it for his sake would be worse."
+      }
     ],
-    "reflection": "¿Es siempre más leal proteger a alguien, o a veces hay que dejar que asuma su propio riesgo?"
+    "reflection": "Is protecting someone always the more loyal choice, or should we sometimes let them take their own risk?"
   }
 ]

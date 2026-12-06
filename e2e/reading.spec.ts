@@ -2,8 +2,8 @@ import { expect, test } from "@playwright/test";
 
 test("practicar párrafos que faltan en móvil", async ({ page }) => {
   await page.goto("/exam", { waitUntil: "networkidle" });
-  await page.getByRole("link", { name: /Párrafos que faltan/ }).click();
-  await expect(page.getByRole("heading", { name: "Párrafos que faltan" })).toBeVisible();
+  await page.getByRole("link", { name: /Missing paragraphs/ }).click();
+  await expect(page.getByRole("heading", { name: "Missing paragraphs" })).toBeVisible();
 
   for (let n = 1; n <= 5; n++) {
     await page.getByRole("button", { name: new RegExp(`^Gap ${n}`) }).click();
