@@ -1,0 +1,6024 @@
+[
+  {
+    "id": "v-col-run-a-business",
+    "term": "run a business",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "llevar un negocio",
+    "definition": "To manage and operate a company.",
+    "examples": [
+      "She runs a small business from home.",
+      "Running a business leaves little free time."
+    ],
+    "misuse": {
+      "sentence": "He ran a business across the park to keep fit.",
+      "why": "Run a business means manage one; jogging is \"go for a run\"."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-launch-a-product",
+    "term": "launch a product",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "lanzar un producto",
+    "definition": "To make a new product available to buyers for the first time.",
+    "examples": [
+      "The firm will launch the product in spring.",
+      "They launched a product nobody wanted."
+    ],
+    "misuse": {
+      "sentence": "I launched a product at my brother when he annoyed me.",
+      "why": "Launch a product means bring it to market; throwing something at someone is \"hurl\" it."
+    },
+    "topics": [
+      "work-business",
+      "technology"
+    ]
+  },
+  {
+    "id": "v-col-close-a-deal",
+    "term": "close a deal",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "cerrar un trato",
+    "definition": "To reach final agreement on a business arrangement.",
+    "examples": [
+      "We closed the deal just before midnight.",
+      "She needs one more meeting to close the deal."
+    ],
+    "misuse": {
+      "sentence": "Please close a deal behind you, it's cold.",
+      "why": "Close a deal means finalise an agreement; doors are closed, not deals."
+    },
+    "topics": [
+      "work-business",
+      "money"
+    ]
+  },
+  {
+    "id": "v-col-clinch-a-deal",
+    "term": "clinch a deal",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "cerrar (por fin) un trato",
+    "definition": "To finally secure an agreement after effort.",
+    "examples": [
+      "A last-minute discount clinched the deal.",
+      "He flew to Tokyo to clinch a deal with the distributor."
+    ],
+    "misuse": {
+      "sentence": "The boxer clinched a deal around his opponent's neck.",
+      "why": "Clinch a deal means secure an agreement; boxers \"clinch\" each other, not deals."
+    },
+    "topics": [
+      "work-business",
+      "money"
+    ]
+  },
+  {
+    "id": "v-col-drive-a-hard-bargain",
+    "term": "drive a hard bargain",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "ser duro negociando",
+    "definition": "To negotiate firmly and insist on good terms.",
+    "examples": [
+      "Their lawyer drives a hard bargain.",
+      "You've driven a hard bargain, but we accept."
+    ],
+    "misuse": {
+      "sentence": "He drives a hard bargain to work every morning in his van.",
+      "why": "Drive a hard bargain means negotiate toughly; it has nothing to do with driving a vehicle."
+    },
+    "topics": [
+      "work-business",
+      "money"
+    ]
+  },
+  {
+    "id": "v-col-gain-a-foothold",
+    "term": "gain a foothold",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "afianzarse, hacerse un hueco",
+    "definition": "To establish a first position from which to grow.",
+    "examples": [
+      "The brand gained a foothold in Asia last year.",
+      "Small firms struggle to gain a foothold in the market."
+    ],
+    "misuse": {
+      "sentence": "I gained a foothold of two kilos over Christmas.",
+      "why": "Gain a foothold means get established; for body weight say \"put on two kilos\"."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-corner-the-market",
+    "term": "corner the market",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "acaparar el mercado",
+    "definition": "To control most of the supply or sales of something.",
+    "examples": [
+      "One company has cornered the market in lithium.",
+      "They tried to corner the market by buying every competitor."
+    ],
+    "misuse": {
+      "sentence": "The painter cornered the market in a small room and painted it blue.",
+      "why": "Corner the market means dominate trade; it is not about the corner of a room."
+    },
+    "topics": [
+      "work-business",
+      "money"
+    ]
+  },
+  {
+    "id": "v-col-cut-costs",
+    "term": "cut costs",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "reducir costes",
+    "definition": "To spend less money.",
+    "examples": [
+      "We must cut costs by ten percent.",
+      "Cutting costs too fast can damage quality."
+    ],
+    "misuse": {
+      "sentence": "The chef cut costs into thin slices for the salad.",
+      "why": "Cut costs means spend less; food is \"cut into slices\"."
+    },
+    "topics": [
+      "work-business",
+      "money"
+    ]
+  },
+  {
+    "id": "v-col-streamline-operations",
+    "term": "streamline operations",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "agilizar/simplificar las operaciones",
+    "definition": "To make a business work more simply and efficiently.",
+    "examples": [
+      "The merger will streamline operations across Europe.",
+      "New software helped streamline our operations."
+    ],
+    "misuse": {
+      "sentence": "The swimmer streamlined operations to go faster in the pool.",
+      "why": "Streamline operations means make work processes efficient; a swimmer makes their body streamlined."
+    },
+    "topics": [
+      "work-business",
+      "technology"
+    ]
+  },
+  {
+    "id": "v-col-meet-demand",
+    "term": "meet demand",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "satisfacer la demanda",
+    "definition": "To produce enough to supply what people want.",
+    "examples": [
+      "The factory cannot meet demand this winter.",
+      "We hired staff to meet growing demand."
+    ],
+    "misuse": {
+      "sentence": "I'll meet demand at the station at six.",
+      "why": "Meet demand means supply enough; you meet a person, not demand."
+    },
+    "topics": [
+      "work-business",
+      "money"
+    ]
+  },
+  {
+    "id": "v-col-exceed-expectations",
+    "term": "exceed expectations",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "superar las expectativas",
+    "definition": "To be better than people predicted.",
+    "examples": [
+      "Profits exceeded expectations this quarter.",
+      "The new trainee has exceeded all expectations."
+    ],
+    "misuse": {
+      "sentence": "The lorry exceeded expectations and got a speeding ticket.",
+      "why": "Exceed expectations means do better than predicted; a vehicle \"exceeds the speed limit\"."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-set-a-target",
+    "term": "set a target",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "fijar un objetivo",
+    "definition": "To decide on a result you want to achieve.",
+    "examples": [
+      "The board set a target of ten new clients.",
+      "Set a realistic target for each week."
+    ],
+    "misuse": {
+      "sentence": "She set a target on the table for dinner.",
+      "why": "Set a target means fix a goal; tables are \"set\" with plates, not targets."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-hit-a-target",
+    "term": "hit a target",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "alcanzar un objetivo",
+    "definition": "To achieve a planned result.",
+    "examples": [
+      "The sales team hit every target this year.",
+      "If we hit the target, everyone gets a bonus."
+    ],
+    "misuse": {
+      "sentence": "He hit a target on his head when he fell.",
+      "why": "Hit a target means achieve a goal; banging your head is \"hit your head\"."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-seize-an-opportunity",
+    "term": "seize an opportunity",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "aprovechar una oportunidad",
+    "definition": "To act quickly to use a chance.",
+    "examples": [
+      "She seized the opportunity to work abroad.",
+      "Seize any opportunity to practise speaking."
+    ],
+    "misuse": {
+      "sentence": "The police seized an opportunity of drugs at the port.",
+      "why": "Seize an opportunity means take a chance; police seize goods, not opportunities."
+    },
+    "topics": [
+      "work-business",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-col-pursue-a-career",
+    "term": "pursue a career",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "desarrollar/seguir una carrera profesional",
+    "definition": "To follow a particular profession over time.",
+    "examples": [
+      "He wants to pursue a career in arbitration.",
+      "She pursued a successful career in banking."
+    ],
+    "misuse": {
+      "sentence": "The police pursued a career down the motorway at high speed.",
+      "why": "Pursue a career means follow a profession; police pursue a car or a suspect."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-climb-the-career-ladder",
+    "term": "climb the career ladder",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "ascender profesionalmente",
+    "definition": "To move up to more senior jobs.",
+    "examples": [
+      "She climbed the career ladder quickly at the firm.",
+      "Climbing the career ladder often means longer hours."
+    ],
+    "misuse": {
+      "sentence": "The painter climbed the career ladder to reach the ceiling.",
+      "why": "The career ladder is a metaphor for promotion; a painter climbs a real ladder."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-hand-in-ones-notice",
+    "term": "hand in one's notice",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "presentar la dimisión / el preaviso",
+    "definition": "To tell your employer formally that you are leaving your job.",
+    "examples": [
+      "She handed in her notice on Monday.",
+      "If you hand in your notice, you must work one more month."
+    ],
+    "misuse": {
+      "sentence": "I handed in my notice to the teacher with my homework.",
+      "why": "Hand in your notice means resign; homework is simply \"handed in\"."
+    },
+    "topics": [
+      "work-business",
+      "law"
+    ]
+  },
+  {
+    "id": "v-col-tender-ones-resignation",
+    "term": "tender one's resignation",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "presentar la dimisión (formal)",
+    "definition": "To formally offer to leave your post.",
+    "examples": [
+      "The minister tendered his resignation last night.",
+      "She tendered her resignation to the board."
+    ],
+    "misuse": {
+      "sentence": "The chef tendered her resignation for two hours until it was soft.",
+      "why": "Tender your resignation means resign formally; meat is \"made tender\" by cooking."
+    },
+    "topics": [
+      "work-business",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-col-turn-a-profit",
+    "term": "turn a profit",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "obtener beneficios",
+    "definition": "To make more money than you spend.",
+    "examples": [
+      "The startup turned a profit in its third year.",
+      "Few airlines turn a profit in winter."
+    ],
+    "misuse": {
+      "sentence": "He turned a profit upside down to read the bottom of it.",
+      "why": "Turn a profit means earn money; to turn an object over is a different action."
+    },
+    "topics": [
+      "work-business",
+      "money"
+    ]
+  },
+  {
+    "id": "v-col-incur-a-loss",
+    "term": "incur a loss",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "incurrir en pérdidas",
+    "definition": "To lose money as a result of an activity.",
+    "examples": [
+      "The bank incurred a loss of two million.",
+      "Shareholders will incur a loss if the deal fails."
+    ],
+    "misuse": {
+      "sentence": "My grandmother incurred a loss of her glasses again this morning.",
+      "why": "Incur a loss is about money; misplacing things is \"lose your glasses\"."
+    },
+    "topics": [
+      "money",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-go-bankrupt",
+    "term": "go bankrupt",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "quebrar, declararse en quiebra",
+    "definition": "To become unable to pay your debts.",
+    "examples": [
+      "The company went bankrupt in 2008.",
+      "Many shops will go bankrupt if rents rise."
+    ],
+    "misuse": {
+      "sentence": "The children go bankrupt every Saturday at the park.",
+      "why": "Go bankrupt means fail financially; for children playing say \"go wild\"."
+    },
+    "topics": [
+      "money",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-go-into-liquidation",
+    "term": "go into liquidation",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "entrar en liquidación",
+    "definition": "To close a company and sell its assets to pay debts.",
+    "examples": [
+      "The retailer went into liquidation last month.",
+      "If no buyer appears, the firm will go into liquidation."
+    ],
+    "misuse": {
+      "sentence": "The ice cubes went into liquidation in the sun.",
+      "why": "Go into liquidation is a legal and financial process; ice \"melts\"."
+    },
+    "topics": [
+      "money",
+      "law",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-raise-capital",
+    "term": "raise capital",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "captar capital",
+    "definition": "To obtain money for a business from investors or lenders.",
+    "examples": [
+      "They raised capital by issuing new shares.",
+      "It is hard to raise capital in a recession."
+    ],
+    "misuse": {
+      "sentence": "The crowd raised capital letters on their banners.",
+      "why": "Raise capital means get investment; banners are written \"in capital letters\"."
+    },
+    "topics": [
+      "money",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-secure-funding",
+    "term": "secure funding",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "conseguir financiación",
+    "definition": "To succeed in getting money for a project.",
+    "examples": [
+      "The lab secured funding for three years.",
+      "We need to secure funding before we hire."
+    ],
+    "misuse": {
+      "sentence": "Please secure funding to the wall so it doesn't fall.",
+      "why": "Secure funding means obtain money; objects are \"fixed\" or \"fastened\" to walls."
+    },
+    "topics": [
+      "money",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-attract-investment",
+    "term": "attract investment",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "atraer inversión",
+    "definition": "To make investors want to put money into something.",
+    "examples": [
+      "Low taxes attract foreign investment.",
+      "The region is struggling to attract investment."
+    ],
+    "misuse": {
+      "sentence": "The flowers attract investment from the bees in spring.",
+      "why": "Attract investment is about money; flowers attract insects."
+    },
+    "topics": [
+      "money",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-col-generate-revenue",
+    "term": "generate revenue",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "generar ingresos",
+    "definition": "To produce income.",
+    "examples": [
+      "The app generates revenue through subscriptions.",
+      "Tourism generates most revenue on the island."
+    ],
+    "misuse": {
+      "sentence": "The wind turbine generates revenue for the whole village's lights.",
+      "why": "Turbines generate electricity; revenue is income from sales."
+    },
+    "topics": [
+      "money",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-boost-sales",
+    "term": "boost sales",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "impulsar las ventas",
+    "definition": "To increase the amount sold.",
+    "examples": [
+      "The advert boosted sales by twenty percent.",
+      "Discounts may boost sales in January."
+    ],
+    "misuse": {
+      "sentence": "He boosted sales over the fence so his friend could climb.",
+      "why": "Boost sales means increase them; helping someone climb is \"give them a boost\"."
+    },
+    "topics": [
+      "work-business",
+      "money"
+    ]
+  },
+  {
+    "id": "v-col-balance-the-books",
+    "term": "balance the books",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "cuadrar las cuentas",
+    "definition": "To make income and spending equal.",
+    "examples": [
+      "The council must balance the books by April.",
+      "It took cuts to balance the books."
+    ],
+    "misuse": {
+      "sentence": "She balanced the books on her head to improve her posture.",
+      "why": "Balance the books means make accounts add up; physically balancing books is not the collocation."
+    },
+    "topics": [
+      "money",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-settle-a-bill",
+    "term": "settle a bill",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "pagar/saldar una factura",
+    "definition": "To pay what you owe.",
+    "examples": [
+      "Please settle the bill within thirty days.",
+      "He settled his bill and left the hotel."
+    ],
+    "misuse": {
+      "sentence": "The dust settled a bill on the old piano.",
+      "why": "Settle a bill means pay it; dust \"settles on\" things."
+    },
+    "topics": [
+      "money",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-col-make-a-payment",
+    "term": "make a payment",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "efectuar un pago",
+    "definition": "To pay money.",
+    "examples": [
+      "You can make a payment online.",
+      "She made the final payment last week."
+    ],
+    "misuse": {
+      "sentence": "I made a payment out of paper for my child's school play.",
+      "why": "Make a payment means pay; models are \"made out of\" paper."
+    },
+    "topics": [
+      "money"
+    ]
+  },
+  {
+    "id": "v-col-default-on-a-loan",
+    "term": "default on a loan",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "incumplir el pago de un préstamo",
+    "definition": "To fail to repay borrowed money as agreed.",
+    "examples": [
+      "Thousands defaulted on their loans in 2009.",
+      "If you default on the loan, the bank can take the house."
+    ],
+    "misuse": {
+      "sentence": "My computer defaults on a loan to English when I restart it.",
+      "why": "Default on a loan means fail to repay; settings \"default to\" a language."
+    },
+    "topics": [
+      "money",
+      "law"
+    ]
+  },
+  {
+    "id": "v-col-grant-a-loan",
+    "term": "grant a loan",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "conceder un préstamo",
+    "definition": "To agree to lend money.",
+    "examples": [
+      "The bank granted the loan within a week.",
+      "They refused to grant a loan without a guarantee."
+    ],
+    "misuse": {
+      "sentence": "The genie granted a loan of three wishes.",
+      "why": "A genie grants wishes; a lender grants a loan of money."
+    },
+    "topics": [
+      "money",
+      "law"
+    ]
+  },
+  {
+    "id": "v-col-earn-a-living",
+    "term": "earn a living",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "ganarse la vida",
+    "definition": "To earn enough money to live on.",
+    "examples": [
+      "He earns a living as a translator.",
+      "It's hard to earn a living from music."
+    ],
+    "misuse": {
+      "sentence": "The plants earn a living from sunlight.",
+      "why": "Earn a living is about paid work; plants \"get energy\" from sunlight."
+    },
+    "topics": [
+      "work-business",
+      "money"
+    ]
+  },
+  {
+    "id": "v-col-command-a-salary",
+    "term": "command a salary",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "percibir/exigir un sueldo (alto)",
+    "definition": "To be able to receive a particular salary because you are in demand.",
+    "examples": [
+      "Experienced lawyers command a high salary.",
+      "Data scientists command a salary well above average."
+    ],
+    "misuse": {
+      "sentence": "The general commanded a salary to march forward.",
+      "why": "Command a salary means be able to earn it; a general commands troops."
+    },
+    "topics": [
+      "work-business",
+      "money"
+    ]
+  },
+  {
+    "id": "v-col-negotiate-a-pay-rise",
+    "term": "negotiate a pay rise",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "negociar una subida de sueldo",
+    "definition": "To discuss and agree higher pay with an employer.",
+    "examples": [
+      "She negotiated a pay rise of five percent.",
+      "Now is a good time to negotiate a pay rise."
+    ],
+    "misuse": {
+      "sentence": "The climbers negotiated a pay rise on the steep mountain path.",
+      "why": "Climbers \"negotiate\" a slope; a pay rise is an increase in salary."
+    },
+    "topics": [
+      "work-business",
+      "money"
+    ]
+  },
+  {
+    "id": "v-col-strike-a-deal",
+    "term": "strike a deal",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "cerrar/alcanzar un acuerdo",
+    "definition": "To reach a business or political agreement.",
+    "examples": [
+      "The two parties struck a deal late on Friday.",
+      "We hope to strike a deal with the supplier."
+    ],
+    "misuse": {
+      "sentence": "He struck a deal on the table with his fist in anger.",
+      "why": "Strike a deal means agree; hitting a table is \"bang\" or \"strike the table\"."
+    },
+    "topics": [
+      "work-business",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-col-reach-a-compromise",
+    "term": "reach a compromise",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "llegar a un término medio",
+    "definition": "To agree by each side giving up something.",
+    "examples": [
+      "After hours of talks they reached a compromise.",
+      "It's better to reach a compromise than go to court."
+    ],
+    "misuse": {
+      "sentence": "I reached a compromise on the top shelf with a stick.",
+      "why": "Reach a compromise means agree halfway; objects on shelves are \"reached\"."
+    },
+    "topics": [
+      "work-business",
+      "relationships",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-col-reach-a-verdict",
+    "term": "reach a verdict",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "emitir/alcanzar un veredicto",
+    "definition": "(Of a jury) to decide whether someone is guilty.",
+    "examples": [
+      "The jury reached a verdict after two days.",
+      "They could not reach a unanimous verdict."
+    ],
+    "misuse": {
+      "sentence": "We reached a verdict by train at ten o'clock.",
+      "why": "Reach a verdict means decide; you reach a place by train."
+    },
+    "topics": [
+      "law"
+    ]
+  },
+  {
+    "id": "v-col-return-a-verdict",
+    "term": "return a verdict",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "pronunciar un veredicto",
+    "definition": "(Of a jury) to announce its decision formally.",
+    "examples": [
+      "The jury returned a verdict of not guilty.",
+      "The coroner returned a verdict of unlawful killing."
+    ],
+    "misuse": {
+      "sentence": "I returned a verdict to the library two weeks late.",
+      "why": "Return a verdict means announce it; books are returned to a library."
+    },
+    "topics": [
+      "law"
+    ]
+  },
+  {
+    "id": "v-col-pass-sentence",
+    "term": "pass sentence",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "dictar sentencia (condena)",
+    "definition": "(Of a judge) to state the punishment.",
+    "examples": [
+      "The judge will pass sentence next week.",
+      "The judge passed sentence after reading the reports."
+    ],
+    "misuse": {
+      "sentence": "Pass sentence to me, please, I need to write.",
+      "why": "Pass sentence means announce a punishment; at a table you \"pass the salt\"."
+    },
+    "topics": [
+      "law"
+    ]
+  },
+  {
+    "id": "v-col-serve-a-sentence",
+    "term": "serve a sentence",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "cumplir condena",
+    "definition": "To spend a period of time in prison.",
+    "examples": [
+      "He is serving a sentence for fraud.",
+      "She served her sentence and was released."
+    ],
+    "misuse": {
+      "sentence": "The waiter served a sentence of soup to table four.",
+      "why": "Serve a sentence means be in prison; waiters serve food."
+    },
+    "topics": [
+      "law"
+    ]
+  },
+  {
+    "id": "v-col-commit-an-offence",
+    "term": "commit an offence",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "cometer un delito",
+    "definition": "To do something illegal.",
+    "examples": [
+      "Driving without insurance is to commit an offence.",
+      "Anyone who commits an offence will be prosecuted."
+    ],
+    "misuse": {
+      "sentence": "I committed an offence to memory before the exam.",
+      "why": "You \"commit facts to memory\"; an offence is a crime."
+    },
+    "topics": [
+      "law"
+    ]
+  },
+  {
+    "id": "v-col-commit-a-crime",
+    "term": "commit a crime",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "cometer un delito",
+    "definition": "To do something illegal.",
+    "examples": [
+      "He was accused of committing a crime he denied.",
+      "Poverty can push people to commit a crime."
+    ],
+    "misuse": {
+      "sentence": "She committed a crime to the project for two years of work.",
+      "why": "Commit to a project means dedicate yourself; a crime is an illegal act."
+    },
+    "topics": [
+      "law",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-col-press-charges",
+    "term": "press charges",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "presentar cargos / denunciar",
+    "definition": "To make an official accusation that leads to prosecution.",
+    "examples": [
+      "The victim decided not to press charges.",
+      "The shop will press charges against the thief."
+    ],
+    "misuse": {
+      "sentence": "She pressed charges of the iron on her shirt.",
+      "why": "Press charges means accuse formally; clothes are \"ironed\"."
+    },
+    "topics": [
+      "law"
+    ]
+  },
+  {
+    "id": "v-col-drop-the-charges",
+    "term": "drop the charges",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "retirar los cargos",
+    "definition": "To decide not to continue an accusation.",
+    "examples": [
+      "Prosecutors dropped the charges for lack of evidence.",
+      "He asked them to drop the charges against his son."
+    ],
+    "misuse": {
+      "sentence": "Be careful not to drop the charges, the phone needs them.",
+      "why": "Drop the charges means abandon an accusation; phone chargers can be dropped."
+    },
+    "topics": [
+      "law"
+    ]
+  },
+  {
+    "id": "v-col-plead-guilty",
+    "term": "plead guilty",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "declararse culpable",
+    "definition": "To say formally in court that you did the crime.",
+    "examples": [
+      "He pleaded guilty to fraud.",
+      "If you plead guilty, the sentence may be reduced."
+    ],
+    "misuse": {
+      "sentence": "The child pleaded guilty for an ice cream all afternoon.",
+      "why": "Plead guilty is a formal answer in court; a child \"begs for\" an ice cream."
+    },
+    "topics": [
+      "law"
+    ]
+  },
+  {
+    "id": "v-col-enter-a-plea",
+    "term": "enter a plea",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "presentar una declaración (de culpabilidad o inocencia)",
+    "definition": "To state formally in court whether you are guilty.",
+    "examples": [
+      "The defendant entered a plea of not guilty.",
+      "He will enter a plea next month."
+    ],
+    "misuse": {
+      "sentence": "She entered a plea through the back door of the court.",
+      "why": "Enter a plea means state your answer; people enter rooms."
+    },
+    "topics": [
+      "law"
+    ]
+  },
+  {
+    "id": "v-col-grant-bail",
+    "term": "grant bail",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "conceder la libertad bajo fianza",
+    "definition": "To allow an accused person to leave prison until trial.",
+    "examples": [
+      "The judge granted bail on strict conditions.",
+      "The court granted bail despite police objections."
+    ],
+    "misuse": {
+      "sentence": "The farmer granted bail of hay to every horse.",
+      "why": "Grant bail is a court decision; hay comes in \"bales\"."
+    },
+    "topics": [
+      "law"
+    ]
+  },
+  {
+    "id": "v-col-dismiss-a-case",
+    "term": "dismiss a case",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "desestimar/archivar una causa",
+    "definition": "(Of a court) to end a case without a trial or ruling against the claimant.",
+    "examples": [
+      "The judge dismissed the case for lack of evidence.",
+      "They asked the court to dismiss the case."
+    ],
+    "misuse": {
+      "sentence": "The teacher dismissed a case of pupils at three o'clock.",
+      "why": "Teachers \"dismiss a class\"; courts dismiss cases."
+    },
+    "topics": [
+      "law"
+    ]
+  },
+  {
+    "id": "v-col-lodge-an-appeal",
+    "term": "lodge an appeal",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "interponer un recurso",
+    "definition": "To formally ask a higher court to change a decision.",
+    "examples": [
+      "The company lodged an appeal the next day.",
+      "You have 21 days to lodge an appeal."
+    ],
+    "misuse": {
+      "sentence": "We lodged an appeal in a small hotel near the court.",
+      "why": "Lodge an appeal means file it; \"lodge\" as a place to stay doesn't take \"an appeal\"."
+    },
+    "topics": [
+      "law"
+    ]
+  },
+  {
+    "id": "v-col-overturn-a-decision",
+    "term": "overturn a decision",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "revocar una decisión",
+    "definition": "To officially change a decision to the opposite.",
+    "examples": [
+      "The Court of Appeal overturned the decision.",
+      "They hope to overturn the decision on review."
+    ],
+    "misuse": {
+      "sentence": "The wave overturned a decision and the sailors swam to shore.",
+      "why": "Waves overturn boats; courts overturn decisions."
+    },
+    "topics": [
+      "law"
+    ]
+  },
+  {
+    "id": "v-col-uphold-a-decision",
+    "term": "uphold a decision",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "confirmar/ratificar una decisión",
+    "definition": "To confirm that a decision was correct.",
+    "examples": [
+      "The Supreme Court is likely to uphold the decision.",
+      "The panel voted to uphold the original decision."
+    ],
+    "misuse": {
+      "sentence": "The pillars uphold a decision on the roof of the temple.",
+      "why": "Pillars \"hold up\" a roof; courts uphold decisions."
+    },
+    "topics": [
+      "law"
+    ]
+  },
+  {
+    "id": "v-col-set-a-precedent",
+    "term": "set a precedent",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "sentar un precedente",
+    "definition": "To create an example that will guide future decisions.",
+    "examples": [
+      "The ruling sets an important precedent.",
+      "Paying them now would set a dangerous precedent."
+    ],
+    "misuse": {
+      "sentence": "She set a precedent on the shelf next to the vase.",
+      "why": "Set a precedent means create an example; objects are \"put\" on shelves."
+    },
+    "topics": [
+      "law",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-col-break-the-law",
+    "term": "break the law",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "infringir la ley",
+    "definition": "To do something illegal.",
+    "examples": [
+      "You're breaking the law if you drive without a licence.",
+      "He never broke the law in his life."
+    ],
+    "misuse": {
+      "sentence": "The glass fell and broke the law into pieces.",
+      "why": "Break the law means act illegally; glass breaks into pieces."
+    },
+    "topics": [
+      "law",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-col-enforce-the-law",
+    "term": "enforce the law",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "hacer cumplir la ley",
+    "definition": "To make sure that laws are obeyed.",
+    "examples": [
+      "The police are there to enforce the law.",
+      "Regulators must enforce the law fairly."
+    ],
+    "misuse": {
+      "sentence": "He enforced the law into the box by pushing hard.",
+      "why": "Enforce the law means make people obey it; objects are \"forced\" into boxes."
+    },
+    "topics": [
+      "law",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-col-abuse-ones-power",
+    "term": "abuse one's power",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "abusar del poder",
+    "definition": "To use your authority wrongly for your own benefit.",
+    "examples": [
+      "The mayor abused his power to help his friends.",
+      "Officials who abuse their power must resign."
+    ],
+    "misuse": {
+      "sentence": "The battery abused its power and died in an hour.",
+      "why": "Abuse your power is about authority; a battery \"runs out\" of power."
+    },
+    "topics": [
+      "society-politics",
+      "law"
+    ]
+  },
+  {
+    "id": "v-col-terminate-a-contract",
+    "term": "terminate a contract",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "rescindir/resolver un contrato",
+    "definition": "To end a contract before it expires.",
+    "examples": [
+      "Either party may terminate the contract on notice.",
+      "They terminated the contract for breach."
+    ],
+    "misuse": {
+      "sentence": "The robot terminated a contract with a laser in the film.",
+      "why": "Terminate a contract means end it legally; it has nothing to do with destroying things."
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-renew-a-contract",
+    "term": "renew a contract",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "renovar un contrato",
+    "definition": "To extend a contract for a further period.",
+    "examples": [
+      "The club renewed his contract for two years.",
+      "We will not renew the contract in June."
+    ],
+    "misuse": {
+      "sentence": "She renewed a contract with fresh paint and new curtains.",
+      "why": "Rooms are \"renovated\" or \"redecorated\"; contracts are renewed."
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-meet-the-requirements",
+    "term": "meet the requirements",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "cumplir los requisitos",
+    "definition": "To have or do what is needed.",
+    "examples": [
+      "Applicants must meet the requirements in section 4.",
+      "The product failed to meet the safety requirements."
+    ],
+    "misuse": {
+      "sentence": "I'll meet the requirements at the café at noon for coffee.",
+      "why": "Meet the requirements means satisfy them; people meet at cafés."
+    },
+    "topics": [
+      "work-business",
+      "law"
+    ]
+  },
+  {
+    "id": "v-col-conduct-research",
+    "term": "conduct research",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "llevar a cabo una investigación",
+    "definition": "To do a detailed study.",
+    "examples": [
+      "They conducted research into consumer habits.",
+      "Universities conduct research with public money."
+    ],
+    "misuse": {
+      "sentence": "She conducted research with a baton in front of the orchestra.",
+      "why": "Conductors lead orchestras; conduct research means do a study."
+    },
+    "topics": [
+      "work-business",
+      "technology"
+    ]
+  },
+  {
+    "id": "v-col-collect-data",
+    "term": "collect data",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "recopilar datos",
+    "definition": "To gather information.",
+    "examples": [
+      "The app collects data on your location.",
+      "We collected data from 500 firms."
+    ],
+    "misuse": {
+      "sentence": "I collect data from school at four every day.",
+      "why": "You collect your children from school; data is information."
+    },
+    "topics": [
+      "technology",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-draw-a-conclusion",
+    "term": "draw a conclusion",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "sacar una conclusión",
+    "definition": "To decide something after considering the facts.",
+    "examples": [
+      "We can draw a clear conclusion from these figures.",
+      "Don't draw a conclusion too quickly."
+    ],
+    "misuse": {
+      "sentence": "The child drew a conclusion of a house with crayons.",
+      "why": "Draw a conclusion means reach a judgement; children draw pictures."
+    },
+    "topics": [
+      "communication",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-reach-a-conclusion",
+    "term": "reach a conclusion",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "llegar a una conclusión",
+    "definition": "To decide something after thinking about it.",
+    "examples": [
+      "The committee reached a conclusion at last.",
+      "We reached the same conclusion independently."
+    ],
+    "misuse": {
+      "sentence": "The train reached a conclusion at the last station.",
+      "why": "A train reaches its destination; people reach conclusions."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-col-weigh-the-evidence",
+    "term": "weigh the evidence",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "sopesar las pruebas",
+    "definition": "To consider carefully how strong each piece of proof is.",
+    "examples": [
+      "The jury must weigh the evidence carefully.",
+      "After weighing all the evidence, she decided."
+    ],
+    "misuse": {
+      "sentence": "The clerk weighed the evidence on kitchen scales: two kilos.",
+      "why": "Weigh the evidence means judge it; it is not literally put on scales."
+    },
+    "topics": [
+      "law"
+    ]
+  },
+  {
+    "id": "v-col-make-an-exception",
+    "term": "make an exception",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "hacer una excepción",
+    "definition": "To allow something not normally allowed.",
+    "examples": [
+      "We don't usually accept late work, but we'll make an exception.",
+      "The rule makes an exception for minors."
+    ],
+    "misuse": {
+      "sentence": "The factory makes an exception of wood and nails every day.",
+      "why": "Make an exception means allow something unusual; factories make products."
+    },
+    "topics": [
+      "work-business",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-col-make-allowances",
+    "term": "make allowances",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "ser comprensivo, tener en cuenta (circunstancias)",
+    "definition": "To accept that someone behaves differently because of their situation.",
+    "examples": [
+      "You must make allowances for his age.",
+      "The examiners made allowances for her illness."
+    ],
+    "misuse": {
+      "sentence": "My parents make allowances of ten euros every Sunday.",
+      "why": "Parents \"give\" pocket money; make allowances means be tolerant."
+    },
+    "topics": [
+      "relationships",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-col-make-amends",
+    "term": "make amends",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "enmendarse, compensar",
+    "definition": "To do something to correct a wrong you have done.",
+    "examples": [
+      "He tried to make amends for his rudeness.",
+      "She sent flowers to make amends."
+    ],
+    "misuse": {
+      "sentence": "The tailor made amends to my trousers so they fit.",
+      "why": "A tailor \"makes alterations\"; make amends means put a wrong right."
+    },
+    "topics": [
+      "relationships",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-col-make-headway",
+    "term": "make headway",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "avanzar, hacer progresos",
+    "definition": "To make progress, especially slowly or with difficulty.",
+    "examples": [
+      "The negotiators are finally making headway.",
+      "We made little headway against the wind."
+    ],
+    "misuse": {
+      "sentence": "The hairdresser made headway on my head with new styles.",
+      "why": "Make headway means progress; it is unrelated to hair or heads."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-make-inroads",
+    "term": "make inroads",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "abrirse camino, ganar terreno",
+    "definition": "To start to succeed, often at someone else's expense.",
+    "examples": [
+      "Online banks are making inroads into the market.",
+      "The party made inroads in the north."
+    ],
+    "misuse": {
+      "sentence": "The council made inroads through the forest for new cars.",
+      "why": "Councils \"build roads\"; make inroads means gain ground."
+    },
+    "topics": [
+      "work-business",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-col-make-a-fuss",
+    "term": "make a fuss",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "armar un escándalo, quejarse mucho",
+    "definition": "To complain or show too much worry about something unimportant.",
+    "examples": [
+      "Don't make a fuss, it's only a scratch.",
+      "She made a fuss about the cold soup."
+    ],
+    "misuse": {
+      "sentence": "He made a fuss of bread and butter for breakfast.",
+      "why": "Make a fuss means complain or worry; food is \"made\" without \"fuss\"."
+    },
+    "topics": [
+      "emotions-character",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-col-make-a-point-of",
+    "term": "make a point of",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "tener por norma, empeñarse en",
+    "definition": "To make sure you always do something because you think it is important.",
+    "examples": [
+      "She makes a point of thanking her team.",
+      "I make a point of reading the small print."
+    ],
+    "misuse": {
+      "sentence": "He made a point of his pencil with a sharpener.",
+      "why": "Pencils are \"sharpened\"; make a point of means do something deliberately."
+    },
+    "topics": [
+      "communication",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-col-take-a-stance",
+    "term": "take a stance",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "adoptar una postura",
+    "definition": "To state a public opinion on an issue.",
+    "examples": [
+      "The company refused to take a stance on the issue.",
+      "She took a firm stance against cuts."
+    ],
+    "misuse": {
+      "sentence": "The golfer took a stance in the bunker and left it there.",
+      "why": "In golf \"stance\" is a posture; take a stance means give your opinion."
+    },
+    "topics": [
+      "society-politics",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-col-take-precedence",
+    "term": "take precedence",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "tener prioridad, prevalecer",
+    "definition": "To be more important than something else.",
+    "examples": [
+      "Safety takes precedence over speed.",
+      "This clause takes precedence in a conflict."
+    ],
+    "misuse": {
+      "sentence": "I take precedence every morning before breakfast.",
+      "why": "Take precedence means be more important; it is not an activity you do."
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-take-responsibility",
+    "term": "take responsibility",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "asumir la responsabilidad",
+    "definition": "To accept that you must deal with something or that it is your fault.",
+    "examples": [
+      "The manager took full responsibility for the error.",
+      "You need to take responsibility for your actions."
+    ],
+    "misuse": {
+      "sentence": "Take responsibility from the fridge if you are hungry.",
+      "why": "Take responsibility means accept duty; food is taken from the fridge."
+    },
+    "topics": [
+      "work-business",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-col-take-the-initiative",
+    "term": "take the initiative",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "tomar la iniciativa",
+    "definition": "To act first without being told.",
+    "examples": [
+      "She took the initiative and called the client.",
+      "Good trainees take the initiative."
+    ],
+    "misuse": {
+      "sentence": "Take the initiative twice a day after meals.",
+      "why": "Take the initiative means act first; medicine is taken after meals."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-take-offence",
+    "term": "take offence",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "ofenderse",
+    "definition": "To feel upset by something someone says or does.",
+    "examples": [
+      "He took offence at the joke.",
+      "Please don't take offence, I meant it kindly."
+    ],
+    "misuse": {
+      "sentence": "The army took offence and captured the town.",
+      "why": "Armies \"go on the offensive\"; take offence means feel insulted."
+    },
+    "topics": [
+      "emotions-character",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-col-take-a-toll",
+    "term": "take a toll",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "pasar factura",
+    "definition": "To have a bad effect over time.",
+    "examples": [
+      "Long hours took a toll on his health.",
+      "Stress is taking its toll on the team."
+    ],
+    "misuse": {
+      "sentence": "We took a toll on the motorway and paid three euros.",
+      "why": "You \"pay a toll\" on a motorway; take a toll means cause damage."
+    },
+    "topics": [
+      "health",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-col-take-a-gamble",
+    "term": "take a gamble",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "arriesgarse",
+    "definition": "To do something risky hoping it succeeds.",
+    "examples": [
+      "They took a gamble on an unknown designer.",
+      "Launching in winter is taking a gamble."
+    ],
+    "misuse": {
+      "sentence": "He takes a gamble from the casino shelf every night.",
+      "why": "Take a gamble means take a risk; it is not an object."
+    },
+    "topics": [
+      "work-business",
+      "money"
+    ]
+  },
+  {
+    "id": "v-col-pay-tribute",
+    "term": "pay tribute",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "rendir homenaje",
+    "definition": "To praise someone publicly, especially after death.",
+    "examples": [
+      "Colleagues paid tribute to the late judge.",
+      "The film pays tribute to the nurses."
+    ],
+    "misuse": {
+      "sentence": "I paid tribute at the till with my card.",
+      "why": "Pay tribute means honour someone; shopping is \"pay for\" goods."
+    },
+    "topics": [
+      "society-politics",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-col-pay-a-compliment",
+    "term": "pay a compliment",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "hacer un cumplido",
+    "definition": "To say something nice about someone.",
+    "examples": [
+      "He paid her a compliment on her speech.",
+      "She rarely pays anyone a compliment."
+    ],
+    "misuse": {
+      "sentence": "I paid a compliment of twenty euros for the taxi.",
+      "why": "Pay a compliment means praise; money is paid as a fare."
+    },
+    "topics": [
+      "relationships",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-col-pay-a-visit",
+    "term": "pay a visit",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "hacer una visita",
+    "definition": "To go to see a person or place.",
+    "examples": [
+      "We paid a visit to my aunt.",
+      "The inspector will pay a visit next week."
+    ],
+    "misuse": {
+      "sentence": "I paid a visit and the receptionist gave me a receipt.",
+      "why": "Pay a visit means visit; it doesn't cost money."
+    },
+    "topics": [
+      "travel-daily-life",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-col-pay-the-price",
+    "term": "pay the price",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "pagar el precio (las consecuencias)",
+    "definition": "To suffer because of something you did.",
+    "examples": [
+      "He's paying the price for years of smoking.",
+      "If we ignore the risks, we'll pay the price."
+    ],
+    "misuse": {
+      "sentence": "Pay the price for this tie at the counter, please.",
+      "why": "Pay the price means suffer consequences; at a shop just \"pay for the tie\"."
+    },
+    "topics": [
+      "emotions-character",
+      "health"
+    ]
+  },
+  {
+    "id": "v-col-hold-talks",
+    "term": "hold talks",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "mantener conversaciones",
+    "definition": "To have formal discussions.",
+    "examples": [
+      "The two governments are holding talks in Geneva.",
+      "The union held talks with management."
+    ],
+    "misuse": {
+      "sentence": "She held talks in her hand while she spoke.",
+      "why": "Hold talks means have discussions; you hold notes or a microphone."
+    },
+    "topics": [
+      "society-politics",
+      "communication",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-hold-an-election",
+    "term": "hold an election",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "celebrar elecciones",
+    "definition": "To organise a vote to choose someone.",
+    "examples": [
+      "The country will hold an election in May.",
+      "The club holds an election every two years."
+    ],
+    "misuse": {
+      "sentence": "He held an election in his arms like a baby.",
+      "why": "Hold an election means organise a vote; it is not a physical thing."
+    },
+    "topics": [
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-col-hold-office",
+    "term": "hold office",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "ocupar un cargo",
+    "definition": "To have an important official position.",
+    "examples": [
+      "She held office as mayor for ten years.",
+      "No one may hold office for more than two terms."
+    ],
+    "misuse": {
+      "sentence": "I hold office keys for the whole building.",
+      "why": "Hold office means be in a position of power; keys are just \"kept\"."
+    },
+    "topics": [
+      "society-politics",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-hold-someone-responsible",
+    "term": "hold someone responsible",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "responsabilizar a alguien",
+    "definition": "To say that someone must accept blame.",
+    "examples": [
+      "We'll hold you responsible for any damage.",
+      "The court held the directors responsible."
+    ],
+    "misuse": {
+      "sentence": "Hold the baby responsible for a moment while I find the bottle.",
+      "why": "Hold someone responsible means blame them; to hold a baby is physical."
+    },
+    "topics": [
+      "law",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-col-hold-a-grudge",
+    "term": "hold a grudge",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "guardar rencor",
+    "definition": "To keep feeling angry about something someone did in the past.",
+    "examples": [
+      "She still holds a grudge against her old boss.",
+      "Life's too short to hold a grudge."
+    ],
+    "misuse": {
+      "sentence": "He held a grudge in his pocket on the way home.",
+      "why": "A grudge is a feeling, not an object you carry."
+    },
+    "topics": [
+      "emotions-character",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-col-keep-a-promise",
+    "term": "keep a promise",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "cumplir una promesa",
+    "definition": "To do what you said you would.",
+    "examples": [
+      "He always keeps his promises.",
+      "Can you keep a promise?"
+    ],
+    "misuse": {
+      "sentence": "I keep a promise in the drawer with my passport.",
+      "why": "Keep a promise means honour it; documents are kept in drawers."
+    },
+    "topics": [
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-col-keep-ones-word",
+    "term": "keep one's word",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "cumplir su palabra",
+    "definition": "To do what you promised.",
+    "examples": [
+      "She kept her word and paid on time.",
+      "I'm a man who keeps his word."
+    ],
+    "misuse": {
+      "sentence": "He keeps his word in a dictionary on the shelf.",
+      "why": "Keep your word means do what you promised; words in dictionaries are not \"kept\"."
+    },
+    "topics": [
+      "relationships",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-keep-track-of",
+    "term": "keep track of",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "llevar la cuenta de, seguir",
+    "definition": "To stay informed about something that changes.",
+    "examples": [
+      "An app helps me keep track of my spending.",
+      "It's hard to keep track of all the deadlines."
+    ],
+    "misuse": {
+      "sentence": "The train keeps track of the rails at high speed.",
+      "why": "Keep track of means monitor; trains \"run on\" tracks."
+    },
+    "topics": [
+      "work-business",
+      "money"
+    ]
+  },
+  {
+    "id": "v-col-keep-pace-with",
+    "term": "keep pace with",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "seguir el ritmo de",
+    "definition": "To move or change as fast as something else.",
+    "examples": [
+      "Wages haven't kept pace with inflation.",
+      "The law struggles to keep pace with technology."
+    ],
+    "misuse": {
+      "sentence": "The runner kept pace with his shoes in a bag.",
+      "why": "Keep pace with means stay level; it is not about carrying things."
+    },
+    "topics": [
+      "work-business",
+      "technology"
+    ]
+  },
+  {
+    "id": "v-col-break-a-promise",
+    "term": "break a promise",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "romper una promesa",
+    "definition": "To fail to do what you promised.",
+    "examples": [
+      "He broke his promise to call.",
+      "Never break a promise to a child."
+    ],
+    "misuse": {
+      "sentence": "The vase fell and broke a promise on the floor.",
+      "why": "A promise is not an object; vases break on floors."
+    },
+    "topics": [
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-col-break-the-news",
+    "term": "break the news",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "dar la noticia (mala)",
+    "definition": "To tell someone bad or important news.",
+    "examples": [
+      "She broke the news of the redundancy gently.",
+      "Who will break the news to her parents?"
+    ],
+    "misuse": {
+      "sentence": "He broke the news by tearing the newspaper in half.",
+      "why": "Break the news means tell it; tearing paper is physical."
+    },
+    "topics": [
+      "communication",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-col-break-a-habit",
+    "term": "break a habit",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "dejar un hábito",
+    "definition": "To stop doing something you do regularly.",
+    "examples": [
+      "It took me a year to break the habit.",
+      "Breaking a habit is easier with a plan."
+    ],
+    "misuse": {
+      "sentence": "The nun broke a habit when it caught on the door.",
+      "why": "A nun's \"habit\" is her dress, but break a habit means stop a routine."
+    },
+    "topics": [
+      "health",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-col-break-the-silence",
+    "term": "break the silence",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "romper el silencio",
+    "definition": "To speak or make a noise after a period of silence.",
+    "examples": [
+      "A phone broke the silence in court.",
+      "She finally broke her silence on the scandal."
+    ],
+    "misuse": {
+      "sentence": "He broke the silence with a hammer into small pieces.",
+      "why": "Silence is not physical; break the silence means make a sound."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-col-break-a-record",
+    "term": "break a record",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "batir un récord",
+    "definition": "To do better than the best result so far.",
+    "examples": [
+      "She broke the world record in Tokyo.",
+      "Sales broke every record this year."
+    ],
+    "misuse": {
+      "sentence": "The DJ broke a record and had to play a different song.",
+      "why": "Break a record means beat the best result; damaging a vinyl disc is literal."
+    },
+    "topics": [
+      "society-politics",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-catch-ones-eye",
+    "term": "catch one's eye",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "llamar la atención (de alguien)",
+    "definition": "To attract someone's attention.",
+    "examples": [
+      "A red dress caught my eye.",
+      "Try to catch the waiter's eye."
+    ],
+    "misuse": {
+      "sentence": "A fly caught her eye and she had to wash it.",
+      "why": "Catch your eye means attract attention; an insect \"gets in your eye\"."
+    },
+    "topics": [
+      "communication",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-col-catch-a-glimpse",
+    "term": "catch a glimpse",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "vislumbrar, ver de pasada",
+    "definition": "To see something for a very short time.",
+    "examples": [
+      "We caught a glimpse of the President.",
+      "I only caught a glimpse of his face."
+    ],
+    "misuse": {
+      "sentence": "He caught a glimpse in a net while fishing.",
+      "why": "A glimpse is a quick look; fish are caught in nets."
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-col-draw-attention",
+    "term": "draw attention",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "llamar/atraer la atención",
+    "definition": "To make people notice something.",
+    "examples": [
+      "The report draws attention to the risks.",
+      "She didn't want to draw attention to herself."
+    ],
+    "misuse": {
+      "sentence": "The artist drew attention on a canvas in oils.",
+      "why": "Draw attention means make people notice; artists draw pictures."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-col-draw-criticism",
+    "term": "draw criticism",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "suscitar críticas",
+    "definition": "To cause people to criticise.",
+    "examples": [
+      "The decision drew criticism from both sides.",
+      "His comments have drawn criticism online."
+    ],
+    "misuse": {
+      "sentence": "The cartoonist draws criticism with a pencil every morning.",
+      "why": "Draw criticism means attract it; cartoonists draw cartoons."
+    },
+    "topics": [
+      "society-politics",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-col-draw-a-crowd",
+    "term": "draw a crowd",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "atraer a una multitud",
+    "definition": "To attract many people.",
+    "examples": [
+      "The street musician drew a large crowd.",
+      "The final always draws a crowd."
+    ],
+    "misuse": {
+      "sentence": "The child drew a crowd with crayons on the wall.",
+      "why": "Draw a crowd means attract people; drawing pictures of people is literal drawing."
+    },
+    "topics": [
+      "society-politics",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-col-come-under-fire",
+    "term": "come under fire",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "recibir duras críticas",
+    "definition": "To be strongly criticised.",
+    "examples": [
+      "The minister came under fire for the delay.",
+      "The bank has come under fire from regulators."
+    ],
+    "misuse": {
+      "sentence": "The sausages came under fire on the barbecue for ten minutes.",
+      "why": "Come under fire means be criticised; food is \"grilled\"."
+    },
+    "topics": [
+      "society-politics",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-col-face-criticism",
+    "term": "face criticism",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "enfrentarse a críticas",
+    "definition": "To be criticised.",
+    "examples": [
+      "The club faces criticism over ticket prices.",
+      "She faced harsh criticism for the decision."
+    ],
+    "misuse": {
+      "sentence": "The house faces criticism to the south, so it's sunny.",
+      "why": "Houses \"face south\"; face criticism means be criticised."
+    },
+    "topics": [
+      "society-politics",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-col-face-the-consequences",
+    "term": "face the consequences",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "afrontar las consecuencias",
+    "definition": "To accept the results of your actions.",
+    "examples": [
+      "If you lie, you'll face the consequences.",
+      "He must face the consequences of his choices."
+    ],
+    "misuse": {
+      "sentence": "Our flat faces the consequences of the river, with a lovely view.",
+      "why": "A flat \"overlooks\" a river; face the consequences means accept results."
+    },
+    "topics": [
+      "emotions-character",
+      "law"
+    ]
+  },
+  {
+    "id": "v-col-bear-the-brunt",
+    "term": "bear the brunt",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "llevarse la peor parte",
+    "definition": "To suffer the worst effects of something.",
+    "examples": [
+      "Small firms bore the brunt of the crisis.",
+      "The coast will bear the brunt of the storm."
+    ],
+    "misuse": {
+      "sentence": "He bore the brunt to the fridge because it was heavy.",
+      "why": "Bear the brunt means suffer the worst part; carrying heavy things is literal."
+    },
+    "topics": [
+      "society-politics",
+      "money"
+    ]
+  },
+  {
+    "id": "v-col-bear-a-resemblance",
+    "term": "bear a resemblance",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "guardar parecido",
+    "definition": "To be similar to someone or something.",
+    "examples": [
+      "She bears a striking resemblance to her mother.",
+      "The final plan bears no resemblance to what was agreed."
+    ],
+    "misuse": {
+      "sentence": "The waiter bore a resemblance on a tray to our table.",
+      "why": "Bear a resemblance means look similar; waiters carry trays of food."
+    },
+    "topics": [
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-col-bear-fruit",
+    "term": "bear fruit",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "dar fruto(s)",
+    "definition": "To produce good results.",
+    "examples": [
+      "Our efforts are beginning to bear fruit.",
+      "The talks bore fruit in a new treaty."
+    ],
+    "misuse": {
+      "sentence": "The negotiations bore fruit to the market in a basket.",
+      "why": "Bear fruit means produce results; fruit is carried to market literally."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-deliver-a-speech",
+    "term": "deliver a speech",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "pronunciar un discurso",
+    "definition": "To give a formal talk to an audience.",
+    "examples": [
+      "The CEO delivered a speech at the conference.",
+      "She delivered a moving speech at the funeral."
+    ],
+    "misuse": {
+      "sentence": "The postman delivered a speech in an envelope this morning.",
+      "why": "Deliver a speech means give it aloud; postmen deliver letters."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-col-give-a-presentation",
+    "term": "give a presentation",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "hacer una presentación",
+    "definition": "To talk to a group, often with slides.",
+    "examples": [
+      "I'm giving a presentation to the board tomorrow.",
+      "She gave a clear presentation of the results."
+    ],
+    "notes": "Spanish speakers sometimes say \"make a presentation\"; both exist, but \"give\" is more common.",
+    "misuse": {
+      "sentence": "He gave a presentation to his friend for her birthday.",
+      "why": "A present is a gift; a presentation is a talk."
+    },
+    "topics": [
+      "communication",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-raise-awareness",
+    "term": "raise awareness",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "concienciar, sensibilizar",
+    "definition": "To make more people know about a problem.",
+    "examples": [
+      "The campaign aims to raise awareness of mental health.",
+      "Schools can raise awareness about online safety."
+    ],
+    "misuse": {
+      "sentence": "He raised awareness off the floor with a crane.",
+      "why": "Raise awareness means inform people; cranes lift objects."
+    },
+    "topics": [
+      "society-politics",
+      "health",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-col-raise-the-alarm",
+    "term": "raise the alarm",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "dar la voz de alarma",
+    "definition": "To warn people about danger.",
+    "examples": [
+      "A neighbour raised the alarm when she saw smoke.",
+      "Auditors raised the alarm over the accounts."
+    ],
+    "misuse": {
+      "sentence": "He raised the alarm to the top shelf so the children couldn't reach it.",
+      "why": "Raise the alarm means warn people; it is not moving a clock."
+    },
+    "topics": [
+      "society-politics",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-col-raise-a-family",
+    "term": "raise a family",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "criar una familia",
+    "definition": "To look after children until they are adults.",
+    "examples": [
+      "They moved to the country to raise a family.",
+      "Raising a family in the city is expensive."
+    ],
+    "misuse": {
+      "sentence": "The crane raised a family onto the roof of the building.",
+      "why": "Raise a family means bring up children; cranes raise loads."
+    },
+    "topics": [
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-col-spread-rumours",
+    "term": "spread rumours",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "difundir rumores",
+    "definition": "To tell many people something that may not be true.",
+    "examples": [
+      "Someone has been spreading rumours about the merger.",
+      "Don't spread rumours you can't prove."
+    ],
+    "misuse": {
+      "sentence": "She spread rumours on her toast with a knife.",
+      "why": "Butter is spread on toast; rumours are spread by talking."
+    },
+    "topics": [
+      "communication",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-col-spark-a-debate",
+    "term": "spark a debate",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "desatar un debate",
+    "definition": "To cause people to discuss something.",
+    "examples": [
+      "The article sparked a heated debate.",
+      "His comments sparked a national debate."
+    ],
+    "misuse": {
+      "sentence": "The faulty wire sparked a debate and the lights went out.",
+      "why": "Wires spark literally; spark a debate means start a discussion."
+    },
+    "topics": [
+      "society-politics",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-col-spark-outrage",
+    "term": "spark outrage",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "provocar indignación",
+    "definition": "To cause strong public anger.",
+    "examples": [
+      "The price rise sparked outrage among users.",
+      "The verdict sparked outrage across the country."
+    ],
+    "misuse": {
+      "sentence": "The lighter sparked outrage and lit the candle.",
+      "why": "Lighters produce sparks; spark outrage means cause anger."
+    },
+    "topics": [
+      "society-politics",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-col-fuel-speculation",
+    "term": "fuel speculation",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "alimentar las especulaciones",
+    "definition": "To make people guess more about something.",
+    "examples": [
+      "His absence fuelled speculation about his health.",
+      "The meeting has fuelled speculation of a takeover."
+    ],
+    "misuse": {
+      "sentence": "We fuelled speculation at the petrol station before the trip.",
+      "why": "Cars are filled with petrol; fuel speculation means increase rumours."
+    },
+    "topics": [
+      "society-politics",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-col-express-regret",
+    "term": "express regret",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "lamentar, expresar pesar",
+    "definition": "To say formally that you are sorry.",
+    "examples": [
+      "The company expressed regret for the delays.",
+      "He expressed deep regret over the accident."
+    ],
+    "misuse": {
+      "sentence": "The courier expressed regret by next-day delivery.",
+      "why": "\"Express delivery\" is fast post; express regret means say sorry."
+    },
+    "topics": [
+      "communication",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-col-convey-a-message",
+    "term": "convey a message",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "transmitir un mensaje",
+    "definition": "To communicate an idea.",
+    "examples": [
+      "The poster conveys a clear message.",
+      "She conveyed the message to the whole team."
+    ],
+    "misuse": {
+      "sentence": "The lorry conveyed a message of bricks to the site.",
+      "why": "Lorries \"carry\" loads; convey a message means communicate."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-col-keep-someone-informed",
+    "term": "keep someone informed",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "mantener a alguien informado",
+    "definition": "To regularly give someone news.",
+    "examples": [
+      "Please keep me informed of any changes.",
+      "We'll keep the client informed throughout."
+    ],
+    "misuse": {
+      "sentence": "Keep the milk informed in the fridge so it doesn't go off.",
+      "why": "Food is \"kept cold\"; keep someone informed means update them."
+    },
+    "topics": [
+      "communication",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-hold-a-conversation",
+    "term": "hold a conversation",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "mantener una conversación",
+    "definition": "To talk with someone in a sustained way.",
+    "examples": [
+      "He can hold a conversation in four languages.",
+      "It was impossible to hold a conversation over the music."
+    ],
+    "misuse": {
+      "sentence": "She held a conversation in her hand and showed it to me.",
+      "why": "A conversation is not an object you hold."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-col-strike-up-a-conversation",
+    "term": "strike up a conversation",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "entablar conversación",
+    "definition": "To start talking to someone you don't know.",
+    "examples": [
+      "I struck up a conversation with the man next to me.",
+      "It's easy to strike up a conversation at conferences."
+    ],
+    "misuse": {
+      "sentence": "The band struck up a conversation and everyone started dancing.",
+      "why": "Bands \"strike up a tune\"; strike up a conversation means start talking."
+    },
+    "topics": [
+      "communication",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-col-drop-a-hint",
+    "term": "drop a hint",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "soltar una indirecta",
+    "definition": "To suggest something indirectly.",
+    "examples": [
+      "She dropped a hint about her birthday present.",
+      "He's been dropping a hint or two that he'll resign."
+    ],
+    "misuse": {
+      "sentence": "I dropped a hint on the floor and the glass broke.",
+      "why": "A hint is a suggestion, not an object you drop."
+    },
+    "topics": [
+      "communication",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-col-jog-ones-memory",
+    "term": "jog one's memory",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "refrescar la memoria",
+    "definition": "To help someone remember.",
+    "examples": [
+      "This photo might jog your memory.",
+      "The detective tried to jog her memory with a map."
+    ],
+    "misuse": {
+      "sentence": "I jog my memory around the park every morning.",
+      "why": "Jog your memory means help you remember; jogging is running."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-col-set-the-record-straight",
+    "term": "set the record straight",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "aclarar las cosas",
+    "definition": "To correct a false story.",
+    "examples": [
+      "I want to set the record straight about what happened.",
+      "The statement set the record straight on the costs."
+    ],
+    "misuse": {
+      "sentence": "She set the record straight on the turntable before playing it.",
+      "why": "Set the record straight means correct a mistake, not position a vinyl record."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-col-come-to-a-standstill",
+    "term": "come to a standstill",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "paralizarse",
+    "definition": "To stop completely.",
+    "examples": [
+      "Traffic came to a standstill on the bridge.",
+      "Production came to a standstill during the strike."
+    ],
+    "misuse": {
+      "sentence": "The singer came to a standstill and sang the solo.",
+      "why": "Come to a standstill means stop moving; singers go to the front of the stage."
+    },
+    "topics": [
+      "travel-daily-life",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-fall-victim-to",
+    "term": "fall victim to",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "ser víctima de",
+    "definition": "To be harmed by something.",
+    "examples": [
+      "Many pensioners fall victim to phone scams.",
+      "The project fell victim to budget cuts."
+    ],
+    "misuse": {
+      "sentence": "He fell victim to the floor and hurt his knee.",
+      "why": "Fall victim to means be harmed by; physically you \"fall on\" the floor."
+    },
+    "topics": [
+      "society-politics",
+      "technology"
+    ]
+  },
+  {
+    "id": "v-col-fall-ill",
+    "term": "fall ill",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "enfermar, caer enfermo",
+    "definition": "To become sick.",
+    "examples": [
+      "She fell ill on holiday.",
+      "If you fall ill, call the office before nine."
+    ],
+    "misuse": {
+      "sentence": "The leaves fall ill from the trees in autumn.",
+      "why": "Leaves \"fall from\" trees; fall ill means become sick."
+    },
+    "topics": [
+      "health"
+    ]
+  },
+  {
+    "id": "v-col-run-a-temperature",
+    "term": "run a temperature",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "tener fiebre",
+    "definition": "To have a body temperature higher than normal.",
+    "examples": [
+      "The baby is running a temperature.",
+      "He ran a high temperature all night."
+    ],
+    "misuse": {
+      "sentence": "The heating runs a temperature of twenty degrees in winter.",
+      "why": "Heating is \"set to\" a temperature; run a temperature means have a fever."
+    },
+    "topics": [
+      "health"
+    ]
+  },
+  {
+    "id": "v-col-pull-a-muscle",
+    "term": "pull a muscle",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "sufrir un tirón muscular",
+    "definition": "To injure a muscle by stretching it too much.",
+    "examples": [
+      "He pulled a muscle playing tennis.",
+      "Warm up so you don't pull a muscle."
+    ],
+    "misuse": {
+      "sentence": "At the gym I pulled a muscle towards me on the rowing machine.",
+      "why": "Pull a muscle means injure it; you pull a handle on a machine."
+    },
+    "topics": [
+      "health"
+    ]
+  },
+  {
+    "id": "v-col-sprain-an-ankle",
+    "term": "sprain an ankle",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "torcerse un tobillo",
+    "definition": "To injure your ankle by twisting it.",
+    "examples": [
+      "She sprained her ankle on the stairs.",
+      "It's easy to sprain an ankle on wet rocks."
+    ],
+    "misuse": {
+      "sentence": "He sprained an ankle of the table when he moved it.",
+      "why": "Tables have legs; people sprain their ankles."
+    },
+    "topics": [
+      "health"
+    ]
+  },
+  {
+    "id": "v-col-undergo-surgery",
+    "term": "undergo surgery",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "someterse a una operación",
+    "definition": "To have a medical operation.",
+    "examples": [
+      "He will undergo surgery on his knee.",
+      "She is undergoing surgery next month."
+    ],
+    "misuse": {
+      "sentence": "The kitchen is undergoing surgery with new cupboards.",
+      "why": "Rooms \"undergo renovation\"; people undergo surgery."
+    },
+    "topics": [
+      "health"
+    ]
+  },
+  {
+    "id": "v-col-make-a-full-recovery",
+    "term": "make a full recovery",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "recuperarse por completo",
+    "definition": "To become completely healthy again.",
+    "examples": [
+      "Doctors expect her to make a full recovery.",
+      "He made a full recovery after the accident."
+    ],
+    "misuse": {
+      "sentence": "The company made a full recovery of its stolen laptops by Friday.",
+      "why": "Stolen goods are \"recovered\"; make a full recovery means get well."
+    },
+    "topics": [
+      "health"
+    ]
+  },
+  {
+    "id": "v-col-suffer-a-setback",
+    "term": "suffer a setback",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "sufrir un revés",
+    "definition": "To experience a problem that delays progress.",
+    "examples": [
+      "Talks suffered a setback when the minister resigned.",
+      "His recovery suffered a setback in May."
+    ],
+    "misuse": {
+      "sentence": "I suffered a setback in the cinema behind a tall man.",
+      "why": "You \"sit behind\" someone; a setback is a problem that delays progress."
+    },
+    "topics": [
+      "work-business",
+      "health"
+    ]
+  },
+  {
+    "id": "v-col-suffer-a-stroke",
+    "term": "suffer a stroke",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "sufrir un ictus",
+    "definition": "To have a sudden blockage or bleed in the brain.",
+    "examples": [
+      "Her father suffered a stroke last year.",
+      "Smokers are more likely to suffer a stroke."
+    ],
+    "misuse": {
+      "sentence": "The swimmer suffered a stroke of good luck in the final.",
+      "why": "A \"stroke of luck\" is good luck; suffer a stroke is a medical emergency."
+    },
+    "topics": [
+      "health"
+    ]
+  },
+  {
+    "id": "v-col-take-medication",
+    "term": "take medication",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "tomar medicación",
+    "definition": "To swallow or use medicine regularly.",
+    "examples": [
+      "Are you taking any medication?",
+      "She takes medication for her blood pressure."
+    ],
+    "misuse": {
+      "sentence": "Take medication to the beach in case you want to read.",
+      "why": "Medication is medicine, not a book."
+    },
+    "topics": [
+      "health"
+    ]
+  },
+  {
+    "id": "v-col-get-a-second-opinion",
+    "term": "get a second opinion",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "pedir una segunda opinión",
+    "definition": "To ask another expert to check advice or a diagnosis.",
+    "examples": [
+      "You should get a second opinion before surgery.",
+      "We got a second opinion from another lawyer."
+    ],
+    "misuse": {
+      "sentence": "I got a second opinion and then a third with my cake.",
+      "why": "A second opinion is advice from another expert, not a second helping of food."
+    },
+    "topics": [
+      "health",
+      "law"
+    ]
+  },
+  {
+    "id": "v-col-relieve-pain",
+    "term": "relieve pain",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "aliviar el dolor",
+    "definition": "To make pain less severe.",
+    "examples": [
+      "This cream relieves pain in the joints.",
+      "Drugs to relieve pain have side effects."
+    ],
+    "misuse": {
+      "sentence": "The guard relieves pain at six so he can go home.",
+      "why": "A guard \"relieves a colleague\" at the end of a shift; relieve pain means reduce it."
+    },
+    "topics": [
+      "health"
+    ]
+  },
+  {
+    "id": "v-col-boost-the-immune-system",
+    "term": "boost the immune system",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "reforzar el sistema inmunitario",
+    "definition": "To make the body better at fighting disease.",
+    "examples": [
+      "Sleep helps boost your immune system.",
+      "Vitamin D may boost the immune system."
+    ],
+    "misuse": {
+      "sentence": "The technician boosted the immune system of the computer with extra memory.",
+      "why": "Computers get antivirus software; the immune system belongs to the body."
+    },
+    "topics": [
+      "health"
+    ]
+  },
+  {
+    "id": "v-col-lead-a-healthy-lifestyle",
+    "term": "lead a healthy lifestyle",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "llevar una vida sana",
+    "definition": "To live in a way that keeps you healthy.",
+    "examples": [
+      "She leads a healthy lifestyle and never smokes.",
+      "Leading a healthy lifestyle reduces the risk of disease."
+    ],
+    "misuse": {
+      "sentence": "The guide led a healthy lifestyle up the mountain on a rope.",
+      "why": "Guides lead groups of people; lead a healthy lifestyle means live well."
+    },
+    "topics": [
+      "health",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-col-lose-weight",
+    "term": "lose weight",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "adelgazar, perder peso",
+    "definition": "To become thinner.",
+    "examples": [
+      "He's trying to lose weight before summer.",
+      "She lost weight after changing her diet."
+    ],
+    "misuse": {
+      "sentence": "The bag loses weight when you take the books out.",
+      "why": "For objects say \"it gets lighter\"; lose weight is about the body."
+    },
+    "topics": [
+      "health"
+    ]
+  },
+  {
+    "id": "v-col-go-into-remission",
+    "term": "go into remission",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "remitir (una enfermedad)",
+    "definition": "(Of an illness) to become less severe or disappear for a time.",
+    "examples": [
+      "Her cancer went into remission last year.",
+      "Some patients go into remission for decades."
+    ],
+    "misuse": {
+      "sentence": "The soldiers went into remission at the end of the war.",
+      "why": "Soldiers are \"sent home\"; go into remission is about illness."
+    },
+    "topics": [
+      "health"
+    ]
+  },
+  {
+    "id": "v-col-contract-a-disease",
+    "term": "contract a disease",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "contraer una enfermedad",
+    "definition": "To catch a serious illness.",
+    "examples": [
+      "He contracted the disease while working abroad.",
+      "Travellers can contract a disease from dirty water."
+    ],
+    "notes": "False friend alert: \"contract\" here is like \"contraer\"; in business it means \"hire under contract\".",
+    "misuse": {
+      "sentence": "The company contracted a disease to build its new office.",
+      "why": "Firms \"contract a builder\"; contract a disease means catch it."
+    },
+    "topics": [
+      "health"
+    ]
+  },
+  {
+    "id": "v-col-develop-symptoms",
+    "term": "develop symptoms",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "presentar síntomas",
+    "definition": "To start to show signs of an illness.",
+    "examples": [
+      "Call a doctor if you develop symptoms.",
+      "Most patients develop symptoms within a week."
+    ],
+    "misuse": {
+      "sentence": "The photographer developed symptoms in the darkroom.",
+      "why": "Photographers \"develop film\"; develop symptoms means start to show signs of illness."
+    },
+    "topics": [
+      "health"
+    ]
+  },
+  {
+    "id": "v-col-administer-first-aid",
+    "term": "administer first aid",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "prestar primeros auxilios",
+    "definition": "To give basic medical help in an emergency.",
+    "examples": [
+      "A passer-by administered first aid until the ambulance came.",
+      "All staff are trained to administer first aid."
+    ],
+    "misuse": {
+      "sentence": "The office manager administers first aid budgets and the payroll.",
+      "why": "Managers \"administer budgets\"; first aid is emergency medical help."
+    },
+    "topics": [
+      "health",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-strike-a-chord",
+    "term": "strike a chord",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "tocar la fibra sensible, resultar familiar",
+    "definition": "To cause people to feel sympathy or recognise something.",
+    "examples": [
+      "Her speech struck a chord with young voters.",
+      "The film struck a chord with me."
+    ],
+    "misuse": {
+      "sentence": "The guitarist struck a chord on his amplifier with his foot.",
+      "why": "Literally guitarists play chords; strike a chord means cause an emotional reaction."
+    },
+    "topics": [
+      "emotions-character",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-col-lose-ones-temper",
+    "term": "lose one's temper",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "perder los nervios/los estribos",
+    "definition": "To become suddenly very angry.",
+    "examples": [
+      "He lost his temper with the referee.",
+      "Try not to lose your temper in meetings."
+    ],
+    "misuse": {
+      "sentence": "The steel loses its temper if you heat it too much.",
+      "why": "In metalwork temper is hardness; lose your temper means get angry."
+    },
+    "topics": [
+      "emotions-character",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-col-keep-ones-cool",
+    "term": "keep one's cool",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "mantener la calma",
+    "definition": "To stay calm in a difficult situation.",
+    "examples": [
+      "She kept her cool during the cross-examination.",
+      "Keep your cool and don't argue."
+    ],
+    "misuse": {
+      "sentence": "Keep your cool drinks in the fridge until the party.",
+      "why": "Drinks are \"kept cold\"; keep your cool means stay calm."
+    },
+    "topics": [
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-col-vent-ones-anger",
+    "term": "vent one's anger",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "desahogar la ira",
+    "definition": "To express anger, often on someone who is not responsible.",
+    "examples": [
+      "He vented his anger on the waiter.",
+      "Fans vented their anger online."
+    ],
+    "misuse": {
+      "sentence": "The kitchen vents its anger through a pipe in the roof.",
+      "why": "Kitchens \"vent smoke\"; vent your anger means express it."
+    },
+    "topics": [
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-col-harbour-resentment",
+    "term": "harbour resentment",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "albergar resentimiento",
+    "definition": "To keep feeling bitter about something for a long time.",
+    "examples": [
+      "She harboured resentment towards her brother for years.",
+      "Employees may harbour resentment after unfair cuts."
+    ],
+    "misuse": {
+      "sentence": "The town harbours resentment and fishing boats in the bay.",
+      "why": "A port shelters boats; harbour resentment means keep bitter feelings."
+    },
+    "topics": [
+      "emotions-character",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-col-feel-a-pang",
+    "term": "feel a pang",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "sentir una punzada (de culpa, de nostalgia)",
+    "definition": "To suddenly feel a short, sharp emotion.",
+    "examples": [
+      "I always feel a pang of guilt when I see her.",
+      "She feels a pang of homesickness every Sunday."
+    ],
+    "misuse": {
+      "sentence": "I feel a pang of rice, I'm so hungry.",
+      "why": "A pang is a sudden feeling; for food say \"I fancy some rice\"."
+    },
+    "topics": [
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-col-burst-into-tears",
+    "term": "burst into tears",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "romper a llorar",
+    "definition": "To suddenly start crying.",
+    "examples": [
+      "She burst into tears when she heard the news.",
+      "The child burst into tears at the doctor's."
+    ],
+    "misuse": {
+      "sentence": "The pipe burst into tears and flooded the kitchen.",
+      "why": "Pipes \"burst\" and leak water; people burst into tears."
+    },
+    "topics": [
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-col-lift-ones-spirits",
+    "term": "lift one's spirits",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "levantar el ánimo",
+    "definition": "To make someone feel happier.",
+    "examples": [
+      "A sunny day always lifts my spirits.",
+      "The good news lifted their spirits."
+    ],
+    "misuse": {
+      "sentence": "The barman lifted his spirits from the top shelf to make a cocktail.",
+      "why": "In a bar \"spirits\" are strong drinks; lift your spirits means cheer you up."
+    },
+    "topics": [
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-col-shed-tears",
+    "term": "shed tears",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "derramar lágrimas",
+    "definition": "To cry.",
+    "examples": [
+      "She shed tears of joy at the wedding.",
+      "Nobody shed tears when he resigned."
+    ],
+    "misuse": {
+      "sentence": "The dog sheds tears all over the sofa in spring.",
+      "why": "Dogs \"shed hair\"; shed tears means cry."
+    },
+    "topics": [
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-col-show-signs",
+    "term": "show signs",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "mostrar indicios",
+    "definition": "To start to have a quality or condition.",
+    "examples": [
+      "The economy is showing signs of recovery.",
+      "He showed signs of stress at work."
+    ],
+    "misuse": {
+      "sentence": "The shop shows signs in the window for its opening hours.",
+      "why": "A shop \"displays signs\"; show signs (of) means show evidence of a condition."
+    },
+    "topics": [
+      "emotions-character",
+      "work-business",
+      "health"
+    ]
+  },
+  {
+    "id": "v-col-lose-heart",
+    "term": "lose heart",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "desanimarse",
+    "definition": "To stop feeling hopeful or confident.",
+    "examples": [
+      "Don't lose heart, you'll pass next time.",
+      "The team lost heart after the second goal."
+    ],
+    "misuse": {
+      "sentence": "The surgeon lost heart and couldn't find the organ for the transplant.",
+      "why": "Lose heart means become discouraged; it is not about a physical organ."
+    },
+    "topics": [
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-col-take-heart",
+    "term": "take heart",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "animarse, cobrar ánimo",
+    "definition": "To feel encouraged.",
+    "examples": [
+      "Take heart from the progress you've made.",
+      "Investors took heart from the figures."
+    ],
+    "misuse": {
+      "sentence": "The surgeon took heart from the donor at midnight.",
+      "why": "Take heart means feel encouraged; a surgeon \"removes\" an organ."
+    },
+    "topics": [
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-col-lose-touch",
+    "term": "lose touch",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "perder el contacto",
+    "definition": "To stop communicating with someone.",
+    "examples": [
+      "We lost touch after university.",
+      "Don't lose touch with your old colleagues."
+    ],
+    "misuse": {
+      "sentence": "After the accident he lost touch in two fingers.",
+      "why": "For the body say \"lose feeling\"; lose touch means stop being in contact."
+    },
+    "topics": [
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-col-make-friends",
+    "term": "make friends",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "hacer amigos",
+    "definition": "To start friendships.",
+    "examples": [
+      "She makes friends easily.",
+      "It's hard to make friends in a new city."
+    ],
+    "misuse": {
+      "sentence": "The factory makes friends out of plastic for children.",
+      "why": "Toys are made; make friends means form friendships."
+    },
+    "topics": [
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-col-strike-up-a-friendship",
+    "term": "strike up a friendship",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "trabar amistad",
+    "definition": "To begin a friendship.",
+    "examples": [
+      "They struck up a friendship on the train.",
+      "He struck up a friendship with his neighbour."
+    ],
+    "misuse": {
+      "sentence": "The orchestra struck up a friendship and the audience clapped.",
+      "why": "Orchestras \"strike up a tune\"; strike up a friendship means become friends."
+    },
+    "topics": [
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-col-form-a-bond",
+    "term": "form a bond",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "crear un vínculo",
+    "definition": "To develop a close relationship.",
+    "examples": [
+      "The players formed a strong bond.",
+      "Mothers form a bond with their babies."
+    ],
+    "misuse": {
+      "sentence": "The government formed a bond of ten million to finance the road.",
+      "why": "Governments \"issue bonds\"; form a bond means develop a close relationship."
+    },
+    "topics": [
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-col-forge-an-alliance",
+    "term": "forge an alliance",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "forjar una alianza",
+    "definition": "To create a partnership with a shared goal.",
+    "examples": [
+      "The two parties forged an alliance before the vote.",
+      "Firms often forge an alliance to share technology."
+    ],
+    "misuse": {
+      "sentence": "The criminal forged an alliance on a fake passport.",
+      "why": "Criminals \"forge documents\"; forge an alliance means build a partnership."
+    },
+    "topics": [
+      "society-politics",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-forge-links",
+    "term": "forge links",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "establecer vínculos",
+    "definition": "To develop connections with people or organisations.",
+    "examples": [
+      "The university forged links with local firms.",
+      "We want to forge links with schools abroad."
+    ],
+    "misuse": {
+      "sentence": "The blacksmith forged links of a chain in the fire.",
+      "why": "Blacksmiths literally forge metal; forge links means create connections."
+    },
+    "topics": [
+      "work-business",
+      "society-politics",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-col-earn-the-trust",
+    "term": "earn the trust",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "ganarse la confianza",
+    "definition": "To make someone trust you by your behaviour.",
+    "examples": [
+      "It took years to earn the trust of the villagers.",
+      "A new manager must earn the team's trust."
+    ],
+    "misuse": {
+      "sentence": "He earned the trust in cash at the end of each week.",
+      "why": "Wages are earned; trust is gained by behaviour, not paid in cash."
+    },
+    "topics": [
+      "relationships",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-betray-the-trust",
+    "term": "betray the trust",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "traicionar la confianza",
+    "definition": "To harm someone who relied on you.",
+    "examples": [
+      "He betrayed the trust of his clients.",
+      "Leaking documents betrays the public's trust."
+    ],
+    "misuse": {
+      "sentence": "The spy betrayed the trust in the safe to the enemy.",
+      "why": "Spies \"hand over\" documents; betray the trust means disappoint someone who relied on you."
+    },
+    "topics": [
+      "relationships",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-col-have-a-row",
+    "term": "have a row",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "discutir, pelearse (UK informal)",
+    "definition": "To have a noisy argument.",
+    "examples": [
+      "They had a row about money.",
+      "We had a terrible row last night."
+    ],
+    "notes": "British English. Pronounced to rhyme with \"cow\" in this sense.",
+    "misuse": {
+      "sentence": "We had a row of seats at the front of the theatre.",
+      "why": "\"Row\" pronounced /raʊ/ is an argument; /rəʊ/ is a line of seats."
+    },
+    "topics": [
+      "relationships",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-col-end-a-relationship",
+    "term": "end a relationship",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "poner fin a una relación",
+    "definition": "To stop being a couple.",
+    "examples": [
+      "She ended the relationship after five years.",
+      "It's never easy to end a relationship."
+    ],
+    "misuse": {
+      "sentence": "The teacher ended a relationship between the two numbers on the board.",
+      "why": "In maths you \"show the relationship\"; end a relationship means split up."
+    },
+    "topics": [
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-col-break-off-an-engagement",
+    "term": "break off an engagement",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "romper un compromiso (matrimonial)",
+    "definition": "To cancel a plan to marry.",
+    "examples": [
+      "They broke off the engagement a month before the wedding.",
+      "She broke off her engagement to the banker."
+    ],
+    "misuse": {
+      "sentence": "The comedian broke off an engagement of three shows at the theatre.",
+      "why": "For performances say \"cancel a booking\"; break off an engagement is about marriage."
+    },
+    "topics": [
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-col-start-a-family",
+    "term": "start a family",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "formar una familia, tener hijos",
+    "definition": "To have your first child.",
+    "examples": [
+      "They want to start a family next year.",
+      "Many couples start a family later now."
+    ],
+    "misuse": {
+      "sentence": "The startup started a family of new products.",
+      "why": "For products say \"a range\"; start a family means have children."
+    },
+    "topics": [
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-col-file-for-divorce",
+    "term": "file for divorce",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "solicitar el divorcio",
+    "definition": "To start the legal process of ending a marriage.",
+    "examples": [
+      "She filed for divorce in March.",
+      "He filed for divorce after the affair."
+    ],
+    "misuse": {
+      "sentence": "I filed for divorce under D in the cabinet.",
+      "why": "File for divorce means start legal proceedings; papers are \"filed under\" a letter."
+    },
+    "topics": [
+      "relationships",
+      "law"
+    ]
+  },
+  {
+    "id": "v-col-grant-custody",
+    "term": "grant custody",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "otorgar la custodia",
+    "definition": "(Of a court) to decide who a child will live with.",
+    "examples": [
+      "The court granted custody to the mother.",
+      "Judges rarely grant custody to just one parent."
+    ],
+    "misuse": {
+      "sentence": "The bank granted custody of a loan for my car.",
+      "why": "Banks \"grant loans\"; granting custody is about children after separation."
+    },
+    "topics": [
+      "relationships",
+      "law"
+    ]
+  },
+  {
+    "id": "v-col-bridge-the-gap",
+    "term": "bridge the gap",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "reducir/salvar la distancia",
+    "definition": "To reduce the difference between two things.",
+    "examples": [
+      "The scheme helps bridge the gap between rich and poor.",
+      "We need to bridge the gap in funding."
+    ],
+    "misuse": {
+      "sentence": "The engineers bridged the gap in his teeth with a crown.",
+      "why": "Dentists \"fill a gap\"; bridge the gap means reduce a difference."
+    },
+    "topics": [
+      "society-politics",
+      "money"
+    ]
+  },
+  {
+    "id": "v-col-set-an-example",
+    "term": "set an example",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "dar ejemplo",
+    "definition": "To behave in a way others should copy.",
+    "examples": [
+      "Parents should set an example for their children.",
+      "The partners set an example by working hard."
+    ],
+    "misuse": {
+      "sentence": "The teacher set an example on the board for the class to copy.",
+      "why": "Teachers \"write an example\" on a board; set an example means be a model."
+    },
+    "topics": [
+      "relationships",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-do-someone-a-favour",
+    "term": "do someone a favour",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "hacer un favor a alguien",
+    "definition": "To help someone.",
+    "examples": [
+      "Could you do me a favour and post this?",
+      "He did his neighbour a favour."
+    ],
+    "misuse": {
+      "sentence": "I did my homework a favour and finished it early.",
+      "why": "You do a person a favour, not a task."
+    },
+    "topics": [
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-col-return-a-favour",
+    "term": "return a favour",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "devolver un favor",
+    "definition": "To help someone who helped you.",
+    "examples": [
+      "I'll return the favour when you need help.",
+      "She returned the favour by lending me her car."
+    ],
+    "misuse": {
+      "sentence": "I returned a favour to the shop because it didn't fit.",
+      "why": "Clothes are returned to shops; you return a favour by helping back."
+    },
+    "topics": [
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-col-install-software",
+    "term": "install software",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "instalar software",
+    "definition": "To put a program on a computer so it can be used.",
+    "examples": [
+      "IT will install the software tonight.",
+      "Don't install software from unknown sites."
+    ],
+    "misuse": {
+      "sentence": "We installed software in the kitchen for the new sink.",
+      "why": "Plumbers \"fit\" sinks; software is installed on computers."
+    },
+    "topics": [
+      "technology"
+    ]
+  },
+  {
+    "id": "v-col-run-a-program",
+    "term": "run a program",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "ejecutar un programa",
+    "definition": "To make computer software start working.",
+    "examples": [
+      "Run the program and check the results.",
+      "The laptop can run a program in the background."
+    ],
+    "misuse": {
+      "sentence": "She ran a program of five kilometres every morning.",
+      "why": "For exercise say \"follow a training plan\"; run a program means start software."
+    },
+    "topics": [
+      "technology"
+    ]
+  },
+  {
+    "id": "v-col-store-data",
+    "term": "store data",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "almacenar datos",
+    "definition": "To keep information electronically.",
+    "examples": [
+      "The firm stores data on servers in Ireland.",
+      "Never store data on an unencrypted laptop."
+    ],
+    "misuse": {
+      "sentence": "The shop stores data on the top shelf with the tins.",
+      "why": "Shops \"stock\" goods; data is stored electronically."
+    },
+    "topics": [
+      "technology",
+      "law"
+    ]
+  },
+  {
+    "id": "v-col-suffer-a-data-breach",
+    "term": "suffer a data breach",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "sufrir una brecha de seguridad (de datos)",
+    "definition": "To have private information stolen or exposed.",
+    "examples": [
+      "The retailer suffered a data breach last year.",
+      "Firms that suffer a data breach must report it."
+    ],
+    "misuse": {
+      "sentence": "The dam suffered a data breach and water flooded the valley.",
+      "why": "A dam \"bursts\" or is breached by water; a data breach is about information."
+    },
+    "topics": [
+      "technology",
+      "law"
+    ]
+  },
+  {
+    "id": "v-col-reset-a-password",
+    "term": "reset a password",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "restablecer una contraseña",
+    "definition": "To change a password, usually after forgetting it.",
+    "examples": [
+      "Click the link to reset your password.",
+      "I have to reset a password every month."
+    ],
+    "misuse": {
+      "sentence": "The doctor reset a password in his broken arm.",
+      "why": "Doctors \"set a bone\"; you reset a password on a computer."
+    },
+    "topics": [
+      "technology"
+    ]
+  },
+  {
+    "id": "v-col-encrypt-data",
+    "term": "encrypt data",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "cifrar datos",
+    "definition": "To change information into a code to protect it.",
+    "examples": [
+      "Always encrypt data on portable devices.",
+      "The app encrypts your data end to end."
+    ],
+    "misuse": {
+      "sentence": "The spy encrypted data in his coat pocket to hide it.",
+      "why": "Encrypt data means put it in code; hiding things in pockets is \"conceal\"."
+    },
+    "topics": [
+      "technology",
+      "law"
+    ]
+  },
+  {
+    "id": "v-col-browse-the-web",
+    "term": "browse the web",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "navegar por internet",
+    "definition": "To look through websites.",
+    "examples": [
+      "He spends hours browsing the web.",
+      "Use a private window to browse the web."
+    ],
+    "misuse": {
+      "sentence": "We browsed the web in the garden where the spider lives.",
+      "why": "A spider's web is literal; browse the web means look at websites."
+    },
+    "topics": [
+      "technology",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-col-go-viral",
+    "term": "go viral",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "hacerse viral",
+    "definition": "To spread very quickly online.",
+    "examples": [
+      "Her video went viral overnight.",
+      "Nobody expected the post to go viral."
+    ],
+    "misuse": {
+      "sentence": "The patient went viral and stayed in bed for a week.",
+      "why": "For illness say \"caught a virus\"; go viral means spread online."
+    },
+    "topics": [
+      "technology",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-col-post-a-comment",
+    "term": "post a comment",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "publicar un comentario",
+    "definition": "To write a public reaction online.",
+    "examples": [
+      "She posted a comment under the article.",
+      "Anyone can post a comment on the blog."
+    ],
+    "misuse": {
+      "sentence": "I posted a comment to my grandmother in an envelope.",
+      "why": "Letters are posted in envelopes; you post a comment online."
+    },
+    "topics": [
+      "technology",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-col-download-an-app",
+    "term": "download an app",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "descargar una aplicación",
+    "definition": "To copy an application to your phone or computer.",
+    "examples": [
+      "Download the app to check in.",
+      "I downloaded an app for learning words."
+    ],
+    "misuse": {
+      "sentence": "The workers downloaded an app from the lorry with a forklift.",
+      "why": "Lorries are \"unloaded\"; you download an app to a device."
+    },
+    "topics": [
+      "technology",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-col-release-an-update",
+    "term": "release an update",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "lanzar una actualización",
+    "definition": "To make a new version of software available.",
+    "examples": [
+      "The company released an update to fix the bug.",
+      "They release an update every month."
+    ],
+    "misuse": {
+      "sentence": "The zoo released an update into the wild yesterday.",
+      "why": "Zoos release animals; companies release software updates."
+    },
+    "topics": [
+      "technology"
+    ]
+  },
+  {
+    "id": "v-col-fix-a-bug",
+    "term": "fix a bug",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "corregir un error (informático)",
+    "definition": "To correct a fault in software.",
+    "examples": [
+      "The developers fixed the bug in two hours.",
+      "We can't launch until we fix this bug."
+    ],
+    "misuse": {
+      "sentence": "The vet fixed a bug that had a broken wing.",
+      "why": "A bug here is a software fault, not an insect."
+    },
+    "topics": [
+      "technology"
+    ]
+  },
+  {
+    "id": "v-col-troubleshoot-a-problem",
+    "term": "troubleshoot a problem",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "diagnosticar y resolver un problema",
+    "definition": "To find and fix the cause of a technical fault.",
+    "examples": [
+      "IT helped me troubleshoot the problem with my printer.",
+      "Learn to troubleshoot a problem before calling support."
+    ],
+    "misuse": {
+      "sentence": "The guard tried to troubleshoot a problem by shooting at the robbers.",
+      "why": "Troubleshoot is not about shooting; it means diagnose and fix."
+    },
+    "topics": [
+      "technology"
+    ]
+  },
+  {
+    "id": "v-col-design-an-algorithm",
+    "term": "design an algorithm",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "diseñar un algoritmo",
+    "definition": "To create a set of steps a computer follows.",
+    "examples": [
+      "They designed an algorithm to detect fraud.",
+      "Designing an algorithm needs clear rules."
+    ],
+    "misuse": {
+      "sentence": "The fashion house designed an algorithm in silk for the show.",
+      "why": "Fashion houses design dresses; an algorithm is a set of computing steps."
+    },
+    "topics": [
+      "technology"
+    ]
+  },
+  {
+    "id": "v-col-harness-technology",
+    "term": "harness technology",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "aprovechar la tecnología",
+    "definition": "To control and use technology for a purpose.",
+    "examples": [
+      "Schools must harness technology to help students.",
+      "The firm harnesses technology to cut waste."
+    ],
+    "misuse": {
+      "sentence": "The farmer harnessed technology to the cart and drove to market.",
+      "why": "Farmers harness horses; harness technology means use it effectively."
+    },
+    "topics": [
+      "technology",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-embrace-technology",
+    "term": "embrace technology",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "adoptar (con entusiasmo) la tecnología",
+    "definition": "To accept and start using new technology eagerly.",
+    "examples": [
+      "Older staff embraced the technology quickly.",
+      "Law firms must embrace technology to compete."
+    ],
+    "misuse": {
+      "sentence": "She embraced technology and gave her laptop a hug.",
+      "why": "Embrace technology means accept it, not hug devices."
+    },
+    "topics": [
+      "technology",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-automate-a-process",
+    "term": "automate a process",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "automatizar un proceso",
+    "definition": "To make a task run by machines or software.",
+    "examples": [
+      "We automated the invoicing process.",
+      "Automating a process saves hours each week."
+    ],
+    "misuse": {
+      "sentence": "The robot automated a process of cheese for my sandwich.",
+      "why": "Food is \"processed\"; automating means making a task run by itself."
+    },
+    "topics": [
+      "technology",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-digitise-records",
+    "term": "digitise records",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "digitalizar archivos/registros",
+    "definition": "To convert paper documents into digital form.",
+    "examples": [
+      "The hospital is digitising its records.",
+      "We digitised the client records last year."
+    ],
+    "misuse": {
+      "sentence": "The DJ digitised records and danced to them all night.",
+      "why": "A DJ \"plays records\"; digitise records means scan documents."
+    },
+    "topics": [
+      "technology",
+      "work-business",
+      "health"
+    ]
+  },
+  {
+    "id": "v-col-go-offline",
+    "term": "go offline",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "desconectarse",
+    "definition": "To stop being connected to the internet.",
+    "examples": [
+      "The website went offline for two hours.",
+      "I go offline at weekends to rest."
+    ],
+    "misuse": {
+      "sentence": "The train went offline and stopped between stations.",
+      "why": "Trains \"go off the rails\" or break down; go offline is about the internet."
+    },
+    "topics": [
+      "technology"
+    ]
+  },
+  {
+    "id": "v-col-protect-ones-privacy",
+    "term": "protect one's privacy",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "proteger la privacidad",
+    "definition": "To keep personal information from others.",
+    "examples": [
+      "Use strong settings to protect your privacy.",
+      "Celebrities fight to protect their privacy."
+    ],
+    "misuse": {
+      "sentence": "Wear sun cream to protect your privacy on the beach.",
+      "why": "Sun cream protects your skin; privacy is about personal information."
+    },
+    "topics": [
+      "technology",
+      "law"
+    ]
+  },
+  {
+    "id": "v-col-make-a-backup",
+    "term": "make a backup",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "hacer una copia de seguridad",
+    "definition": "To make a copy of data in case the original is lost.",
+    "examples": [
+      "Make a backup before you update the system.",
+      "She makes a backup of her files every Friday."
+    ],
+    "misuse": {
+      "sentence": "The lorry made a backup into the loading bay.",
+      "why": "Lorries \"reverse\"; make a backup means copy data."
+    },
+    "topics": [
+      "technology"
+    ]
+  },
+  {
+    "id": "v-col-launch-a-website",
+    "term": "launch a website",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "lanzar/estrenar una página web",
+    "definition": "To make a new website available to the public.",
+    "examples": [
+      "We'll launch the website in September.",
+      "The charity launched a website for donors."
+    ],
+    "misuse": {
+      "sentence": "The kids launched a website into the air like a paper plane.",
+      "why": "Paper planes are thrown; a website is launched online."
+    },
+    "topics": [
+      "technology",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-catch-a-flight",
+    "term": "catch a flight",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "coger un vuelo",
+    "definition": "To get on a plane that is leaving.",
+    "examples": [
+      "I have to catch a flight at six.",
+      "She caught an early flight to Madrid."
+    ],
+    "misuse": {
+      "sentence": "He caught a flight of birds with his camera.",
+      "why": "A flight of birds is a group; catch a flight means take a plane."
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-col-miss-a-connection",
+    "term": "miss a connection",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "perder un enlace (vuelo/tren de conexión)",
+    "definition": "To fail to get your next flight or train.",
+    "examples": [
+      "We missed our connection in Frankfurt.",
+      "If the train is late, you'll miss the connection."
+    ],
+    "misuse": {
+      "sentence": "I miss a connection with my brother, we used to be so close.",
+      "why": "For people say \"I miss the bond\"; miss a connection is about travel."
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-col-board-a-plane",
+    "term": "board a plane",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "embarcar en un avión",
+    "definition": "To get onto a plane.",
+    "examples": [
+      "Passengers may now board the plane.",
+      "We boarded the plane an hour late."
+    ],
+    "misuse": {
+      "sentence": "The carpenter boarded a plane of wood for the floor.",
+      "why": "Carpenters \"plane\" wood; board a plane means get on it."
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-col-book-a-table",
+    "term": "book a table",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "reservar mesa",
+    "definition": "To reserve a table at a restaurant.",
+    "examples": [
+      "I've booked a table for eight o'clock.",
+      "You need to book a table weeks ahead."
+    ],
+    "misuse": {
+      "sentence": "I booked a table from the furniture shop and it arrived on Monday.",
+      "why": "Furniture is bought or ordered; book a table means reserve one at a restaurant."
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-col-run-errands",
+    "term": "run errands",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "hacer recados",
+    "definition": "To go out to do small jobs such as shopping.",
+    "examples": [
+      "I spent the morning running errands.",
+      "He runs errands for his grandmother."
+    ],
+    "misuse": {
+      "sentence": "She runs errands of five kilometres along the river.",
+      "why": "Run errands means do small tasks, not a running distance."
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-col-do-the-chores",
+    "term": "do the chores",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "hacer las tareas domésticas",
+    "definition": "To do regular jobs at home such as cleaning.",
+    "examples": [
+      "We do the chores together at home.",
+      "He does the chores on Saturday morning."
+    ],
+    "misuse": {
+      "sentence": "The orchestra did the chores for the symphony in perfect harmony.",
+      "why": "Choirs sing in \"chorus\"; chores are housework."
+    },
+    "topics": [
+      "travel-daily-life",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-col-go-sightseeing",
+    "term": "go sightseeing",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "hacer turismo",
+    "definition": "To visit interesting places as a tourist.",
+    "examples": [
+      "We went sightseeing in Rome.",
+      "Let's go sightseeing after the meeting."
+    ],
+    "misuse": {
+      "sentence": "The optician sent me to go sightseeing to test my glasses.",
+      "why": "Opticians do \"eye tests\"; go sightseeing means visit tourist places."
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-col-broaden-ones-horizons",
+    "term": "broaden one's horizons",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "ampliar horizontes",
+    "definition": "To increase your experience and knowledge.",
+    "examples": [
+      "Studying abroad broadened my horizons.",
+      "Reading broadens your horizons."
+    ],
+    "misuse": {
+      "sentence": "The architect broadened his horizons by making the windows wider.",
+      "why": "Broaden your horizons is about experience, not windows."
+    },
+    "topics": [
+      "travel-daily-life",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-col-travel-light",
+    "term": "travel light",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "viajar ligero de equipaje",
+    "definition": "To travel with very little luggage.",
+    "examples": [
+      "I always travel light on business trips.",
+      "Travelling light saves time at the airport."
+    ],
+    "misuse": {
+      "sentence": "Sound travels light faster than a plane.",
+      "why": "\"Light travels fast\" is physics; travel light means take little luggage."
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-col-take-a-detour",
+    "term": "take a detour",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "dar un rodeo",
+    "definition": "To go by a longer route to avoid something.",
+    "examples": [
+      "We took a detour to avoid the roadworks.",
+      "Take a detour through the village."
+    ],
+    "misuse": {
+      "sentence": "The speaker took a detour of the factory and left at five.",
+      "why": "You \"take a tour\" of a factory; a detour is an indirect route."
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-col-take-a-shortcut",
+    "term": "take a shortcut",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "coger un atajo",
+    "definition": "To go a quicker way.",
+    "examples": [
+      "We took a shortcut across the park.",
+      "Never take a shortcut with safety checks."
+    ],
+    "misuse": {
+      "sentence": "The hairdresser took a shortcut and my hair is now very short.",
+      "why": "A haircut can be short; a shortcut is a quicker way."
+    },
+    "topics": [
+      "travel-daily-life",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-jump-the-queue",
+    "term": "jump the queue",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "colarse",
+    "definition": "To go ahead of people who were waiting before you.",
+    "examples": [
+      "A man tried to jump the queue at the bank.",
+      "You can't jump the queue for surgery."
+    ],
+    "notes": "British English; American English says \"cut in line\".",
+    "misuse": {
+      "sentence": "The kangaroo jumped the queue of the fence to escape.",
+      "why": "Animals jump over fences; jump the queue means push in."
+    },
+    "topics": [
+      "travel-daily-life",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-col-get-stuck-in-traffic",
+    "term": "get stuck in traffic",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "quedarse atascado en el tráfico",
+    "definition": "To be delayed because there are too many vehicles.",
+    "examples": [
+      "I got stuck in traffic for an hour.",
+      "We'll get stuck in traffic if we leave at five."
+    ],
+    "misuse": {
+      "sentence": "The stamp got stuck in traffic on the envelope.",
+      "why": "Stamps \"stick to\" envelopes; get stuck in traffic means be delayed on the road."
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-col-lose-ones-way",
+    "term": "lose one's way",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "perderse, desorientarse",
+    "definition": "To get lost, or to stop knowing what you are trying to do.",
+    "examples": [
+      "We lost our way in the old town.",
+      "The company lost its way after the founder left."
+    ],
+    "misuse": {
+      "sentence": "I lost my way of cooking rice, so I asked my mother.",
+      "why": "For methods say \"forgot how to\"; lose your way means get lost."
+    },
+    "topics": [
+      "travel-daily-life",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-col-hail-a-taxi",
+    "term": "hail a taxi",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "parar un taxi",
+    "definition": "To wave to get a taxi to stop.",
+    "examples": [
+      "She hailed a taxi outside the station.",
+      "It's impossible to hail a taxi in the rain."
+    ],
+    "misuse": {
+      "sentence": "The storm hailed a taxi with ice and dented its roof.",
+      "why": "Hail can be ice from the sky; to hail a taxi means wave one down."
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-col-hire-a-car",
+    "term": "hire a car",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "alquilar un coche",
+    "definition": "To pay to use a car for a short time.",
+    "examples": [
+      "We hired a car at the airport.",
+      "It's cheaper to hire a car online."
+    ],
+    "notes": "British English; American English says \"rent a car\".",
+    "misuse": {
+      "sentence": "The firm hired a car as a new accountant.",
+      "why": "Companies hire people; you hire a car to drive it."
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-col-pitch-a-tent",
+    "term": "pitch a tent",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "montar una tienda de campaña",
+    "definition": "To put up a tent.",
+    "examples": [
+      "We pitched our tent by the lake.",
+      "It's hard to pitch a tent in the wind."
+    ],
+    "misuse": {
+      "sentence": "The salesman pitched a tent to investors to raise money.",
+      "why": "Salespeople \"pitch an idea\"; pitch a tent means put it up."
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-col-make-a-reservation",
+    "term": "make a reservation",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "hacer una reserva",
+    "definition": "To book a seat, room or table.",
+    "examples": [
+      "I'd like to make a reservation for two.",
+      "She made a reservation at the hotel."
+    ],
+    "misuse": {
+      "sentence": "The lawyer made a reservation about the contract and refused to sign.",
+      "why": "In law \"have reservations\" means doubts; make a reservation means book."
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-col-declare-goods",
+    "term": "declare goods",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "declarar mercancías (en aduana)",
+    "definition": "To tell customs officers about items you are bringing into a country.",
+    "examples": [
+      "You must declare goods worth over 430 euros.",
+      "You must declare any goods you bought abroad."
+    ],
+    "misuse": {
+      "sentence": "The king declared goods on his enemies.",
+      "why": "Kings \"declare war\"; you declare goods at customs."
+    },
+    "topics": [
+      "travel-daily-life",
+      "law"
+    ]
+  },
+  {
+    "id": "v-col-renew-a-passport",
+    "term": "renew a passport",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "renovar el pasaporte",
+    "definition": "To get a new passport when the old one expires.",
+    "examples": [
+      "I need to renew my passport before the trip.",
+      "Renew your passport six months early."
+    ],
+    "misuse": {
+      "sentence": "The footballer renewed a passport to his teammate.",
+      "why": "Footballers \"make a pass\"; you renew a passport to keep travelling."
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-col-obtain-a-visa",
+    "term": "obtain a visa",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "obtener un visado",
+    "definition": "To get official permission to enter a country.",
+    "examples": [
+      "It took months to obtain a visa.",
+      "You must obtain a visa before you fly."
+    ],
+    "misuse": {
+      "sentence": "I obtained a visa from my bank to pay in the shop.",
+      "why": "\"Visa\" is also a card brand, but obtain a visa means get entry permission."
+    },
+    "topics": [
+      "travel-daily-life",
+      "law"
+    ]
+  },
+  {
+    "id": "v-col-cast-a-vote",
+    "term": "cast a vote",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "emitir un voto",
+    "definition": "To vote in an election.",
+    "examples": [
+      "Millions cast their vote by post.",
+      "She cast a vote for the opposition."
+    ],
+    "misuse": {
+      "sentence": "The fisherman cast a vote into the river and waited.",
+      "why": "Fishermen \"cast a line\"; cast a vote means vote."
+    },
+    "topics": [
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-col-run-for-office",
+    "term": "run for office",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "presentarse a un cargo",
+    "definition": "To try to be elected.",
+    "examples": [
+      "She plans to run for office next year.",
+      "He ran for office three times."
+    ],
+    "misuse": {
+      "sentence": "The clerk ran for office supplies before the meeting.",
+      "why": "Run for office means seek election; the clerk \"ran to get\" supplies."
+    },
+    "topics": [
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-col-stand-for-election",
+    "term": "stand for election",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "presentarse a las elecciones (UK)",
+    "definition": "To be a candidate in an election.",
+    "examples": [
+      "He stood for election in 2019.",
+      "Ten candidates are standing for election."
+    ],
+    "notes": "British English; American English says \"run for election\".",
+    "misuse": {
+      "sentence": "Please stand for election while the judge enters.",
+      "why": "In court you \"stand up\" for the judge; stand for election means be a candidate."
+    },
+    "topics": [
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-col-form-a-government",
+    "term": "form a government",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "formar gobierno",
+    "definition": "To create a government after an election.",
+    "examples": [
+      "The largest party failed to form a government.",
+      "It took weeks to form a government."
+    ],
+    "misuse": {
+      "sentence": "The children formed a government out of clay at school.",
+      "why": "Children \"make models\" out of clay; forming a government is political."
+    },
+    "topics": [
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-col-pass-a-law",
+    "term": "pass a law",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "aprobar una ley",
+    "definition": "To make a new law officially.",
+    "examples": [
+      "Parliament passed a law banning plastic bags.",
+      "They passed the law by ten votes."
+    ],
+    "misuse": {
+      "sentence": "The runner passed a law on the last bend and won.",
+      "why": "Runners pass other runners; parliaments pass laws."
+    },
+    "topics": [
+      "society-politics",
+      "law"
+    ]
+  },
+  {
+    "id": "v-col-introduce-legislation",
+    "term": "introduce legislation",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "presentar legislación",
+    "definition": "To bring a new law before parliament.",
+    "examples": [
+      "The government will introduce legislation on AI.",
+      "They introduced legislation to protect tenants."
+    ],
+    "misuse": {
+      "sentence": "Let me introduce legislation to my wife, Anna.",
+      "why": "You introduce people to each other; legislation is a set of laws."
+    },
+    "topics": [
+      "society-politics",
+      "law"
+    ]
+  },
+  {
+    "id": "v-col-repeal-a-law",
+    "term": "repeal a law",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "derogar una ley",
+    "definition": "To officially cancel a law.",
+    "examples": [
+      "Parliament repealed the law last year.",
+      "Campaigners want to repeal the law on hunting."
+    ],
+    "misuse": {
+      "sentence": "She repealed a law from the orange with a knife.",
+      "why": "Fruit is \"peeled\"; repeal means officially cancel a law."
+    },
+    "topics": [
+      "society-politics",
+      "law"
+    ]
+  },
+  {
+    "id": "v-col-stage-a-protest",
+    "term": "stage a protest",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "organizar una protesta",
+    "definition": "To organise a public demonstration.",
+    "examples": [
+      "Workers staged a protest outside the factory.",
+      "Students staged a protest against fees."
+    ],
+    "misuse": {
+      "sentence": "The theatre staged a protest of Hamlet with famous actors.",
+      "why": "Theatres \"stage a play\"; stage a protest means organise a demonstration."
+    },
+    "topics": [
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-col-call-a-strike",
+    "term": "call a strike",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "convocar una huelga",
+    "definition": "To tell workers to stop working as a protest.",
+    "examples": [
+      "The union called a strike for Monday.",
+      "They threatened to call a strike over pay."
+    ],
+    "misuse": {
+      "sentence": "The umpire called a strike and the batter was out.",
+      "why": "In baseball a \"strike\" is a pitch; a union calls a strike."
+    },
+    "topics": [
+      "society-politics",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-tackle-poverty",
+    "term": "tackle poverty",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "combatir la pobreza",
+    "definition": "To make serious efforts to deal with poverty.",
+    "examples": [
+      "The plan aims to tackle child poverty.",
+      "Governments must tackle poverty at its roots."
+    ],
+    "misuse": {
+      "sentence": "The rugby player tackled poverty to the ground.",
+      "why": "Rugby players tackle opponents; tackle poverty means deal with a problem."
+    },
+    "topics": [
+      "society-politics",
+      "money"
+    ]
+  },
+  {
+    "id": "v-col-alleviate-poverty",
+    "term": "alleviate poverty",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "paliar la pobreza",
+    "definition": "To make poverty less severe.",
+    "examples": [
+      "Microloans can help alleviate poverty.",
+      "Aid alone cannot alleviate poverty."
+    ],
+    "misuse": {
+      "sentence": "This tablet will alleviate poverty in your stomach.",
+      "why": "Medicine relieves pain; alleviate poverty means reduce hardship."
+    },
+    "topics": [
+      "society-politics",
+      "money"
+    ]
+  },
+  {
+    "id": "v-col-curb-inflation",
+    "term": "curb inflation",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "frenar la inflación",
+    "definition": "To control and reduce rising prices.",
+    "examples": [
+      "The bank raised rates to curb inflation.",
+      "Measures to curb inflation hit growth."
+    ],
+    "misuse": {
+      "sentence": "He curbed inflation on the pavement and walked to the door.",
+      "why": "Drivers \"park by the kerb\"; curb inflation means limit it."
+    },
+    "topics": [
+      "money",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-col-levy-a-tax",
+    "term": "levy a tax",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "gravar con un impuesto",
+    "definition": "To officially charge a tax.",
+    "examples": [
+      "The city levies a tax on tourists.",
+      "The state plans to levy a tax on sugar."
+    ],
+    "misuse": {
+      "sentence": "The workers levied a tax into the lorry with a crane.",
+      "why": "Cranes \"lift\" loads; levy a tax means impose it."
+    },
+    "topics": [
+      "money",
+      "law"
+    ]
+  },
+  {
+    "id": "v-col-evade-tax",
+    "term": "evade tax",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "evadir impuestos",
+    "definition": "To illegally avoid paying tax.",
+    "examples": [
+      "He was jailed for evading tax.",
+      "Companies that evade tax face heavy fines."
+    ],
+    "notes": "Tax avoidance is legal; tax evasion is not. Spanish \"elusión\" vs \"evasión\".",
+    "misuse": {
+      "sentence": "The boxer evaded tax by ducking under his opponent's punch.",
+      "why": "Boxers \"evade punches\"; evading tax is illegal non-payment."
+    },
+    "topics": [
+      "money",
+      "law"
+    ]
+  },
+  {
+    "id": "v-col-slash-prices",
+    "term": "slash prices",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "rebajar drásticamente los precios",
+    "definition": "To reduce prices a lot.",
+    "examples": [
+      "Shops slashed prices after Christmas.",
+      "Airlines are slashing prices to fill seats."
+    ],
+    "misuse": {
+      "sentence": "The vandal slashed prices on the car tyres.",
+      "why": "Vandals \"slash tyres\"; slash prices means cut them sharply."
+    },
+    "topics": [
+      "money",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-col-fetch-a-price",
+    "term": "fetch a price",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "alcanzar un precio (en una venta)",
+    "definition": "To be sold for a particular amount.",
+    "examples": [
+      "The painting fetched a record price at auction.",
+      "Old wine can fetch a high price."
+    ],
+    "misuse": {
+      "sentence": "Fetch a price from the kitchen, it's next to the bread.",
+      "why": "Dogs fetch sticks; a sale \"fetches\" an amount of money."
+    },
+    "topics": [
+      "money"
+    ]
+  },
+  {
+    "id": "v-col-bitterly-disappointed",
+    "term": "bitterly disappointed",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "tremendamente decepcionado",
+    "definition": "Extremely disappointed.",
+    "examples": [
+      "She was bitterly disappointed not to get the job.",
+      "Fans were bitterly disappointed by the result."
+    ],
+    "misuse": {
+      "sentence": "I'm bitterly disappointed, I've just won the lottery!",
+      "why": "Bitterly disappointed expresses sadness; winning would make you delighted."
+    },
+    "topics": [
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-col-deeply-regret",
+    "term": "deeply regret",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "lamentar profundamente",
+    "definition": "To be very sorry about something.",
+    "examples": [
+      "We deeply regret any inconvenience.",
+      "He deeply regrets his comments."
+    ],
+    "misuse": {
+      "sentence": "I deeply regret the soup, it was delicious.",
+      "why": "Regret means feel sorry; to enjoy food say \"I really enjoyed\"."
+    },
+    "topics": [
+      "emotions-character",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-col-highly-unlikely",
+    "term": "highly unlikely",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "muy poco probable",
+    "definition": "Very improbable.",
+    "examples": [
+      "It's highly unlikely they'll settle.",
+      "Rain is highly unlikely today."
+    ],
+    "misuse": {
+      "sentence": "It's highly unlikely, I'm sure it'll happen.",
+      "why": "Highly unlikely means almost certainly not; it contradicts \"I'm sure\"."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-col-fully-aware",
+    "term": "fully aware",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "plenamente consciente",
+    "definition": "Completely knowing about something.",
+    "examples": [
+      "We are fully aware of the risks.",
+      "She was fully aware that the deadline had passed."
+    ],
+    "misuse": {
+      "sentence": "I'm fully aware, I've no idea what's going on.",
+      "why": "Fully aware means knowing everything; it contradicts \"I've no idea\"."
+    },
+    "topics": [
+      "communication",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-col-strongly-advise",
+    "term": "strongly advise",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "recomendar encarecidamente",
+    "definition": "To give very firm advice.",
+    "examples": [
+      "We strongly advise you to take legal advice.",
+      "I strongly advise against signing today."
+    ],
+    "misuse": {
+      "sentence": "I strongly advise you, but it doesn't matter what you do.",
+      "why": "Strongly advise shows it matters a lot; it contradicts \"it doesn't matter\"."
+    },
+    "topics": [
+      "communication",
+      "law"
+    ]
+  },
+  {
+    "id": "v-col-widely-regarded",
+    "term": "widely regarded",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "ampliamente considerado",
+    "definition": "Thought of in a certain way by many people.",
+    "examples": [
+      "She is widely regarded as the best judge.",
+      "The book is widely regarded as a classic."
+    ],
+    "misuse": {
+      "sentence": "He's widely regarded, only his mother knows him.",
+      "why": "Widely regarded means many people think so; it contradicts \"only his mother\"."
+    },
+    "topics": [
+      "society-politics",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-col-heavily-dependent",
+    "term": "heavily dependent",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "muy dependiente",
+    "definition": "Relying very much on something.",
+    "examples": [
+      "The island is heavily dependent on tourism.",
+      "Firms heavily dependent on one client are at risk."
+    ],
+    "misuse": {
+      "sentence": "The suitcase was heavily dependent, I could hardly lift it.",
+      "why": "For weight say \"very heavy\"; heavily dependent means relying a lot."
+    },
+    "topics": [
+      "money",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-deeply-rooted",
+    "term": "deeply rooted",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "profundamente arraigado",
+    "definition": "Firmly established and hard to change.",
+    "examples": [
+      "Prejudice is deeply rooted in society.",
+      "The tradition is deeply rooted in the region."
+    ],
+    "misuse": {
+      "sentence": "I bought a deeply rooted carrot, it was very long.",
+      "why": "For vegetables say \"long\"; deeply rooted is used for beliefs and traditions."
+    },
+    "topics": [
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-col-readily-available",
+    "term": "readily available",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "fácilmente disponible",
+    "definition": "Easy to get.",
+    "examples": [
+      "The information is readily available online.",
+      "Fresh fruit is readily available all year."
+    ],
+    "misuse": {
+      "sentence": "The manager is readily available, nobody can contact him.",
+      "why": "Readily available means easy to get; it contradicts \"nobody can contact\"."
+    },
+    "topics": [
+      "travel-daily-life",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-closely-linked",
+    "term": "closely linked",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "estrechamente vinculado",
+    "definition": "Strongly connected.",
+    "examples": [
+      "Poverty and poor health are closely linked.",
+      "The two companies are closely linked."
+    ],
+    "misuse": {
+      "sentence": "The prisoners were closely linked with chains around their ankles.",
+      "why": "Closely linked is about connections; for chains say \"chained together\"."
+    },
+    "topics": [
+      "society-politics",
+      "health"
+    ]
+  },
+  {
+    "id": "v-col-hotly-debated",
+    "term": "hotly debated",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "muy debatido",
+    "definition": "Discussed with strong feeling.",
+    "examples": [
+      "Euthanasia remains a hotly debated issue.",
+      "The clause was hotly debated in committee."
+    ],
+    "misuse": {
+      "sentence": "The soup was hotly debated, so we waited for it to cool.",
+      "why": "Hotly debated means argued about; for temperature say \"very hot\"."
+    },
+    "topics": [
+      "society-politics",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-col-eminently-sensible",
+    "term": "eminently sensible",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "muy sensato",
+    "definition": "Very reasonable.",
+    "examples": [
+      "That's an eminently sensible suggestion.",
+      "Her plan seems eminently sensible."
+    ],
+    "misuse": {
+      "sentence": "Jumping off the roof was an eminently sensible idea, and he broke both legs.",
+      "why": "Eminently sensible means very wise, not a terrible decision."
+    },
+    "topics": [
+      "communication",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-richly-deserved",
+    "term": "richly deserved",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "muy merecido",
+    "definition": "Fully earned.",
+    "examples": [
+      "It was a richly deserved victory.",
+      "She received a richly deserved promotion."
+    ],
+    "misuse": {
+      "sentence": "The thief got richly deserved money from the bank he robbed.",
+      "why": "Richly deserved means fully earned by merit, not stolen."
+    },
+    "topics": [
+      "emotions-character",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-sorely-missed",
+    "term": "sorely missed",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "muy echado de menos",
+    "definition": "Missed very much.",
+    "examples": [
+      "He will be sorely missed by his colleagues.",
+      "Her experience was sorely missed this season."
+    ],
+    "misuse": {
+      "sentence": "The bus was sorely missed, so we were glad when it left.",
+      "why": "Sorely missed means people are sad it's gone, not glad."
+    },
+    "topics": [
+      "emotions-character",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-col-badly-needed",
+    "term": "badly needed",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "muy necesario",
+    "definition": "Needed very much.",
+    "examples": [
+      "The town got some badly needed rain.",
+      "The reforms are badly needed."
+    ],
+    "misuse": {
+      "sentence": "The money was badly needed, so we threw it away.",
+      "why": "Badly needed means very necessary; you wouldn't throw it away."
+    },
+    "topics": [
+      "money",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-col-narrow-escape",
+    "term": "narrow escape",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "escapar por los pelos",
+    "definition": "A situation in which you only just avoid danger.",
+    "examples": [
+      "We had a narrow escape when the tree fell.",
+      "It was a narrow escape for the driver."
+    ],
+    "misuse": {
+      "sentence": "The cat had a narrow escape through the wide-open gate.",
+      "why": "A narrow escape means only just avoiding danger, not the width of a gate."
+    },
+    "topics": [
+      "travel-daily-life",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-col-steep-learning-curve",
+    "term": "steep learning curve",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "curva de aprendizaje pronunciada",
+    "definition": "A situation where you must learn a lot quickly.",
+    "examples": [
+      "The first year at the firm is a steep learning curve.",
+      "There's a steep learning curve with this software."
+    ],
+    "misuse": {
+      "sentence": "We drove up a steep learning curve on the mountain road.",
+      "why": "Roads have steep bends; a learning curve is about learning fast."
+    },
+    "topics": [
+      "work-business",
+      "technology"
+    ]
+  },
+  {
+    "id": "v-col-vicious-circle",
+    "term": "vicious circle",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "círculo vicioso",
+    "definition": "A situation where one problem causes another that makes the first worse.",
+    "examples": [
+      "Debt and poverty create a vicious circle.",
+      "Lack of sleep and stress form a vicious circle."
+    ],
+    "misuse": {
+      "sentence": "The dog ran round in a vicious circle and bit me.",
+      "why": "A vicious circle is a bad cycle of causes, not an aggressive animal."
+    },
+    "topics": [
+      "society-politics",
+      "health"
+    ]
+  },
+  {
+    "id": "v-col-sweeping-generalisation",
+    "term": "sweeping generalisation",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "generalización excesiva",
+    "definition": "A statement that is too general to be true.",
+    "examples": [
+      "That's a sweeping generalisation about lawyers.",
+      "Avoid sweeping generalisations in essays."
+    ],
+    "misuse": {
+      "sentence": "The cleaner made a sweeping generalisation of the floor.",
+      "why": "Cleaners \"sweep the floor\"; a sweeping generalisation is an over-broad statement."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-col-heated-argument",
+    "term": "heated argument",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "discusión acalorada",
+    "definition": "An angry discussion.",
+    "examples": [
+      "They had a heated argument about politics.",
+      "The meeting ended in a heated argument."
+    ],
+    "misuse": {
+      "sentence": "Put the heated argument in the oven for twenty minutes.",
+      "why": "Food is heated in an oven; a heated argument is an angry one."
+    },
+    "topics": [
+      "relationships",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-col-hollow-victory",
+    "term": "hollow victory",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "victoria pírrica/vacía",
+    "definition": "A win that brings no real benefit.",
+    "examples": [
+      "Winning the case was a hollow victory after the costs.",
+      "It felt like a hollow victory."
+    ],
+    "misuse": {
+      "sentence": "The chocolate egg was a hollow victory, there was nothing inside.",
+      "why": "Chocolate eggs are hollow; a hollow victory is a meaningless win."
+    },
+    "topics": [
+      "emotions-character",
+      "law"
+    ]
+  },
+  {
+    "id": "v-col-pure-coincidence",
+    "term": "pure coincidence",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "pura casualidad",
+    "definition": "Something that happened by chance.",
+    "examples": [
+      "It was pure coincidence that we met.",
+      "Any resemblance is pure coincidence."
+    ],
+    "misuse": {
+      "sentence": "We planned it carefully, so it was pure coincidence.",
+      "why": "Pure coincidence means it wasn't planned; it contradicts \"planned it\"."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-col-golden-opportunity",
+    "term": "golden opportunity",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "oportunidad de oro",
+    "definition": "An excellent chance.",
+    "examples": [
+      "This is a golden opportunity to expand.",
+      "Don't miss this golden opportunity."
+    ],
+    "misuse": {
+      "sentence": "She wore a golden opportunity around her neck to the party.",
+      "why": "Jewellery can be golden; a golden opportunity is a great chance."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-vested-interest",
+    "term": "vested interest",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "interés personal (en algo)",
+    "definition": "A personal reason, often financial, for wanting something to happen.",
+    "examples": [
+      "Landlords have a vested interest in high rents.",
+      "He has a vested interest in the deal."
+    ],
+    "misuse": {
+      "sentence": "The bank pays vested interest on savings every month.",
+      "why": "Banks pay \"interest\"; a vested interest is a personal stake."
+    },
+    "topics": [
+      "money",
+      "work-business",
+      "law"
+    ]
+  },
+  {
+    "id": "v-col-uphill-struggle",
+    "term": "uphill struggle",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "tarea muy difícil, cuesta arriba",
+    "definition": "Something very difficult that needs a lot of effort.",
+    "examples": [
+      "Changing the culture will be an uphill struggle.",
+      "Selling in this market is an uphill struggle."
+    ],
+    "misuse": {
+      "sentence": "The cyclists faced an uphill struggle on a flat, easy road.",
+      "why": "An uphill struggle means a difficult task; on a flat, easy road there is none."
+    },
+    "topics": [
+      "work-business",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-col-tight-schedule",
+    "term": "tight schedule",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "agenda apretada",
+    "definition": "A plan with little free time.",
+    "examples": [
+      "We're on a tight schedule this week.",
+      "The project has a very tight schedule."
+    ],
+    "misuse": {
+      "sentence": "My trousers are a tight schedule after Christmas.",
+      "why": "Clothes are \"tight\"; a tight schedule has little free time."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-common-misconception",
+    "term": "common misconception",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "idea equivocada muy extendida",
+    "definition": "A wrong belief that many people have.",
+    "examples": [
+      "It's a common misconception that lawyers are rich.",
+      "A common misconception is that goldfish forget fast."
+    ],
+    "misuse": {
+      "sentence": "It's a common misconception, everybody knows it's true.",
+      "why": "A misconception is a wrong belief; it contradicts \"it's true\"."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-col-fierce-competition",
+    "term": "fierce competition",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "competencia feroz",
+    "definition": "Very strong rivalry.",
+    "examples": [
+      "There's fierce competition for training contracts.",
+      "Small shops face fierce competition online."
+    ],
+    "misuse": {
+      "sentence": "The lion showed fierce competition and attacked the zebra.",
+      "why": "Lions are fierce animals; fierce competition is about rivals."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-track-record",
+    "term": "track record",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "historial, trayectoria",
+    "definition": "Past achievements or failures.",
+    "examples": [
+      "The firm has a strong track record in M&A.",
+      "His track record speaks for itself."
+    ],
+    "misuse": {
+      "sentence": "The athletes ran on a track record made of rubber.",
+      "why": "Athletes run on a \"running track\"; a track record is past performance."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-economic-downturn",
+    "term": "economic downturn",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "recesión, desaceleración económica",
+    "definition": "A period when the economy gets worse.",
+    "examples": [
+      "Many firms closed during the economic downturn.",
+      "Exports fell in the economic downturn."
+    ],
+    "misuse": {
+      "sentence": "The economic downturn of the volume made the party quiet.",
+      "why": "You \"turn down\" the music; economic downturn is a noun about the economy."
+    },
+    "topics": [
+      "money",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-col-staggering-sum",
+    "term": "staggering sum",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "suma asombrosa",
+    "definition": "A shockingly large amount of money.",
+    "examples": [
+      "They paid a staggering sum for the club.",
+      "A staggering sum was spent on consultants."
+    ],
+    "misuse": {
+      "sentence": "The drunk man did a staggering sum on the blackboard.",
+      "why": "Drunk people \"stagger\" when walking; a staggering sum is a huge amount."
+    },
+    "topics": [
+      "money"
+    ]
+  },
+  {
+    "id": "v-col-hefty-fine",
+    "term": "hefty fine",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "multa cuantiosa",
+    "definition": "A large fine.",
+    "examples": [
+      "The bank received a hefty fine.",
+      "Late filing can lead to a hefty fine."
+    ],
+    "misuse": {
+      "sentence": "The weightlifter lifted a hefty fine above his head.",
+      "why": "Weightlifters lift heavy weights; a hefty fine is a large penalty."
+    },
+    "topics": [
+      "law",
+      "money"
+    ]
+  },
+  {
+    "id": "v-col-lucrative-contract",
+    "term": "lucrative contract",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "contrato lucrativo",
+    "definition": "A contract that makes a lot of money.",
+    "examples": [
+      "They won a lucrative contract with the army.",
+      "She signed a lucrative contract with a publisher."
+    ],
+    "misuse": {
+      "sentence": "The volunteers signed a lucrative contract to work for free.",
+      "why": "A lucrative contract pays well; working for free earns nothing."
+    },
+    "topics": [
+      "work-business",
+      "money",
+      "law"
+    ]
+  },
+  {
+    "id": "v-col-scarce-resources",
+    "term": "scarce resources",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "recursos escasos",
+    "definition": "Things that are needed but in short supply.",
+    "examples": [
+      "We must allocate scarce resources carefully.",
+      "Water is one of the scarcest resources."
+    ],
+    "misuse": {
+      "sentence": "We have scarce resources: the warehouse is full.",
+      "why": "Scarce means in short supply; a full warehouse means plenty."
+    },
+    "topics": [
+      "society-politics",
+      "money"
+    ]
+  },
+  {
+    "id": "v-col-chronic-illness",
+    "term": "chronic illness",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "enfermedad crónica",
+    "definition": "An illness that lasts a long time.",
+    "examples": [
+      "She lives with a chronic illness.",
+      "Chronic illness affects millions."
+    ],
+    "misuse": {
+      "sentence": "He had a chronic illness for two days and then felt fine.",
+      "why": "Chronic means long-lasting; two days is acute."
+    },
+    "topics": [
+      "health"
+    ]
+  },
+  {
+    "id": "v-col-minor-ailment",
+    "term": "minor ailment",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "dolencia leve",
+    "definition": "A slight health problem.",
+    "examples": [
+      "Pharmacists can treat minor ailments.",
+      "A cold is a minor ailment."
+    ],
+    "misuse": {
+      "sentence": "The heart attack was a minor ailment, he was in intensive care.",
+      "why": "A minor ailment is slight; a heart attack is serious."
+    },
+    "topics": [
+      "health"
+    ]
+  },
+  {
+    "id": "v-col-underlying-condition",
+    "term": "underlying condition",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "enfermedad subyacente/previa",
+    "definition": "A health problem that already exists and makes others worse.",
+    "examples": [
+      "Patients with an underlying condition are at greater risk.",
+      "The cause was an underlying heart condition."
+    ],
+    "misuse": {
+      "sentence": "The underlying condition of the carpet was dirty.",
+      "why": "For objects say \"state underneath\"; an underlying condition is a health issue."
+    },
+    "topics": [
+      "health"
+    ]
+  },
+  {
+    "id": "v-col-life-expectancy",
+    "term": "life expectancy",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "esperanza de vida",
+    "definition": "How long a person is expected to live on average.",
+    "examples": [
+      "Life expectancy has risen in Spain.",
+      "Smoking reduces life expectancy."
+    ],
+    "misuse": {
+      "sentence": "My life expectancy is to be a lawyer in London.",
+      "why": "Life expectancy is a statistic about lifespan; for plans say \"my ambition\"."
+    },
+    "topics": [
+      "health",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-col-balanced-diet",
+    "term": "balanced diet",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "dieta equilibrada",
+    "definition": "Food containing the right mix of nutrients.",
+    "examples": [
+      "Eat a balanced diet with plenty of vegetables.",
+      "A balanced diet helps you concentrate."
+    ],
+    "misuse": {
+      "sentence": "He carried a balanced diet on his head without dropping it.",
+      "why": "A balanced diet is healthy eating, not something you balance physically."
+    },
+    "topics": [
+      "health"
+    ]
+  },
+  {
+    "id": "v-col-sedentary-lifestyle",
+    "term": "sedentary lifestyle",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "vida sedentaria",
+    "definition": "A way of living with little physical activity.",
+    "examples": [
+      "Office work encourages a sedentary lifestyle.",
+      "A sedentary lifestyle raises the risk of heart disease."
+    ],
+    "misuse": {
+      "sentence": "He runs marathons every week as part of his sedentary lifestyle.",
+      "why": "Sedentary means inactive; marathons are the opposite."
+    },
+    "topics": [
+      "health",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-sleep-deprivation",
+    "term": "sleep deprivation",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "falta de sueño",
+    "definition": "Not having enough sleep.",
+    "examples": [
+      "Sleep deprivation affects judgement.",
+      "Junior doctors suffer from sleep deprivation."
+    ],
+    "misuse": {
+      "sentence": "I slept twelve hours, so I'm suffering from sleep deprivation.",
+      "why": "Sleep deprivation means too little sleep, not too much."
+    },
+    "topics": [
+      "health"
+    ]
+  },
+  {
+    "id": "v-col-terminal-illness",
+    "term": "terminal illness",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "enfermedad terminal",
+    "definition": "An illness that cannot be cured and will cause death.",
+    "examples": [
+      "He was diagnosed with a terminal illness.",
+      "Care for patients with terminal illness."
+    ],
+    "misuse": {
+      "sentence": "The airport has a terminal illness: the flights are always late.",
+      "why": "Airports have \"terminals\"; a terminal illness is incurable."
+    },
+    "topics": [
+      "health"
+    ]
+  },
+  {
+    "id": "v-col-nervous-breakdown",
+    "term": "nervous breakdown",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "crisis nerviosa",
+    "definition": "A period of mental illness caused by stress.",
+    "examples": [
+      "She had a nervous breakdown after the trial.",
+      "Overwork can lead to a nervous breakdown."
+    ],
+    "misuse": {
+      "sentence": "My car had a nervous breakdown on the motorway.",
+      "why": "Cars \"break down\"; a nervous breakdown is a mental health crisis."
+    },
+    "topics": [
+      "health",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-col-side-effects",
+    "term": "side effects",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "efectos secundarios",
+    "definition": "Unwanted effects of a medicine.",
+    "examples": [
+      "The drug has few side effects.",
+      "Tell your doctor about any side effects."
+    ],
+    "misuse": {
+      "sentence": "The film had great side effects with explosions.",
+      "why": "Films have \"special effects\"; side effects come from medicines."
+    },
+    "topics": [
+      "health"
+    ]
+  },
+  {
+    "id": "v-col-emerging-technology",
+    "term": "emerging technology",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "tecnología emergente",
+    "definition": "New technology that is starting to develop.",
+    "examples": [
+      "Blockchain is an emerging technology.",
+      "Lawyers must understand emerging technology."
+    ],
+    "misuse": {
+      "sentence": "The emerging technology came out of the swimming pool.",
+      "why": "People \"emerge\" from water; emerging technology is new."
+    },
+    "topics": [
+      "technology"
+    ]
+  },
+  {
+    "id": "v-col-digital-footprint",
+    "term": "digital footprint",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "huella digital",
+    "definition": "The record of what you do online.",
+    "examples": [
+      "Employers check your digital footprint.",
+      "Keep your digital footprint clean."
+    ],
+    "misuse": {
+      "sentence": "The thief left a digital footprint in the mud.",
+      "why": "Feet leave footprints in mud; a digital footprint is online activity."
+    },
+    "topics": [
+      "technology"
+    ]
+  },
+  {
+    "id": "v-col-online-presence",
+    "term": "online presence",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "presencia en internet",
+    "definition": "How visible a person or company is online.",
+    "examples": [
+      "The firm wants a stronger online presence.",
+      "A good online presence attracts clients."
+    ],
+    "misuse": {
+      "sentence": "The guests enjoyed the online presence of the queen at the party.",
+      "why": "In person is \"in the presence of\"; online presence is about the internet."
+    },
+    "topics": [
+      "technology",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-technical-glitch",
+    "term": "technical glitch",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "fallo técnico",
+    "definition": "A small technical problem.",
+    "examples": [
+      "A technical glitch delayed the launch.",
+      "The vote was cancelled due to a technical glitch."
+    ],
+    "misuse": {
+      "sentence": "The singer had a technical glitch in her voice from a cold.",
+      "why": "For voices say \"hoarse\"; a technical glitch is a fault in a system."
+    },
+    "topics": [
+      "technology"
+    ]
+  },
+  {
+    "id": "v-col-remote-working",
+    "term": "remote working",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "teletrabajo",
+    "definition": "Working from home or away from the office.",
+    "examples": [
+      "Remote working became common in 2020.",
+      "Many firms allow remote working on Fridays."
+    ],
+    "misuse": {
+      "sentence": "The TV has a remote working, so I can change channels.",
+      "why": "A TV remote \"works\"; remote working means working away from the office."
+    },
+    "topics": [
+      "technology",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-privacy-settings",
+    "term": "privacy settings",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "configuración de privacidad",
+    "definition": "Options that control who can see your information online.",
+    "examples": [
+      "Check your privacy settings on social media.",
+      "The app changed its privacy settings."
+    ],
+    "misuse": {
+      "sentence": "The jeweller put the diamond into gold privacy settings.",
+      "why": "Jewels have \"settings\"; privacy settings control your online data."
+    },
+    "topics": [
+      "technology"
+    ]
+  },
+  {
+    "id": "v-col-power-cut",
+    "term": "power cut",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "corte de luz",
+    "definition": "A period when there is no electricity.",
+    "examples": [
+      "There was a power cut during the storm.",
+      "We lost our files in the power cut."
+    ],
+    "misuse": {
+      "sentence": "The president made a power cut in his own salary.",
+      "why": "Salaries are \"cut\"; a power cut means no electricity."
+    },
+    "topics": [
+      "technology",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-col-rush-hour",
+    "term": "rush hour",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "hora punta",
+    "definition": "The busiest time of day for traffic.",
+    "examples": [
+      "Avoid the metro in rush hour.",
+      "Rush hour starts at seven."
+    ],
+    "misuse": {
+      "sentence": "I have a rush hour of homework tonight.",
+      "why": "Rush hour is about traffic; for lots of work say \"a pile of homework\"."
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-col-heavy-traffic",
+    "term": "heavy traffic",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "tráfico denso",
+    "definition": "A lot of vehicles on the road.",
+    "examples": [
+      "We were delayed by heavy traffic.",
+      "There's heavy traffic on the ring road."
+    ],
+    "misuse": {
+      "sentence": "The lorry carried heavy traffic of steel bars to the port.",
+      "why": "Heavy traffic means many vehicles; for loads say \"a heavy load\"."
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-col-peak-season",
+    "term": "peak season",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "temporada alta",
+    "definition": "The busiest time of year for tourism.",
+    "examples": [
+      "Hotels are expensive in peak season.",
+      "Book early for peak season."
+    ],
+    "misuse": {
+      "sentence": "The climbers reached the peak season at the top of the mountain.",
+      "why": "Mountains have peaks; peak season is the busiest time."
+    },
+    "topics": [
+      "travel-daily-life",
+      "money"
+    ]
+  },
+  {
+    "id": "v-col-breathtaking-view",
+    "term": "breathtaking view",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "vista impresionante",
+    "definition": "An extremely beautiful view.",
+    "examples": [
+      "The terrace has a breathtaking view of the bay.",
+      "We stopped to enjoy the breathtaking view."
+    ],
+    "misuse": {
+      "sentence": "The smog gave a breathtaking view: I couldn't breathe at all.",
+      "why": "Breathtaking means amazing, not that it stops you breathing."
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-col-boarding-pass",
+    "term": "boarding pass",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "tarjeta de embarque",
+    "definition": "The card that allows you to get on a plane.",
+    "examples": [
+      "Have your boarding pass ready.",
+      "I downloaded my boarding pass."
+    ],
+    "misuse": {
+      "sentence": "The student failed but got a boarding pass for the school.",
+      "why": "Schools have \"boarders\"; a boarding pass lets you board a plane."
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-col-mixed-feelings",
+    "term": "mixed feelings",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "sentimientos encontrados",
+    "definition": "Both positive and negative emotions about something.",
+    "examples": [
+      "I have mixed feelings about moving.",
+      "She left with mixed feelings."
+    ],
+    "misuse": {
+      "sentence": "The chef put mixed feelings in the blender.",
+      "why": "Chefs mix ingredients; mixed feelings are emotions."
+    },
+    "topics": [
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-col-sense-of-relief",
+    "term": "sense of relief",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "sensación de alivio",
+    "definition": "A feeling of happiness when worry ends.",
+    "examples": [
+      "I felt a huge sense of relief.",
+      "There was a sense of relief when the deal closed."
+    ],
+    "misuse": {
+      "sentence": "The sense of relief is my sixth sense, after taste and smell.",
+      "why": "Relief is a feeling, not one of the senses."
+    },
+    "topics": [
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-col-burning-ambition",
+    "term": "burning ambition",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "ambición ardiente",
+    "definition": "A very strong desire to achieve something.",
+    "examples": [
+      "Her burning ambition is to become a judge.",
+      "He had a burning ambition to win."
+    ],
+    "misuse": {
+      "sentence": "The firemen put out the burning ambition in the kitchen.",
+      "why": "Firemen put out fires; a burning ambition is a strong desire."
+    },
+    "topics": [
+      "emotions-character",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-col-fond-memories",
+    "term": "fond memories",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "buenos/gratos recuerdos",
+    "definition": "Happy memories of the past.",
+    "examples": [
+      "I have fond memories of my school.",
+      "She has fond memories of Paris."
+    ],
+    "misuse": {
+      "sentence": "I have fond memories of tomorrow's trip.",
+      "why": "Memories are about the past, not the future."
+    },
+    "topics": [
+      "emotions-character",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-col-vivid-memory",
+    "term": "vivid memory",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "recuerdo vívido",
+    "definition": "A very clear memory.",
+    "examples": [
+      "I have a vivid memory of the day.",
+      "She has vivid memories of the war."
+    ],
+    "misuse": {
+      "sentence": "I have a vivid memory of the colours of next year's flag.",
+      "why": "A memory is of the past; vivid means very clear."
+    },
+    "topics": [
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-col-lasting-impression",
+    "term": "lasting impression",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "impresión duradera",
+    "definition": "An effect that stays a long time.",
+    "examples": [
+      "The trip left a lasting impression on me.",
+      "Her speech made a lasting impression."
+    ],
+    "misuse": {
+      "sentence": "The lasting impression faded after five minutes.",
+      "why": "Lasting means long-lived; it contradicts \"faded after five minutes\"."
+    },
+    "topics": [
+      "emotions-character",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-col-peace-of-mind",
+    "term": "peace of mind",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "tranquilidad",
+    "definition": "A feeling of calm because you are not worried.",
+    "examples": [
+      "Insurance gives you peace of mind.",
+      "For peace of mind, check the contract twice."
+    ],
+    "misuse": {
+      "sentence": "The two countries signed a peace of mind treaty after the war.",
+      "why": "Countries sign \"peace treaties\"; peace of mind is a personal calm."
+    },
+    "topics": [
+      "emotions-character",
+      "money"
+    ]
+  },
+  {
+    "id": "v-col-short-temper",
+    "term": "short temper",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "mal genio, irascibilidad",
+    "definition": "A tendency to get angry quickly.",
+    "examples": [
+      "He has a short temper with juniors.",
+      "Her short temper cost her the job."
+    ],
+    "misuse": {
+      "sentence": "He has a short temper, he's only 1.50 metres tall.",
+      "why": "Short temper is about anger, not height."
+    },
+    "topics": [
+      "emotions-character",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-col-mutual-respect",
+    "term": "mutual respect",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "respeto mutuo",
+    "definition": "Respect that two people have for each other.",
+    "examples": [
+      "Their partnership is based on mutual respect.",
+      "Mutual respect is key in negotiations."
+    ],
+    "misuse": {
+      "sentence": "There's mutual respect: I respect him, but he despises me.",
+      "why": "Mutual means both ways; it contradicts one-sided respect."
+    },
+    "topics": [
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-col-mutual-friend",
+    "term": "mutual friend",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "amigo en común",
+    "definition": "A friend of two people.",
+    "examples": [
+      "We met through a mutual friend.",
+      "A mutual friend introduced us."
+    ],
+    "misuse": {
+      "sentence": "He's my mutual friend, but she doesn't know him.",
+      "why": "A mutual friend is a friend of both people."
+    },
+    "topics": [
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-col-messy-divorce",
+    "term": "messy divorce",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "divorcio complicado",
+    "definition": "A divorce with arguments and legal problems.",
+    "examples": [
+      "They went through a messy divorce.",
+      "A messy divorce is expensive."
+    ],
+    "misuse": {
+      "sentence": "After a messy divorce they hired cleaners to tidy the house.",
+      "why": "A messy divorce is complicated and bitter, not dirty."
+    },
+    "topics": [
+      "relationships",
+      "law"
+    ]
+  },
+  {
+    "id": "v-col-extended-family",
+    "term": "extended family",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "familia extensa",
+    "definition": "Relatives beyond parents and children.",
+    "examples": [
+      "My extended family meets every Christmas.",
+      "She lives with her extended family."
+    ],
+    "misuse": {
+      "sentence": "The table had an extended family because we pulled out the extra leaf.",
+      "why": "Tables are \"extended\"; the extended family means all relatives."
+    },
+    "topics": [
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-col-lifelong-friendship",
+    "term": "lifelong friendship",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "amistad de toda la vida",
+    "definition": "A friendship that lasts your whole life.",
+    "examples": [
+      "They formed a lifelong friendship at university.",
+      "It was the start of a lifelong friendship."
+    ],
+    "misuse": {
+      "sentence": "We had a lifelong friendship for two weeks on holiday.",
+      "why": "Lifelong means for life, not two weeks."
+    },
+    "topics": [
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-col-sibling-rivalry",
+    "term": "sibling rivalry",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "rivalidad entre hermanos",
+    "definition": "Competition between brothers and sisters.",
+    "examples": [
+      "Sibling rivalry is common in large families.",
+      "Their sibling rivalry lasted into adulthood."
+    ],
+    "misuse": {
+      "sentence": "There's sibling rivalry between me and my best friend from school.",
+      "why": "Siblings are brothers and sisters, not friends."
+    },
+    "topics": [
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-col-arranged-marriage",
+    "term": "arranged marriage",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "matrimonio concertado",
+    "definition": "A marriage planned by the families.",
+    "examples": [
+      "Arranged marriage is still common in some cultures.",
+      "Her parents suggested an arranged marriage."
+    ],
+    "misuse": {
+      "sentence": "The florist did an arranged marriage of roses and lilies.",
+      "why": "Florists \"arrange flowers\"; an arranged marriage is planned by families."
+    },
+    "topics": [
+      "relationships",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-col-next-of-kin",
+    "term": "next of kin",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "pariente más cercano",
+    "definition": "Your closest relative.",
+    "examples": [
+      "The hospital contacted his next of kin.",
+      "Write your next of kin on the form."
+    ],
+    "misuse": {
+      "sentence": "My next of kin is my neighbour, she lives next door.",
+      "why": "Next of kin means closest relative, not the person next door."
+    },
+    "topics": [
+      "relationships",
+      "law"
+    ]
+  },
+  {
+    "id": "v-col-role-model",
+    "term": "role model",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "modelo a seguir",
+    "definition": "A person others admire and copy.",
+    "examples": [
+      "She's a role model for young lawyers.",
+      "Parents are the first role models."
+    ],
+    "misuse": {
+      "sentence": "The role model walked down the catwalk in a red dress.",
+      "why": "Fashion models walk catwalks; a role model is someone admired."
+    },
+    "topics": [
+      "relationships",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-col-peer-pressure",
+    "term": "peer pressure",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "presión social (de los iguales)",
+    "definition": "Influence from people your own age to behave like them.",
+    "examples": [
+      "Teenagers often give in to peer pressure.",
+      "Peer pressure made him start smoking."
+    ],
+    "misuse": {
+      "sentence": "The peer pressure in the tyres was too low.",
+      "why": "Tyres have \"air pressure\"; peer pressure is social influence."
+    },
+    "topics": [
+      "relationships",
+      "society-politics"
+    ]
+  }
+]
