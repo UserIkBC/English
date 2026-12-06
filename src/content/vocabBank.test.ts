@@ -2,6 +2,8 @@ import { describe, expect, it } from "vitest";
 import { ALLOWED_DUPLICATE_TERMS, validateVocab } from "./validate";
 import { getVocab, getVocabEntry } from "./load";
 import { phrasalParts, TOPICS } from "./schema/vocab";
+import { resolveItems } from "@/vocab/items";
+import { applicableModes } from "@/vocab/questions";
 
 describe("vocabulary bank", () => {
   const report = validateVocab();
@@ -32,6 +34,7 @@ describe("vocabulary bank", () => {
     expect(count((e) => e.category === "linking-formal")).toBeGreaterThanOrEqual(25);
     expect(count((e) => e.category === "general-c1")).toBeGreaterThanOrEqual(25);
     expect(count((e) => e.category === "confusable")).toBeGreaterThanOrEqual(60);
+    expect(count((e) => e.category === "dependent-preposition")).toBeGreaterThanOrEqual(90);
   });
 
   it("leans towards C1-C2 (at least 60%)", () => {
@@ -57,5 +60,15 @@ describe("vocabulary bank", () => {
     const core = ["get", "put", "take", "come", "go", "bring", "set", "turn", "carry", "break", "look", "make", "give", "run", "hold", "keep", "fall", "pull"];
     const n = (v: string) => count((e) => e.category === "phrasal-verb" && phrasalParts(e.term).verb === v);
     expect(core.filter((v) => n(v) < 6).map((v) => `${v}: ${n(v)}`)).toEqual([]);
+  });
+  const modesOf = (category: string) => {
+    const ids = all.filter((e) => e.category === category).map((e) => e.id);
+    return [...resolveItems(ids, []).values()].map((it) => applicableModes(it));
+  };
+
+  it("at least 90% of dependent prepositions can be practised with the particle exercise", () => {
+    const modes = modesOf("dependent-preposition");
+    expect(modes.length).toBeGreaterThan(0);
+    expect(modes.filter((m) => m.includes("particle")).length / modes.length).toBeGreaterThanOrEqual(0.9);
   });
 });

@@ -1,0 +1,3501 @@
+[
+  {
+    "id": "v-dp-accuse-someone-of",
+    "term": "accuse someone of",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "acusar a alguien de",
+    "definition": "To say that someone has done something wrong.",
+    "examples": [
+      "They accused him of fraud.",
+      "She accused the director of lying."
+    ],
+    "notes": "Spanish \"acusar de + infinitivo\" becomes \"accuse of + -ing\".",
+    "misuse": {
+      "sentence": "The police accused him of steal the car.",
+      "why": "After \"of\" use the -ing form: \"of stealing\"."
+    },
+    "topics": [
+      "law"
+    ]
+  },
+  {
+    "id": "v-dp-apologise-for",
+    "term": "apologise for",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "disculparse por",
+    "definition": "To say sorry for something.",
+    "examples": [
+      "He apologised for the delay.",
+      "We apologise for any inconvenience."
+    ],
+    "misuse": {
+      "sentence": "I apologise for to be late.",
+      "why": "After \"for\" use -ing: \"for being late\"."
+    },
+    "topics": [
+      "communication",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-dp-approve-of",
+    "term": "approve of",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "aprobar, ver con buenos ojos",
+    "definition": "To think something or someone is good or acceptable.",
+    "examples": [
+      "Her parents don't approve of him.",
+      "I don't approve of cheating."
+    ],
+    "misuse": {
+      "sentence": "The board approved of the budget in a formal vote.",
+      "why": "For an official decision say \"approved the budget\" (no \"of\"); approve of means like or accept."
+    },
+    "topics": [
+      "relationships",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-dp-believe-in",
+    "term": "believe in",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "creer en",
+    "definition": "To feel sure something exists or is good.",
+    "examples": [
+      "I believe in second chances.",
+      "She believes in hard work."
+    ],
+    "misuse": {
+      "sentence": "I believe in that he is telling the truth.",
+      "why": "For facts say \"believe that\"; believe in is followed by a noun or -ing."
+    },
+    "topics": [
+      "emotions-character",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-dp-belong-to",
+    "term": "belong to",
+    "category": "dependent-preposition",
+    "level": "B2",
+    "translation": "pertenecer a",
+    "definition": "To be owned by someone; to be a member of.",
+    "examples": [
+      "This car belongs to my uncle.",
+      "She belongs to the bar association."
+    ],
+    "misuse": {
+      "sentence": "This car is belonging to my uncle.",
+      "why": "Belong is a state verb, not used in the continuous: \"belongs to\"."
+    },
+    "topics": [
+      "travel-daily-life",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-dp-benefit-from",
+    "term": "benefit from",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "beneficiarse de",
+    "definition": "To get an advantage from something.",
+    "examples": [
+      "Small firms will benefit from the tax cut.",
+      "Everyone benefits from good sleep."
+    ],
+    "notes": "Benefit from = recibir el beneficio; benefit someone = beneficiar a alguien.",
+    "misuse": {
+      "sentence": "The new law benefits from small businesses.",
+      "why": "Small businesses benefit from the law; the law \"benefits\" them (no \"from\")."
+    },
+    "topics": [
+      "money",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-dp-blame-someone-for",
+    "term": "blame someone for",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "culpar a alguien de",
+    "definition": "To say someone is responsible for something bad.",
+    "examples": [
+      "They blamed the manager for the loss.",
+      "Don't blame me for the weather."
+    ],
+    "misuse": {
+      "sentence": "They blamed the loss for the manager.",
+      "why": "The person goes after blame: \"blame the manager for the loss\" or \"blame the loss on the manager\"."
+    },
+    "topics": [
+      "relationships",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-dp-compensate-for",
+    "term": "compensate for",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "compensar",
+    "definition": "To reduce the bad effect of something.",
+    "examples": [
+      "Nothing can compensate for the loss.",
+      "The bonus compensates for the long hours."
+    ],
+    "misuse": {
+      "sentence": "The company compensated for the workers with a bonus.",
+      "why": "You compensate a person (no \"for\") for a loss."
+    },
+    "topics": [
+      "money",
+      "law"
+    ]
+  },
+  {
+    "id": "v-dp-concentrate-on",
+    "term": "concentrate on",
+    "category": "dependent-preposition",
+    "level": "B2",
+    "translation": "concentrarse en",
+    "definition": "To give all your attention to something.",
+    "examples": [
+      "I can't concentrate on my work.",
+      "Concentrate on the main issue."
+    ],
+    "misuse": {
+      "sentence": "I need to concentrate on to finish this.",
+      "why": "After \"on\" use a noun or -ing: \"on finishing this\"."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-dp-congratulate-someone-on",
+    "term": "congratulate someone on",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "felicitar a alguien por",
+    "definition": "To tell someone you are happy about their success.",
+    "examples": [
+      "We congratulated her on her promotion.",
+      "I congratulate you on winning."
+    ],
+    "misuse": {
+      "sentence": "I congratulated him on his birthday.",
+      "why": "For birthdays say \"wish him a happy birthday\"; congratulate on is for achievements."
+    },
+    "topics": [
+      "relationships",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-dp-consist-of",
+    "term": "consist of",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "consistir en, constar de",
+    "definition": "To be made of parts.",
+    "examples": [
+      "The team consists of five lawyers.",
+      "The course consists of ten lessons."
+    ],
+    "notes": "Spanish \"consiste en\" → \"consists of\", and \"consiste en + infinitivo\" → \"consists in + -ing\" (formal).",
+    "misuse": {
+      "sentence": "The team is consist of five lawyers.",
+      "why": "Consist of is active, never \"is consisted of\"."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-dp-contribute-to",
+    "term": "contribute to",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "contribuir a",
+    "definition": "To help cause something; to give money or help.",
+    "examples": [
+      "Stress contributes to heart disease.",
+      "She contributed to the report."
+    ],
+    "misuse": {
+      "sentence": "Exercise contributes to have a healthy heart.",
+      "why": "After \"to\" use a noun or -ing: \"contributes to a healthy heart\"."
+    },
+    "topics": [
+      "health",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-dp-cope-with",
+    "term": "cope with",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "hacer frente a, sobrellevar",
+    "definition": "To deal successfully with something difficult.",
+    "examples": [
+      "She copes with pressure well.",
+      "How do you cope with stress?"
+    ],
+    "misuse": {
+      "sentence": "I can't cope with to work so much.",
+      "why": "After \"with\" use a noun or -ing: \"with working so much\"."
+    },
+    "topics": [
+      "emotions-character",
+      "health"
+    ]
+  },
+  {
+    "id": "v-dp-differ-from",
+    "term": "differ from",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "diferir de, ser distinto de",
+    "definition": "To be different from something.",
+    "examples": [
+      "English law differs from Spanish law.",
+      "Our views differ from theirs."
+    ],
+    "misuse": {
+      "sentence": "My opinion differs from yours about this; we agree completely.",
+      "why": "Differ from means be different; it contradicts \"agree completely\"."
+    },
+    "topics": [
+      "law",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-dp-insist-on",
+    "term": "insist on",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "insistir en",
+    "definition": "To demand something firmly.",
+    "examples": [
+      "He insisted on paying.",
+      "They insist on a written contract."
+    ],
+    "notes": "Spanish \"insistir en + infinitivo\" → \"insist on + -ing\".",
+    "misuse": {
+      "sentence": "He insisted on to pay the bill.",
+      "why": "After \"on\" use -ing: \"insisted on paying\"."
+    },
+    "topics": [
+      "communication",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-dp-invest-in",
+    "term": "invest in",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "invertir en",
+    "definition": "To put money or effort into something.",
+    "examples": [
+      "They invested in renewable energy.",
+      "Invest in your education."
+    ],
+    "misuse": {
+      "sentence": "We invested in to buy a flat.",
+      "why": "After \"in\" use a noun or -ing: \"invested in buying a flat\" — or just \"invested in a flat\"."
+    },
+    "topics": [
+      "money"
+    ]
+  },
+  {
+    "id": "v-dp-object-to",
+    "term": "object to",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "oponerse a, poner objeciones a",
+    "definition": "To say you disagree with something.",
+    "examples": [
+      "The neighbours objected to the plan.",
+      "I object to working late."
+    ],
+    "misuse": {
+      "sentence": "I object to work late on Fridays.",
+      "why": "After \"to\" use -ing: \"object to working\"."
+    },
+    "topics": [
+      "law",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-dp-refer-to",
+    "term": "refer to",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "referirse a, remitir a",
+    "definition": "To mention, or to send someone to another person or document.",
+    "examples": [
+      "Please refer to clause 5.",
+      "The doctor referred me to a specialist."
+    ],
+    "misuse": {
+      "sentence": "I refer to the clause that I mentioned it before.",
+      "why": "Use a noun after \"to\"; don't repeat the object with \"it\"."
+    },
+    "topics": [
+      "law",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-dp-rely-on",
+    "term": "rely on",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "depender de, confiar en",
+    "definition": "To trust or depend on someone or something.",
+    "examples": [
+      "We rely on our suppliers.",
+      "You can rely on me."
+    ],
+    "misuse": {
+      "sentence": "You can rely on me to help you, I'll be away all week.",
+      "why": "Rely on means depend on; it contradicts being unavailable."
+    },
+    "topics": [
+      "work-business",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-dp-resort-to",
+    "term": "resort to",
+    "category": "dependent-preposition",
+    "level": "C2",
+    "translation": "recurrir a (como último remedio)",
+    "definition": "To use something extreme because nothing else works.",
+    "examples": [
+      "They resorted to legal action.",
+      "Don't resort to violence."
+    ],
+    "misuse": {
+      "sentence": "They resorted to call the police.",
+      "why": "After \"to\" use a noun or -ing: \"resorted to calling the police\"."
+    },
+    "topics": [
+      "law",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-dp-respond-to",
+    "term": "respond to",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "responder a",
+    "definition": "To reply or react to something.",
+    "examples": [
+      "He didn't respond to my email.",
+      "The patient responded to treatment."
+    ],
+    "misuse": {
+      "sentence": "Please respond to me your answer by Friday.",
+      "why": "Say \"respond to me by Friday\" or \"send me your answer\"; don't add a direct object."
+    },
+    "topics": [
+      "communication",
+      "health"
+    ]
+  },
+  {
+    "id": "v-dp-result-in",
+    "term": "result in",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "tener como resultado, provocar",
+    "definition": "To cause something to happen.",
+    "examples": [
+      "The error resulted in a huge loss.",
+      "Smoking can result in cancer."
+    ],
+    "notes": "Result in = causa → efecto; result from = efecto ← causa.",
+    "misuse": {
+      "sentence": "The accident resulted in the driver's mistake.",
+      "why": "The cause \"results in\" the effect; here the mistake caused the accident, so say \"resulted from\"."
+    },
+    "topics": [
+      "work-business",
+      "health"
+    ]
+  },
+  {
+    "id": "v-dp-result-from",
+    "term": "result from",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "ser consecuencia de, derivarse de",
+    "definition": "To be caused by something.",
+    "examples": [
+      "The fire resulted from a faulty cable.",
+      "Most errors result from tiredness."
+    ],
+    "misuse": {
+      "sentence": "Faulty cables result from fires.",
+      "why": "The effect \"results from\" the cause; fires result from faulty cables, not the reverse."
+    },
+    "topics": [
+      "work-business",
+      "health"
+    ]
+  },
+  {
+    "id": "v-dp-specialise-in",
+    "term": "specialise in",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "especializarse en",
+    "definition": "To focus on one area of study or work.",
+    "examples": [
+      "She specialises in competition law.",
+      "The firm specialises in M&A."
+    ],
+    "misuse": {
+      "sentence": "He specialises in to defend banks.",
+      "why": "After \"in\" use -ing: \"specialises in defending banks\"."
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-dp-succeed-in",
+    "term": "succeed in",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "conseguir, lograr",
+    "definition": "To achieve something you tried to do.",
+    "examples": [
+      "She succeeded in winning the case.",
+      "We succeeded in reducing costs."
+    ],
+    "notes": "Spanish \"conseguir + infinitivo\" → \"succeed in + -ing\" or \"manage to + infinitive\".",
+    "misuse": {
+      "sentence": "He succeeded in to pass the exam.",
+      "why": "After \"in\" use -ing: \"succeeded in passing\"."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-dp-suffer-from",
+    "term": "suffer from",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "padecer, sufrir de",
+    "definition": "To have an illness or problem.",
+    "examples": [
+      "He suffers from asthma.",
+      "The town suffers from high unemployment."
+    ],
+    "misuse": {
+      "sentence": "He suffered from an accident last year.",
+      "why": "For a single event say \"had an accident\" or \"suffered injuries\"; suffer from is for ongoing conditions."
+    },
+    "topics": [
+      "health",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-dp-adhere-to",
+    "term": "adhere to",
+    "category": "dependent-preposition",
+    "level": "C2",
+    "translation": "cumplir, atenerse a",
+    "definition": "To follow a rule or agreement exactly.",
+    "examples": [
+      "All staff must adhere to the code.",
+      "We adhere to strict standards."
+    ],
+    "misuse": {
+      "sentence": "You must adhere to comply with the rules.",
+      "why": "Adhere to already means comply; say \"adhere to the rules\"."
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-dp-allude-to",
+    "term": "allude to",
+    "category": "dependent-preposition",
+    "level": "C2",
+    "translation": "aludir a",
+    "definition": "To mention something indirectly.",
+    "examples": [
+      "He alluded to the scandal.",
+      "She alluded to problems at home."
+    ],
+    "misuse": {
+      "sentence": "He alluded to that he would resign.",
+      "why": "Allude to takes a noun: \"alluded to his resignation\"."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-dp-attribute-something-to",
+    "term": "attribute something to",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "atribuir algo a",
+    "definition": "To say something is caused by or belongs to someone.",
+    "examples": [
+      "They attribute the success to teamwork.",
+      "Many attribute the quote to Churchill."
+    ],
+    "misuse": {
+      "sentence": "They attribute teamwork to the success.",
+      "why": "The effect comes first: attribute the success to teamwork."
+    },
+    "topics": [
+      "work-business",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-dp-coincide-with",
+    "term": "coincide with",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "coincidir con (en el tiempo)",
+    "definition": "To happen at the same time as something.",
+    "examples": [
+      "The launch coincided with the holidays.",
+      "My trip coincides with the conference."
+    ],
+    "notes": "Spanish \"coincidir con alguien en una opinión\" = agree with someone.",
+    "misuse": {
+      "sentence": "I coincide with you that the plan is risky.",
+      "why": "For agreement say \"I agree with you\"; coincide with is about timing."
+    },
+    "topics": [
+      "work-business",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-dp-collaborate-with",
+    "term": "collaborate with",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "colaborar con",
+    "definition": "To work together with someone.",
+    "examples": [
+      "We collaborated with a German firm.",
+      "She collaborates with researchers abroad."
+    ],
+    "misuse": {
+      "sentence": "We collaborated with to finish the report.",
+      "why": "Collaborate with needs a person or group: \"collaborated with them\"."
+    },
+    "topics": [
+      "work-business",
+      "technology"
+    ]
+  },
+  {
+    "id": "v-dp-conform-to",
+    "term": "conform to",
+    "category": "dependent-preposition",
+    "level": "C2",
+    "translation": "ajustarse a, cumplir",
+    "definition": "To follow rules or standards.",
+    "examples": [
+      "The product conforms to EU standards.",
+      "Buildings must conform to safety rules."
+    ],
+    "misuse": {
+      "sentence": "The rules conform to the product.",
+      "why": "The product conforms to the rules, not the other way round."
+    },
+    "topics": [
+      "law",
+      "technology"
+    ]
+  },
+  {
+    "id": "v-dp-consent-to",
+    "term": "consent to",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "consentir, dar el consentimiento para",
+    "definition": "To give permission for something.",
+    "examples": [
+      "She consented to the operation.",
+      "The landlord consented to the sale."
+    ],
+    "misuse": {
+      "sentence": "He consented to sign the form, but he refused.",
+      "why": "Consent to means agree; it contradicts \"refused\"."
+    },
+    "topics": [
+      "law",
+      "health"
+    ]
+  },
+  {
+    "id": "v-dp-cooperate-with",
+    "term": "cooperate with",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "cooperar con",
+    "definition": "To work together to achieve something.",
+    "examples": [
+      "The firm cooperated with the investigation.",
+      "We cooperate with local police."
+    ],
+    "misuse": {
+      "sentence": "The suspect cooperated with the police by refusing to talk.",
+      "why": "Cooperating means helping; refusing to talk is the opposite."
+    },
+    "topics": [
+      "law",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-dp-dispose-of",
+    "term": "dispose of",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "deshacerse de, eliminar",
+    "definition": "To get rid of something.",
+    "examples": [
+      "Dispose of batteries safely.",
+      "The company disposed of its shares."
+    ],
+    "misuse": {
+      "sentence": "Please dispose of the rubbish in the fridge for later.",
+      "why": "Dispose of means throw away; it contradicts keeping it for later."
+    },
+    "topics": [
+      "travel-daily-life",
+      "law"
+    ]
+  },
+  {
+    "id": "v-dp-emerge-from",
+    "term": "emerge from",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "surgir de, salir de",
+    "definition": "To come out of something.",
+    "examples": [
+      "The firm emerged from bankruptcy.",
+      "A new leader emerged from the crisis."
+    ],
+    "misuse": {
+      "sentence": "He emerged from the meeting into it.",
+      "why": "Emerge from means come out; \"into it\" contradicts that."
+    },
+    "topics": [
+      "work-business",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-dp-engage-in",
+    "term": "engage in",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "participar en, dedicarse a",
+    "definition": "To take part in an activity.",
+    "examples": [
+      "They engaged in illegal trading.",
+      "Students engage in debate."
+    ],
+    "misuse": {
+      "sentence": "They engaged in to sell drugs.",
+      "why": "After \"in\" use a noun or -ing: \"engaged in selling drugs\"."
+    },
+    "topics": [
+      "law",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-dp-exempt-someone-from",
+    "term": "exempt someone from",
+    "category": "dependent-preposition",
+    "level": "C2",
+    "translation": "eximir a alguien de",
+    "definition": "To free someone from a duty or payment.",
+    "examples": [
+      "The law exempts charities from tax.",
+      "The rule exempts small firms from reporting."
+    ],
+    "misuse": {
+      "sentence": "The law exempts tax from charities.",
+      "why": "The person is exempted from the duty: \"exempts charities from tax\"."
+    },
+    "topics": [
+      "money",
+      "law"
+    ]
+  },
+  {
+    "id": "v-dp-indulge-in",
+    "term": "indulge in",
+    "category": "dependent-preposition",
+    "level": "C2",
+    "translation": "darse el gusto de, permitirse",
+    "definition": "To allow yourself something pleasant.",
+    "examples": [
+      "I indulged in a long bath.",
+      "He indulges in expensive wine."
+    ],
+    "misuse": {
+      "sentence": "She indulged in to eat chocolate.",
+      "why": "After \"in\" use a noun or -ing: \"indulged in eating chocolate\"."
+    },
+    "topics": [
+      "emotions-character",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-dp-interfere-with",
+    "term": "interfere with",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "interferir en, entorpecer",
+    "definition": "To prevent something from working properly.",
+    "examples": [
+      "Noise interferes with my concentration.",
+      "Don't let work interfere with your health."
+    ],
+    "misuse": {
+      "sentence": "The noise interferes with to sleep.",
+      "why": "After \"with\" use a noun or -ing: \"interferes with sleeping\" or \"with sleep\"."
+    },
+    "topics": [
+      "emotions-character",
+      "health"
+    ]
+  },
+  {
+    "id": "v-dp-negotiate-with",
+    "term": "negotiate with",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "negociar con",
+    "definition": "To discuss to reach an agreement.",
+    "examples": [
+      "We're negotiating with the buyer.",
+      "They refused to negotiate with terrorists."
+    ],
+    "misuse": {
+      "sentence": "We negotiated with a better price.",
+      "why": "You negotiate with a person and negotiate a price (no \"with\")."
+    },
+    "topics": [
+      "work-business",
+      "law"
+    ]
+  },
+  {
+    "id": "v-dp-opt-for",
+    "term": "opt for",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "optar por",
+    "definition": "To choose something.",
+    "examples": [
+      "She opted for the cheaper option.",
+      "Most buyers opt for leasing."
+    ],
+    "misuse": {
+      "sentence": "I opted for to stay at home.",
+      "why": "After \"for\" use a noun or -ing: \"opted for staying\" — or \"opted to stay\"."
+    },
+    "topics": [
+      "work-business",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-dp-qualify-for",
+    "term": "qualify for",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "reunir los requisitos para, tener derecho a",
+    "definition": "To have the right to something because you meet conditions.",
+    "examples": [
+      "You qualify for a discount.",
+      "She qualified for the final."
+    ],
+    "misuse": {
+      "sentence": "You qualify for to receive a refund.",
+      "why": "After \"for\" use a noun: \"qualify for a refund\"."
+    },
+    "topics": [
+      "money",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-dp-recover-from",
+    "term": "recover from",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "recuperarse de",
+    "definition": "To get better after illness or a problem.",
+    "examples": [
+      "She's recovering from surgery.",
+      "The economy recovered from the crisis."
+    ],
+    "misuse": {
+      "sentence": "The doctor recovered him from the flu.",
+      "why": "A person recovers from an illness; a doctor \"treats\" or \"cures\" them."
+    },
+    "topics": [
+      "health",
+      "money"
+    ]
+  },
+  {
+    "id": "v-dp-refrain-from",
+    "term": "refrain from",
+    "category": "dependent-preposition",
+    "level": "C2",
+    "translation": "abstenerse de",
+    "definition": "To stop yourself from doing something.",
+    "examples": [
+      "Please refrain from smoking.",
+      "He refrained from comment."
+    ],
+    "misuse": {
+      "sentence": "Please refrain from to smoke.",
+      "why": "After \"from\" use -ing: \"refrain from smoking\"."
+    },
+    "topics": [
+      "law",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-dp-reside-in",
+    "term": "reside in",
+    "category": "dependent-preposition",
+    "level": "C2",
+    "translation": "residir en",
+    "definition": "To live in a place (formal).",
+    "examples": [
+      "He resides in London.",
+      "Power resides in parliament."
+    ],
+    "misuse": {
+      "sentence": "He resides in London since 2010.",
+      "why": "With \"since\" use the present perfect: \"has resided in London since 2010\"."
+    },
+    "topics": [
+      "law",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-dp-sympathise-with",
+    "term": "sympathise with",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "compadecerse de, entender, simpatizar con (una postura)",
+    "definition": "To understand and share someone's feelings or support a view.",
+    "examples": [
+      "I sympathise with your situation.",
+      "Many sympathise with the strikers."
+    ],
+    "notes": "Spanish \"me cae simpática\" = I like her.",
+    "misuse": {
+      "sentence": "I sympathise with her: she's so funny and nice.",
+      "why": "For liking someone say \"I like her\"; sympathise means feel sorry for or support."
+    },
+    "topics": [
+      "emotions-character",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-dp-testify-against",
+    "term": "testify against",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "declarar en contra de",
+    "definition": "To give evidence against someone in court.",
+    "examples": [
+      "She agreed to testify against her boss.",
+      "Witnesses testified against the accused."
+    ],
+    "misuse": {
+      "sentence": "He testified against himself to prove he was innocent.",
+      "why": "Testifying against someone helps prove guilt, not innocence."
+    },
+    "topics": [
+      "law"
+    ]
+  },
+  {
+    "id": "v-dp-vouch-for",
+    "term": "vouch for",
+    "category": "dependent-preposition",
+    "level": "C2",
+    "translation": "responder por, avalar",
+    "definition": "To say you know someone is honest or something is true.",
+    "examples": [
+      "I can vouch for him.",
+      "Can anyone vouch for this information?"
+    ],
+    "misuse": {
+      "sentence": "I can't vouch for him, I've known him for twenty years and trust him completely.",
+      "why": "If you trust him completely you can vouch for him."
+    },
+    "topics": [
+      "relationships",
+      "law"
+    ]
+  },
+  {
+    "id": "v-dp-deter-someone-from",
+    "term": "deter someone from",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "disuadir a alguien de",
+    "definition": "To make someone decide not to do something.",
+    "examples": [
+      "High fines deter people from speeding.",
+      "Nothing deters him from trying."
+    ],
+    "misuse": {
+      "sentence": "High fines deter people from to speed.",
+      "why": "After \"from\" use -ing: \"from speeding\"."
+    },
+    "topics": [
+      "law",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-dp-derive-from",
+    "term": "derive from",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "derivar de, proceder de",
+    "definition": "To come from a source.",
+    "examples": [
+      "The word derives from Latin.",
+      "Most income derives from tourism."
+    ],
+    "misuse": {
+      "sentence": "Latin derives from the word \"legal\".",
+      "why": "The word comes from Latin: \"legal derives from Latin\"."
+    },
+    "topics": [
+      "communication",
+      "money"
+    ]
+  },
+  {
+    "id": "v-dp-detract-from",
+    "term": "detract from",
+    "category": "dependent-preposition",
+    "level": "C2",
+    "translation": "restar valor a, desmerecer",
+    "definition": "To make something seem less good.",
+    "examples": [
+      "One error doesn't detract from her success.",
+      "The noise detracts from the view."
+    ],
+    "misuse": {
+      "sentence": "The bright lights detract from making the room nicer.",
+      "why": "Detract from means reduce the value of; it contradicts making something nicer."
+    },
+    "topics": [
+      "emotions-character",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-dp-abstain-from",
+    "term": "abstain from",
+    "category": "dependent-preposition",
+    "level": "C2",
+    "translation": "abstenerse de",
+    "definition": "To choose not to do something, especially vote.",
+    "examples": [
+      "Three members abstained from voting.",
+      "He abstains from alcohol."
+    ],
+    "misuse": {
+      "sentence": "He abstained from to vote.",
+      "why": "After \"from\" use -ing or a noun: \"from voting\"."
+    },
+    "topics": [
+      "society-politics",
+      "health"
+    ]
+  },
+  {
+    "id": "v-dp-confide-in",
+    "term": "confide in",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "confiar en (a quien se cuenta un secreto)",
+    "definition": "To tell someone a secret because you trust them.",
+    "examples": [
+      "She confided in her sister.",
+      "You can confide in me."
+    ],
+    "misuse": {
+      "sentence": "I confide in that the plan will work.",
+      "why": "For belief say \"I'm confident that\"; confide in means trust someone with secrets."
+    },
+    "topics": [
+      "relationships",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-dp-embark-on",
+    "term": "embark on",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "emprender, embarcarse en",
+    "definition": "To start something new and important.",
+    "examples": [
+      "She embarked on a new career.",
+      "The firm is embarking on a merger."
+    ],
+    "misuse": {
+      "sentence": "They embarked on to build a new office.",
+      "why": "After \"on\" use a noun or -ing: \"embarked on building\"."
+    },
+    "topics": [
+      "work-business",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-dp-capitalise-on",
+    "term": "capitalise on",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "aprovechar, sacar partido de",
+    "definition": "To use a situation to your advantage.",
+    "examples": [
+      "We must capitalise on this opportunity.",
+      "They capitalised on the weak euro."
+    ],
+    "misuse": {
+      "sentence": "We capitalised on the opportunity by ignoring it.",
+      "why": "Capitalising on means using it, not ignoring it."
+    },
+    "topics": [
+      "work-business",
+      "money"
+    ]
+  },
+  {
+    "id": "v-dp-comment-on",
+    "term": "comment on",
+    "category": "dependent-preposition",
+    "level": "B2",
+    "translation": "comentar",
+    "definition": "To give an opinion about something.",
+    "examples": [
+      "He refused to comment on the case.",
+      "Can you comment on the figures?"
+    ],
+    "misuse": {
+      "sentence": "He refused to comment on about the case.",
+      "why": "Use only \"on\": \"comment on the case\"."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-dp-elaborate-on",
+    "term": "elaborate on",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "explicar con más detalle, ampliar",
+    "definition": "To give more details about something.",
+    "examples": [
+      "Could you elaborate on that point?",
+      "She elaborated on her plans."
+    ],
+    "misuse": {
+      "sentence": "Could you elaborate on that in one word?",
+      "why": "Elaborate on means give more detail, not less."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-dp-impose-on",
+    "term": "impose on",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "imponer a; abusar de la amabilidad de",
+    "definition": "To force something on someone; to ask too much of someone.",
+    "examples": [
+      "The court imposed a fine on the firm.",
+      "I don't want to impose on you."
+    ],
+    "misuse": {
+      "sentence": "The court imposed the firm on a fine.",
+      "why": "You impose a fine on someone: \"imposed a fine on the firm\"."
+    },
+    "topics": [
+      "law",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-dp-infringe-on",
+    "term": "infringe on",
+    "category": "dependent-preposition",
+    "level": "C2",
+    "translation": "vulnerar, invadir (derechos)",
+    "definition": "To limit or damage someone's rights.",
+    "examples": [
+      "The law infringes on freedom of speech.",
+      "Cameras infringe on privacy."
+    ],
+    "misuse": {
+      "sentence": "The law infringes on to speak freely.",
+      "why": "After \"on\" use a noun: \"infringes on free speech\"."
+    },
+    "topics": [
+      "law",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-dp-insure-against",
+    "term": "insure against",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "asegurar contra",
+    "definition": "To protect with insurance against a risk.",
+    "examples": [
+      "We insured the building against fire.",
+      "Insure against theft."
+    ],
+    "misuse": {
+      "sentence": "We insured against the house.",
+      "why": "You insure the house against a risk such as fire."
+    },
+    "topics": [
+      "money",
+      "law"
+    ]
+  },
+  {
+    "id": "v-dp-protest-against",
+    "term": "protest against",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "protestar contra",
+    "definition": "To show strong disagreement publicly.",
+    "examples": [
+      "Students protested against the fees.",
+      "They are protesting against cuts."
+    ],
+    "misuse": {
+      "sentence": "They protested against for better pay.",
+      "why": "To demand something say \"protested for\" or \"demanded\"; protest against opposes something."
+    },
+    "topics": [
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-dp-discriminate-against",
+    "term": "discriminate against",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "discriminar a",
+    "definition": "To treat someone unfairly.",
+    "examples": [
+      "Employers must not discriminate against older workers.",
+      "The law discriminates against women."
+    ],
+    "misuse": {
+      "sentence": "They discriminate against to hire women.",
+      "why": "Discriminate against takes the people: \"against women\"."
+    },
+    "topics": [
+      "society-politics",
+      "law",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-dp-guard-against",
+    "term": "guard against",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "protegerse contra, prevenir",
+    "definition": "To take action to prevent something.",
+    "examples": [
+      "Guard against fraud with strong passwords.",
+      "We must guard against complacency."
+    ],
+    "misuse": {
+      "sentence": "Guard against to lose your data.",
+      "why": "After \"against\" use a noun or -ing: \"against losing your data\"."
+    },
+    "topics": [
+      "technology",
+      "law"
+    ]
+  },
+  {
+    "id": "v-dp-amount-to",
+    "term": "amount to",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "ascender a; equivaler a",
+    "definition": "To total; to be the same as.",
+    "examples": [
+      "The debt amounts to two million.",
+      "His silence amounts to an admission."
+    ],
+    "misuse": {
+      "sentence": "The debt amounts to be two million.",
+      "why": "Amount to takes a noun or number: \"amounts to two million\"."
+    },
+    "topics": [
+      "money",
+      "law"
+    ]
+  },
+  {
+    "id": "v-dp-aspire-to",
+    "term": "aspire to",
+    "category": "dependent-preposition",
+    "level": "C2",
+    "translation": "aspirar a",
+    "definition": "To want strongly to achieve something.",
+    "examples": [
+      "She aspires to a career in law.",
+      "He aspires to become a partner."
+    ],
+    "misuse": {
+      "sentence": "She aspires to a career in law, but she doesn't want one.",
+      "why": "Aspire to means strongly want it."
+    },
+    "topics": [
+      "work-business",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-dp-cater-for",
+    "term": "cater for",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "atender, satisfacer (necesidades); dar servicio de catering",
+    "definition": "To provide what is needed by someone (UK).",
+    "examples": [
+      "The hotel caters for families.",
+      "We cater for all diets."
+    ],
+    "notes": "US English: \"cater to\".",
+    "misuse": {
+      "sentence": "The hotel caters for to children.",
+      "why": "Use just \"caters for children\"."
+    },
+    "topics": [
+      "travel-daily-life",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-dp-commit-to",
+    "term": "commit to",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "comprometerse a/con",
+    "definition": "To promise to do something or support something.",
+    "examples": [
+      "The firm committed to reducing emissions.",
+      "Are you ready to commit to the project?"
+    ],
+    "misuse": {
+      "sentence": "They committed to reduce emissions.",
+      "why": "After \"commit to\" use -ing: \"committed to reducing\"."
+    },
+    "topics": [
+      "work-business",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-dp-defer-to",
+    "term": "defer to",
+    "category": "dependent-preposition",
+    "level": "C2",
+    "translation": "someterse a, acatar el criterio de",
+    "definition": "To accept someone's opinion because of their authority.",
+    "examples": [
+      "I defer to your experience.",
+      "Courts defer to Parliament."
+    ],
+    "misuse": {
+      "sentence": "I defer to the meeting until Monday.",
+      "why": "For postponing say \"defer the meeting until Monday\" (no \"to\")."
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-dp-subject-someone-to",
+    "term": "subject someone to",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "someter a alguien a",
+    "definition": "To make someone experience something unpleasant.",
+    "examples": [
+      "They subjected him to hours of questioning.",
+      "The regime subjected prisoners to abuse."
+    ],
+    "misuse": {
+      "sentence": "They subjected the questions to him.",
+      "why": "The person is subjected to the treatment."
+    },
+    "topics": [
+      "law",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-dp-relate-to",
+    "term": "relate to",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "identificarse con; estar relacionado con",
+    "definition": "To understand someone's feelings; to be connected with.",
+    "examples": [
+      "I can relate to her problems.",
+      "The claim relates to unpaid fees."
+    ],
+    "misuse": {
+      "sentence": "I can relate to him with my phone.",
+      "why": "For contact say \"contact him\"; relate to means connect or identify with."
+    },
+    "topics": [
+      "relationships",
+      "law"
+    ]
+  },
+  {
+    "id": "v-dp-react-to",
+    "term": "react to",
+    "category": "dependent-preposition",
+    "level": "B2",
+    "translation": "reaccionar a/ante",
+    "definition": "To behave in a particular way because of something.",
+    "examples": [
+      "How did he react to the news?",
+      "She reacted badly to the drug."
+    ],
+    "misuse": {
+      "sentence": "How did he react to hear the news?",
+      "why": "After \"to\" use a noun: \"react to the news\"."
+    },
+    "topics": [
+      "emotions-character",
+      "health"
+    ]
+  },
+  {
+    "id": "v-dp-revert-to",
+    "term": "revert to",
+    "category": "dependent-preposition",
+    "level": "C2",
+    "translation": "volver a (un estado anterior)",
+    "definition": "To return to a previous state.",
+    "examples": [
+      "The land reverted to the owner.",
+      "He reverted to his old habits."
+    ],
+    "notes": "Common error: \"I'll revert to you\" for \"I'll get back to you\" (Indian English uses it, but avoid it).",
+    "misuse": {
+      "sentence": "The meeting will revert to back tomorrow.",
+      "why": "Revert already means go back; say \"revert to the agenda\" or \"we'll get back to you\"."
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-dp-succumb-to",
+    "term": "succumb to",
+    "category": "dependent-preposition",
+    "level": "C2",
+    "translation": "sucumbir a",
+    "definition": "To be unable to resist something.",
+    "examples": [
+      "He succumbed to temptation.",
+      "She succumbed to her injuries."
+    ],
+    "misuse": {
+      "sentence": "He succumbed to resist the temptation.",
+      "why": "Succumb to means give in; it contradicts \"resist\"."
+    },
+    "topics": [
+      "emotions-character",
+      "health"
+    ]
+  },
+  {
+    "id": "v-dp-yield-to",
+    "term": "yield to",
+    "category": "dependent-preposition",
+    "level": "C2",
+    "translation": "ceder ante",
+    "definition": "To stop resisting; to give way.",
+    "examples": [
+      "The government yielded to pressure.",
+      "Yield to traffic on the right."
+    ],
+    "misuse": {
+      "sentence": "The government yielded to keep its position.",
+      "why": "Yield to means give in; keeping your position is the opposite."
+    },
+    "topics": [
+      "society-politics",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-dp-adapt-to",
+    "term": "adapt to",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "adaptarse a",
+    "definition": "To change to suit new conditions.",
+    "examples": [
+      "She adapted to life in London.",
+      "Firms must adapt to change."
+    ],
+    "misuse": {
+      "sentence": "She adapted to live in London.",
+      "why": "After \"to\" use a noun or -ing: \"adapted to living\"."
+    },
+    "topics": [
+      "emotions-character",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-dp-admit-to",
+    "term": "admit to",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "confesar, admitir",
+    "definition": "To accept that you did something wrong.",
+    "examples": [
+      "He admitted to the theft.",
+      "She admitted to lying."
+    ],
+    "misuse": {
+      "sentence": "He admitted to steal the money.",
+      "why": "After \"admit to\" use a noun or -ing: \"admitted to stealing\"."
+    },
+    "topics": [
+      "law"
+    ]
+  },
+  {
+    "id": "v-dp-attend-to",
+    "term": "attend to",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "ocuparse de, atender",
+    "definition": "To deal with someone or something.",
+    "examples": [
+      "A nurse will attend to you.",
+      "I have some business to attend to."
+    ],
+    "notes": "See also the false friend \"attend\".",
+    "misuse": {
+      "sentence": "I'll attend to the meeting tomorrow at ten.",
+      "why": "To be present say \"attend the meeting\" (no \"to\"); attend to means deal with."
+    },
+    "topics": [
+      "work-business",
+      "health"
+    ]
+  },
+  {
+    "id": "v-dp-contrast-with",
+    "term": "contrast with",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "contrastar con",
+    "definition": "To be very different from something.",
+    "examples": [
+      "Her calm contrasts with his anger.",
+      "The results contrast with last year's."
+    ],
+    "misuse": {
+      "sentence": "Her calm contrasts with being calm.",
+      "why": "Contrast with needs something different."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-dp-confront-someone-with",
+    "term": "confront someone with",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "confrontar a alguien con",
+    "definition": "To make someone face evidence or a problem.",
+    "examples": [
+      "We confronted him with the evidence.",
+      "She confronted her boss with the figures."
+    ],
+    "misuse": {
+      "sentence": "We confronted the evidence with him.",
+      "why": "The person is confronted with the evidence."
+    },
+    "topics": [
+      "law",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-dp-correspond-with",
+    "term": "correspond with",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "cartearse con; corresponder a",
+    "definition": "To exchange letters; to match.",
+    "examples": [
+      "The figures correspond with our records.",
+      "She corresponds with a pen friend."
+    ],
+    "misuse": {
+      "sentence": "The figures correspond with to the records.",
+      "why": "Use one preposition: \"correspond with\" or \"correspond to\"."
+    },
+    "topics": [
+      "communication",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-dp-empathise-with",
+    "term": "empathise with",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "empatizar con",
+    "definition": "To understand someone's feelings.",
+    "examples": [
+      "Good doctors empathise with patients.",
+      "I empathise with your frustration."
+    ],
+    "misuse": {
+      "sentence": "I empathise with you, I don't care how you feel.",
+      "why": "Empathising means caring about feelings."
+    },
+    "topics": [
+      "emotions-character",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-dp-grapple-with",
+    "term": "grapple with",
+    "category": "dependent-preposition",
+    "level": "C2",
+    "translation": "lidiar con, debatirse con",
+    "definition": "To try hard to deal with a difficult problem.",
+    "examples": [
+      "The court is grappling with a new issue.",
+      "We're grappling with rising costs."
+    ],
+    "misuse": {
+      "sentence": "We're grappling with to solve the problem.",
+      "why": "After \"with\" use a noun: \"grappling with the problem\"."
+    },
+    "topics": [
+      "work-business",
+      "law"
+    ]
+  },
+  {
+    "id": "v-dp-intervene-in",
+    "term": "intervene in",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "intervenir en",
+    "definition": "To get involved to influence a situation.",
+    "examples": [
+      "The state intervened in the dispute.",
+      "The bank may intervene in the market."
+    ],
+    "misuse": {
+      "sentence": "The state intervened in to stop the strike.",
+      "why": "Say \"intervened to stop the strike\" or \"intervened in the strike\"."
+    },
+    "topics": [
+      "society-politics",
+      "money"
+    ]
+  },
+  {
+    "id": "v-dp-excel-at",
+    "term": "excel at",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "sobresalir en, destacar en",
+    "definition": "To be extremely good at something.",
+    "examples": [
+      "She excels at negotiation.",
+      "He excels at chess."
+    ],
+    "misuse": {
+      "sentence": "She excels at to negotiate.",
+      "why": "After \"at\" use a noun or -ing: \"excels at negotiating\"."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-dp-marvel-at",
+    "term": "marvel at",
+    "category": "dependent-preposition",
+    "level": "C2",
+    "translation": "maravillarse de",
+    "definition": "To feel great surprise and admiration.",
+    "examples": [
+      "We marvelled at the view.",
+      "People marvel at his memory."
+    ],
+    "misuse": {
+      "sentence": "We marvelled at that he survived.",
+      "why": "Use a noun after \"at\" or \"marvelled that he survived\"."
+    },
+    "topics": [
+      "emotions-character",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-dp-hint-at",
+    "term": "hint at",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "insinuar, dar a entender",
+    "definition": "To suggest something indirectly.",
+    "examples": [
+      "She hinted at a possible deal.",
+      "He hinted at resigning."
+    ],
+    "misuse": {
+      "sentence": "She hinted at that she might resign.",
+      "why": "After \"at\" use a noun or -ing: \"hinted at resigning\"."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-dp-dwell-on",
+    "term": "dwell on",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "darle vueltas a",
+    "definition": "To keep thinking about something unpleasant.",
+    "examples": [
+      "Don't dwell on your mistakes.",
+      "She dwells on the past."
+    ],
+    "misuse": {
+      "sentence": "Don't dwell on, just move on.",
+      "why": "Dwell on needs an object: \"dwell on it\"."
+    },
+    "topics": [
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-dp-verge-on",
+    "term": "verge on",
+    "category": "dependent-preposition",
+    "level": "C2",
+    "translation": "rayar en",
+    "definition": "To be very close to an extreme state.",
+    "examples": [
+      "His confidence verges on arrogance.",
+      "The situation verges on chaos."
+    ],
+    "misuse": {
+      "sentence": "His confidence verges on to be arrogant.",
+      "why": "After \"on\" use a noun: \"verges on arrogance\"."
+    },
+    "topics": [
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-dp-hinge-on",
+    "term": "hinge on",
+    "category": "dependent-preposition",
+    "level": "C2",
+    "translation": "depender de (algo decisivo)",
+    "definition": "To depend completely on something.",
+    "examples": [
+      "The case hinges on one witness.",
+      "Everything hinges on the vote."
+    ],
+    "misuse": {
+      "sentence": "The case hinges on that the witness is credible.",
+      "why": "Use a noun or \"whether\": \"hinges on whether the witness is credible\"."
+    },
+    "topics": [
+      "law"
+    ]
+  },
+  {
+    "id": "v-dp-reflect-on",
+    "term": "reflect on",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "reflexionar sobre",
+    "definition": "To think carefully about something.",
+    "examples": [
+      "Take time to reflect on your choices.",
+      "She reflected on her career."
+    ],
+    "misuse": {
+      "sentence": "Reflect on to improve next time.",
+      "why": "Say \"reflect on your work to improve\"; on needs a noun."
+    },
+    "topics": [
+      "emotions-character",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-dp-encroach-on",
+    "term": "encroach on",
+    "category": "dependent-preposition",
+    "level": "C2",
+    "translation": "invadir, usurpar",
+    "definition": "To gradually take more than is right.",
+    "examples": [
+      "The new road encroaches on the park.",
+      "Work encroaches on family time."
+    ],
+    "misuse": {
+      "sentence": "The new building encroaches on the park, but it stays entirely within its own land.",
+      "why": "Encroaching means going into someone else's area; staying within your own land contradicts it."
+    },
+    "topics": [
+      "law",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-dp-depend-on",
+    "term": "depend on",
+    "category": "dependent-preposition",
+    "level": "B2",
+    "translation": "depender de",
+    "definition": "To be decided or influenced by something; to rely on.",
+    "examples": [
+      "It depends on the price.",
+      "Many families depend on tourism."
+    ],
+    "notes": "Spanish \"depender de\" → \"depend on\".",
+    "misuse": {
+      "sentence": "Whether we go depends on if it rains.",
+      "why": "After \"depend on\" use \"whether\", not \"if\": \"depends on whether it rains\"."
+    },
+    "topics": [
+      "money",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-dp-agree-on",
+    "term": "agree on",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "ponerse de acuerdo en, acordar",
+    "definition": "To reach a shared decision about something.",
+    "examples": [
+      "We agreed on a price.",
+      "They couldn't agree on a date."
+    ],
+    "misuse": {
+      "sentence": "I agree on you about the price.",
+      "why": "For a person say \"agree with you\"; agree on is for the matter decided."
+    },
+    "topics": [
+      "communication",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-dp-aware-of",
+    "term": "aware of",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "consciente de",
+    "definition": "Knowing that something exists.",
+    "examples": [
+      "Are you aware of the risks?",
+      "She wasn't aware of the change."
+    ],
+    "misuse": {
+      "sentence": "I'm aware of that the deadline is today.",
+      "why": "Before a clause say \"aware that\"; aware of takes a noun."
+    },
+    "topics": [
+      "emotions-character",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-dp-capable-of",
+    "term": "capable of",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "capaz de",
+    "definition": "Having the ability to do something.",
+    "examples": [
+      "She's capable of running the firm.",
+      "The machine is capable of high speeds."
+    ],
+    "notes": "Spanish \"capaz de + infinitivo\" → \"capable of + -ing\".",
+    "misuse": {
+      "sentence": "He's capable of do anything.",
+      "why": "After \"of\" use -ing: \"capable of doing\"."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-dp-ashamed-of",
+    "term": "ashamed of",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "avergonzado de",
+    "definition": "Feeling guilty or embarrassed about something.",
+    "examples": [
+      "He's ashamed of his behaviour.",
+      "There's nothing to be ashamed of."
+    ],
+    "misuse": {
+      "sentence": "I'm ashamed of to speak in public.",
+      "why": "After \"of\" use -ing: \"ashamed of speaking\" — or \"ashamed to speak\"."
+    },
+    "topics": [
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-dp-conscious-of",
+    "term": "conscious of",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "consciente de",
+    "definition": "Aware of something.",
+    "examples": [
+      "She's conscious of her accent.",
+      "We're conscious of the cost."
+    ],
+    "misuse": {
+      "sentence": "After the accident he was conscious of for an hour.",
+      "why": "Conscious of needs an object; for being awake say \"he was conscious for an hour\"."
+    },
+    "topics": [
+      "emotions-character",
+      "health"
+    ]
+  },
+  {
+    "id": "v-dp-critical-of",
+    "term": "critical of",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "crítico con",
+    "definition": "Expressing disapproval of something.",
+    "examples": [
+      "The report is critical of the board.",
+      "She was critical of the decision."
+    ],
+    "misuse": {
+      "sentence": "The patient is critical of after the operation.",
+      "why": "For a medical state say \"in a critical condition\"; critical of means disapproving."
+    },
+    "topics": [
+      "communication",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-dp-devoid-of",
+    "term": "devoid of",
+    "category": "dependent-preposition",
+    "level": "C2",
+    "translation": "desprovisto de",
+    "definition": "Completely without something.",
+    "examples": [
+      "The speech was devoid of substance.",
+      "A room devoid of furniture."
+    ],
+    "misuse": {
+      "sentence": "The room is devoid of full of furniture.",
+      "why": "Devoid of means without; \"full of\" contradicts it."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-dp-indicative-of",
+    "term": "indicative of",
+    "category": "dependent-preposition",
+    "level": "C2",
+    "translation": "indicativo de",
+    "definition": "Showing or suggesting something.",
+    "examples": [
+      "The drop is indicative of a wider problem.",
+      "Is this indicative of fraud?"
+    ],
+    "misuse": {
+      "sentence": "The drop is indicative of that sales are falling.",
+      "why": "Use a noun after \"of\": \"indicative of falling sales\"."
+    },
+    "topics": [
+      "work-business",
+      "money"
+    ]
+  },
+  {
+    "id": "v-dp-mindful-of",
+    "term": "mindful of",
+    "category": "dependent-preposition",
+    "level": "C2",
+    "translation": "consciente de, atento a",
+    "definition": "Remembering something important.",
+    "examples": [
+      "Be mindful of the deadline.",
+      "We're mindful of the risks."
+    ],
+    "misuse": {
+      "sentence": "Be mindful of to lock the door.",
+      "why": "Say \"be mindful to lock the door\" or \"mindful of locking\"."
+    },
+    "topics": [
+      "emotions-character",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-dp-wary-of",
+    "term": "wary of",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "receloso de",
+    "definition": "Careful because you think there may be danger.",
+    "examples": [
+      "Be wary of strangers.",
+      "Investors are wary of new rules."
+    ],
+    "misuse": {
+      "sentence": "I'm wary of that he's lying.",
+      "why": "Use a noun or -ing after \"of\": \"wary of his story\"."
+    },
+    "topics": [
+      "emotions-character",
+      "money"
+    ]
+  },
+  {
+    "id": "v-dp-tolerant-of",
+    "term": "tolerant of",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "tolerante con",
+    "definition": "Accepting other people's views or behaviour.",
+    "examples": [
+      "She's tolerant of other opinions.",
+      "Plants tolerant of drought."
+    ],
+    "misuse": {
+      "sentence": "He's tolerant of with others.",
+      "why": "Use only \"of\": \"tolerant of others\"."
+    },
+    "topics": [
+      "society-politics",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-dp-representative-of",
+    "term": "representative of",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "representativo de",
+    "definition": "Typical of a group.",
+    "examples": [
+      "The sample is representative of the population.",
+      "His view is representative of many."
+    ],
+    "misuse": {
+      "sentence": "The sample is representative of for the population.",
+      "why": "Use only \"of\"."
+    },
+    "topics": [
+      "society-politics",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-dp-accustomed-to",
+    "term": "accustomed to",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "acostumbrado a",
+    "definition": "Used to something.",
+    "examples": [
+      "I'm accustomed to working late.",
+      "She grew accustomed to the noise."
+    ],
+    "misuse": {
+      "sentence": "I'm accustomed to work late.",
+      "why": "After \"to\" use -ing: \"accustomed to working\"."
+    },
+    "topics": [
+      "emotions-character",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-dp-addicted-to",
+    "term": "addicted to",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "adicto a",
+    "definition": "Unable to stop using or doing something.",
+    "examples": [
+      "He's addicted to his phone.",
+      "She was addicted to painkillers."
+    ],
+    "misuse": {
+      "sentence": "He's addicted to play video games.",
+      "why": "After \"to\" use -ing: \"addicted to playing\"."
+    },
+    "topics": [
+      "health",
+      "technology"
+    ]
+  },
+  {
+    "id": "v-dp-adjacent-to",
+    "term": "adjacent to",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "adyacente a, contiguo a",
+    "definition": "Next to.",
+    "examples": [
+      "The office is adjacent to the station.",
+      "Land adjacent to the river."
+    ],
+    "misuse": {
+      "sentence": "The office is adjacent to near the station.",
+      "why": "Adjacent to already means next to; drop \"near\"."
+    },
+    "topics": [
+      "travel-daily-life",
+      "law"
+    ]
+  },
+  {
+    "id": "v-dp-akin-to",
+    "term": "akin to",
+    "category": "dependent-preposition",
+    "level": "C2",
+    "translation": "parecido a, semejante a",
+    "definition": "Similar to.",
+    "examples": [
+      "The feeling was akin to fear.",
+      "It's akin to theft."
+    ],
+    "misuse": {
+      "sentence": "The feeling was akin to be afraid.",
+      "why": "After \"to\" use a noun: \"akin to fear\"."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-dp-conducive-to",
+    "term": "conducive to",
+    "category": "dependent-preposition",
+    "level": "C2",
+    "translation": "propicio para",
+    "definition": "Making something likely to happen.",
+    "examples": [
+      "A quiet room is conducive to study.",
+      "Noise is not conducive to sleep."
+    ],
+    "misuse": {
+      "sentence": "A quiet room is conducive to study it.",
+      "why": "Use a noun after \"to\": \"conducive to study\"."
+    },
+    "topics": [
+      "work-business",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-dp-detrimental-to",
+    "term": "detrimental to",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "perjudicial para",
+    "definition": "Harmful.",
+    "examples": [
+      "Smoking is detrimental to health.",
+      "Delays are detrimental to the project."
+    ],
+    "misuse": {
+      "sentence": "Smoking is detrimental to be healthy.",
+      "why": "Use a noun after \"to\": \"detrimental to health\"."
+    },
+    "topics": [
+      "health"
+    ]
+  },
+  {
+    "id": "v-dp-entitled-to",
+    "term": "entitled to",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "con derecho a",
+    "definition": "Having the right to something.",
+    "examples": [
+      "You're entitled to a refund.",
+      "She's entitled to compensation."
+    ],
+    "misuse": {
+      "sentence": "You're entitled to receive to a refund.",
+      "why": "Use a noun after \"to\" (\"entitled to a refund\") or \"entitled to receive a refund\"."
+    },
+    "topics": [
+      "law",
+      "money"
+    ]
+  },
+  {
+    "id": "v-dp-exposed-to",
+    "term": "exposed to",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "expuesto a",
+    "definition": "Not protected from something harmful.",
+    "examples": [
+      "Workers were exposed to asbestos.",
+      "Children exposed to violence."
+    ],
+    "misuse": {
+      "sentence": "Workers were exposed to work with asbestos.",
+      "why": "After \"to\" use a noun: \"exposed to asbestos\"."
+    },
+    "topics": [
+      "health",
+      "law"
+    ]
+  },
+  {
+    "id": "v-dp-oblivious-to",
+    "term": "oblivious to",
+    "category": "dependent-preposition",
+    "level": "C2",
+    "translation": "ajeno a, inconsciente de",
+    "definition": "Not aware of something.",
+    "examples": [
+      "He was oblivious to the danger.",
+      "She seemed oblivious to the noise."
+    ],
+    "misuse": {
+      "sentence": "He was oblivious to the danger and ran away from it immediately.",
+      "why": "Oblivious means unaware; running away shows awareness."
+    },
+    "topics": [
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-dp-prone-to",
+    "term": "prone to",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "propenso a",
+    "definition": "Likely to suffer from something.",
+    "examples": [
+      "He's prone to headaches.",
+      "The area is prone to floods."
+    ],
+    "misuse": {
+      "sentence": "He's prone to get headaches.",
+      "why": "Use a noun after \"to\": \"prone to headaches\" — or \"prone to getting\"."
+    },
+    "topics": [
+      "health",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-dp-receptive-to",
+    "term": "receptive to",
+    "category": "dependent-preposition",
+    "level": "C2",
+    "translation": "receptivo a",
+    "definition": "Willing to consider new ideas.",
+    "examples": [
+      "The board was receptive to the idea.",
+      "She's receptive to feedback."
+    ],
+    "misuse": {
+      "sentence": "The board was receptive to reject the idea.",
+      "why": "Receptive means open; rejecting is the opposite."
+    },
+    "topics": [
+      "work-business",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-dp-susceptible-to",
+    "term": "susceptible to",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "susceptible a, propenso a",
+    "definition": "Easily influenced or harmed by something.",
+    "examples": [
+      "Children are susceptible to infection.",
+      "The market is susceptible to rumours."
+    ],
+    "misuse": {
+      "sentence": "Children are susceptible to catch colds.",
+      "why": "Use a noun or -ing after \"to\": \"susceptible to colds\"."
+    },
+    "topics": [
+      "health"
+    ]
+  },
+  {
+    "id": "v-dp-vulnerable-to",
+    "term": "vulnerable to",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "vulnerable a",
+    "definition": "Easily hurt or attacked.",
+    "examples": [
+      "The system is vulnerable to hackers.",
+      "Old people are vulnerable to the cold."
+    ],
+    "misuse": {
+      "sentence": "The system is vulnerable to be hacked.",
+      "why": "Use a noun after \"to\": \"vulnerable to attack\"."
+    },
+    "topics": [
+      "technology",
+      "health"
+    ]
+  },
+  {
+    "id": "v-dp-dedicated-to",
+    "term": "dedicated to",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "dedicado a, entregado a",
+    "definition": "Giving a lot of time and effort to something.",
+    "examples": [
+      "She's dedicated to her clients.",
+      "A charity dedicated to helping children."
+    ],
+    "misuse": {
+      "sentence": "A charity dedicated to help children.",
+      "why": "After \"to\" use -ing: \"dedicated to helping\"."
+    },
+    "topics": [
+      "work-business",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-dp-opposed-to",
+    "term": "opposed to",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "contrario a, opuesto a",
+    "definition": "Disagreeing strongly with something.",
+    "examples": [
+      "We're opposed to the merger.",
+      "He's opposed to raising taxes."
+    ],
+    "misuse": {
+      "sentence": "He's opposed to raise taxes.",
+      "why": "After \"to\" use -ing: \"opposed to raising\"."
+    },
+    "topics": [
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-dp-superior-to",
+    "term": "superior to",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "superior a",
+    "definition": "Better than.",
+    "examples": [
+      "This model is superior to the old one.",
+      "Quality is superior to quantity."
+    ],
+    "misuse": {
+      "sentence": "This model is superior to than the old one.",
+      "why": "Don't add \"than\": \"superior to the old one\"."
+    },
+    "topics": [
+      "work-business",
+      "technology"
+    ]
+  },
+  {
+    "id": "v-dp-equivalent-to",
+    "term": "equivalent to",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "equivalente a",
+    "definition": "Equal in value or meaning.",
+    "examples": [
+      "One mile is equivalent to 1.6 km.",
+      "The fine is equivalent to a year's salary."
+    ],
+    "misuse": {
+      "sentence": "One mile is equivalent to as 1.6 km.",
+      "why": "Use only \"to\"."
+    },
+    "topics": [
+      "money"
+    ]
+  },
+  {
+    "id": "v-dp-liable-for",
+    "term": "liable for",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "responsable (legalmente) de",
+    "definition": "Legally responsible for something.",
+    "examples": [
+      "The tenant is liable for damage.",
+      "Directors may be liable for debts."
+    ],
+    "notes": "Liable for = responsable de; liable to = propenso a / sujeto a.",
+    "misuse": {
+      "sentence": "The tenant is liable for to pay the damage.",
+      "why": "Say \"liable to pay\" or \"liable for the damage\"."
+    },
+    "topics": [
+      "law"
+    ]
+  },
+  {
+    "id": "v-dp-accountable-to",
+    "term": "accountable to",
+    "category": "dependent-preposition",
+    "level": "C2",
+    "translation": "que rinde cuentas a",
+    "definition": "Having to explain your actions to someone.",
+    "examples": [
+      "Ministers are accountable to Parliament.",
+      "The board is accountable to shareholders."
+    ],
+    "misuse": {
+      "sentence": "Shareholders are accountable to the board.",
+      "why": "The board answers to shareholders: \"the board is accountable to shareholders\"."
+    },
+    "topics": [
+      "work-business",
+      "society-politics",
+      "law"
+    ]
+  },
+  {
+    "id": "v-dp-eligible-for",
+    "term": "eligible for",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "que reúne los requisitos para",
+    "definition": "Qualified to receive something.",
+    "examples": [
+      "You're eligible for a grant.",
+      "She's eligible for promotion."
+    ],
+    "misuse": {
+      "sentence": "You're eligible for to apply.",
+      "why": "Say \"eligible to apply\" or \"eligible for a grant\"."
+    },
+    "topics": [
+      "work-business",
+      "money"
+    ]
+  },
+  {
+    "id": "v-dp-renowned-for",
+    "term": "renowned for",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "famoso por, célebre por",
+    "definition": "Famous for something good.",
+    "examples": [
+      "The region is renowned for its wine.",
+      "She's renowned for her honesty."
+    ],
+    "misuse": {
+      "sentence": "He's renowned for his crimes.",
+      "why": "For bad things say \"notorious for\"; renowned is positive."
+    },
+    "topics": [
+      "society-politics",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-dp-grateful-for",
+    "term": "grateful for",
+    "category": "dependent-preposition",
+    "level": "B2",
+    "translation": "agradecido por",
+    "definition": "Thankful for something.",
+    "examples": [
+      "I'm grateful for your help.",
+      "We're grateful for the chance."
+    ],
+    "misuse": {
+      "sentence": "I'm grateful for you for your help.",
+      "why": "Say \"grateful to you for your help\"."
+    },
+    "topics": [
+      "relationships",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-dp-compatible-with",
+    "term": "compatible with",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "compatible con",
+    "definition": "Able to work or exist together.",
+    "examples": [
+      "The app is compatible with Android.",
+      "Their plans aren't compatible with ours."
+    ],
+    "misuse": {
+      "sentence": "The app is compatible with to Android.",
+      "why": "Use only \"with\"."
+    },
+    "topics": [
+      "technology",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-dp-consistent-with",
+    "term": "consistent with",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "coherente con, conforme a",
+    "definition": "In agreement with.",
+    "examples": [
+      "The injuries are consistent with a fall.",
+      "This is consistent with our policy."
+    ],
+    "notes": "See also the false friend \"consistent\".",
+    "misuse": {
+      "sentence": "The injuries are consistent with to a fall.",
+      "why": "Use only \"with\"."
+    },
+    "topics": [
+      "law",
+      "health"
+    ]
+  },
+  {
+    "id": "v-dp-familiar-with",
+    "term": "familiar with",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "familiarizado con",
+    "definition": "Knowing something well.",
+    "examples": [
+      "Are you familiar with the case?",
+      "I'm familiar with the software."
+    ],
+    "misuse": {
+      "sentence": "Are you familiar with to use the software?",
+      "why": "Say \"familiar with using\" or \"familiar with the software\"."
+    },
+    "topics": [
+      "work-business",
+      "technology"
+    ]
+  },
+  {
+    "id": "v-dp-preoccupied-with",
+    "term": "preoccupied with",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "absorto en, obsesionado con",
+    "definition": "Thinking about something so much that you ignore other things.",
+    "examples": [
+      "He's preoccupied with work.",
+      "She was preoccupied with the trial."
+    ],
+    "misuse": {
+      "sentence": "He's preoccupied with to finish.",
+      "why": "Use a noun or -ing: \"preoccupied with finishing\"."
+    },
+    "topics": [
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-dp-obsessed-with",
+    "term": "obsessed with",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "obsesionado con",
+    "definition": "Thinking about something all the time.",
+    "examples": [
+      "He's obsessed with football.",
+      "She's obsessed with detail."
+    ],
+    "misuse": {
+      "sentence": "He's obsessed with to win.",
+      "why": "Use a noun or -ing: \"obsessed with winning\"."
+    },
+    "topics": [
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-dp-involved-in",
+    "term": "involved in",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "involucrado en, implicado en",
+    "definition": "Taking part in something.",
+    "examples": [
+      "She was involved in the deal.",
+      "He was involved in a crime."
+    ],
+    "misuse": {
+      "sentence": "He was involved in to sell drugs.",
+      "why": "Use a noun or -ing: \"involved in selling drugs\"."
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-dp-implicit-in",
+    "term": "implicit in",
+    "category": "dependent-preposition",
+    "level": "C2",
+    "translation": "implícito en",
+    "definition": "Suggested but not stated directly.",
+    "examples": [
+      "A duty of care is implicit in the contract.",
+      "Trust is implicit in the relationship."
+    ],
+    "misuse": {
+      "sentence": "A duty of care is implicit in, but the contract says it clearly.",
+      "why": "Implicit means not stated; it contradicts \"says it clearly\"."
+    },
+    "topics": [
+      "law"
+    ]
+  },
+  {
+    "id": "v-dp-rooted-in",
+    "term": "rooted in",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "arraigado en, basado en",
+    "definition": "Having its origin in something.",
+    "examples": [
+      "The tradition is rooted in religion.",
+      "The problem is rooted in poverty."
+    ],
+    "misuse": {
+      "sentence": "The tradition is rooted in to religion.",
+      "why": "Use only \"in\"."
+    },
+    "topics": [
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-dp-versed-in",
+    "term": "versed in",
+    "category": "dependent-preposition",
+    "level": "C2",
+    "translation": "versado en",
+    "definition": "Knowing a lot about something.",
+    "examples": [
+      "She's well versed in EU law.",
+      "He's versed in finance."
+    ],
+    "misuse": {
+      "sentence": "She's well versed in to EU law.",
+      "why": "Use only \"in\"."
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-dp-absorbed-in",
+    "term": "absorbed in",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "absorto en",
+    "definition": "Giving all your attention to something.",
+    "examples": [
+      "She was absorbed in her book.",
+      "He's absorbed in his work."
+    ],
+    "misuse": {
+      "sentence": "She was absorbed in to read.",
+      "why": "Use a noun or -ing: \"absorbed in reading\"."
+    },
+    "topics": [
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-dp-proficient-in",
+    "term": "proficient in",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "competente en, con dominio de",
+    "definition": "Skilled in something.",
+    "examples": [
+      "She's proficient in three languages.",
+      "Staff must be proficient in Excel."
+    ],
+    "misuse": {
+      "sentence": "She's proficient in to speak English.",
+      "why": "Use a noun or -ing: \"proficient in English\"."
+    },
+    "topics": [
+      "work-business",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-dp-adept-at",
+    "term": "adept at",
+    "category": "dependent-preposition",
+    "level": "C2",
+    "translation": "hábil en, experto en",
+    "definition": "Very skilled at something.",
+    "examples": [
+      "She's adept at negotiation.",
+      "He's adept at handling clients."
+    ],
+    "misuse": {
+      "sentence": "She's adept at to negotiate.",
+      "why": "Use a noun or -ing: \"adept at negotiating\"."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-dp-dependent-on",
+    "term": "dependent on",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "dependiente de",
+    "definition": "Needing something to survive or function.",
+    "examples": [
+      "The region is dependent on tourism.",
+      "He's dependent on his parents."
+    ],
+    "notes": "Spanish \"dependiente de\" → \"dependent on\".",
+    "misuse": {
+      "sentence": "He's dependent on that his parents pay the rent.",
+      "why": "Use a noun or -ing after \"on\": \"dependent on his parents paying the rent\"."
+    },
+    "topics": [
+      "money",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-dp-intent-on",
+    "term": "intent on",
+    "category": "dependent-preposition",
+    "level": "C2",
+    "translation": "empeñado en, decidido a",
+    "definition": "Determined to do something.",
+    "examples": [
+      "She's intent on winning.",
+      "They seem intent on destroying the firm."
+    ],
+    "misuse": {
+      "sentence": "She's intent on to win.",
+      "why": "After \"on\" use -ing: \"intent on winning\"."
+    },
+    "topics": [
+      "emotions-character",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-dp-reliant-on",
+    "term": "reliant on",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "dependiente de",
+    "definition": "Dependent on something.",
+    "examples": [
+      "The firm is reliant on one client.",
+      "We're reliant on imports."
+    ],
+    "misuse": {
+      "sentence": "The firm is reliant on to sell to one client.",
+      "why": "Use a noun or -ing: \"reliant on selling to one client\"."
+    },
+    "topics": [
+      "work-business",
+      "money"
+    ]
+  },
+  {
+    "id": "v-dp-contingent-on",
+    "term": "contingent on",
+    "category": "dependent-preposition",
+    "level": "C2",
+    "translation": "supeditado a, condicionado a",
+    "definition": "Depending on something happening.",
+    "examples": [
+      "The deal is contingent on approval.",
+      "Payment is contingent on delivery."
+    ],
+    "misuse": {
+      "sentence": "Payment is contingent on that goods arrive.",
+      "why": "Use a noun or \"whether\": \"contingent on delivery\"."
+    },
+    "topics": [
+      "law",
+      "money"
+    ]
+  },
+  {
+    "id": "v-dp-conditional-on",
+    "term": "conditional on",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "condicionado a",
+    "definition": "Allowed only if something happens.",
+    "examples": [
+      "The offer is conditional on references.",
+      "Bail was conditional on a surety."
+    ],
+    "misuse": {
+      "sentence": "The offer is conditional on to pass the exam.",
+      "why": "Use a noun or -ing: \"conditional on passing\"."
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-dp-independent-of",
+    "term": "independent of",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "independiente de",
+    "definition": "Not controlled by or relying on something.",
+    "examples": [
+      "The court is independent of the government.",
+      "She's financially independent of her parents."
+    ],
+    "misuse": {
+      "sentence": "The court is independent from of the government.",
+      "why": "Use one preposition: \"independent of\" (or \"from\")."
+    },
+    "topics": [
+      "law",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-dp-irrespective-of",
+    "term": "irrespective of",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "independientemente de",
+    "definition": "Without considering.",
+    "examples": [
+      "Everyone pays, irrespective of income.",
+      "Irrespective of the result, we'll appeal."
+    ],
+    "misuse": {
+      "sentence": "Irrespective of that he's rich, he pays.",
+      "why": "Use a noun after \"of\": \"irrespective of his wealth\"."
+    },
+    "topics": [
+      "law",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-dp-access-to",
+    "term": "access to",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "acceso a",
+    "definition": "The right or chance to use something.",
+    "examples": [
+      "Do you have access to the files?",
+      "Access to justice is a right."
+    ],
+    "misuse": {
+      "sentence": "Do you have access to enter the building?",
+      "why": "Say \"access to the building\"; use a noun after \"to\"."
+    },
+    "topics": [
+      "law",
+      "technology"
+    ]
+  },
+  {
+    "id": "v-dp-approach-to",
+    "term": "approach to",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "enfoque de, planteamiento ante",
+    "definition": "A way of dealing with something.",
+    "examples": [
+      "We need a new approach to training.",
+      "Her approach to risk is cautious."
+    ],
+    "misuse": {
+      "sentence": "We need a new approach to solve the problem.",
+      "why": "Use a noun or -ing: \"approach to solving the problem\"."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-dp-alternative-to",
+    "term": "alternative to",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "alternativa a",
+    "definition": "Another possible option.",
+    "examples": [
+      "Is there an alternative to surgery?",
+      "Mediation is an alternative to litigation."
+    ],
+    "misuse": {
+      "sentence": "Is there an alternative to go to court?",
+      "why": "Use a noun or -ing: \"alternative to going to court\"."
+    },
+    "topics": [
+      "law",
+      "health"
+    ]
+  },
+  {
+    "id": "v-dp-commitment-to",
+    "term": "commitment to",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "compromiso con",
+    "definition": "A promise or dedication to something.",
+    "examples": [
+      "Our commitment to quality is clear.",
+      "A commitment to reducing waste."
+    ],
+    "misuse": {
+      "sentence": "Our commitment to reduce waste.",
+      "why": "After \"commitment to\" use -ing: \"commitment to reducing\"."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-dp-exception-to",
+    "term": "exception to",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "excepción a",
+    "definition": "Something that does not follow a rule.",
+    "examples": [
+      "This is an exception to the rule.",
+      "There are exceptions to every law."
+    ],
+    "misuse": {
+      "sentence": "Everyone came, with the exception to John.",
+      "why": "The fixed phrase is \"with the exception of\"; \"exception to\" is used for rules."
+    },
+    "topics": [
+      "law",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-dp-objection-to",
+    "term": "objection to",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "objeción a",
+    "definition": "A reason for disagreeing.",
+    "examples": [
+      "I have no objection to the plan.",
+      "He raised an objection to the evidence."
+    ],
+    "misuse": {
+      "sentence": "I have no objection to sign.",
+      "why": "After \"to\" use -ing: \"objection to signing\"."
+    },
+    "topics": [
+      "law"
+    ]
+  },
+  {
+    "id": "v-dp-solution-to",
+    "term": "solution to",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "solución a",
+    "definition": "A way of solving a problem.",
+    "examples": [
+      "We found a solution to the problem.",
+      "There's no easy solution to poverty."
+    ],
+    "notes": "Spanish \"solución de/para\" → \"solution to\".",
+    "misuse": {
+      "sentence": "We found a solution to solve the problem.",
+      "why": "Say \"a solution to the problem\" or \"a way to solve it\"."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-dp-threat-to",
+    "term": "threat to",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "amenaza para",
+    "definition": "Something that may cause harm.",
+    "examples": [
+      "Climate change is a threat to us all.",
+      "A threat to national security."
+    ],
+    "misuse": {
+      "sentence": "Climate change is a threat to for us all.",
+      "why": "Use only \"to\"."
+    },
+    "topics": [
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-dp-damage-to",
+    "term": "damage to",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "daños a",
+    "definition": "Physical harm to something.",
+    "examples": [
+      "There was damage to the roof.",
+      "Damage to the car was minor."
+    ],
+    "misuse": {
+      "sentence": "The storm caused damages to the roof.",
+      "why": "Physical harm is uncountable \"damage\"; \"damages\" is money a court awards."
+    },
+    "topics": [
+      "law",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-dp-demand-for",
+    "term": "demand for",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "demanda de",
+    "definition": "The desire of buyers for something.",
+    "examples": [
+      "Demand for lawyers is high.",
+      "There's a demand for cheaper flights."
+    ],
+    "misuse": {
+      "sentence": "Demand for to buy houses is high.",
+      "why": "Use a noun: \"demand for houses\"."
+    },
+    "topics": [
+      "money",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-dp-need-for",
+    "term": "need for",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "necesidad de",
+    "definition": "A situation in which something is necessary.",
+    "examples": [
+      "There's no need for panic.",
+      "The need for reform is clear."
+    ],
+    "misuse": {
+      "sentence": "There's no need for to panic.",
+      "why": "Use a noun after \"for\", or \"no need to panic\"."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-dp-substitute-for",
+    "term": "substitute for",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "sustituto de",
+    "definition": "Something used instead of something else.",
+    "examples": [
+      "There's no substitute for experience.",
+      "Margarine is a substitute for butter."
+    ],
+    "misuse": {
+      "sentence": "We substituted butter for margarine, so the cake had no butter in it.",
+      "why": "\"Substitute A for B\" means use A instead of B, so the cake did contain butter."
+    },
+    "topics": [
+      "travel-daily-life",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-dp-admiration-for",
+    "term": "admiration for",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "admiración por",
+    "definition": "A feeling of respect and approval.",
+    "examples": [
+      "I have great admiration for her.",
+      "His admiration for the judge grew."
+    ],
+    "misuse": {
+      "sentence": "I have great admiration for to her.",
+      "why": "Use only \"for\"."
+    },
+    "topics": [
+      "emotions-character",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-dp-ban-on",
+    "term": "ban on",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "prohibición de",
+    "definition": "An official order forbidding something.",
+    "examples": [
+      "There's a ban on smoking here.",
+      "The ban on imports was lifted."
+    ],
+    "misuse": {
+      "sentence": "There's a ban on to smoke here.",
+      "why": "Use a noun or -ing: \"a ban on smoking\"."
+    },
+    "topics": [
+      "law",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-dp-impact-on",
+    "term": "impact on",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "impacto en/sobre",
+    "definition": "A strong effect on something.",
+    "examples": [
+      "The law had a big impact on small firms.",
+      "Assess the impact on jobs."
+    ],
+    "misuse": {
+      "sentence": "Brexit had an impact on that prices rose.",
+      "why": "Use a noun: \"an impact on prices\"."
+    },
+    "topics": [
+      "work-business",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-dp-emphasis-on",
+    "term": "emphasis on",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "énfasis en",
+    "definition": "Special importance given to something.",
+    "examples": [
+      "There's an emphasis on teamwork.",
+      "We put emphasis on quality."
+    ],
+    "misuse": {
+      "sentence": "There's an emphasis on to work in teams.",
+      "why": "Use a noun or -ing: \"emphasis on teamwork\" or \"on working in teams\"."
+    },
+    "topics": [
+      "work-business",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-dp-restriction-on",
+    "term": "restriction on",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "restricción de/sobre",
+    "definition": "A rule that limits something.",
+    "examples": [
+      "There are restrictions on travel.",
+      "A restriction on imports."
+    ],
+    "misuse": {
+      "sentence": "There are restrictions on to travel abroad.",
+      "why": "Use a noun or -ing: \"restrictions on travel\" or \"on travelling\"."
+    },
+    "topics": [
+      "law",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-dp-increase-in",
+    "term": "increase in",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "aumento de",
+    "definition": "A rise in amount.",
+    "examples": [
+      "There was an increase in sales.",
+      "An increase in crime worried residents."
+    ],
+    "notes": "Increase in + thing; increase of + amount.",
+    "misuse": {
+      "sentence": "There was an increase in ten percent in sales.",
+      "why": "The amount takes \"of\": \"an increase of ten percent in sales\"."
+    },
+    "topics": [
+      "money",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-dp-decline-in",
+    "term": "decline in",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "descenso de, disminución de",
+    "definition": "A decrease.",
+    "examples": [
+      "A decline in sales hit profits.",
+      "There's a decline in birth rates."
+    ],
+    "misuse": {
+      "sentence": "There's been a decline in to buy new cars.",
+      "why": "Use a noun or -ing: \"a decline in car sales\"."
+    },
+    "topics": [
+      "money",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-dp-confidence-in",
+    "term": "confidence in",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "confianza en",
+    "definition": "Belief that someone or something is good.",
+    "examples": [
+      "I have confidence in my team.",
+      "Confidence in the economy fell."
+    ],
+    "misuse": {
+      "sentence": "I have confidence in that he'll win.",
+      "why": "Before a clause say \"I'm confident that\"; confidence in takes a noun."
+    },
+    "topics": [
+      "emotions-character",
+      "money"
+    ]
+  },
+  {
+    "id": "v-dp-connection-with",
+    "term": "connection with",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "relación con, conexión con",
+    "definition": "A link between things.",
+    "examples": [
+      "He was arrested in connection with the robbery.",
+      "There's no connection with the case."
+    ],
+    "misuse": {
+      "sentence": "He was arrested in connection with to rob a bank.",
+      "why": "Use a noun: \"in connection with the robbery\"."
+    },
+    "topics": [
+      "law"
+    ]
+  },
+  {
+    "id": "v-dp-dispute-over",
+    "term": "dispute over",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "disputa sobre/por",
+    "definition": "A disagreement about something.",
+    "examples": [
+      "There's a dispute over the boundary.",
+      "A dispute over unpaid fees."
+    ],
+    "misuse": {
+      "sentence": "There's a dispute over about the boundary.",
+      "why": "Use only one preposition: \"over\" or \"about\"."
+    },
+    "topics": [
+      "law",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-dp-control-over",
+    "term": "control over",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "control sobre",
+    "definition": "The power to decide what happens.",
+    "examples": [
+      "He has no control over the budget.",
+      "They lost control over the company."
+    ],
+    "misuse": {
+      "sentence": "He has no control over to spend.",
+      "why": "Use a noun: \"control over spending\"."
+    },
+    "topics": [
+      "work-business",
+      "law"
+    ]
+  },
+  {
+    "id": "v-dp-authority-over",
+    "term": "authority over",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "autoridad sobre",
+    "definition": "The power to give orders to someone.",
+    "examples": [
+      "She has authority over the staff.",
+      "The court has authority over the matter."
+    ],
+    "misuse": {
+      "sentence": "She has authority over to hire staff.",
+      "why": "Say \"authority to hire staff\" or \"authority over the staff\"."
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-dp-advantage-over",
+    "term": "advantage over",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "ventaja sobre",
+    "definition": "Something that puts you in a better position.",
+    "examples": [
+      "We have an advantage over our rivals.",
+      "Experience gives her an advantage over others."
+    ],
+    "misuse": {
+      "sentence": "We have an advantage over to win.",
+      "why": "Use a noun after \"over\": \"an advantage over rivals\"."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-dp-lack-of",
+    "term": "lack of",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "falta de",
+    "definition": "Not having enough of something.",
+    "examples": [
+      "The case failed for lack of evidence.",
+      "A lack of sleep affects judgement."
+    ],
+    "misuse": {
+      "sentence": "The case failed for lack of to have evidence.",
+      "why": "Use a noun: \"lack of evidence\"."
+    },
+    "topics": [
+      "law",
+      "health"
+    ]
+  },
+  {
+    "id": "v-dp-proof-of",
+    "term": "proof of",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "prueba de",
+    "definition": "Evidence that something is true.",
+    "examples": [
+      "Bring proof of address.",
+      "There's no proof of fraud."
+    ],
+    "misuse": {
+      "sentence": "Bring proof of that you live here.",
+      "why": "Use a noun: \"proof of address\"."
+    },
+    "topics": [
+      "law",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-dp-awareness-of",
+    "term": "awareness of",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "conciencia de, conocimiento de",
+    "definition": "Knowledge that something exists.",
+    "examples": [
+      "Awareness of the risks is low.",
+      "Raise awareness of the issue."
+    ],
+    "misuse": {
+      "sentence": "Awareness of that the risks exist is low.",
+      "why": "Use a noun: \"awareness of the risks\"."
+    },
+    "topics": [
+      "society-politics",
+      "health"
+    ]
+  },
+  {
+    "id": "v-dp-knowledge-of",
+    "term": "knowledge of",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "conocimiento de",
+    "definition": "Information and understanding.",
+    "examples": [
+      "She has a good knowledge of EU law.",
+      "Knowledge of Spanish is required."
+    ],
+    "misuse": {
+      "sentence": "She has a good knowledge of to speak Spanish.",
+      "why": "Use a noun: \"knowledge of Spanish\"."
+    },
+    "topics": [
+      "work-business",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-dp-cause-of",
+    "term": "cause of",
+    "category": "dependent-preposition",
+    "level": "C1",
+    "translation": "causa de",
+    "definition": "The reason something happens.",
+    "examples": [
+      "The cause of the fire is unknown.",
+      "Smoking is a major cause of cancer."
+    ],
+    "misuse": {
+      "sentence": "The cause of that the fire started is unknown.",
+      "why": "Use a noun: \"the cause of the fire\"."
+    },
+    "topics": [
+      "health",
+      "law"
+    ]
+  }
+]
