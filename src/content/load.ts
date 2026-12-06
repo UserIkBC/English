@@ -38,3 +38,28 @@ const LISTENING: ListeningItem[] = z
 export function getListeningItems(type?: ListeningType): ListeningItem[] {
   return type ? LISTENING.filter((i) => i.type === type) : LISTENING;
 }
+
+import { readingMinutes, storySchema, type Story } from "./schema/story";
+import stories01 from "../../content/stories/stories-01.json";
+import stories02 from "../../content/stories/stories-02.json";
+import stories03 from "../../content/stories/stories-03.json";
+import stories04 from "../../content/stories/stories-04.json";
+import stories05 from "../../content/stories/stories-05.json";
+import stories06 from "../../content/stories/stories-06.json";
+import stories07 from "../../content/stories/stories-07.json";
+import stories08 from "../../content/stories/stories-08.json";
+
+export type StoryWithMinutes = Story & { minutes: number };
+
+const STORIES: StoryWithMinutes[] = z
+  .array(storySchema)
+  .parse([...stories01, ...stories02, ...stories03, ...stories04, ...stories05, ...stories06, ...stories07, ...stories08])
+  .map((s) => ({ ...s, minutes: readingMinutes(s.paragraphs) }));
+
+export function getStories(): StoryWithMinutes[] {
+  return STORIES;
+}
+
+export function getStory(id: string): StoryWithMinutes | undefined {
+  return STORIES.find((s) => s.id === id);
+}

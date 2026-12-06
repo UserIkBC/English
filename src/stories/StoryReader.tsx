@@ -1,0 +1,154 @@
+"use client";
+
+import { useEffect, useMemo, useState } from "react";
+import { EXPRESSION_TYPE_ES, segmentStory, type Story } from "@/content/schema/story";
+import { Button } from "@/components/ui/Button";
+import { ChoiceList } from "@/exam/renderers/ChoiceList";
+import { Feedback } from "@/exam/renderers/Feedback";
+import exam from "@/exam/renderers/exam.module.css";
+import { getReadStories, markStoryRead } from "./reads";
+import styles from "./story.module.css";
+
+/** Texto de la historia con las expresiones clave subrayadas; al tocarlas aparece su ficha. */
+export function StoryReader({ story }: { story: Story }) {
+  const segments = useMemo(() => segmentStory(story.paragraphs, story.expressions), [story]);
+  const [open, setOpen] = useState<number | null>(null);
+  const [answers, setAnswers] = useState<(number | null)[]>(story.questions.map(() => null));
+  const [checked, setChecked] = useState(false);
+  const [read, setRead] = useState(false);
+  const [progress, setProgress] = useState(0);
+
+  useEffect(() => {
+    const onScroll = () => {
+      const el = document.documentElement;
+      const max = el.scrollHeight - el.clientHeight;
+      setProgress(max > 0 ? Math.min(1, el.scrollTop / max) : 0);
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    const t = setTimeout(() => setRead(getReadStories().has(story.id)), 0);
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      clearTimeout(t);
+    };
+  }, [story.id]);
+
+  useEffect(() => {
+    if (open === null) return;
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(null);
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [open]);
+
+  const e = open !== null ? story.expressions[open] : null;
+  const score = story.questions.filter((q, i) => answers[i] === q.answer).length;
+
+  return (
+    <div className={styles.reader}>
+      <div className={styles.progress} aria-hidden="true">
+        <div style={{ width: `${progress * 100}%` }} />
+      </div>
+
+      <div className={styles.text}>
+        {segments.map((segs, pi) => (
+          <p key={pi}>
+            {segs.map((s, si) =>
+              s.expr === undefined ? (
+                <span key={si}>{s.text}</span>
+              ) : (
+                <button
+                  key={si}
+                  type="button"
+                  className={styles.expr}
+                  aria-expanded={open === s.expr}
+                  onClick={() => setOpen(s.expr === open ? null : s.expr!)}
+                >
+                  {s.text}
+                </button>
+              ),
+            )}
+          </p>
+        ))}
+      </div>
+
+      {e && (
+        <div role="dialog" aria-label={e.text} className={styles.card}>
+          <div className={styles.cardHead}>
+            <span className={styles.cardType}>{EXPRESSION_TYPE_ES[e.type]}</span>
+            <button type="button" className={styles.close} onClick={() => setOpen(null)}>
+              Cerrar
+            </button>
+          </div>
+          <p className={styles.cardTerm}>{e.text}</p>
+          <p className={styles.cardEs}>{e.translation}</p>
+          <p className={styles.cardDef}>{e.definition}</p>
+          <p className={styles.cardEx}>{e.example}</p>
+        </div>
+      )}
+
+      <section className={styles.end} aria-labelledby="exprs">
+        <h2 id="exprs" className={styles.h2}>
+          Expresiones clave
+        </h2>
+        <ul className={styles.exprList}>
+          {story.expressions.map((x, i) => (
+            <li key={i}>
+              <button type="button" className={styles.exprRow} onClick={() => setOpen(i)} aria-label={`Ver ficha: ${x.text}`}>
+                <span className={styles.exprTerm}>{x.text}</span>
+                <span className={styles.exprEs}>{x.translation}</span>
+              </button>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section className={styles.end} aria-labelledby="comp">
+        <h2 id="comp" className={styles.h2}>
+          Comprensión <span className={styles.optional}>(opcional)</span>
+        </h2>
+        {story.questions.map((q, i) => (
+          <div key={i} className={exam.question}>
+            <p className={exam.prompt}>
+              {i + 1}. {q.prompt}
+            </p>
+            <ChoiceList
+              seed={`${story.id}-${i}`}
+              label={`Pregunta ${i + 1}`}
+              options={q.options}
+              value={answers[i]}
+              onChange={(v) => !checked && setAnswers(answers.map((a, j) => (j === i ? v : a)))}
+              correctIndex={checked ? q.answer : undefined}
+            />
+            {checked && <Feedback ok={answers[i] === q.answer} correct={q.options[q.answer]} explanation={q.explanation} />}
+          </div>
+        ))}
+        {checked ? (
+          <p className={styles.score}>
+            {score} de {story.questions.length} correctas
+          </p>
+        ) : (
+          <Button onClick={() => setChecked(true)}>Comprobar respuestas</Button>
+        )}
+      </section>
+
+      <section className={styles.end} aria-labelledby="refl">
+        <h2 id="refl" className={styles.h2}>
+          Para pensar
+        </h2>
+        <p className={styles.reflection}>{story.reflection}</p>
+        {read ? (
+          <p className={styles.done}>Leída ✓</p>
+        ) : (
+          <Button
+            variant="primary"
+            onClick={() => {
+              markStoryRead(story.id);
+              setRead(true);
+            }}
+          >
+            Marcar como leída
+          </Button>
+        )}
+      </section>
+    </div>
+  );
+}
