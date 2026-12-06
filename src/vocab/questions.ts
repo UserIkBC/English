@@ -1,9 +1,9 @@
-import { termRegex } from "@/content/schema/vocab";
+import { PARTICLES, PREPOSITIONS, phrasalParts, termRegex } from "@/content/schema/vocab";
 import { getVocab, getVocabEntry } from "@/content/vocabData";
 import type { VocabItem } from "./items";
 import { LEVELS, type Level } from "./srs";
 
-export type Mode = "flip-en" | "flip-es" | "choice" | "match" | "type" | "gap" | "context" | "distinguish";
+export type Mode = "flip-en" | "flip-es" | "choice" | "match" | "type" | "gap" | "context" | "distinguish" | "particle" | "form";
 
 export type Question =
   | { mode: "flip-en" | "flip-es"; front: string; back: string }
@@ -12,17 +12,63 @@ export type Question =
   | { mode: "type"; prompt: string; accepted: string[] }
   | { mode: "gap"; masked: string; accepted: string[] }
   | { mode: "context"; options: string[]; answer: number; why: string }
-  | { mode: "distinguish"; sentence: string; options: string[]; answer: number };
+  | { mode: "distinguish"; sentence: string; options: string[]; answer: number }
+  | { mode: "particle"; masked: string; options: string[]; answer: number }
+  | { mode: "form"; masked: string; accepted: string[] };
 
 export const BLANK = "_____";
 
-function modesAt(level: Level, item: VocabItem): Mode[] {
-  if (level === "recognise") return ["flip-en", "flip-es", "choice", "match"];
-  if (level === "recall") return item.examples.length ? ["type", "gap"] : ["type"];
-  const out: Mode[] = [];
+/** The particle a "particle" question blanks: the last particle of a phrasal verb, the closing preposition otherwise. */
+function targetParticle(item: VocabItem): string | null {
+  if (item.category === "phrasal-verb") return phrasalParts(item.term).particles.at(-1) ?? null;
+  if (item.category === "dependent-preposition") return item.term.trim().toLowerCase().split(/\s+/).at(-1) ?? null;
+  return null;
+}
+
+/** Blanks the target particle as a whole word inside the span where the term appears; null if it cannot be found. */
+export function locateParticle(sentence: string, item: VocabItem): { masked: string; answer: string } | null {
+  const particle = targetParticle(item);
+  if (!particle) return null;
+  const m = termRegex(item.term).exec(sentence);
+  if (!m) return null;
+  const words = [...m[0].matchAll(/[A-Za-z]+/g)].filter((w) => w[0].toLowerCase() === particle);
+  const last = words.at(-1);
+  if (!last || last.index === undefined) return null;
+  const at = m.index + last.index;
+  return { masked: sentence.slice(0, at) + BLANK + sentence.slice(at + last[0].length), answer: last[0] };
+}
+
+const firstExample = <T>(item: VocabItem, build: (sentence: string) => T | null): T | null => {
+  for (const x of item.examples) {
+    const r = build(x);
+    if (r) return r;
+  }
+  return null;
+};
+
+/** Every mode that can really be built for the item, whatever its level. */
+export function applicableModes(item: VocabItem): Mode[] {
+  const out: Mode[] = ["flip-en", "flip-es", "choice", "match", "type"];
+  const maskable = firstExample(item, (x) => maskTerm(x, item.term)) !== null;
+  if (maskable) out.push("gap");
   if (item.misuse && item.examples.length) out.push("context");
   if (item.confusables?.some((c) => getVocabEntry(c)) && item.examples.length) out.push("distinguish");
+  if (firstExample(item, (x) => locateParticle(x, item))) out.push("particle");
+  if (item.category === "word-formation" && item.root && maskable) out.push("form");
   return out;
+}
+
+function modesAt(level: Level, item: VocabItem): Mode[] {
+  const can = new Set(applicableModes(item));
+  const wanted: Mode[] =
+    level === "recognise"
+      ? ["flip-en", "flip-es", "choice", "match"]
+      : level === "recall"
+        ? item.category === "word-formation"
+          ? ["type", "form"]
+          : ["type", "gap", "particle"]
+        : ["context", "distinguish"];
+  return wanted.filter((m) => can.has(m));
 }
 
 /** Modes available for the item at the given level; falls back to the level below when none apply. */
@@ -98,7 +144,7 @@ export function buildQuestion(item: VocabItem, mode: Mode, pool: VocabItem[], rn
     case "type":
       return { mode, prompt: item.definition ? `${item.translation} — ${item.definition}` : item.translation, accepted: [item.term] };
     case "gap": {
-      const m = maskTerm(example, item.term);
+      const m = firstExample(item, (x) => maskTerm(x, item.term));
       if (!m) return { mode: "type", prompt: item.translation, accepted: [item.term] };
       return { mode, masked: m.masked, accepted: [m.answer, item.term] };
     }
@@ -111,6 +157,20 @@ export function buildQuestion(item: VocabItem, mode: Mode, pool: VocabItem[], rn
       const others = (item.confusables ?? []).map((c) => getVocabEntry(c)?.term).filter((t): t is string => Boolean(t));
       const { options, answer } = placeAnswer(item.term, [...new Set(others)].filter((t) => t !== item.term).slice(0, 3), rng);
       return { mode, sentence: m ? m.masked : example, options, answer };
+    }
+    case "particle": {
+      const m = firstExample(item, (x) => locateParticle(x, item));
+      if (!m) return { mode: "type", prompt: item.translation, accepted: [item.term] };
+      const list: readonly string[] = item.category === "dependent-preposition" ? PREPOSITIONS : PARTICLES;
+      const correct = m.answer.toLowerCase();
+      const others = shuffle(list.filter((p) => p !== correct), rng).slice(0, 3);
+      const { options, answer } = placeAnswer(correct, others, rng);
+      return { mode, masked: m.masked, options, answer };
+    }
+    case "form": {
+      const m = firstExample(item, (x) => maskTerm(x, item.term));
+      if (!m || !item.root) return { mode: "type", prompt: item.translation, accepted: [item.term] };
+      return { mode, masked: m.masked.replace(BLANK, `${BLANK} (${item.root.toUpperCase()})`), accepted: [m.answer, item.term] };
     }
   }
 }
