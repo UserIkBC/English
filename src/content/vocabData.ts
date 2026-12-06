@@ -1,0 +1,24 @@
+// Vocabulary bank, safe to import from client components (no "server-only").
+import type { VocabEntry } from "./schema/vocab";
+import vocabLegalMa from "../../content/vocab/legal-ma.json";
+import vocabLegalContracts from "../../content/vocab/legal-contracts.json";
+import vocabLegalCorporate from "../../content/vocab/legal-corporate.json";
+import vocabLegalOther from "../../content/vocab/legal-other.json";
+import vocabPhrasalVerbs from "../../content/vocab/phrasal-verbs.json";
+import vocabFalseFriends from "../../content/vocab/false-friends.json";
+import vocabCollocations from "../../content/vocab/collocations.json";
+import vocabIdioms from "../../content/vocab/idioms.json";
+import vocabLinkingFormal from "../../content/vocab/linking-formal.json";
+import vocabGeneral from "../../content/vocab/general.json";
+
+const VOCAB = [...vocabLegalMa, ...vocabLegalContracts, ...vocabLegalCorporate, ...vocabLegalOther, ...vocabPhrasalVerbs, ...vocabFalseFriends, ...vocabCollocations, ...vocabIdioms, ...vocabLinkingFormal, ...vocabGeneral] as VocabEntry[];
+const VOCAB_BY_ID = new Map(VOCAB.map((e) => [e.id, e]));
+
+/** Entries are validated by the schema in tests and in `npm run validate:content`. */
+export function getVocab(): VocabEntry[] {
+  return VOCAB;
+}
+
+export function getVocabEntry(id: string): VocabEntry | undefined {
+  return VOCAB_BY_ID.get(id);
+}
