@@ -42,7 +42,7 @@ describe("matchPractice", () => {
   it("combines category, topic, level, area and search", () => {
     expect(ids(matchPractice(items, new Set(), f({ categories: ["phrasal-verb"], topics: ["money"] })))).toEqual(["v-pv-get-by"]);
     expect(ids(matchPractice(items, new Set(), f({ levels: ["C2"] })))).toEqual(["v-col-meet-a-deadline"]);
-    expect(ids(matchPractice(items, new Set(), f({ area: "ma" })))).toEqual(["v-legal-x"]);
+    expect(ids(matchPractice(items, new Set(), f({ categories: ["legal"], area: "ma" })))).toEqual(["v-legal-x"]);
     expect(ids(matchPractice(items, new Set(), f({ search: "PLAZO" })))).toEqual(["v-col-meet-a-deadline"]);
   });
 
@@ -56,6 +56,18 @@ describe("matchPractice", () => {
     const deck = new Set(["v-pv-get-on"]);
     expect(ids(matchPractice(items, deck, f({ deck: "in" })))).toEqual(["v-pv-get-on"]);
     expect(ids(matchPractice(items, deck, f({ deck: "out" })))).not.toContain("v-pv-get-on");
+  });
+});
+
+describe("filters hidden by the type selection", () => {
+  it("verb and particle only apply when phrasal verbs are chosen (or no type is)", () => {
+    expect(ids(matchPractice(items, new Set(), f({ categories: ["collocation"], verb: "get" })))).toEqual(["v-col-meet-a-deadline"]);
+    expect(ids(matchPractice(items, new Set(), f({ categories: ["collocation"], particle: "off" })))).toEqual(["v-col-meet-a-deadline"]);
+  });
+
+  it("legal area only applies when Legal is chosen", () => {
+    expect(ids(matchPractice(items, new Set(), f({ categories: ["collocation"], area: "ma" })))).toEqual(["v-col-meet-a-deadline"]);
+    expect(ids(matchPractice(items, new Set(), f({ categories: ["legal"], area: "ma" })))).toEqual(["v-legal-x"]);
   });
 });
 
@@ -123,6 +135,12 @@ describe("practice URLs", () => {
       levels: ["C1", "C2"],
     });
     expect(parsePracticeParams(new URLSearchParams("area=zz&verb=Get%20up"))).toEqual({});
+  });
+
+  it("an unknown verb or particle in the URL is dropped", () => {
+    expect(parsePracticeParams(new URLSearchParams("category=nope&verb=zzz"))).toEqual({});
+    expect(parsePracticeParams(new URLSearchParams("particle=zzz"))).toEqual({});
+    expect(sanitizeFilters({ verb: "zzz", particle: "qq" })).toMatchObject({ verb: null, particle: null });
   });
 
   it("a link with filters replaces the remembered filters but keeps the session options", () => {

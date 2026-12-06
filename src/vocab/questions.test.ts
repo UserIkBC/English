@@ -128,6 +128,22 @@ describe("particle and form questions", () => {
     expect(q.accepted).toContain("indecisive");
   });
 
+  it("particle never offers another particle that makes a bank phrasal verb with the same verb", () => {
+    for (let i = 0; i < 40; i++) {
+      const q = buildQuestion(pv("take up", ["She took up the offer."]), "particle", [], rng);
+      if (q.mode !== "particle") throw new Error(q.mode);
+      const wrong = q.options.filter((_, j) => j !== q.answer);
+      for (const p of ["back", "in", "down", "apart", "after", "off", "over", "on"]) expect(wrong).not.toContain(p);
+    }
+  });
+
+  it("form accepts only the form the sentence needs, not the bare term", () => {
+    const q = buildQuestion(wf("lengthen", "long", ["They lengthened the contract."]), "form", [], rng);
+    if (q.mode !== "form") throw new Error(q.mode);
+    expect(isCorrectTyped("lengthened", q.accepted)).toBe(true);
+    expect(isCorrectTyped("lengthen", q.accepted)).toBe(false);
+  });
+
   it("gap, particle and form use the first example that works", () => {
     const g = buildQuestion(pv("put off", ["Nothing to see here.", "They put it off."]), "gap", [], rng);
     expect(g.mode === "gap" && g.accepted[0]).toBe("put it off");

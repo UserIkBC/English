@@ -163,14 +163,19 @@ export function buildQuestion(item: VocabItem, mode: Mode, pool: VocabItem[], rn
       if (!m) return { mode: "type", prompt: item.translation, accepted: [item.term] };
       const list: readonly string[] = item.category === "dependent-preposition" ? PREPOSITIONS : PARTICLES;
       const correct = m.answer.toLowerCase();
-      const others = shuffle(list.filter((p) => p !== correct), rng).slice(0, 3);
+      const terms = new Set(getVocab().map((e) => e.term.toLowerCase()));
+      const words = item.term.toLowerCase().split(" ");
+      const at = words.lastIndexOf(correct);
+      /** A wrong option must not make another bank term ("fill out" beside "fill in"). */
+      const alsoRight = (p: string) => at >= 0 && terms.has([...words.slice(0, at), p, ...words.slice(at + 1)].join(" "));
+      const others = shuffle(list.filter((p) => p !== correct && !alsoRight(p)), rng).slice(0, 3);
       const { options, answer } = placeAnswer(correct, others, rng);
       return { mode, masked: m.masked, options, answer };
     }
     case "form": {
       const m = firstExample(item, (x) => maskTerm(x, item.term));
       if (!m || !item.root) return { mode: "type", prompt: item.translation, accepted: [item.term] };
-      return { mode, masked: m.masked.replace(BLANK, `${BLANK} (${item.root.toUpperCase()})`), accepted: [m.answer, item.term] };
+      return { mode, masked: m.masked.replace(BLANK, `${BLANK} (${item.root.toUpperCase()})`), accepted: [m.answer] };
     }
   }
 }

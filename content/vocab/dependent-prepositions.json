@@ -652,8 +652,8 @@
       "The landlord consented to the sale."
     ],
     "misuse": {
-      "sentence": "He consented to sign the form, but he refused.",
-      "why": "Consent to means agree; it contradicts \"refused\"."
+      "sentence": "I consented to your view that the ruling was unfair.",
+      "why": "Consent to means give permission for something; to share an opinion say \"agree with\"."
     },
     "topics": [
       "law",
@@ -1230,8 +1230,8 @@
       "They are protesting against cuts."
     ],
     "misuse": {
-      "sentence": "They protested against for better pay.",
-      "why": "To demand something say \"protested for\" or \"demanded\"; protest against opposes something."
+      "sentence": "She protested against her innocence in court.",
+      "why": "To insist you are innocent you \"protest your innocence\"; protest against means oppose."
     },
     "topics": [
       "society-politics"
@@ -1806,8 +1806,8 @@
       "She reflected on her career."
     ],
     "misuse": {
-      "sentence": "Reflect on to improve next time.",
-      "why": "Say \"reflect on your work to improve\"; on needs a noun."
+      "sentence": "The mirror reflected on her face.",
+      "why": "For a mirror say \"reflected her face\"; reflect on means think carefully about."
     },
     "topics": [
       "emotions-character",
@@ -1986,8 +1986,8 @@
       "A room devoid of furniture."
     ],
     "misuse": {
-      "sentence": "The room is devoid of full of furniture.",
-      "why": "Devoid of means without; \"full of\" contradicts it."
+      "sentence": "She was devoid of her keys after the trip.",
+      "why": "Devoid of describes a complete lack of a quality or content (\"devoid of meaning\"); for lost things say \"she had lost her keys\"."
     },
     "topics": [
       "communication"

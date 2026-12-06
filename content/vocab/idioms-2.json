@@ -526,8 +526,8 @@
       "Her analysis hit the nail on the head."
     ],
     "misuse": {
-      "sentence": "The carpenter hit the nail on the head of my thumb.",
-      "why": "The idiom means be exactly right, not hammering."
+      "sentence": "Her guess was completely wrong; she really hit the nail on the head.",
+      "why": "The idiom means be exactly right, so it cannot describe a wrong guess."
     },
     "topics": [
       "communication"
@@ -978,8 +978,8 @@
       "Her speech steals the show every year."
     ],
     "misuse": {
-      "sentence": "The thief tried to steal the show's tickets.",
-      "why": "The idiom means be the best, not theft."
+      "sentence": "The lead actor managed to steal the show, so nobody noticed him at all.",
+      "why": "Stealing the show means drawing the most attention and praise."
     },
     "topics": [
       "society-politics",
@@ -1431,8 +1431,8 @@
       "I'm tired of walking on eggshells."
     ],
     "misuse": {
-      "sentence": "The chef walked on eggshells in the kitchen.",
-      "why": "It means be careful."
+      "sentence": "He walked on eggshells, telling his boss exactly what he thought of her.",
+      "why": "It means be very careful not to upset someone, the opposite of speaking bluntly."
     },
     "topics": [
       "relationships",

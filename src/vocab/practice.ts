@@ -1,4 +1,5 @@
-import { LEGAL_AREAS, phrasalParts, TOPICS, VOCAB_CATEGORIES, VOCAB_LEVELS, type LegalArea, type Topic, type VocabCategory } from "@/content/schema/vocab";
+import { LEGAL_AREAS, PARTICLES, phrasalParts, TOPICS, VOCAB_CATEGORIES, VOCAB_LEVELS, type LegalArea, type Topic, type VocabCategory } from "@/content/schema/vocab";
+import { getVocab } from "@/content/vocabData";
 import type { VocabItem } from "./items";
 import { applicableModes, buildQuestion, type Mode, type Question } from "./questions";
 
@@ -39,7 +40,11 @@ export const DEFAULT_FILTERS: PracticeFilters = {
 
 const pickList = <T extends string>(raw: unknown, allowed: readonly T[]): T[] =>
   Array.isArray(raw) ? [...new Set(raw.filter((x): x is T => typeof x === "string" && (allowed as readonly string[]).includes(x)))] : [];
-const word = (raw: unknown): string | null => (typeof raw === "string" && /^[a-z]{1,20}$/.test(raw) ? raw : null);
+let bankVerbs: Set<string> | null = null;
+/** Verbs that start a phrasal verb in the bank. */
+const knownVerbs = () => (bankVerbs ??= new Set(getVocab().filter((e) => e.category === "phrasal-verb").map((e) => phrasalParts(e.term).verb)));
+const verbOf = (raw: unknown): string | null => (typeof raw === "string" && knownVerbs().has(raw) ? raw : null);
+const particleOf = (raw: unknown): string | null => (typeof raw === "string" && (PARTICLES as readonly string[]).includes(raw) ? raw : null);
 
 /** Merges a stored or hand-built value over the defaults, dropping anything unknown or of the wrong type. */
 export function sanitizeFilters(raw: unknown): PracticeFilters {
@@ -50,8 +55,8 @@ export function sanitizeFilters(raw: unknown): PracticeFilters {
     categories: pickList(r.categories, VOCAB_CATEGORIES),
     topics: pickList(r.topics, TOPICS),
     levels: pickList(r.levels, VOCAB_LEVELS),
-    verb: word(r.verb),
-    particle: word(r.particle),
+    verb: verbOf(r.verb),
+    particle: particleOf(r.particle),
     area: typeof r.area === "string" && (LEGAL_AREAS as readonly string[]).includes(r.area) ? (r.area as LegalArea) : null,
     deck: r.deck === "in" || r.deck === "out" ? r.deck : "any",
     search: typeof r.search === "string" ? r.search.slice(0, 100) : "",
@@ -61,8 +66,19 @@ export function sanitizeFilters(raw: unknown): PracticeFilters {
   };
 }
 
-/** Items that pass every filter. Own and story words only pass category, search and deck filters. */
-export function matchPractice(items: VocabItem[], deckIds: Set<string>, f: PracticeFilters): VocabItem[] {
+/**
+ * Items that pass every filter. Own and story words only pass category, search and deck filters.
+ * Verb and particle count only while phrasal verbs can be chosen, and legal area only while Legal is,
+ * the same rule that shows or hides those controls.
+ */
+export function matchPractice(items: VocabItem[], deckIds: Set<string>, filters: PracticeFilters): VocabItem[] {
+  const phrasal = filters.categories.length === 0 || filters.categories.includes("phrasal-verb");
+  const f: PracticeFilters = {
+    ...filters,
+    verb: phrasal ? filters.verb : null,
+    particle: phrasal ? filters.particle : null,
+    area: filters.categories.includes("legal") ? filters.area : null,
+  };
   const q = f.search.trim().toLowerCase();
   return items.filter((it) => {
     const own = it.source !== "bank";
