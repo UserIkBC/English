@@ -44,7 +44,7 @@ describe("PracticeSession", () => {
     await u.click(screen.getByRole("button", { name: "Check" }));
     expect(screen.getByText("Incorrect")).toBeInTheDocument();
     expect(screen.getByText("Porque sí")).toBeInTheDocument();
-    expect(screen.getByText(/Respuesta correcta: b/)).toBeInTheDocument();
+    expect(screen.getByText(/Correct answer: b/)).toBeInTheDocument();
     await waitFor(async () => expect(await getAttempts()).toHaveLength(1));
     expect(screen.getByRole("button", { name: "Next" })).toBeInTheDocument();
   });

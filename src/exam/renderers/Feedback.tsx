@@ -8,7 +8,7 @@ export function Feedback({ ok, correct, explanation }: { ok: boolean; correct?: 
         <Icon name={ok ? "ok" : "x"} size={16} />
         {ok ? "Correct" : "Incorrect"}
       </span>
-      {!ok && correct && <p>Respuesta correcta: {correct}</p>}
+      {!ok && correct && <p>Correct answer: {correct}</p>}
       <p>{explanation}</p>
     </div>
   );
