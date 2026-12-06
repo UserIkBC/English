@@ -39,6 +39,16 @@ async function main() {
     create index if not exists mock_result_user_idx on mock_result (user_id);
   `);
   console.log("Tabla mock_result lista");
+
+  await pool.query(`
+    create table if not exists story_read (
+      user_id text not null references "user"(id) on delete cascade,
+      story_id text not null,
+      at bigint not null,
+      primary key (user_id, story_id)
+    );
+  `);
+  console.log("Tabla story_read lista");
   await pool.end();
 }
 

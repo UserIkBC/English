@@ -26,3 +26,6 @@ const mock = z.object({
 });
 
 export const syncMocksBodySchema = z.object({ mocks: z.array(mock).max(5000) });
+
+export const STORY_ID = /^s-[a-z0-9-]{1,78}$/;
+export const syncReadsBodySchema = z.object({ reads: z.array(z.string().regex(STORY_ID)).max(2000) });

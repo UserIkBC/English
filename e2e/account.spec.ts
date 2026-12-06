@@ -17,6 +17,11 @@ test("sin sesión la API de sincronización se niega", async ({ request }) => {
   expect(res.status()).toBe(401);
 });
 
+test("sin sesión la API de historias leídas se niega", async ({ request }) => {
+  const res = await request.post("/api/sync/reads", { data: { reads: [] } });
+  expect(res.status()).toBe(401);
+});
+
 test("sin sesión la API de simulacros se niega", async ({ request }) => {
   const res = await request.post("/api/sync/mocks", { data: { mocks: [] } });
   expect(res.status()).toBe(401);

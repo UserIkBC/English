@@ -4,6 +4,7 @@ import { useEffect, useRef } from "react";
 import { ATTEMPT_RECORDED } from "@/progress/attempts";
 import { sendToServer, syncAttempts } from "@/progress/sync";
 import { MOCK_RECORDED, sendMocksToServer, syncMocks } from "@/progress/mocks";
+import { STORY_READ, sendReadsToServer, syncReads } from "@/stories/reads";
 import { authClient } from "./client";
 
 export const SYNCED = "english:synced";
@@ -28,6 +29,7 @@ export function AccountSync() {
       running = true;
       const r = await syncAttempts(sendToServer);
       await syncMocks(sendMocksToServer);
+      await syncReads(sendReadsToServer);
       running = false;
       if (r.ok) {
         localStorage.setItem(LAST_SYNC, String(Date.now()));
@@ -41,11 +43,13 @@ export function AccountSync() {
     run();
     window.addEventListener(ATTEMPT_RECORDED, soon);
     window.addEventListener(MOCK_RECORDED, soon);
+    window.addEventListener(STORY_READ, soon);
     window.addEventListener("online", run);
     window.addEventListener("focus", soon);
     return () => {
       window.removeEventListener(ATTEMPT_RECORDED, soon);
       window.removeEventListener(MOCK_RECORDED, soon);
+      window.removeEventListener(STORY_READ, soon);
       window.removeEventListener("online", run);
       window.removeEventListener("focus", soon);
       if (timer.current) clearTimeout(timer.current);
