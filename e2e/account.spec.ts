@@ -37,3 +37,8 @@ test("without a session the AI status says signedIn false", async ({ request }) 
   expect(res.status()).toBe(200);
   expect((await res.json()).signedIn).toBe(false);
 });
+
+test("without a session the writing and AI chats sync APIs refuse", async ({ request }) => {
+  expect((await request.post("/api/sync/writing", { data: { writings: [], since: 0 } })).status()).toBe(401);
+  expect((await request.post("/api/sync/ai-chats", { data: { chats: [], since: 0 } })).status()).toBe(401);
+});

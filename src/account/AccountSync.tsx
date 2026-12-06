@@ -7,6 +7,8 @@ import { MOCK_RECORDED, sendMocksToServer, syncMocks } from "@/progress/mocks";
 import { STORY_READ, sendReadsToServer, syncReads } from "@/stories/reads";
 import { VOCAB_CHANGED } from "@/vocab/deck";
 import { sendVocabToServer, syncVocab } from "@/vocab/sync";
+import { WRITING_CHANGED, sendWritingToServer, syncWriting } from "@/writing/attempts";
+import { AI_CHATS_CHANGED, sendChatsToServer, syncChats } from "@/ai/chats";
 import { authClient } from "./client";
 
 export const SYNCED = "english:synced";
@@ -33,6 +35,8 @@ export function AccountSync() {
       await syncMocks(sendMocksToServer);
       await syncReads(sendReadsToServer);
       await syncVocab(sendVocabToServer);
+      await syncWriting(sendWritingToServer);
+      await syncChats(sendChatsToServer);
       running = false;
       if (r.ok) {
         localStorage.setItem(LAST_SYNC, String(Date.now()));
@@ -48,6 +52,8 @@ export function AccountSync() {
     window.addEventListener(MOCK_RECORDED, soon);
     window.addEventListener(STORY_READ, soon);
     window.addEventListener(VOCAB_CHANGED, soon);
+    window.addEventListener(WRITING_CHANGED, soon);
+    window.addEventListener(AI_CHATS_CHANGED, soon);
     window.addEventListener("online", run);
     window.addEventListener("focus", soon);
     return () => {
@@ -55,6 +61,8 @@ export function AccountSync() {
       window.removeEventListener(MOCK_RECORDED, soon);
       window.removeEventListener(STORY_READ, soon);
       window.removeEventListener(VOCAB_CHANGED, soon);
+      window.removeEventListener(WRITING_CHANGED, soon);
+      window.removeEventListener(AI_CHATS_CHANGED, soon);
       window.removeEventListener("online", run);
       window.removeEventListener("focus", soon);
       if (timer.current) clearTimeout(timer.current);

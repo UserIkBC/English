@@ -16,7 +16,7 @@ export async function POST(req: Request) {
   if (!parsed.success) return Response.json({ error: "Invalid data" }, { status: 400 });
 
   const userId = session.user.id;
-  const { cards, reviews, custom, reports, prefs = [] } = parsed.data;
+  const { cards, reviews, custom, reports, prefs = [], extraExamples = [] } = parsed.data;
   const client = await pool.connect();
   try {
     await client.query("begin");
@@ -71,6 +71,15 @@ export async function POST(req: Request) {
         [userId, JSON.stringify(prefs)],
       );
     }
+    if (extraExamples.length) {
+      await client.query(
+        `insert into vocab_extra_example (id, user_id, item_id, data, updated_at)
+         select e->>'uid', $1, e->>'itemId', e, (e->>'updatedAt')::bigint from jsonb_array_elements($2::jsonb) e
+         on conflict (id) do update set data = excluded.data, updated_at = excluded.updated_at
+         where excluded.updated_at > vocab_extra_example.updated_at and vocab_extra_example.user_id = excluded.user_id`,
+        [userId, JSON.stringify(extraExamples)],
+      );
+    }
     await client.query("commit");
   } catch (e) {
     await client.query("rollback");
@@ -80,16 +89,18 @@ export async function POST(req: Request) {
   }
 
   // The review log is upload-only: returning it would grow every response with every review.
-  const [c, w, p, u] = await Promise.all([
+  const [c, w, p, u, x] = await Promise.all([
     pool.query(`select data from vocab_card where user_id = $1`, [userId]),
     pool.query(`select data from vocab_custom where user_id = $1`, [userId]),
     pool.query(`select id as uid, item_id as "itemId", comment, at::float8 as at from content_report where user_id = $1 order by at`, [userId]),
     pool.query(`select data from user_pref where user_id = $1`, [userId]),
+    pool.query(`select data from vocab_extra_example where user_id = $1`, [userId]),
   ]);
   return Response.json({
     cards: c.rows.map((x) => x.data),
     custom: w.rows.map((x) => x.data),
     reports: p.rows,
     prefs: u.rows.map((x) => x.data),
+    extraExamples: x.rows.map((r) => r.data),
   });
 }

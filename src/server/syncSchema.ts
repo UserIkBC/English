@@ -1,6 +1,7 @@
 import { z } from "zod";
 import { LEVELS } from "@/content/schema/reading";
 import { EXAM_TYPE_IDS } from "@/content/schema/exam";
+import { storedFeedbackSchema } from "@/writing/feedback";
 
 const attempt = z.object({
   uid: z.string().min(8).max(64),
@@ -83,7 +84,16 @@ const pref = z
   .refine((p) => (JSON.stringify(p.value) ?? "").length <= 4000, { message: "pref value too large" });
 
 /** One schema per row, so the client can keep back a row the account would reject. */
-export const vocabRowSchemas = { cards: vocabCard, reviews: vocabReview, custom: customWord, reports: contentReport, prefs: pref };
+const extraExample = z.object({
+  uid: z.string().min(8).max(64),
+  itemId: id,
+  sentence: z.string().min(1).max(1000),
+  at: ms,
+  updatedAt: ms,
+  deletedAt: ms.nullable(),
+});
+
+export const vocabRowSchemas = { cards: vocabCard, reviews: vocabReview, custom: customWord, reports: contentReport, prefs: pref, extraExamples: extraExample };
 
 export const syncVocabBodySchema = z.object({
   cards: z.array(vocabCard).max(20000),
@@ -91,4 +101,29 @@ export const syncVocabBodySchema = z.object({
   custom: z.array(customWord).max(10000),
   reports: z.array(contentReport).max(5000),
   prefs: z.array(pref).max(20).optional(),
+  extraExamples: z.array(extraExample).max(5000).optional(),
 });
+
+export const writingRowSchema = z.object({
+  uid: z.string().min(8).max(64),
+  part: z.union([z.literal(1), z.literal(2)]),
+  promptId: z.string().regex(/^w[12]-[a-z0-9-]{1,78}$/),
+  text: z.string().max(4000),
+  words: z.number().int().min(0).max(5000),
+  durationMs: z.number().int().min(0).max(24 * 3600 * 1000),
+  result: storedFeedbackSchema.nullable(),
+  at: ms,
+  updatedAt: ms,
+});
+export const syncWritingBodySchema = z.object({ writings: z.array(writingRowSchema).max(2000), since: ms });
+
+export const chatRowSchema = z
+  .object({
+    id: z.string().min(1).max(64),
+    title: z.string().max(200),
+    messages: z.array(z.unknown()).max(200),
+    updatedAt: ms,
+    deletedAt: ms.nullable(),
+  })
+  .refine((c) => JSON.stringify(c.messages).length <= 400_000, { message: "chat too large" });
+export const syncChatsBodySchema = z.object({ chats: z.array(chatRowSchema).max(100), since: ms });

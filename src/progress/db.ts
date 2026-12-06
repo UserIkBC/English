@@ -3,6 +3,9 @@ import type { Attempt } from "./attempts";
 import type { MockResult } from "./mocks";
 import type { ContentReport, CustomWord, DeckCard, VocabReview } from "@/vocab/deck";
 import type { PrefRow } from "@/vocab/prefs";
+import type { WritingAttempt } from "@/writing/attempts";
+import type { AiChat } from "@/ai/chats";
+import type { ExtraExample } from "@/vocab/extraExamples";
 
 export function newUid(): string {
   return globalThis.crypto?.randomUUID?.() ?? `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
@@ -16,6 +19,9 @@ export class EnglishDB extends Dexie {
   vocabCustom!: EntityTable<CustomWord, "id">;
   contentReports!: EntityTable<ContentReport, "uid">;
   prefs!: EntityTable<PrefRow, "key">;
+  writingAttempts!: EntityTable<WritingAttempt, "uid">;
+  aiChats!: EntityTable<AiChat, "id">;
+  vocabExtraExamples!: EntityTable<ExtraExample, "uid">;
 
   constructor() {
     super("english");
@@ -42,6 +48,8 @@ export class EnglishDB extends Dexie {
     });
     // v5: preferencias sincronizadas con la cuenta (filtros de práctica).
     this.version(5).stores({ prefs: "&key" });
+    // v6: writings, assistant chats and saved AI examples.
+    this.version(6).stores({ writingAttempts: "&uid, part, at", aiChats: "&id, updatedAt", vocabExtraExamples: "&uid, itemId" });
   }
 }
 
