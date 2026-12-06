@@ -32,6 +32,13 @@ describe("termRegex", () => {
     expect(termRegex("act").test("It was an exact copy.")).toBe(false);
   });
 
+  it("matches irregular past forms of common verbs", () => {
+    expect(termRegex("hold someone to account").test("Shareholders held the board to account.")).toBe(true);
+    expect(termRegex("fall through").test("The deal fell through.")).toBe(true);
+    expect(termRegex("pay off").test("They paid off the mortgage.")).toBe(true);
+    expect(termRegex("write off").test("The loan was written off.")).toBe(true);
+  });
+
   it("treats someone/something as a slot for any word", () => {
     expect(termRegex("hold someone to account").test("Shareholders must hold the board to account.")).toBe(true);
   });

@@ -12,9 +12,26 @@ export const VOCAB_LEVELS = ["B2", "C1", "C2"] as const;
 /** Words in a term that stand for any single word in a sentence (“hold someone to account”). */
 const SLOTS = new Set(["someone", "somebody", "something", "sb", "sth", "one's", "oneself", "your", "yourself"]);
 
+/** Irregular past forms of verbs that start common terms (“fell through”, “written off”). */
+const IRREGULAR: Record<string, string[]> = {
+  be: ["was", "were", "been"], bear: ["bore", "borne"], break: ["broke", "broken"], bring: ["brought"], buy: ["bought"],
+  catch: ["caught"], come: ["came"], do: ["did", "done"], draw: ["drew", "drawn"], fall: ["fell", "fallen"],
+  fight: ["fought"], find: ["found"], get: ["got", "gotten"], give: ["gave", "given"], go: ["went", "gone"],
+  hold: ["held"], keep: ["kept"], lay: ["laid"], lead: ["led"], make: ["made"], pay: ["paid"], run: ["ran"],
+  see: ["saw", "seen"], sell: ["sold"], shy: ["shied"], speak: ["spoke", "spoken"], stand: ["stood"],
+  strike: ["struck"], take: ["took", "taken"], tell: ["told"], think: ["thought"], throw: ["threw", "thrown"],
+  wind: ["wound"], write: ["wrote", "written"],
+};
+
 function wordPattern(word: string): string {
   if (SLOTS.has(word.toLowerCase())) return "[\\w'’-]+";
   const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const irregular = IRREGULAR[word.toLowerCase()];
+  if (irregular) return `(?:${[regularPattern(word, esc), ...irregular.map((f) => `${f}\\b`)].join("|")})`;
+  return regularPattern(word, esc);
+}
+
+function regularPattern(word: string, esc: (s: string) => string): string {
   // warranty → warranties/warrantied; make → making; otherwise any suffix (puts, putting, dropped).
   if (word.length > 3 && /[^aeiou]y$/i.test(word)) return `${esc(word.slice(0, -1))}(?:y|i|ie)\\w*`;
   if (word.length > 3 && /e$/i.test(word)) return `${esc(word.slice(0, -1))}e?\\w*`;
