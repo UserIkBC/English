@@ -1,1 +1,645 @@
-[]
+[
+  {
+    "id": "v-idm-the-ball-is-in-your-court",
+    "term": "the ball is in your court",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "la pelota está en tu tejado",
+    "definition": "It is now your responsibility to act or decide.",
+    "examples": [
+      "We've made our offer; the ball is in your court.",
+      "The ball is in their court now."
+    ],
+    "misuse": {
+      "sentence": "The ball is in your court, so let's play tennis.",
+      "why": "The idiom means it is your turn to act, not an invitation to play a sport."
+    }
+  },
+  {
+    "id": "v-idm-get-the-ball-rolling",
+    "term": "get the ball rolling",
+    "category": "idiom",
+    "level": "B2",
+    "translation": "poner las cosas en marcha",
+    "definition": "To start an activity or process.",
+    "examples": [
+      "Let's get the ball rolling with a call to the client.",
+      "A first draft will get the ball rolling."
+    ],
+    "misuse": {
+      "sentence": "The children got the ball rolling down the hill.",
+      "why": "Literally rolling a ball is not the idiom; it means start something."
+    }
+  },
+  {
+    "id": "v-idm-read-between-the-lines",
+    "term": "read between the lines",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "leer entre líneas",
+    "definition": "To understand a meaning that is not stated directly.",
+    "examples": [
+      "Reading between the lines, the seller is desperate.",
+      "You have to read between the lines of this letter."
+    ],
+    "misuse": {
+      "sentence": "I read between the lines of the notebook where there is space.",
+      "why": "The idiom means infer hidden meaning, not reading blank space."
+    }
+  },
+  {
+    "id": "v-idm-cut-corners",
+    "term": "cut corners",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "hacer las cosas de mala manera para ahorrar",
+    "definition": "To do something badly or cheaply, often ignoring rules.",
+    "examples": [
+      "The builder cut corners and the roof leaked.",
+      "Never cut corners on due diligence."
+    ],
+    "misuse": {
+      "sentence": "I cut corners off the paper to make a circle.",
+      "why": "Cut corners is about lowering standards, not cutting paper."
+    }
+  },
+  {
+    "id": "v-idm-beat-around-the-bush",
+    "term": "beat around the bush",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "andarse por las ramas",
+    "definition": "To avoid talking about what is important.",
+    "examples": [
+      "Stop beating around the bush and tell me the price.",
+      "The witness kept beating around the bush."
+    ],
+    "notes": "British also: \"beat about the bush\".",
+    "misuse": {
+      "sentence": "The hunters beat around the bush to find rabbits.",
+      "why": "In the idiom, nothing is hunted: it means avoid the point."
+    }
+  },
+  {
+    "id": "v-idm-hit-the-ground-running",
+    "term": "hit the ground running",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "empezar con buen pie / a pleno rendimiento",
+    "definition": "To start a new activity quickly and successfully.",
+    "examples": [
+      "The new associate hit the ground running.",
+      "We need someone who can hit the ground running."
+    ],
+    "misuse": {
+      "sentence": "He hit the ground running and broke his knee.",
+      "why": "The idiom means start efficiently, not fall while running."
+    }
+  },
+  {
+    "id": "v-idm-a-level-playing-field",
+    "term": "a level playing field",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "igualdad de condiciones",
+    "definition": "A situation in which everyone has the same chances.",
+    "examples": [
+      "The rules aim to create a level playing field for small firms.",
+      "Competition law protects a level playing field."
+    ],
+    "misuse": {
+      "sentence": "The stadium has a level playing field with fresh grass.",
+      "why": "In business English it is about fairness, not sports grounds."
+    }
+  },
+  {
+    "id": "v-idm-on-the-same-page",
+    "term": "on the same page",
+    "category": "idiom",
+    "level": "B2",
+    "translation": "en la misma onda / de acuerdo",
+    "definition": "In agreement about what is happening or should happen.",
+    "examples": [
+      "Before the call, let's make sure we're on the same page.",
+      "The partners weren't on the same page about fees."
+    ],
+    "misuse": {
+      "sentence": "We were on the same page of the book.",
+      "why": "The idiom means agreeing, not reading the same page."
+    }
+  },
+  {
+    "id": "v-idm-back-to-the-drawing-board",
+    "term": "back to the drawing board",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "volver a empezar desde cero",
+    "definition": "Starting again because a plan has failed.",
+    "examples": [
+      "The bank rejected the structure, so it's back to the drawing board.",
+      "After the ruling, we went back to the drawing board."
+    ],
+    "misuse": {
+      "sentence": "The architect went back to the drawing board to get his pencil.",
+      "why": "The idiom is about restarting a plan."
+    }
+  },
+  {
+    "id": "v-idm-a-grey-area",
+    "term": "a grey area",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "una zona gris",
+    "definition": "A situation in which the rules are not clear.",
+    "examples": [
+      "Crypto regulation is still a grey area.",
+      "Whether the clause applies is a grey area."
+    ],
+    "notes": "US: \"gray area\".",
+    "misuse": {
+      "sentence": "The wall is painted a grey area.",
+      "why": "A grey area is figurative uncertainty."
+    }
+  },
+  {
+    "id": "v-idm-red-tape",
+    "term": "red tape",
+    "category": "idiom",
+    "level": "B2",
+    "translation": "burocracia / papeleo",
+    "definition": "Official rules and procedures that seem unnecessary and cause delay.",
+    "examples": [
+      "Setting up a company involves a lot of red tape.",
+      "The government promised to cut red tape."
+    ],
+    "misuse": {
+      "sentence": "Please wrap the present in red tape.",
+      "why": "Red tape means bureaucracy; for a gift use \"red ribbon\"."
+    }
+  },
+  {
+    "id": "v-idm-the-bottom-line",
+    "term": "the bottom line",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "lo esencial / el resultado final",
+    "definition": "The most important fact; or the final profit or loss.",
+    "examples": [
+      "The bottom line is that we can't win this case.",
+      "The deal improved the bottom line."
+    ],
+    "misuse": {
+      "sentence": "Write your name on the bottom line of the paper.",
+      "why": "The idiom means the key point or profit, though \"sign on the bottom line\" is literal."
+    }
+  },
+  {
+    "id": "v-idm-in-the-pipeline",
+    "term": "in the pipeline",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "en preparación / en camino",
+    "definition": "Being planned or developed.",
+    "examples": [
+      "Several new laws are in the pipeline.",
+      "We have three deals in the pipeline."
+    ],
+    "misuse": {
+      "sentence": "The water is in the pipeline under the street.",
+      "why": "In the pipeline is figurative for things being prepared."
+    }
+  },
+  {
+    "id": "v-idm-touch-base",
+    "term": "touch base",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "ponerse en contacto / hablar brevemente",
+    "definition": "To make brief contact with someone.",
+    "examples": [
+      "Let's touch base next week about the draft.",
+      "I'll touch base with the client tomorrow."
+    ],
+    "misuse": {
+      "sentence": "The player touched base and scored.",
+      "why": "In business it means contact someone, not a baseball action."
+    }
+  },
+  {
+    "id": "v-idm-think-outside-the-box",
+    "term": "think outside the box",
+    "category": "idiom",
+    "level": "B2",
+    "translation": "pensar de forma original",
+    "definition": "To think creatively and in a new way.",
+    "examples": [
+      "We need to think outside the box to settle this.",
+      "Good lawyers think outside the box."
+    ],
+    "misuse": {
+      "sentence": "The cat thinks outside the box when it misbehaves.",
+      "why": "The idiom means creative thinking."
+    }
+  },
+  {
+    "id": "v-idm-a-win-win-situation",
+    "term": "a win-win situation",
+    "category": "idiom",
+    "level": "B2",
+    "translation": "una situación en la que todos ganan",
+    "definition": "A situation in which everyone benefits.",
+    "examples": [
+      "The settlement was a win-win situation.",
+      "Remote work can be a win-win situation."
+    ],
+    "misuse": {
+      "sentence": "The match was a win-win situation because both teams scored.",
+      "why": "A win-win means mutual benefit, not a draw."
+    }
+  },
+  {
+    "id": "v-idm-call-the-shots",
+    "term": "call the shots",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "llevar la voz cantante / mandar",
+    "definition": "To be the person who makes the decisions.",
+    "examples": [
+      "The private equity fund calls the shots now.",
+      "Who calls the shots in this firm?"
+    ],
+    "misuse": {
+      "sentence": "The soldiers called the shots before firing.",
+      "why": "Call the shots means be in charge."
+    }
+  },
+  {
+    "id": "v-idm-keep-someone-in-the-loop",
+    "term": "keep someone in the loop",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "mantener a alguien informado",
+    "definition": "To keep someone informed.",
+    "examples": [
+      "Please keep me in the loop on the negotiations.",
+      "We kept the client in the loop throughout."
+    ],
+    "misuse": {
+      "sentence": "Keep the rope in the loop so it doesn't fall.",
+      "why": "The idiom is about information, not knots."
+    }
+  },
+  {
+    "id": "v-idm-off-the-record",
+    "term": "off the record",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "extraoficialmente",
+    "definition": "Said unofficially, not to be published or quoted.",
+    "examples": [
+      "Off the record, the judge thinks the claim is weak.",
+      "She spoke to the journalist off the record."
+    ],
+    "misuse": {
+      "sentence": "The song is off the record because it's on a separate album.",
+      "why": "Off the record means unofficially."
+    }
+  },
+  {
+    "id": "v-idm-up-in-the-air",
+    "term": "up in the air",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "en el aire / sin decidir",
+    "definition": "Not yet decided.",
+    "examples": [
+      "The completion date is still up in the air.",
+      "Everything was up in the air after the vote."
+    ],
+    "misuse": {
+      "sentence": "The plane was up in the air for ten hours.",
+      "why": "The idiom means undecided."
+    }
+  },
+  {
+    "id": "v-idm-a-long-shot",
+    "term": "a long shot",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "algo con pocas posibilidades",
+    "definition": "An attempt that is unlikely to succeed.",
+    "examples": [
+      "The appeal is a long shot, but we'll try.",
+      "It's a long shot, but maybe the seller will agree."
+    ],
+    "misuse": {
+      "sentence": "The footballer scored with a long shot from forty metres.",
+      "why": "In football it's literal; as an idiom it means an unlikely attempt."
+    }
+  },
+  {
+    "id": "v-idm-by-the-book",
+    "term": "by the book",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "según las normas / al pie de la letra",
+    "definition": "Following the rules exactly.",
+    "examples": [
+      "The audit was done by the book.",
+      "Our compliance team does everything by the book."
+    ],
+    "misuse": {
+      "sentence": "I bought it by the book shop near the station.",
+      "why": "By the book means following rules strictly."
+    }
+  },
+  {
+    "id": "v-idm-go-the-extra-mile",
+    "term": "go the extra mile",
+    "category": "idiom",
+    "level": "B2",
+    "translation": "hacer un esfuerzo adicional",
+    "definition": "To do more than is expected.",
+    "examples": [
+      "Our team always goes the extra mile for clients.",
+      "She went the extra mile to meet the deadline."
+    ],
+    "misuse": {
+      "sentence": "I go the extra mile by car to visit my grandmother.",
+      "why": "The idiom is about effort, not distance."
+    }
+  },
+  {
+    "id": "v-idm-learn-the-ropes",
+    "term": "learn the ropes",
+    "category": "idiom",
+    "level": "B2",
+    "translation": "aprender el oficio / los entresijos",
+    "definition": "To learn how to do a job.",
+    "examples": [
+      "It takes a year to learn the ropes as a trainee.",
+      "She is still learning the ropes."
+    ],
+    "misuse": {
+      "sentence": "Sailors learn the ropes by tying knots.",
+      "why": "The idiom (from sailing) now means learn how something works."
+    }
+  },
+  {
+    "id": "v-idm-a-foot-in-the-door",
+    "term": "a foot in the door",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "un primer paso (para entrar)",
+    "definition": "A first opportunity to enter an organisation or business.",
+    "examples": [
+      "The internship gave her a foot in the door.",
+      "Small cases get you a foot in the door with big clients."
+    ],
+    "misuse": {
+      "sentence": "He put a foot in the door so it wouldn't close.",
+      "why": "The idiom means an initial opportunity."
+    }
+  },
+  {
+    "id": "v-idm-call-it-a-day",
+    "term": "call it a day",
+    "category": "idiom",
+    "level": "B2",
+    "translation": "dar por terminada la jornada",
+    "definition": "To stop working for the day.",
+    "examples": [
+      "It's nine o'clock; let's call it a day.",
+      "After the hearing we called it a day."
+    ],
+    "misuse": {
+      "sentence": "I call it a day when the sun is out.",
+      "why": "The idiom means finish working."
+    }
+  },
+  {
+    "id": "v-idm-cross-that-bridge-when-we-come-to-it",
+    "term": "cross that bridge when we come to it",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "ya nos ocuparemos de eso cuando llegue el momento",
+    "definition": "To deal with a problem only when it actually happens.",
+    "examples": [
+      "If they appeal, we'll cross that bridge when we come to it.",
+      "Don't worry about costs yet; we'll cross that bridge when we come to it."
+    ],
+    "misuse": {
+      "sentence": "We'll cross that bridge when we come to it on our walk.",
+      "why": "The idiom means postpone worrying about a future problem."
+    }
+  },
+  {
+    "id": "v-idm-come-to-terms-with",
+    "term": "come to terms with",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "aceptar / asumir",
+    "definition": "To accept a difficult situation.",
+    "examples": [
+      "The client has come to terms with losing the case.",
+      "It took years to come to terms with the loss."
+    ],
+    "misuse": {
+      "sentence": "The parties came to terms with the contract and signed.",
+      "why": "Coming to terms with means accepting something painful; agreeing a deal is \"came to terms\"."
+    }
+  },
+  {
+    "id": "v-idm-make-ends-meet",
+    "term": "make ends meet",
+    "category": "idiom",
+    "level": "B2",
+    "translation": "llegar a fin de mes",
+    "definition": "To have just enough money to live.",
+    "examples": [
+      "Many young lawyers struggle to make ends meet.",
+      "She works two jobs to make ends meet."
+    ],
+    "misuse": {
+      "sentence": "Please make ends meet so the rope is tied.",
+      "why": "The idiom refers to money, not rope."
+    }
+  },
+  {
+    "id": "v-idm-the-elephant-in-the-room",
+    "term": "the elephant in the room",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "el tema que nadie quiere abordar",
+    "definition": "An obvious problem that people avoid talking about.",
+    "examples": [
+      "The elephant in the room was the CEO's conflict of interest.",
+      "Let's discuss the elephant in the room: costs."
+    ],
+    "misuse": {
+      "sentence": "The circus had an elephant in the room next to the lions.",
+      "why": "The idiom is about avoided topics."
+    }
+  },
+  {
+    "id": "v-idm-cut-to-the-chase",
+    "term": "cut to the chase",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "ir al grano",
+    "definition": "To talk about the most important thing immediately.",
+    "examples": [
+      "Let me cut to the chase: we need more money.",
+      "The judge asked counsel to cut to the chase."
+    ],
+    "misuse": {
+      "sentence": "The film cut to the chase scene with the police.",
+      "why": "In idiom use it means get to the point."
+    }
+  },
+  {
+    "id": "v-idm-a-blessing-in-disguise",
+    "term": "a blessing in disguise",
+    "category": "idiom",
+    "level": "B2",
+    "translation": "no hay mal que por bien no venga",
+    "definition": "Something that seems bad but has good results.",
+    "examples": [
+      "Losing that client was a blessing in disguise.",
+      "The delay was a blessing in disguise."
+    ],
+    "misuse": {
+      "sentence": "The priest gave a blessing in disguise at the party.",
+      "why": "The idiom refers to hidden benefits."
+    }
+  },
+  {
+    "id": "v-idm-burn-the-midnight-oil",
+    "term": "burn the midnight oil",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "quemarse las pestañas",
+    "definition": "To work late into the night.",
+    "examples": [
+      "The team burned the midnight oil before signing.",
+      "I'm burning the midnight oil for my exam."
+    ],
+    "misuse": {
+      "sentence": "We burned the midnight oil in the lamp during the blackout.",
+      "why": "The idiom means work late."
+    }
+  },
+  {
+    "id": "v-idm-set-in-stone",
+    "term": "set in stone",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "inamovible / grabado en piedra",
+    "definition": "Fixed and impossible to change.",
+    "examples": [
+      "The timetable isn't set in stone.",
+      "Nothing in the draft is set in stone yet."
+    ],
+    "misuse": {
+      "sentence": "Their names were set in stone on the monument.",
+      "why": "The literal use exists, but the idiom means unchangeable."
+    }
+  },
+  {
+    "id": "v-idm-take-something-with-a-pinch-of-salt",
+    "term": "take something with a pinch of salt",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "tomar algo con pinzas",
+    "definition": "To not completely believe something.",
+    "examples": [
+      "Take his figures with a pinch of salt.",
+      "I took the rumour with a pinch of salt."
+    ],
+    "notes": "US: \"with a grain of salt\".",
+    "misuse": {
+      "sentence": "Take the soup with a pinch of salt for more flavour.",
+      "why": "The idiom means be sceptical."
+    }
+  },
+  {
+    "id": "v-idm-have-a-lot-on-ones-plate",
+    "term": "have a lot on one's plate",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "tener mucho entre manos",
+    "definition": "To have a lot of work or problems to deal with.",
+    "examples": [
+      "The partner has a lot on her plate this week.",
+      "I have a lot on my plate at the moment."
+    ],
+    "misuse": {
+      "sentence": "The children have a lot on their plate: rice, chicken and salad.",
+      "why": "The idiom means being very busy."
+    }
+  },
+  {
+    "id": "v-idm-throw-someone-in-at-the-deep-end",
+    "term": "throw someone in at the deep end",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "lanzar a alguien a la piscina",
+    "definition": "To make someone do something difficult without preparation.",
+    "examples": [
+      "They threw the trainee in at the deep end with a huge case.",
+      "They threw me in at the deep end on my first day."
+    ],
+    "misuse": {
+      "sentence": "The instructor threw the swimmers in at the deep end of the pool.",
+      "why": "The idiom is figurative: a hard start without help."
+    }
+  },
+  {
+    "id": "v-idm-a-drop-in-the-ocean",
+    "term": "a drop in the ocean",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "una gota en el océano",
+    "definition": "A very small amount compared to what is needed.",
+    "examples": [
+      "The fine was a drop in the ocean for the bank.",
+      "€10,000 is a drop in the ocean."
+    ],
+    "misuse": {
+      "sentence": "I saw a drop in the ocean level after the storm.",
+      "why": "The idiom refers to insignificant amounts."
+    }
+  },
+  {
+    "id": "v-idm-get-cold-feet",
+    "term": "get cold feet",
+    "category": "idiom",
+    "level": "C1",
+    "translation": "echarse atrás / entrarle a uno miedo",
+    "definition": "To become too nervous to do something planned.",
+    "examples": [
+      "The buyer got cold feet before signing.",
+      "Investors are getting cold feet."
+    ],
+    "misuse": {
+      "sentence": "I got cold feet walking in the snow without socks.",
+      "why": "The idiom means losing courage."
+    }
+  },
+  {
+    "id": "v-idm-in-a-nutshell",
+    "term": "in a nutshell",
+    "category": "idiom",
+    "level": "B2",
+    "translation": "en pocas palabras",
+    "definition": "In a few words; very briefly.",
+    "examples": [
+      "In a nutshell, the clause is unenforceable.",
+      "That's the judgment in a nutshell."
+    ],
+    "misuse": {
+      "sentence": "The squirrel kept its food in a nutshell.",
+      "why": "The idiom means briefly."
+    }
+  }
+]

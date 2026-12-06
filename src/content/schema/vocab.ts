@@ -16,7 +16,7 @@ const SLOTS = new Set(["someone", "somebody", "something", "sb", "sth", "one's",
 const IRREGULAR: Record<string, string[]> = {
   be: ["was", "were", "been"], bear: ["bore", "borne"], break: ["broke", "broken"], bring: ["brought"], buy: ["bought"],
   catch: ["caught"], come: ["came"], do: ["did", "done"], draw: ["drew", "drawn"], fall: ["fell", "fallen"],
-  fight: ["fought"], find: ["found"], get: ["got", "gotten"], give: ["gave", "given"], go: ["went", "gone"],
+  fight: ["fought"], find: ["found"], get: ["got", "gotten"], give: ["gave", "given"], go: ["went", "gone"], have: ["has", "had"],
   hold: ["held"], keep: ["kept"], lay: ["laid"], lead: ["led"], make: ["made"], pay: ["paid"], run: ["ran"],
   see: ["saw", "seen"], sell: ["sold"], shy: ["shied"], speak: ["spoke", "spoken"], stand: ["stood"],
   strike: ["struck"], take: ["took", "taken"], tell: ["told"], think: ["thought"], throw: ["threw", "thrown"],

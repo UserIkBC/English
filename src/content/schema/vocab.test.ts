@@ -37,6 +37,7 @@ describe("termRegex", () => {
     expect(termRegex("fall through").test("The deal fell through.")).toBe(true);
     expect(termRegex("pay off").test("They paid off the mortgage.")).toBe(true);
     expect(termRegex("write off").test("The loan was written off.")).toBe(true);
+    expect(termRegex("have a lot on one's plate").test("She has a lot on her plate.")).toBe(true);
   });
 
   it("lets an article in a collocation stand for any determiner", () => {
