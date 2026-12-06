@@ -10,6 +10,7 @@ const base = {
   definition: "A statement of fact in a contract that, if untrue, gives a claim for damages.",
   examples: ["The seller gave a warranty that the accounts were accurate."],
   legalArea: "ma",
+  topics: ["law"],
   spanishLaw: "Manifestaciones y garantías (arts. 1484 y ss. CC como referencia).",
   misuse: { sentence: "I bought a warranty of bread at the shop.", why: "A warranty is a contractual promise, not a quantity of something." },
 };

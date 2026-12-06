@@ -14,7 +14,11 @@
     "misuse": {
       "sentence": "I reached an agreement on the top shelf with a ladder.",
       "why": "Reach an agreement means agree; to get something from a shelf you \"reach for\" it."
-    }
+    },
+    "topics": [
+      "work-business",
+      "communication"
+    ]
   },
   {
     "id": "v-col-raise-an-objection",
@@ -30,7 +34,11 @@
     "misuse": {
       "sentence": "He raised an objection above his head to show the crowd.",
       "why": "Raise an objection is something you say; to lift an object you \"hold it up\"."
-    }
+    },
+    "topics": [
+      "communication",
+      "law"
+    ]
   },
   {
     "id": "v-col-meet-a-deadline",
@@ -47,7 +55,10 @@
     "misuse": {
       "sentence": "I'll meet a deadline with my friends for dinner at nine.",
       "why": "A deadline is a time limit you meet by finishing work; you \"arrange to meet\" friends."
-    }
+    },
+    "topics": [
+      "work-business"
+    ]
   },
   {
     "id": "v-col-miss-a-deadline",
@@ -63,7 +74,10 @@
     "misuse": {
       "sentence": "I miss a deadline so much since I retired.",
       "why": "In this collocation \"miss\" means fail to meet, not feel sad about."
-    }
+    },
+    "topics": [
+      "work-business"
+    ]
   },
   {
     "id": "v-col-bring-a-claim",
@@ -79,7 +93,10 @@
     "misuse": {
       "sentence": "I will bring a claim of coffee for the meeting.",
       "why": "Bring a claim means start legal action; for drinks, \"bring some coffee\"."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-col-file-a-lawsuit",
@@ -96,7 +113,10 @@
     "misuse": {
       "sentence": "He filed a lawsuit in the cabinet with the other papers.",
       "why": "File a lawsuit means start a case; storing papers is \"file away\"."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-col-settle-a-dispute",
@@ -112,7 +132,11 @@
     "misuse": {
       "sentence": "We settled a dispute in the new house last month.",
       "why": "You \"settle in\" a house; settle a dispute means resolve it."
-    }
+    },
+    "topics": [
+      "law",
+      "relationships"
+    ]
   },
   {
     "id": "v-col-waive-a-right",
@@ -128,7 +152,10 @@
     "misuse": {
       "sentence": "She waived a right hand at her friends to say hello.",
       "why": "Waive (give up) and wave (move your hand) sound alike but are different words."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-col-exercise-a-right",
@@ -144,7 +171,10 @@
     "misuse": {
       "sentence": "I exercise a right arm every morning at the gym.",
       "why": "Exercise a right means use it, not physical training."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-col-breach-a-contract",
@@ -160,7 +190,11 @@
     "misuse": {
       "sentence": "The client breached a contract into two pieces.",
       "why": "Breach means fail to comply, not tear."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-col-draft-a-contract",
@@ -176,7 +210,11 @@
     "misuse": {
       "sentence": "I'll draft a contract beer with my friends.",
       "why": "\"Draft beer\" is beer from a barrel; draft a contract means write it."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-col-grant-a-licence",
@@ -193,7 +231,11 @@
     "misuse": {
       "sentence": "He granted a licence for driving the car yesterday by passing his test.",
       "why": "You \"get\" or \"obtain\" a driving licence; authorities grant one."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-col-incur-costs",
@@ -209,7 +251,11 @@
     "misuse": {
       "sentence": "We incurred costs in the restaurant with friends.",
       "why": "Incur is formal and used for liabilities and expenses arising from an action."
-    }
+    },
+    "topics": [
+      "money",
+      "work-business"
+    ]
   },
   {
     "id": "v-col-bear-the-cost",
@@ -225,7 +271,10 @@
     "misuse": {
       "sentence": "I can't bear the cost of my sister's singing.",
       "why": "Bear the cost means pay it; for tolerating, use \"stand\" or \"bear\" alone."
-    }
+    },
+    "topics": [
+      "money"
+    ]
   },
   {
     "id": "v-col-lodge-a-complaint",
@@ -241,7 +290,11 @@
     "misuse": {
       "sentence": "We lodged a complaint in a hotel near the beach.",
       "why": "Lodge a complaint means submit it; to lodge in a hotel means stay there."
-    }
+    },
+    "topics": [
+      "law",
+      "communication"
+    ]
   },
   {
     "id": "v-col-pose-a-risk",
@@ -257,7 +310,11 @@
     "misuse": {
       "sentence": "The model posed a risk for the camera.",
       "why": "Pose a risk means create one; \"pose for\" a camera is a different use."
-    }
+    },
+    "topics": [
+      "work-business",
+      "health"
+    ]
   },
   {
     "id": "v-col-carry-weight",
@@ -273,7 +330,10 @@
     "misuse": {
       "sentence": "He carries weight at the gym every day.",
       "why": "Carry weight is figurative here: being influential."
-    }
+    },
+    "topics": [
+      "communication"
+    ]
   },
   {
     "id": "v-col-draw-a-distinction",
@@ -289,7 +349,10 @@
     "misuse": {
       "sentence": "The artist drew a distinction on the wall.",
       "why": "Draw a distinction is figurative; it has nothing to do with drawing pictures."
-    }
+    },
+    "topics": [
+      "communication"
+    ]
   },
   {
     "id": "v-col-strike-a-balance",
@@ -305,7 +368,11 @@
     "misuse": {
       "sentence": "The boxer struck a balance in the ring.",
       "why": "Strike a balance means find an equilibrium, not hit something."
-    }
+    },
+    "topics": [
+      "work-business",
+      "society-politics"
+    ]
   },
   {
     "id": "v-col-take-legal-action",
@@ -321,7 +388,10 @@
     "misuse": {
       "sentence": "I took legal action and went to a dance class.",
       "why": "Take legal action means sue, not take part in an activity."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-col-seek-legal-advice",
@@ -338,7 +408,10 @@
     "misuse": {
       "sentence": "He seeks legal advice in the kitchen cupboards.",
       "why": "Seek means look for; but legal advice is obtained from a lawyer, not found in a place."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-col-give-evidence",
@@ -354,7 +427,10 @@
     "misuse": {
       "sentence": "The police gave evidence of the stolen car to its owner.",
       "why": "Give evidence in court means testify; returning property is \"return\"."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-col-hand-down-a-judgment",
@@ -370,7 +446,10 @@
     "misuse": {
       "sentence": "The family hands down a judgment of furniture to the children.",
       "why": "Families \"hand down\" heirlooms; courts hand down judgments."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-col-lift-a-ban",
@@ -386,7 +465,11 @@
     "misuse": {
       "sentence": "He lifted a ban of boxes into the van.",
       "why": "\"Lift a ban\" means end a prohibition; it is not about carrying things."
-    }
+    },
+    "topics": [
+      "society-politics",
+      "law"
+    ]
   },
   {
     "id": "v-col-impose-a-fine",
@@ -402,7 +485,11 @@
     "misuse": {
       "sentence": "The chef imposed a fine sauce on the pasta.",
       "why": "Impose a fine is a penalty; a good sauce is \"fine\" in a different sense."
-    }
+    },
+    "topics": [
+      "law",
+      "money"
+    ]
   },
   {
     "id": "v-col-launch-an-investigation",
@@ -418,7 +505,11 @@
     "misuse": {
       "sentence": "NASA launched an investigation into space on a rocket.",
       "why": "You launch a rocket; launch an investigation means start one."
-    }
+    },
+    "topics": [
+      "law",
+      "society-politics"
+    ]
   },
   {
     "id": "v-col-conduct-a-review",
@@ -434,7 +525,10 @@
     "misuse": {
       "sentence": "The orchestra conducted a review of Mozart.",
       "why": "Conduct a review means carry it out; conductors conduct music."
-    }
+    },
+    "topics": [
+      "work-business"
+    ]
   },
   {
     "id": "v-col-make-a-submission",
@@ -450,7 +544,11 @@
     "misuse": {
       "sentence": "The wrestler made a submission and lost the fight.",
       "why": "In litigation a submission is an argument; in wrestling it means giving up."
-    }
+    },
+    "topics": [
+      "law",
+      "communication"
+    ]
   },
   {
     "id": "v-col-put-forward-a-proposal",
@@ -466,7 +564,11 @@
     "misuse": {
       "sentence": "Please put forward a proposal of the clock by one hour.",
       "why": "Clocks are \"put forward\"; a proposal is \"put forward\" to people."
-    }
+    },
+    "topics": [
+      "work-business",
+      "communication"
+    ]
   },
   {
     "id": "v-col-voice-concerns",
@@ -482,7 +584,10 @@
     "misuse": {
       "sentence": "The singer voiced concerns in a beautiful song.",
       "why": "Voice concerns means express worries."
-    }
+    },
+    "topics": [
+      "communication"
+    ]
   },
   {
     "id": "v-col-address-an-issue",
@@ -498,7 +603,11 @@
     "misuse": {
       "sentence": "I addressed an issue of the magazine to my friend.",
       "why": "You \"send\" a magazine; address an issue means deal with it."
-    }
+    },
+    "topics": [
+      "work-business",
+      "communication"
+    ]
   },
   {
     "id": "v-col-gain-access",
@@ -514,7 +623,11 @@
     "misuse": {
       "sentence": "I gained access weight during the holidays.",
       "why": "You \"gain weight\"; gain access means get into something."
-    }
+    },
+    "topics": [
+      "technology",
+      "travel-daily-life"
+    ]
   },
   {
     "id": "v-col-run-a-risk",
@@ -530,7 +643,11 @@
     "misuse": {
       "sentence": "I run a risk in the park every morning.",
       "why": "Run a risk is not about running exercise."
-    }
+    },
+    "topics": [
+      "work-business",
+      "health"
+    ]
   },
   {
     "id": "v-col-pay-attention",
@@ -547,7 +664,10 @@
     "misuse": {
       "sentence": "I paid attention of fifty euros at the shop.",
       "why": "Pay attention means concentrate; it is not a payment of money."
-    }
+    },
+    "topics": [
+      "communication"
+    ]
   },
   {
     "id": "v-col-make-an-effort",
@@ -564,7 +684,10 @@
     "misuse": {
       "sentence": "I make an effort of coffee for everyone every morning.",
       "why": "You \"make coffee\"; make an effort means try hard."
-    }
+    },
+    "topics": [
+      "emotions-character"
+    ]
   },
   {
     "id": "v-col-take-a-decision",
@@ -581,7 +704,10 @@
     "misuse": {
       "sentence": "We took a decision of the menu.",
       "why": "You \"choose\" from a menu; take a decision about a matter."
-    }
+    },
+    "topics": [
+      "work-business"
+    ]
   },
   {
     "id": "v-col-fulfil-an-obligation",
@@ -598,7 +724,10 @@
     "misuse": {
       "sentence": "I fulfil an obligation glass with water.",
       "why": "You \"fill\" a glass; fulfil means satisfy a duty."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-col-honour-a-commitment",
@@ -615,7 +744,11 @@
     "misuse": {
       "sentence": "They honour a commitment party every year.",
       "why": "A party is \"held\" or \"celebrated\"; honour a commitment means keep it."
-    }
+    },
+    "topics": [
+      "work-business",
+      "relationships"
+    ]
   },
   {
     "id": "v-col-serve-a-notice",
@@ -631,7 +764,10 @@
     "misuse": {
       "sentence": "The waiter served a notice of soup to our table.",
       "why": "A waiter serves food; serve a notice is formal delivery of a document."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-col-call-a-meeting",
@@ -647,7 +783,10 @@
     "misuse": {
       "sentence": "I called a meeting on the phone to say I'm late.",
       "why": "Call a meeting means convene it, not telephone it."
-    }
+    },
+    "topics": [
+      "work-business"
+    ]
   },
   {
     "id": "v-col-chair-a-meeting",
@@ -663,7 +802,10 @@
     "misuse": {
       "sentence": "I chaired a meeting by bringing extra chairs.",
       "why": "Chair a meeting means lead it, not provide furniture."
-    }
+    },
+    "topics": [
+      "work-business"
+    ]
   },
   {
     "id": "v-col-table-a-motion",
@@ -679,7 +821,11 @@
     "misuse": {
       "sentence": "The waiter tabled a motion with the salt.",
       "why": "Table a motion is formal procedure; in US English \"table\" means postpone."
-    }
+    },
+    "topics": [
+      "society-politics",
+      "work-business"
+    ]
   },
   {
     "id": "v-col-pass-a-resolution",
@@ -695,7 +841,11 @@
     "misuse": {
       "sentence": "Please pass a resolution of bread to the left.",
       "why": "You \"pass the bread\"; pass a resolution means approve it."
-    }
+    },
+    "topics": [
+      "work-business",
+      "society-politics"
+    ]
   },
   {
     "id": "v-col-cast-doubt-on",
@@ -711,7 +861,10 @@
     "misuse": {
       "sentence": "The fisherman cast doubt on the river.",
       "why": "Fishermen cast a line; cast doubt is figurative."
-    }
+    },
+    "topics": [
+      "communication"
+    ]
   },
   {
     "id": "v-col-come-into-force",
@@ -727,7 +880,11 @@
     "misuse": {
       "sentence": "The police come into force into the building.",
       "why": "Police \"force their way in\"; laws come into force."
-    }
+    },
+    "topics": [
+      "law",
+      "society-politics"
+    ]
   },
   {
     "id": "v-col-fall-due",
@@ -743,7 +900,10 @@
     "misuse": {
       "sentence": "The apple will fall due on the ground soon.",
       "why": "Fall due is about payments becoming payable."
-    }
+    },
+    "topics": [
+      "money"
+    ]
   },
   {
     "id": "v-col-give-rise-to",
@@ -759,7 +919,10 @@
     "misuse": {
       "sentence": "The sun gives rise to the morning.",
       "why": "The sun \"rises\"; give rise to means cause."
-    }
+    },
+    "topics": [
+      "communication"
+    ]
   },
   {
     "id": "v-col-take-effect",
@@ -775,7 +938,10 @@
     "misuse": {
       "sentence": "Please take effect of the rules before you start.",
       "why": "For \"tener en cuenta\" use \"take note of\" or \"take into account\"."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-col-bear-in-mind",
@@ -791,7 +957,10 @@
     "misuse": {
       "sentence": "I bear in mind a heavy bag on my head.",
       "why": "Bear in mind is figurative: remember."
-    }
+    },
+    "topics": [
+      "communication"
+    ]
   },
   {
     "id": "v-col-shed-light-on",
@@ -807,6 +976,9 @@
     "misuse": {
       "sentence": "The witness shed light on the dark room by opening the curtains.",
       "why": "Shed light on means make a matter clearer; to brighten a room you \"let light in\"."
-    }
+    },
+    "topics": [
+      "communication"
+    ]
   }
 ]

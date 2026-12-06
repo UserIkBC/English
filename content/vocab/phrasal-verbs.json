@@ -13,7 +13,11 @@
     "misuse": {
       "sentence": "The children draw up pictures of animals at school.",
       "why": "Draw up is used for formal documents; for pictures you simply \"draw\"."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-pv-carry-out",
@@ -29,7 +33,11 @@
     "misuse": {
       "sentence": "Please carry out the rubbish before you leave.",
       "why": "Carry out means perform a task; for rubbish you \"take out\" the bin."
-    }
+    },
+    "topics": [
+      "work-business",
+      "technology"
+    ]
   },
   {
     "id": "v-pv-put-off",
@@ -45,7 +53,11 @@
     "misuse": {
       "sentence": "Please put off the lights when you leave.",
       "why": "Put off means postpone or discourage; for lights you \"switch off\" or \"turn off\"."
-    }
+    },
+    "topics": [
+      "work-business",
+      "travel-daily-life"
+    ]
   },
   {
     "id": "v-pv-call-off",
@@ -61,7 +73,11 @@
     "misuse": {
       "sentence": "I called off my friend to say happy birthday.",
       "why": "Call off means cancel; to phone someone you just \"call\" them."
-    }
+    },
+    "topics": [
+      "work-business",
+      "relationships"
+    ]
   },
   {
     "id": "v-pv-back-out",
@@ -77,7 +93,11 @@
     "misuse": {
       "sentence": "I backed out the car from the garage this morning.",
       "why": "In this sense, back out means withdraw from a commitment; for a car, \"reverse out\" is clearer."
-    }
+    },
+    "topics": [
+      "work-business",
+      "relationships"
+    ]
   },
   {
     "id": "v-pv-set-up",
@@ -93,7 +113,11 @@
     "misuse": {
       "sentence": "The meeting set up at nine o'clock.",
       "why": "Set up needs an agent who establishes something; a meeting \"starts\" or is \"set for\" nine."
-    }
+    },
+    "topics": [
+      "work-business",
+      "technology"
+    ]
   },
   {
     "id": "v-pv-wind-up",
@@ -110,7 +134,11 @@
     "misuse": {
       "sentence": "The court wound up the case and sent everyone home.",
       "why": "Wind up a company means liquidate it; a court \"disposes of\" or \"concludes\" a case."
-    }
+    },
+    "topics": [
+      "work-business",
+      "law"
+    ]
   },
   {
     "id": "v-pv-take-over",
@@ -126,7 +154,11 @@
     "misuse": {
       "sentence": "I take over my homework every evening.",
       "why": "Take over means acquire control or responsibility; for homework you \"do\" or \"go over\" it."
-    }
+    },
+    "topics": [
+      "work-business",
+      "money"
+    ]
   },
   {
     "id": "v-pv-buy-out",
@@ -142,7 +174,11 @@
     "misuse": {
       "sentence": "I bought out all the bread in the bakery.",
       "why": "Buy out refers to acquiring a stake or interest; for goods you would say \"bought up\" or \"bought all\"."
-    }
+    },
+    "topics": [
+      "money",
+      "work-business"
+    ]
   },
   {
     "id": "v-pv-pull-out",
@@ -158,7 +194,11 @@
     "misuse": {
       "sentence": "The dentist pulled out my bad decision.",
       "why": "Pull out (of) means withdraw; you cannot physically remove a decision."
-    }
+    },
+    "topics": [
+      "work-business",
+      "society-politics"
+    ]
   },
   {
     "id": "v-pv-sign-off",
@@ -174,7 +214,10 @@
     "misuse": {
       "sentence": "He signed off the bus at the last stop.",
       "why": "Sign off means approve or end a message; you \"get off\" a bus."
-    }
+    },
+    "topics": [
+      "work-business"
+    ]
   },
   {
     "id": "v-pv-iron-out",
@@ -190,7 +233,10 @@
     "misuse": {
       "sentence": "Please iron out my shirt for the hearing.",
       "why": "Iron out is figurative here; for a shirt you just \"iron\" it."
-    }
+    },
+    "topics": [
+      "work-business"
+    ]
   },
   {
     "id": "v-pv-hammer-out",
@@ -206,7 +252,11 @@
     "misuse": {
       "sentence": "The builder hammered out the nail from the wall.",
       "why": "Hammer out is used for difficult agreements; a nail is \"pulled out\"."
-    }
+    },
+    "topics": [
+      "work-business",
+      "communication"
+    ]
   },
   {
     "id": "v-pv-spell-out",
@@ -222,7 +272,10 @@
     "misuse": {
       "sentence": "Can you spell out your surname for the form, please?",
       "why": "To say letters one by one you simply \"spell\"; spell out means explain in detail."
-    }
+    },
+    "topics": [
+      "communication"
+    ]
   },
   {
     "id": "v-pv-set-out",
@@ -238,7 +291,11 @@
     "misuse": {
       "sentence": "We set out the table for dinner at eight.",
       "why": "Set out (in writing) means present formally; for a table you \"set\" or \"lay\" it."
-    }
+    },
+    "topics": [
+      "communication",
+      "law"
+    ]
   },
   {
     "id": "v-pv-lay-down",
@@ -254,7 +311,10 @@
     "misuse": {
       "sentence": "The regulations lay down on the table after the meeting.",
       "why": "Lay down means establish rules; for objects lying somewhere use \"lie\" (\"lay\" is also the past of \"lie\")."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-pv-abide-by",
@@ -270,7 +330,10 @@
     "misuse": {
       "sentence": "I abide by the sea in a small house.",
       "why": "Abide by means comply with; to live somewhere you \"live by\" or \"live near\" the sea."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-pv-comply-with",
@@ -286,7 +349,10 @@
     "misuse": {
       "sentence": "I complied with my sister at the cinema.",
       "why": "Comply with is used with rules or requests, not with people you meet."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-pv-enter-into",
@@ -302,7 +368,11 @@
     "misuse": {
       "sentence": "We entered into the restaurant at eight.",
       "why": "Enter into is used for agreements; to go into a place you simply \"enter\" it."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-pv-opt-out",
@@ -318,7 +388,11 @@
     "misuse": {
       "sentence": "I opted out the window to see the parade.",
       "why": "Opt out (of) is a choice not to participate; to look outside you \"look out of\" the window."
-    }
+    },
+    "topics": [
+      "society-politics",
+      "technology"
+    ]
   },
   {
     "id": "v-pv-phase-out",
@@ -334,7 +408,11 @@
     "misuse": {
       "sentence": "The singer phased out the high notes beautifully.",
       "why": "Phase out means withdraw gradually, not \"fade\" in music."
-    }
+    },
+    "topics": [
+      "technology",
+      "society-politics"
+    ]
   },
   {
     "id": "v-pv-roll-out",
@@ -350,7 +428,11 @@
     "misuse": {
       "sentence": "I rolled out of the meeting because I was tired.",
       "why": "Roll out means launch; leaving a room is \"slip out\" or \"walk out\"."
-    }
+    },
+    "topics": [
+      "technology",
+      "work-business"
+    ]
   },
   {
     "id": "v-pv-step-down",
@@ -366,7 +448,11 @@
     "misuse": {
       "sentence": "Please step down the stairs carefully.",
       "why": "Step down from a post is figurative; with stairs you \"go down\" or \"walk down\"."
-    }
+    },
+    "topics": [
+      "work-business",
+      "society-politics"
+    ]
   },
   {
     "id": "v-pv-stand-in-for",
@@ -382,7 +468,10 @@
     "misuse": {
       "sentence": "The tree stood in for the rain all day.",
       "why": "Stand in for means replace temporarily, so the subject must be able to do a job."
-    }
+    },
+    "topics": [
+      "work-business"
+    ]
   },
   {
     "id": "v-pv-step-up",
@@ -398,7 +487,10 @@
     "misuse": {
       "sentence": "He stepped up his coffee with three sugars.",
       "why": "Step up means increase effort or activity, not add things to food."
-    }
+    },
+    "topics": [
+      "work-business"
+    ]
   },
   {
     "id": "v-pv-look-into",
@@ -414,7 +506,11 @@
     "misuse": {
       "sentence": "She looked into the mirror and saw the problem in the clause.",
       "why": "Literally looking into a mirror is fine, but the figurative sense means investigate a matter."
-    }
+    },
+    "topics": [
+      "work-business",
+      "law"
+    ]
   },
   {
     "id": "v-pv-go-over",
@@ -430,7 +526,10 @@
     "misuse": {
       "sentence": "The car went over my foot.",
       "why": "In this sense, go over means review; \"the car went over my foot\" uses a literal sense; prefer \"ran over\"."
-    }
+    },
+    "topics": [
+      "work-business"
+    ]
   },
   {
     "id": "v-pv-follow-up",
@@ -446,7 +545,11 @@
     "misuse": {
       "sentence": "The dog followed up the man down the road.",
       "why": "For physical pursuit you \"follow\" someone; follow up means take further action."
-    }
+    },
+    "topics": [
+      "work-business",
+      "communication"
+    ]
   },
   {
     "id": "v-pv-point-out",
@@ -462,7 +565,10 @@
     "misuse": {
       "sentence": "He pointed out the window at the birds.",
       "why": "To indicate a direction, \"point out of the window\" or \"point at\"; point out a fact means draw attention to it."
-    }
+    },
+    "topics": [
+      "communication"
+    ]
   },
   {
     "id": "v-pv-bring-up",
@@ -478,7 +584,10 @@
     "misuse": {
       "sentence": "The waiter brings up the soup to the table.",
       "why": "Bring up means raise a topic or a child; a waiter \"brings\" or \"serves\" the soup."
-    }
+    },
+    "topics": [
+      "communication"
+    ]
   },
   {
     "id": "v-pv-come-up-with",
@@ -494,7 +603,11 @@
     "misuse": {
       "sentence": "He comes up with his friends to the office.",
       "why": "Come up with means produce an idea; for arriving with people say \"come up together\"."
-    }
+    },
+    "topics": [
+      "work-business",
+      "technology"
+    ]
   },
   {
     "id": "v-pv-turn-down",
@@ -510,7 +623,11 @@
     "misuse": {
       "sentence": "Please turn down the paper on the table.",
       "why": "Turn down means refuse, or reduce volume; for paper you \"turn over\" or \"fold\"."
-    }
+    },
+    "topics": [
+      "work-business",
+      "relationships"
+    ]
   },
   {
     "id": "v-pv-talk-down",
@@ -526,7 +643,11 @@
     "misuse": {
       "sentence": "She talked down the stairs on her phone.",
       "why": "Talk down is about persuading or patronising, not walking downstairs while talking."
-    }
+    },
+    "topics": [
+      "money",
+      "communication"
+    ]
   },
   {
     "id": "v-pv-bargain-for",
@@ -542,7 +663,10 @@
     "misuse": {
       "sentence": "I bargained for a cheaper carpet at the market.",
       "why": "Bargain for (usually \"more than one bargained for\") means expect; haggling is \"bargain over\" or simply \"bargain\"."
-    }
+    },
+    "topics": [
+      "work-business"
+    ]
   },
   {
     "id": "v-pv-fall-through",
@@ -559,7 +683,11 @@
     "misuse": {
       "sentence": "The fall through the ice was dangerous.",
       "why": "Fall through is a verb meaning fail; the misuse is a literal fall."
-    }
+    },
+    "topics": [
+      "work-business",
+      "money"
+    ]
   },
   {
     "id": "v-pv-fall-back-on",
@@ -575,7 +703,11 @@
     "misuse": {
       "sentence": "I fall back on the sofa after work.",
       "why": "Fall back on means rely on as a reserve, not literally falling backwards."
-    }
+    },
+    "topics": [
+      "money",
+      "work-business"
+    ]
   },
   {
     "id": "v-pv-run-into",
@@ -591,7 +723,11 @@
     "misuse": {
       "sentence": "The deal runs into June.",
       "why": "For time, use \"run until\" or \"run to\"; run into means encounter."
-    }
+    },
+    "topics": [
+      "travel-daily-life",
+      "money"
+    ]
   },
   {
     "id": "v-pv-run-out-of",
@@ -607,7 +743,11 @@
     "misuse": {
       "sentence": "The witness ran out of the courtroom crying.",
       "why": "Run out of + resource means exhaust it; run out of a place is literal."
-    }
+    },
+    "topics": [
+      "travel-daily-life",
+      "money"
+    ]
   },
   {
     "id": "v-pv-deal-with",
@@ -623,7 +763,10 @@
     "misuse": {
       "sentence": "The deal with was very good for us.",
       "why": "Deal with is a verb; the noun is simply \"deal\"."
-    }
+    },
+    "topics": [
+      "work-business"
+    ]
   },
   {
     "id": "v-pv-account-for",
@@ -639,7 +782,11 @@
     "misuse": {
       "sentence": "He accounts for the company's accountant.",
       "why": "Account for means explain or represent a share; it is not about being an accountant."
-    }
+    },
+    "topics": [
+      "money",
+      "communication"
+    ]
   },
   {
     "id": "v-pv-make-up-for",
@@ -655,7 +802,11 @@
     "misuse": {
       "sentence": "She made up for the party with lipstick and eyeliner.",
       "why": "Make up for means compensate; applying cosmetics is \"put on make-up\"."
-    }
+    },
+    "topics": [
+      "relationships",
+      "emotions-character"
+    ]
   },
   {
     "id": "v-pv-cut-back-on",
@@ -671,7 +822,11 @@
     "misuse": {
       "sentence": "The barber cut back on my hair too much.",
       "why": "Cut back on refers to reducing consumption or spending, not literal cutting."
-    }
+    },
+    "topics": [
+      "money",
+      "health"
+    ]
   },
   {
     "id": "v-pv-write-off",
@@ -687,7 +842,10 @@
     "misuse": {
       "sentence": "He writes off emails very quickly.",
       "why": "Write off means cancel a debt or value; to answer emails is \"write back\" or \"dash off\"."
-    }
+    },
+    "topics": [
+      "money"
+    ]
   },
   {
     "id": "v-pv-pay-off",
@@ -703,7 +861,10 @@
     "misuse": {
       "sentence": "I paid off the waiter with a large tip.",
       "why": "Pay off a person suggests a bribe; tipping is \"tip\" or \"leave a tip\"."
-    }
+    },
+    "topics": [
+      "money"
+    ]
   },
   {
     "id": "v-pv-pay-back",
@@ -719,7 +880,11 @@
     "misuse": {
       "sentence": "He paid back the favour by insulting me.",
       "why": "Pay back money is neutral; pay someone back for a harm means take revenge, so the misuse is confusing."
-    }
+    },
+    "topics": [
+      "money",
+      "relationships"
+    ]
   },
   {
     "id": "v-pv-set-aside",
@@ -735,7 +900,11 @@
     "misuse": {
       "sentence": "The judge set aside his coffee and listened.",
       "why": "Set aside a judgment means annul it; for a cup you \"put aside\" or \"put down\"."
-    }
+    },
+    "topics": [
+      "money",
+      "law"
+    ]
   },
   {
     "id": "v-pv-strike-out",
@@ -751,7 +920,10 @@
     "misuse": {
       "sentence": "The workers strike out for higher wages.",
       "why": "Workers \"go on strike\"; strike out a claim means dismiss it."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-pv-throw-out",
@@ -767,7 +939,11 @@
     "misuse": {
       "sentence": "We throw out a party every Friday.",
       "why": "You \"throw a party\"; throw out means reject or discard."
-    }
+    },
+    "topics": [
+      "law",
+      "travel-daily-life"
+    ]
   },
   {
     "id": "v-pv-hand-down",
@@ -783,7 +959,10 @@
     "misuse": {
       "sentence": "The judge handed down the stairs after court.",
       "why": "Hand down applies to judgments or inheritances; you cannot \"hand down\" stairs."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-pv-hand-over",
@@ -799,7 +978,11 @@
     "misuse": {
       "sentence": "She handed over her best wishes on his birthday.",
       "why": "You \"send\" or \"give\" best wishes; hand over is for physical items or control."
-    }
+    },
+    "topics": [
+      "work-business",
+      "law"
+    ]
   },
   {
     "id": "v-pv-weigh-up",
@@ -815,7 +998,10 @@
     "misuse": {
       "sentence": "The shop assistant weighed up the apples.",
       "why": "For mass, you \"weigh\" apples; weigh up means evaluate options."
-    }
+    },
+    "topics": [
+      "work-business"
+    ]
   },
   {
     "id": "v-pv-rule-out",
@@ -831,7 +1017,11 @@
     "misuse": {
       "sentence": "The teacher ruled out lines in the notebook.",
       "why": "Drawing lines is \"rule\" a page; rule out means exclude a possibility."
-    }
+    },
+    "topics": [
+      "work-business",
+      "health"
+    ]
   },
   {
     "id": "v-pv-factor-in",
@@ -847,7 +1037,11 @@
     "misuse": {
       "sentence": "She factored in the factory every morning.",
       "why": "Factor in means include in a calculation, not \"work in\" a factory."
-    }
+    },
+    "topics": [
+      "money",
+      "work-business"
+    ]
   },
   {
     "id": "v-pv-bear-out",
@@ -863,7 +1057,11 @@
     "misuse": {
       "sentence": "The bear out of the zoo scared the children.",
       "why": "Bear out is a verb meaning confirm; here \"bear\" was used as the animal."
-    }
+    },
+    "topics": [
+      "communication",
+      "law"
+    ]
   },
   {
     "id": "v-pv-lay-off",
@@ -879,7 +1077,10 @@
     "misuse": {
       "sentence": "Lay off the cake, please; it's for the client.",
       "why": "Informally \"lay off\" can mean stop using, but the main business sense is dismissing staff; use \"leave the cake\" for clarity."
-    }
+    },
+    "topics": [
+      "work-business"
+    ]
   },
   {
     "id": "v-pv-take-on",
@@ -895,7 +1096,10 @@
     "misuse": {
       "sentence": "I take on my coat when it's cold.",
       "why": "For clothes you \"put on\" a coat; take on means hire or accept."
-    }
+    },
+    "topics": [
+      "work-business"
+    ]
   },
   {
     "id": "v-pv-draw-on",
@@ -911,7 +1115,10 @@
     "misuse": {
       "sentence": "He draws on the wall with crayons.",
       "why": "Draw on figuratively means use as a source; drawing pictures on a wall is literal."
-    }
+    },
+    "topics": [
+      "work-business"
+    ]
   },
   {
     "id": "v-pv-build-on",
@@ -927,7 +1134,10 @@
     "misuse": {
       "sentence": "They build on the hotel near the beach.",
       "why": "Build on means develop from a base; they \"build a hotel\" near the beach."
-    }
+    },
+    "topics": [
+      "work-business"
+    ]
   },
   {
     "id": "v-pv-boil-down-to",
@@ -943,7 +1153,10 @@
     "misuse": {
       "sentence": "She boils down to the kitchen for pasta.",
       "why": "Boil down to means amount essentially to; going to the kitchen is \"go down\"."
-    }
+    },
+    "topics": [
+      "communication"
+    ]
   },
   {
     "id": "v-pv-narrow-down",
@@ -959,7 +1172,11 @@
     "misuse": {
       "sentence": "The road narrows down after the bridge.",
       "why": "For a road, simply \"narrows\"; narrow down means reduce options."
-    }
+    },
+    "topics": [
+      "work-business",
+      "technology"
+    ]
   },
   {
     "id": "v-pv-sort-out",
@@ -975,7 +1192,11 @@
     "misuse": {
       "sentence": "She sorted out of the room in anger.",
       "why": "Sort out is transitive (sort something out); leaving angrily is \"stormed out\"."
-    }
+    },
+    "topics": [
+      "travel-daily-life",
+      "work-business"
+    ]
   },
   {
     "id": "v-pv-get-round",
@@ -992,7 +1213,11 @@
     "misuse": {
       "sentence": "The earth gets round the sun once a year.",
       "why": "The earth \"goes round\" or \"orbits\" the sun; get round means circumvent a rule."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-pv-get-across",
@@ -1008,7 +1233,10 @@
     "misuse": {
       "sentence": "We got across the street at the lights.",
       "why": "Crossing a street is literal; get across an idea means communicate it."
-    }
+    },
+    "topics": [
+      "communication"
+    ]
   },
   {
     "id": "v-pv-brush-up-on",
@@ -1024,7 +1252,11 @@
     "misuse": {
       "sentence": "She brushed up on her teeth before bed.",
       "why": "Brush up on refers to skills; you \"brush your teeth\"."
-    }
+    },
+    "topics": [
+      "work-business",
+      "travel-daily-life"
+    ]
   },
   {
     "id": "v-pv-catch-up-on",
@@ -1040,7 +1272,11 @@
     "misuse": {
       "sentence": "The police caught up on the thief.",
       "why": "The police \"caught up with\" the thief; catch up on refers to work or news."
-    }
+    },
+    "topics": [
+      "work-business",
+      "travel-daily-life"
+    ]
   },
   {
     "id": "v-pv-keep-up-with",
@@ -1056,7 +1292,11 @@
     "misuse": {
       "sentence": "I keep up with my keys in a drawer.",
       "why": "You \"keep\" keys somewhere; keep up with means stay level or informed."
-    }
+    },
+    "topics": [
+      "technology",
+      "work-business"
+    ]
   },
   {
     "id": "v-pv-live-up-to",
@@ -1072,7 +1312,10 @@
     "misuse": {
       "sentence": "They live up to the fifth floor.",
       "why": "They \"live on\" the fifth floor; live up to means meet expectations."
-    }
+    },
+    "topics": [
+      "emotions-character"
+    ]
   },
   {
     "id": "v-pv-stem-from",
@@ -1088,7 +1331,10 @@
     "misuse": {
       "sentence": "The flower stems from the garden are lovely.",
       "why": "Stem from is a verb meaning originate; here \"stems\" are parts of plants."
-    }
+    },
+    "topics": [
+      "communication"
+    ]
   },
   {
     "id": "v-pv-lead-up-to",
@@ -1104,7 +1350,10 @@
     "misuse": {
       "sentence": "The waiter leads up to our table every night.",
       "why": "Lead up to refers to events preceding something; a waiter \"leads us to\" a table."
-    }
+    },
+    "topics": [
+      "communication"
+    ]
   },
   {
     "id": "v-pv-crack-down-on",
@@ -1120,7 +1369,11 @@
     "misuse": {
       "sentence": "She cracked down on the egg to make an omelette.",
       "why": "Crack down on means act firmly against something, not breaking an egg."
-    }
+    },
+    "topics": [
+      "society-politics",
+      "law"
+    ]
   },
   {
     "id": "v-pv-clamp-down-on",
@@ -1136,7 +1389,11 @@
     "misuse": {
       "sentence": "He clamped down on the table with a heavy tool.",
       "why": "Clamp down on is about stricter control, not physical fixing."
-    }
+    },
+    "topics": [
+      "society-politics",
+      "law"
+    ]
   },
   {
     "id": "v-pv-cash-in-on",
@@ -1152,7 +1409,10 @@
     "misuse": {
       "sentence": "I cashed in on my cheque at the bank.",
       "why": "You \"cash\" a cheque; cash in on means profit from a situation."
-    }
+    },
+    "topics": [
+      "money"
+    ]
   },
   {
     "id": "v-pv-fend-off",
@@ -1168,7 +1428,10 @@
     "misuse": {
       "sentence": "He fended off the fence with fresh paint.",
       "why": "Fend off means defend against; painting a fence is literal and unrelated."
-    }
+    },
+    "topics": [
+      "work-business"
+    ]
   },
   {
     "id": "v-pv-fight-off",
@@ -1184,7 +1447,11 @@
     "misuse": {
       "sentence": "The parties fight off on Monday in court.",
       "why": "Parties \"face off\" or \"go to court\"; fight off means repel."
-    }
+    },
+    "topics": [
+      "health",
+      "work-business"
+    ]
   },
   {
     "id": "v-pv-see-through",
@@ -1200,7 +1467,11 @@
     "misuse": {
       "sentence": "I see through the window that it's raining.",
       "why": "Seeing through glass is literal; see through a person means detect deceit."
-    }
+    },
+    "topics": [
+      "emotions-character",
+      "relationships"
+    ]
   },
   {
     "id": "v-pv-hold-up",
@@ -1216,7 +1487,11 @@
     "misuse": {
       "sentence": "Please hold up the bank with your hand to stop it falling.",
       "why": "\"Hold up a bank\" means rob it; for support say \"hold the shelf steady\"."
-    }
+    },
+    "topics": [
+      "travel-daily-life",
+      "work-business"
+    ]
   },
   {
     "id": "v-pv-hold-off",
@@ -1232,7 +1507,10 @@
     "misuse": {
       "sentence": "She held off the phone because she was busy.",
       "why": "You \"put down\" or \"don't answer\" a phone; hold off (on) means delay an action."
-    }
+    },
+    "topics": [
+      "work-business"
+    ]
   },
   {
     "id": "v-pv-mull-over",
@@ -1248,7 +1526,10 @@
     "misuse": {
       "sentence": "We mulled over some wine with spices.",
       "why": "Mulled wine is heated with spices; mull over means think about."
-    }
+    },
+    "topics": [
+      "emotions-character"
+    ]
   },
   {
     "id": "v-pv-gloss-over",
@@ -1264,7 +1545,10 @@
     "misuse": {
       "sentence": "He glossed over the floor with shiny varnish.",
       "why": "Gloss over is figurative here; varnishing a floor is literal."
-    }
+    },
+    "topics": [
+      "communication"
+    ]
   },
   {
     "id": "v-pv-shy-away-from",
@@ -1280,7 +1564,10 @@
     "misuse": {
       "sentence": "The deer shied away from my garden.",
       "why": "Animals can literally shy away; with people the figurative sense is avoiding a task."
-    }
+    },
+    "topics": [
+      "emotions-character"
+    ]
   },
   {
     "id": "v-pv-own-up-to",
@@ -1296,7 +1583,11 @@
     "misuse": {
       "sentence": "She owns up to three houses in Madrid.",
       "why": "To possess is just \"own\"; own up to means confess."
-    }
+    },
+    "topics": [
+      "emotions-character",
+      "relationships"
+    ]
   },
   {
     "id": "v-pv-play-down",
@@ -1312,7 +1603,10 @@
     "misuse": {
       "sentence": "The band played down the street during the festival.",
       "why": "Musicians \"play\" in the street; play down means minimise."
-    }
+    },
+    "topics": [
+      "communication"
+    ]
   },
   {
     "id": "v-pv-talk-into",
@@ -1328,7 +1622,11 @@
     "misuse": {
       "sentence": "I talked into the microphone for an hour.",
       "why": "Speaking into a microphone is literal; talk someone into something means persuade."
-    }
+    },
+    "topics": [
+      "communication",
+      "relationships"
+    ]
   },
   {
     "id": "v-pv-water-down",
@@ -1344,7 +1642,11 @@
     "misuse": {
       "sentence": "I watered down the plants in the garden.",
       "why": "You \"water\" plants; water down means weaken."
-    }
+    },
+    "topics": [
+      "society-politics",
+      "law"
+    ]
   },
   {
     "id": "v-pv-wrap-up",
@@ -1360,7 +1662,10 @@
     "misuse": {
       "sentence": "I wrapped up the meeting in gift paper.",
       "why": "Literal wrapping applies to objects; wrap up a meeting means conclude it."
-    }
+    },
+    "topics": [
+      "work-business"
+    ]
   },
   {
     "id": "v-pv-tie-up",
@@ -1376,7 +1681,11 @@
     "misuse": {
       "sentence": "She tied up the conversation with a joke.",
       "why": "You can \"round off\" a conversation; tie up money or details is the business use."
-    }
+    },
+    "topics": [
+      "money",
+      "work-business"
+    ]
   },
   {
     "id": "v-pv-break-down",
@@ -1392,7 +1701,11 @@
     "misuse": {
       "sentence": "He broke down the door to the meeting room.",
       "why": "\"Break down a door\" is possible but literal; the business senses are divide or fail."
-    }
+    },
+    "topics": [
+      "technology",
+      "health"
+    ]
   },
   {
     "id": "v-pv-level-with",
@@ -1408,7 +1721,11 @@
     "misuse": {
       "sentence": "The shelf is level with the window.",
       "why": "Level with as a verb means be honest; \"level with\" as an adjective phrase means at the same height."
-    }
+    },
+    "topics": [
+      "communication",
+      "relationships"
+    ]
   },
   {
     "id": "v-pv-butter-up",
@@ -1424,7 +1741,10 @@
     "misuse": {
       "sentence": "I buttered up the toast for breakfast.",
       "why": "You \"butter\" toast; butter up a person means flatter them."
-    }
+    },
+    "topics": [
+      "relationships"
+    ]
   },
   {
     "id": "v-pv-weed-out",
@@ -1440,7 +1760,10 @@
     "misuse": {
       "sentence": "She weeded out the garden all morning.",
       "why": "You \"weed\" a garden; weed out means eliminate unsuitable elements."
-    }
+    },
+    "topics": [
+      "work-business"
+    ]
   },
   {
     "id": "v-pv-kick-off",
@@ -1456,7 +1779,10 @@
     "misuse": {
       "sentence": "He kicked off his shoes under the desk.",
       "why": "Literally kicking off shoes is fine, but the figurative business sense means start."
-    }
+    },
+    "topics": [
+      "work-business"
+    ]
   },
   {
     "id": "v-pv-touch-on",
@@ -1472,7 +1798,10 @@
     "misuse": {
       "sentence": "Please don't touch on the screen.",
       "why": "You \"touch the screen\"; touch on means mention briefly."
-    }
+    },
+    "topics": [
+      "communication"
+    ]
   },
   {
     "id": "v-pv-take-into-account",
@@ -1488,7 +1817,10 @@
     "misuse": {
       "sentence": "I took into account my salary at the bank.",
       "why": "You \"pay into\" an account; take into account means consider."
-    }
+    },
+    "topics": [
+      "work-business"
+    ]
   },
   {
     "id": "v-pv-zero-in-on",
@@ -1504,6 +1836,10 @@
     "misuse": {
       "sentence": "The thermometer zeroed in on freezing point.",
       "why": "A thermometer \"drops to zero\"; zero in on means focus closely."
-    }
+    },
+    "topics": [
+      "work-business",
+      "technology"
+    ]
   }
 ]

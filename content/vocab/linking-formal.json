@@ -13,7 +13,11 @@
     "misuse": {
       "sentence": "Notwithstanding I was tired, I finished the report.",
       "why": "Notwithstanding is followed by a noun phrase, not a clause; use \"although\" before a clause."
-    }
+    },
+    "topics": [
+      "law",
+      "communication"
+    ]
   },
   {
     "id": "v-lnk-pursuant-to",
@@ -29,7 +33,10 @@
     "misuse": {
       "sentence": "I went to the cinema pursuant to my wishes.",
       "why": "Pursuant to is formal legal language for acting under a rule, not personal wishes."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-lnk-subject-to",
@@ -45,7 +52,10 @@
     "misuse": {
       "sentence": "The meeting is subject to boring.",
       "why": "Subject to is followed by a noun (approval, contract), not an adjective."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-lnk-in-accordance-with",
@@ -61,7 +71,10 @@
     "misuse": {
       "sentence": "I'm in accordance with you about the film.",
       "why": "To agree with a person, say \"I agree with you\"."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-lnk-provided-that",
@@ -78,7 +91,11 @@
     "misuse": {
       "sentence": "Provided that the documents arrive, the courier left.",
       "why": "Provided that introduces a condition, not a time or cause."
-    }
+    },
+    "topics": [
+      "law",
+      "communication"
+    ]
   },
   {
     "id": "v-lnk-insofar-as",
@@ -95,7 +112,10 @@
     "misuse": {
       "sentence": "Insofar as he arrived, we started the meeting.",
       "why": "Insofar as expresses extent, not time; use \"as soon as\"."
-    }
+    },
+    "topics": [
+      "communication"
+    ]
   },
   {
     "id": "v-lnk-whereas",
@@ -111,7 +131,10 @@
     "misuse": {
       "sentence": "Whereas I live in Madrid, I was born there.",
       "why": "Whereas marks a contrast; there is no contrast between living and being born in the same place."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-lnk-hereby",
@@ -127,7 +150,10 @@
     "misuse": {
       "sentence": "I hereby went to the shop yesterday.",
       "why": "Hereby is used with performative verbs in the present (assign, resign, declare), not to narrate events."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-lnk-herein",
@@ -143,7 +169,10 @@
     "misuse": {
       "sentence": "The keys are herein my bag.",
       "why": "Herein refers to a document; for physical location say \"in\"."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-lnk-thereby",
@@ -159,7 +188,10 @@
     "misuse": {
       "sentence": "I thereby woke up early and went running.",
       "why": "Thereby must link an action to its consequence."
-    }
+    },
+    "topics": [
+      "communication"
+    ]
   },
   {
     "id": "v-lnk-whereby",
@@ -175,7 +207,11 @@
     "misuse": {
       "sentence": "Whereby are you from?",
       "why": "Whereby is a relative adverb, not a question word; use \"Where\"."
-    }
+    },
+    "topics": [
+      "communication",
+      "law"
+    ]
   },
   {
     "id": "v-lnk-hence",
@@ -191,7 +227,10 @@
     "misuse": {
       "sentence": "Hence I'll come to your house tomorrow.",
       "why": "Hence introduces a consequence; for future plans use \"So\" or just state the plan."
-    }
+    },
+    "topics": [
+      "communication"
+    ]
   },
   {
     "id": "v-lnk-thus",
@@ -207,7 +246,10 @@
     "misuse": {
       "sentence": "I thus like football very much.",
       "why": "Thus introduces a logical result, not a simple statement of preference."
-    }
+    },
+    "topics": [
+      "communication"
+    ]
   },
   {
     "id": "v-lnk-moreover",
@@ -223,7 +265,10 @@
     "misuse": {
       "sentence": "I like coffee, moreover I don't like tea.",
       "why": "Moreover adds a point in the same direction; for contrast use \"but\" or \"however\"."
-    }
+    },
+    "topics": [
+      "communication"
+    ]
   },
   {
     "id": "v-lnk-nonetheless",
@@ -239,7 +284,10 @@
     "misuse": {
       "sentence": "The case was strong and nonetheless they won.",
       "why": "Nonetheless needs a contrast; with no contrast use \"and so\"."
-    }
+    },
+    "topics": [
+      "communication"
+    ]
   },
   {
     "id": "v-lnk-albeit",
@@ -255,7 +303,10 @@
     "misuse": {
       "sentence": "Albeit it was raining, we walked.",
       "why": "Albeit is used before an adjective, adverb or phrase; use \"although\" before a clause."
-    }
+    },
+    "topics": [
+      "communication"
+    ]
   },
   {
     "id": "v-lnk-in-the-event-that",
@@ -271,7 +322,11 @@
     "misuse": {
       "sentence": "In the event that, there was a lot of food.",
       "why": "In the event that introduces a condition clause, not a description of an event."
-    }
+    },
+    "topics": [
+      "law",
+      "communication"
+    ]
   },
   {
     "id": "v-lnk-prior-to",
@@ -287,7 +342,10 @@
     "misuse": {
       "sentence": "Prior to I arrived, they had left.",
       "why": "Prior to is followed by a noun or -ing form, not a clause; say \"before I arrived\"."
-    }
+    },
+    "topics": [
+      "communication"
+    ]
   },
   {
     "id": "v-lnk-in-respect-of",
@@ -303,7 +361,11 @@
     "misuse": {
       "sentence": "I stood up in respect of my teacher.",
       "why": "To show respect say \"out of respect for\"; in respect of means concerning."
-    }
+    },
+    "topics": [
+      "law",
+      "communication"
+    ]
   },
   {
     "id": "v-lnk-with-regard-to",
@@ -319,7 +381,10 @@
     "misuse": {
       "sentence": "With regard to I am tired, I will stay at home.",
       "why": "With regard to is followed by a noun, not a clause; for a reason use \"As\" or \"Because\"."
-    }
+    },
+    "topics": [
+      "communication"
+    ]
   },
   {
     "id": "v-lnk-by-virtue-of",
@@ -335,7 +400,10 @@
     "misuse": {
       "sentence": "She is kind by virtue of she is my friend.",
       "why": "By virtue of is followed by a noun or -ing form, not a clause."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-lnk-on-the-grounds-that",
@@ -351,7 +419,11 @@
     "misuse": {
       "sentence": "We played on the grounds that the stadium was open.",
       "why": "On the grounds that introduces a reason, especially a formal or legal one."
-    }
+    },
+    "topics": [
+      "law",
+      "communication"
+    ]
   },
   {
     "id": "v-lnk-inter-alia",
@@ -368,7 +440,10 @@
     "misuse": {
       "sentence": "Inter alia, she is my best friend.",
       "why": "Inter alia introduces items from a list, not an emphatic statement."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-lnk-mutatis-mutandis",
@@ -385,7 +460,10 @@
     "misuse": {
       "sentence": "I'm going to the gym, mutatis mutandis.",
       "why": "Mutatis mutandis applies one rule to a different situation with necessary adjustments."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-lnk-save-as",
@@ -401,7 +479,10 @@
     "misuse": {
       "sentence": "Save as the file before closing it.",
       "why": "In contracts \"save as\" means except as; to keep a computer file it's \"save the file as\"."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-lnk-without-limitation",
@@ -417,7 +498,10 @@
     "misuse": {
       "sentence": "I love chocolate without limitation.",
       "why": "In legal writing it signals a non-exhaustive list, not unlimited quantity."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-lnk-in-lieu-of",
@@ -434,7 +518,11 @@
     "misuse": {
       "sentence": "We met in lieu of the cafe near the court.",
       "why": "In lieu of means instead of, not \"in the place\" as a location."
-    }
+    },
+    "topics": [
+      "law",
+      "money"
+    ]
   },
   {
     "id": "v-lnk-accordingly",
@@ -450,7 +538,10 @@
     "misuse": {
       "sentence": "Accordingly to the law, this is illegal.",
       "why": "The phrase is \"according to\"; \"accordingly\" means as a result."
-    }
+    },
+    "topics": [
+      "communication"
+    ]
   },
   {
     "id": "v-lnk-whilst",
@@ -466,7 +557,10 @@
     "misuse": {
       "sentence": "I whilst ate lunch at my desk.",
       "why": "Whilst is a conjunction placed at the start of a clause."
-    }
+    },
+    "topics": [
+      "communication"
+    ]
   },
   {
     "id": "v-lnk-as-opposed-to",
@@ -482,6 +576,9 @@
     "misuse": {
       "sentence": "As opposed to my opinion, I agree.",
       "why": "As opposed to contrasts two alternatives; it cannot introduce agreement."
-    }
+    },
+    "topics": [
+      "communication"
+    ]
   }
 ]

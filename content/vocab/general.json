@@ -13,7 +13,10 @@
     "misuse": {
       "sentence": "The weather is ambiguous today: it's very hot.",
       "why": "Ambiguous means open to more than one interpretation; hot weather is not ambiguous."
-    }
+    },
+    "topics": [
+      "communication"
+    ]
   },
   {
     "id": "v-gen-scrutiny",
@@ -29,7 +32,11 @@
     "misuse": {
       "sentence": "The scrutiny of the votes was on TV.",
       "why": "Counting votes is \"the count\"; scrutiny is close examination."
-    }
+    },
+    "topics": [
+      "society-politics",
+      "law"
+    ]
   },
   {
     "id": "v-gen-leverage",
@@ -45,7 +52,11 @@
     "misuse": {
       "sentence": "I used leverage to open the door with my key.",
       "why": "In business English leverage means bargaining power or debt."
-    }
+    },
+    "topics": [
+      "money",
+      "work-business"
+    ]
   },
   {
     "id": "v-gen-compelling",
@@ -61,7 +72,10 @@
     "misuse": {
       "sentence": "The compelling of the witness was illegal.",
       "why": "Compelling is an adjective here; the verb \"compel\" means force."
-    }
+    },
+    "topics": [
+      "communication"
+    ]
   },
   {
     "id": "v-gen-unprecedented",
@@ -77,7 +91,10 @@
     "misuse": {
       "sentence": "The unprecedented judge decided the case.",
       "why": "Unprecedented describes events or situations, not people."
-    }
+    },
+    "topics": [
+      "society-politics"
+    ]
   },
   {
     "id": "v-gen-tentative",
@@ -94,7 +111,10 @@
     "misuse": {
       "sentence": "I made a tentative to pass the exam.",
       "why": "Tentative is an adjective; an attempt is \"an attempt\"."
-    }
+    },
+    "topics": [
+      "communication"
+    ]
   },
   {
     "id": "v-gen-feasible",
@@ -110,7 +130,11 @@
     "misuse": {
       "sentence": "The cake was very feasible and delicious.",
       "why": "Feasible means possible to do, not tasty or easy to eat."
-    }
+    },
+    "topics": [
+      "work-business",
+      "technology"
+    ]
   },
   {
     "id": "v-gen-cumbersome",
@@ -126,7 +150,11 @@
     "misuse": {
       "sentence": "The cumbersome joke made everyone laugh.",
       "why": "Cumbersome means awkward or slow, not funny."
-    }
+    },
+    "topics": [
+      "work-business",
+      "technology"
+    ]
   },
   {
     "id": "v-gen-pivotal",
@@ -142,7 +170,10 @@
     "misuse": {
       "sentence": "The pivotal chair turns round easily.",
       "why": "A chair that rotates is a \"swivel chair\"; pivotal means crucial."
-    }
+    },
+    "topics": [
+      "work-business"
+    ]
   },
   {
     "id": "v-gen-contentious",
@@ -159,7 +190,10 @@
     "misuse": {
       "sentence": "I'm contentious with my new job; I love it.",
       "why": "Happy is \"content\"; contentious means controversial."
-    }
+    },
+    "topics": [
+      "society-politics"
+    ]
   },
   {
     "id": "v-gen-discrepancy",
@@ -175,7 +209,11 @@
     "misuse": {
       "sentence": "We had a discrepancy and stopped speaking to each other.",
       "why": "A disagreement between people is a \"disagreement\" or \"argument\"; discrepancy is about data."
-    }
+    },
+    "topics": [
+      "money",
+      "work-business"
+    ]
   },
   {
     "id": "v-gen-exacerbate",
@@ -191,7 +229,11 @@
     "misuse": {
       "sentence": "The good news exacerbated our happiness.",
       "why": "Exacerbate is used for bad things; for good things use \"increase\" or \"boost\"."
-    }
+    },
+    "topics": [
+      "society-politics",
+      "health"
+    ]
   },
   {
     "id": "v-gen-undermine",
@@ -207,7 +249,10 @@
     "misuse": {
       "sentence": "The miners undermine every day under the mountain.",
       "why": "Workers \"dig\" or \"mine\"; undermine is figurative weakening."
-    }
+    },
+    "topics": [
+      "society-politics"
+    ]
   },
   {
     "id": "v-gen-meticulous",
@@ -223,7 +268,11 @@
     "misuse": {
       "sentence": "The meticulous rain lasted all day.",
       "why": "Meticulous describes careful people or work, not weather."
-    }
+    },
+    "topics": [
+      "emotions-character",
+      "work-business"
+    ]
   },
   {
     "id": "v-gen-plausible",
@@ -240,7 +289,10 @@
     "misuse": {
       "sentence": "Your effort is plausible; well done.",
       "why": "To praise effort use \"commendable\"; plausible means believable."
-    }
+    },
+    "topics": [
+      "communication"
+    ]
   },
   {
     "id": "v-gen-substantiate",
@@ -256,7 +308,11 @@
     "misuse": {
       "sentence": "We substantiate the soup with more potatoes.",
       "why": "To make soup thicker you \"thicken\" it; substantiate means prove."
-    }
+    },
+    "topics": [
+      "law",
+      "communication"
+    ]
   },
   {
     "id": "v-gen-alleviate",
@@ -272,7 +328,11 @@
     "misuse": {
       "sentence": "Please alleviate the box; it's too heavy.",
       "why": "To reduce weight say \"make it lighter\"; alleviate refers to problems or pain."
-    }
+    },
+    "topics": [
+      "health",
+      "society-politics"
+    ]
   },
   {
     "id": "v-gen-inadvertently",
@@ -288,7 +348,10 @@
     "misuse": {
       "sentence": "She inadvertently planned the surprise party for weeks.",
       "why": "Planning for weeks is deliberate; inadvertently means by accident."
-    }
+    },
+    "topics": [
+      "communication"
+    ]
   },
   {
     "id": "v-gen-deter",
@@ -304,7 +367,11 @@
     "misuse": {
       "sentence": "The rain deterred and we went outside.",
       "why": "Deter needs an object (deter someone from something)."
-    }
+    },
+    "topics": [
+      "law",
+      "society-politics"
+    ]
   },
   {
     "id": "v-gen-adverse",
@@ -321,7 +388,10 @@
     "misuse": {
       "sentence": "I am adverse to spicy food.",
       "why": "To dislike something you are \"averse to\" it."
-    }
+    },
+    "topics": [
+      "health"
+    ]
   },
   {
     "id": "v-gen-viable",
@@ -337,7 +407,11 @@
     "misuse": {
       "sentence": "The bridge is viable for cars, so you can drive across.",
       "why": "Viable means capable of success, not passable by traffic."
-    }
+    },
+    "topics": [
+      "work-business",
+      "money"
+    ]
   },
   {
     "id": "v-gen-curtail",
@@ -353,7 +427,10 @@
     "misuse": {
       "sentence": "She curtailed the curtains in the living room.",
       "why": "Curtail means reduce; curtains are \"drawn\" or \"closed\"."
-    }
+    },
+    "topics": [
+      "society-politics"
+    ]
   },
   {
     "id": "v-gen-comprise",
@@ -369,7 +446,10 @@
     "misuse": {
       "sentence": "The board is comprised by seven directors.",
       "why": "Prefer \"comprises\" or \"is composed of\"; \"comprised by\" is wrong."
-    }
+    },
+    "topics": [
+      "work-business"
+    ]
   },
   {
     "id": "v-gen-warrant",
@@ -385,7 +465,10 @@
     "misuse": {
       "sentence": "I warrant you that I'll be there.",
       "why": "To promise something, say \"I assure you\" or \"I promise you\"."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-gen-nuance",
@@ -401,7 +484,10 @@
     "misuse": {
       "sentence": "The nuance of the clothes was dark blue.",
       "why": "For colour use \"shade\"; nuance refers to subtle differences in meaning."
-    }
+    },
+    "topics": [
+      "communication"
+    ]
   },
   {
     "id": "v-gen-rigorous",
@@ -417,7 +503,10 @@
     "misuse": {
       "sentence": "The rigorous winter made the roads icy.",
       "why": "For harsh weather use \"severe\" or \"harsh\"."
-    }
+    },
+    "topics": [
+      "work-business"
+    ]
   },
   {
     "id": "v-gen-underpin",
@@ -433,7 +522,10 @@
     "misuse": {
       "sentence": "I underpin my hair before the meeting.",
       "why": "For hair you \"pin up\" your hair; underpin is figurative support."
-    }
+    },
+    "topics": [
+      "work-business"
+    ]
   },
   {
     "id": "v-gen-overarching",
@@ -449,7 +541,10 @@
     "misuse": {
       "sentence": "The overarching bridge crosses the river.",
       "why": "Overarching is figurative (all-embracing); for bridges use \"arched\"."
-    }
+    },
+    "topics": [
+      "work-business"
+    ]
   },
   {
     "id": "v-gen-outweigh",
@@ -465,7 +560,10 @@
     "misuse": {
       "sentence": "My brother outweighs me in the gym because he's fat.",
       "why": "Outweigh is mostly used figuratively for advantages and disadvantages."
-    }
+    },
+    "topics": [
+      "work-business"
+    ]
   },
   {
     "id": "v-gen-foreseeable",
@@ -481,6 +579,9 @@
     "misuse": {
       "sentence": "The foreseeable glasses help me see clearly.",
       "why": "For sight use \"glasses\" or \"lenses\"; foreseeable means predictable."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   }
 ]

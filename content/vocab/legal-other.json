@@ -18,7 +18,11 @@
     "misuse": {
       "sentence": "The facility agreement says the gym is open until ten.",
       "why": "A facility agreement is a loan contract, not an agreement about building facilities."
-    }
+    },
+    "topics": [
+      "law",
+      "money"
+    ]
   },
   {
     "id": "v-legal-covenant",
@@ -40,7 +44,11 @@
     "misuse": {
       "sentence": "The nuns lived in a covenant on the hill.",
       "why": "A covenant is a binding promise; a religious community lives in a \"convent\"."
-    }
+    },
+    "topics": [
+      "law",
+      "money"
+    ]
   },
   {
     "id": "v-legal-event-of-default",
@@ -61,7 +69,11 @@
     "misuse": {
       "sentence": "The event of default was a party that nobody came to.",
       "why": "An event of default is a contractually defined trigger, not a failed social event."
-    }
+    },
+    "topics": [
+      "law",
+      "money"
+    ]
   },
   {
     "id": "v-legal-acceleration",
@@ -82,7 +94,11 @@
     "misuse": {
       "sentence": "The acceleration of the car took us to 100 km/h in seven seconds.",
       "why": "In finance, acceleration means early maturity of a debt, not speed."
-    }
+    },
+    "topics": [
+      "law",
+      "money"
+    ]
   },
   {
     "id": "v-legal-security-interest",
@@ -103,7 +119,11 @@
     "misuse": {
       "sentence": "I have a security interest in cybersecurity, so I read about hackers.",
       "why": "A security interest is a legal right over property, not a hobby."
-    }
+    },
+    "topics": [
+      "law",
+      "money"
+    ]
   },
   {
     "id": "v-legal-mortgage",
@@ -124,7 +144,11 @@
     "misuse": {
       "sentence": "I paid my mortgage to the landlord on the first of the month.",
       "why": "A mortgage secures a loan; payment to a landlord is \"rent\"."
-    }
+    },
+    "topics": [
+      "law",
+      "money"
+    ]
   },
   {
     "id": "v-legal-pledge",
@@ -145,7 +169,11 @@
     "misuse": {
       "sentence": "I made a pledge in the shop and bought new shoes.",
       "why": "A pledge is a security right or a solemn promise, not a purchase."
-    }
+    },
+    "topics": [
+      "law",
+      "money"
+    ]
   },
   {
     "id": "v-legal-syndicated-loan",
@@ -163,7 +191,11 @@
     "misuse": {
       "sentence": "The syndicated loan from my friend was twenty euros.",
       "why": "A syndicated loan is made by several lenders together, not a small personal loan."
-    }
+    },
+    "topics": [
+      "law",
+      "money"
+    ]
   },
   {
     "id": "v-legal-bond",
@@ -181,7 +213,11 @@
     "misuse": {
       "sentence": "We formed a strong bond with the bond during the holiday.",
       "why": "In finance a bond is a debt security; the other meaning is an emotional connection."
-    }
+    },
+    "topics": [
+      "law",
+      "money"
+    ]
   },
   {
     "id": "v-legal-interest-rate",
@@ -199,7 +235,11 @@
     "misuse": {
       "sentence": "She has a high interest rate in jazz music.",
       "why": "An interest rate is a financial percentage; a strong liking is a \"keen interest\"."
-    }
+    },
+    "topics": [
+      "law",
+      "money"
+    ]
   },
   {
     "id": "v-legal-guarantor",
@@ -220,7 +260,11 @@
     "misuse": {
       "sentence": "The guarantor of the TV is two years.",
       "why": "A guarantor is a person; the promise covering a product is a \"guarantee\" or \"warranty\"."
-    }
+    },
+    "topics": [
+      "law",
+      "money"
+    ]
   },
   {
     "id": "v-legal-claimant",
@@ -242,7 +286,10 @@
     "misuse": {
       "sentence": "The claimant at the airport collected his suitcase.",
       "why": "A claimant brings a legal claim; at the airport you would \"claim\" your baggage."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-legal-defendant",
@@ -264,7 +311,10 @@
     "misuse": {
       "sentence": "The defendant of the football team saved three goals.",
       "why": "A defendant is a party in a lawsuit; in football you would say \"defender\"."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-legal-statement-of-claim",
@@ -283,7 +333,10 @@
     "misuse": {
       "sentence": "My statement of claim at the hotel was that the room was too small.",
       "why": "A statement of claim is a formal pleading, not a complaint to a hotel."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-legal-pleadings",
@@ -301,7 +354,10 @@
     "misuse": {
       "sentence": "Her pleadings to stay out late did not convince her parents.",
       "why": "Pleadings are formal documents in litigation; desperate requests are \"pleas\"."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-legal-disclosure",
@@ -320,7 +376,10 @@
     "misuse": {
       "sentence": "The disclosure of the new shop was on Monday morning.",
       "why": "Disclosure is the revealing of information or documents; a new shop has an \"opening\"."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-legal-witness-statement",
@@ -338,7 +397,10 @@
     "misuse": {
       "sentence": "The witness statement of the wedding was in the newspaper.",
       "why": "A witness statement is evidence in proceedings, not a wedding announcement."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-legal-cross-examination",
@@ -356,7 +418,10 @@
     "misuse": {
       "sentence": "The teacher's cross-examination of the essay found three spelling mistakes.",
       "why": "Cross-examination is the questioning of a witness at trial, not checking a document."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-legal-injunction",
@@ -375,7 +440,10 @@
     "misuse": {
       "sentence": "The injunction of two roads caused a traffic jam.",
       "why": "An injunction is a court order; where roads meet is a \"junction\"."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-legal-appeal",
@@ -393,7 +461,10 @@
     "misuse": {
       "sentence": "The appeal of the city is its old cathedral.",
       "why": "In law, an appeal challenges a decision; \"appeal\" meaning attraction is a separate everyday sense."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-legal-judgment",
@@ -412,7 +483,10 @@
     "misuse": {
       "sentence": "In my judgment, the restaurant serves the best pizza.",
       "why": "Both meanings exist, but in legal English \"judgment\" usually means a court decision; spell it without an \"e\" in legal contexts."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-legal-costs",
@@ -430,7 +504,10 @@
     "misuse": {
       "sentence": "The costs of my holiday were higher than expected.",
       "why": "\"Costs\" in litigation is a technical term for recoverable legal fees, not general expenses."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-legal-settlement",
@@ -448,7 +525,10 @@
     "misuse": {
       "sentence": "The settlement of birds on the roof woke me up.",
       "why": "In law, a settlement ends a dispute; a group of homes is also a \"settlement\", but birds \"settle\" or \"land\"."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-legal-arbitration",
@@ -469,7 +549,10 @@
     "misuse": {
       "sentence": "Arbitration was used to decide who would wash the dishes.",
       "why": "Arbitration is a formal binding process, not an informal decision."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-legal-arbitral-award",
@@ -490,7 +573,10 @@
     "misuse": {
       "sentence": "She won an arbitral award for the best short story.",
       "why": "An arbitral award is a binding decision in arbitration, not a prize."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-legal-mediation",
@@ -509,7 +595,10 @@
     "misuse": {
       "sentence": "The mediation helped me relax before the exam.",
       "why": "Mediation is a dispute-resolution process; relaxation is \"meditation\"."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-legal-burden-of-proof",
@@ -527,7 +616,10 @@
     "misuse": {
       "sentence": "The burden of proof was too heavy for me to carry upstairs.",
       "why": "A burden of proof is a legal obligation, not a physical weight."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-legal-limitation-period",
@@ -545,7 +637,10 @@
     "misuse": {
       "sentence": "The limitation period at the library is three weeks.",
       "why": "A limitation period is a legal deadline for claims, not a borrowing period."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-legal-without-prejudice",
@@ -563,7 +658,10 @@
     "misuse": {
       "sentence": "I treat all my neighbours without prejudice.",
       "why": "In legal English, without prejudice is a protection for settlement talks, not a statement about fairness."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-legal-enforcement",
@@ -582,7 +680,10 @@
     "misuse": {
       "sentence": "The enforcement of the walls made the building safer.",
       "why": "Enforcement is about compelling compliance; making walls stronger is \"reinforcement\"."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-legal-jurisdiction",
@@ -600,7 +701,10 @@
     "misuse": {
       "sentence": "My jurisdiction for the weekend is cleaning the house.",
       "why": "Jurisdiction is a court's legal power or territory, not a personal task."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-legal-insolvency",
@@ -621,7 +725,11 @@
     "misuse": {
       "sentence": "The insolvency of the argument was obvious.",
       "why": "Insolvency is financial inability to pay debts, not a weak argument."
-    }
+    },
+    "topics": [
+      "law",
+      "money"
+    ]
   },
   {
     "id": "v-legal-bankruptcy",
@@ -643,7 +751,11 @@
     "misuse": {
       "sentence": "The bankruptcy of ideas meant the meeting ended early.",
       "why": "In law, bankruptcy is a formal insolvency procedure."
-    }
+    },
+    "topics": [
+      "law",
+      "money"
+    ]
   },
   {
     "id": "v-legal-administration",
@@ -664,7 +776,11 @@
     "misuse": {
       "sentence": "The administration of the school sent us a letter.",
       "why": "In insolvency, administration is a formal procedure; otherwise it means management."
-    }
+    },
+    "topics": [
+      "law",
+      "money"
+    ]
   },
   {
     "id": "v-legal-liquidation",
@@ -685,7 +801,11 @@
     "misuse": {
       "sentence": "The liquidation of the ice into water happened quickly.",
       "why": "Liquidation in law ends a company; turning ice into water is \"melting\"."
-    }
+    },
+    "topics": [
+      "law",
+      "money"
+    ]
   },
   {
     "id": "v-legal-creditor",
@@ -706,7 +826,11 @@
     "misuse": {
       "sentence": "The creditor of the film is shown at the end.",
       "why": "A creditor is owed money; the names at the end of a film are the \"credits\"."
-    }
+    },
+    "topics": [
+      "law",
+      "money"
+    ]
   },
   {
     "id": "v-legal-debtor",
@@ -727,7 +851,11 @@
     "misuse": {
       "sentence": "The debtor of the hospital treated my broken arm.",
       "why": "A debtor owes money; the medical professional is a \"doctor\"."
-    }
+    },
+    "topics": [
+      "law",
+      "money"
+    ]
   },
   {
     "id": "v-legal-wrongful-trading",
@@ -745,7 +873,11 @@
     "misuse": {
       "sentence": "The shop was accused of wrongful trading because it sold stale bread.",
       "why": "Wrongful trading is a specific insolvency-law liability for directors."
-    }
+    },
+    "topics": [
+      "law",
+      "money"
+    ]
   },
   {
     "id": "v-legal-restructuring-plan",
@@ -763,7 +895,11 @@
     "misuse": {
       "sentence": "My restructuring plan for the bedroom includes a new desk.",
       "why": "A restructuring plan is a formal debt arrangement, not a home makeover."
-    }
+    },
+    "topics": [
+      "law",
+      "money"
+    ]
   },
   {
     "id": "v-legal-cram-down",
@@ -784,7 +920,11 @@
     "misuse": {
       "sentence": "I did a cram-down of all my clothes into the suitcase.",
       "why": "Cram-down is a restructuring term, not about squeezing things together."
-    }
+    },
+    "topics": [
+      "law",
+      "money"
+    ]
   },
   {
     "id": "v-legal-moratorium",
@@ -803,7 +943,11 @@
     "misuse": {
       "sentence": "There was a moratorium in the hospital where the bodies were kept.",
       "why": "A moratorium is a legal suspension; the place for bodies is a \"mortuary\"."
-    }
+    },
+    "topics": [
+      "law",
+      "money"
+    ]
   },
   {
     "id": "v-legal-statute",
@@ -825,7 +969,10 @@
     "misuse": {
       "sentence": "The statute of the king stands in the main square.",
       "why": "A statute is a written law; a sculpture is a \"statue\"."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-legal-case-law",
@@ -846,7 +993,10 @@
     "misuse": {
       "sentence": "The case law of the suitcase says you can only take one bag.",
       "why": "Case law is law made by court decisions, not baggage rules."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-legal-precedent",
@@ -868,7 +1018,10 @@
     "misuse": {
       "sentence": "The precedent of the club gave a speech at the dinner.",
       "why": "A precedent is an earlier decision; the leader of a club is the \"president\"."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-legal-tort",
@@ -889,7 +1042,10 @@
     "misuse": {
       "sentence": "We ate a delicious chocolate tort for dessert.",
       "why": "A tort is a civil wrong; the cake is a \"torte\" or \"tart\"."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-legal-negligence",
@@ -910,7 +1066,10 @@
     "misuse": {
       "sentence": "His negligence with fashion means he always wears the same jumper.",
       "why": "Legal negligence requires a breach of a duty of care causing loss, not just a lack of interest."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-legal-liability",
@@ -928,7 +1087,10 @@
     "misuse": {
       "sentence": "My liability for chocolate is a real problem.",
       "why": "Liability is legal responsibility; a strong liking is a \"weakness\" or \"fondness\"."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-legal-power-of-attorney",
@@ -946,7 +1108,10 @@
     "misuse": {
       "sentence": "The power of attorney is the strongest lawyer in the firm.",
       "why": "A power of attorney is an authorising document, not a person."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-legal-affidavit",
@@ -964,7 +1129,10 @@
     "misuse": {
       "sentence": "I wrote an affidavit to my friend about the party.",
       "why": "An affidavit is a sworn legal statement, not a casual letter."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-legal-plea",
@@ -982,7 +1150,10 @@
     "misuse": {
       "sentence": "The plea for the trial is next Tuesday.",
       "why": "A plea is a defendant's answer or a request, not a date or place."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-legal-acquittal",
@@ -1000,7 +1171,10 @@
     "misuse": {
       "sentence": "The acquittal of my debts to the bank happened last year.",
       "why": "An acquittal is a finding of not guilty; clearing a debt is \"repayment\" or \"discharge\"."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-legal-sentencing",
@@ -1022,7 +1196,10 @@
     "misuse": {
       "sentence": "The sentencing of the book was beautiful.",
       "why": "Sentencing is about punishment; the structure of a text is its \"sentences\" or \"phrasing\"."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-legal-bona-fide",
@@ -1041,6 +1218,9 @@
     "misuse": {
       "sentence": "The bona fide of the restaurant is its pizza.",
       "why": "Bona fide is an adjective meaning genuine; it is not a noun meaning specialty."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   }
 ]

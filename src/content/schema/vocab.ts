@@ -114,7 +114,7 @@ export const vocabEntrySchema = z
     /** A hand-written sentence where the term is used wrongly, and why. */
     misuse: z.object({ sentence: str, why: str }),
     /** 1–3 topics; legal entries include "law". */
-    topics: z.array(z.enum(TOPICS)).min(1).max(3).optional(),
+    topics: z.array(z.enum(TOPICS)).min(1).max(3),
     /** word-formation only: the root given in capitals in the exercise ("decide" for "indecisive"). */
     root: str.optional(),
     /** word-formation only: other forms of the word family. */

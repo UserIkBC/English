@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { ALLOWED_DUPLICATE_TERMS, validateVocab } from "./validate";
 import { getVocab, getVocabEntry } from "./load";
+import { TOPICS } from "./schema/vocab";
 
 describe("vocabulary bank", () => {
   const report = validateVocab();
@@ -39,5 +40,15 @@ describe("vocabulary bank", () => {
   it("every confusable points to an existing entry", () => {
     const missing = all.flatMap((e) => (e.confusables ?? []).filter((c) => !getVocabEntry(c)).map((c) => `${e.id} -> ${c}`));
     expect(missing).toEqual([]);
+  });
+
+  it("every entry has 1-3 topics and legal entries include law", () => {
+    const bad = all.filter((e) => !e.topics || e.topics.length < 1 || e.topics.length > 3 || (e.category === "legal" && !e.topics.includes("law")));
+    expect(bad.map((e) => e.id)).toEqual([]);
+  });
+
+  it("every topic has at least 15 entries", () => {
+    const short = TOPICS.filter((t) => count((e) => (e.topics ?? []).includes(t)) < 15);
+    expect(short).toEqual([]);
   });
 });

@@ -17,7 +17,11 @@
     "misuse": {
       "sentence": "The shop's window display was an offer that bound it to sell to anyone.",
       "why": "Goods in a shop window are usually an invitation to treat, not an offer."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-acceptance",
@@ -37,7 +41,11 @@
     "misuse": {
       "sentence": "His acceptance of the offer added three new conditions.",
       "why": "An acceptance with new conditions is a counter-offer, not an acceptance."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-consideration",
@@ -58,7 +66,11 @@
     "misuse": {
       "sentence": "Thank you for your consideration of a contract with no price at all.",
       "why": "In contract law, consideration is the value exchanged, not thoughtfulness."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-deed",
@@ -79,7 +91,11 @@
     "misuse": {
       "sentence": "You need a deed to buy a coffee.",
       "why": "A deed is a formal instrument for important transactions, not an everyday receipt."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-misrepresentation",
@@ -99,7 +115,11 @@
     "misuse": {
       "sentence": "There was a misrepresentation in the printing, so the logo looked blurred.",
       "why": "Misrepresentation is a false statement that induces a contract, not a printing defect."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-duress",
@@ -119,7 +139,11 @@
     "misuse": {
       "sentence": "She signed the contract under duress because she was in a hurry.",
       "why": "Being in a hurry is not duress; duress requires illegitimate pressure such as threats."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-undue-influence",
@@ -139,7 +163,11 @@
     "misuse": {
       "sentence": "The undue influence of the weather made us cancel the picnic.",
       "why": "Undue influence is about abuse of a relationship of trust, not about bad weather."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-void",
@@ -159,7 +187,11 @@
     "misuse": {
       "sentence": "The contract was void, so the parties had to perform it.",
       "why": "A void contract has no effect; nobody has to perform it."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-voidable",
@@ -179,7 +211,11 @@
     "misuse": {
       "sentence": "The voidable contract never existed in law.",
       "why": "A voidable contract exists until it is set aside; one that never existed is void."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-rescission",
@@ -200,7 +236,11 @@
     "misuse": {
       "sentence": "After rescission, the parties continued to perform the contract.",
       "why": "Rescission undoes the contract; performance does not continue."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-termination",
@@ -220,7 +260,11 @@
     "misuse": {
       "sentence": "Termination of the contract means signing it for a second time.",
       "why": "Termination ends the contract; it does not renew it."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-breach",
@@ -240,7 +284,11 @@
     "misuse": {
       "sentence": "The breach of the contract was signed by both parties.",
       "why": "A breach is a failure to perform, not a document that gets signed."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-material-breach",
@@ -261,7 +309,11 @@
     "misuse": {
       "sentence": "Spilling coffee on the contract was a material breach.",
       "why": "A material breach is a serious failure to perform, not physical damage to the paper."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-repudiatory-breach",
@@ -281,7 +333,11 @@
     "misuse": {
       "sentence": "A repudiatory breach is a breach that the parties forget about.",
       "why": "A repudiatory breach goes to the root of the contract; it is not a forgotten one."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-anticipatory-breach",
@@ -301,7 +357,11 @@
     "misuse": {
       "sentence": "An anticipatory breach is a breach that everybody expected to happen.",
       "why": "It means refusing in advance to perform, not a predictable breach."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-privity-of-contract",
@@ -318,7 +378,11 @@
     "misuse": {
       "sentence": "Privity of contract means the contract must be kept private.",
       "why": "Privity of contract concerns who is bound, not confidentiality."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-assignment",
@@ -339,7 +403,11 @@
     "misuse": {
       "sentence": "By assignment, the company transferred all its duties to the buyer.",
       "why": "Assignment transfers rights; transferring obligations needs novation."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-novation",
@@ -360,7 +428,11 @@
     "misuse": {
       "sentence": "The novation was signed by only one party.",
       "why": "Novation needs the consent of all parties involved."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-set-off",
@@ -377,7 +449,11 @@
     "misuse": {
       "sentence": "The set-off was the moment the ship left the port.",
       "why": "Set-off is netting debts; the departure of a ship is “setting off”."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-lien",
@@ -394,7 +470,11 @@
     "misuse": {
       "sentence": "She had a lien on the sofa, so she lay down for a nap.",
       "why": "A lien is a security right, not leaning on something."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-guarantee",
@@ -414,7 +494,11 @@
     "misuse": {
       "sentence": "The guarantee meant the company was guaranteed to make a profit.",
       "why": "A guarantee secures someone else's obligation; it does not guarantee results."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-entire-agreement-clause",
@@ -434,7 +518,11 @@
     "misuse": {
       "sentence": "The entire agreement clause means the parties agree about everything in life.",
       "why": "It limits the contract to its written terms; it says nothing about general agreement."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-severability-clause",
@@ -454,7 +542,11 @@
     "misuse": {
       "sentence": "The severability clause allows either party to cut the contract in half.",
       "why": "It keeps the valid provisions alive; it does not split the contract physically."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-governing-law-clause",
@@ -474,7 +566,11 @@
     "misuse": {
       "sentence": "The governing law clause names the judge who will hear any case.",
       "why": "It chooses the applicable law; the forum is chosen by a jurisdiction clause."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-jurisdiction-clause",
@@ -494,7 +590,11 @@
     "misuse": {
       "sentence": "The jurisdiction clause decides which law applies to the contract.",
       "why": "It chooses the courts; the applicable law is chosen by a governing law clause."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-boilerplate",
@@ -514,7 +614,11 @@
     "misuse": {
       "sentence": "The boilerplate in the contract was the price and the delivery date.",
       "why": "Boilerplate means standard general clauses, not the key commercial terms."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-time-is-of-the-essence",
@@ -531,7 +635,11 @@
     "misuse": {
       "sentence": "Time is of the essence, so let's take our time with the drafting.",
       "why": "It means deadlines are essential, the opposite of taking your time."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-implied-term",
@@ -551,7 +659,11 @@
     "misuse": {
       "sentence": "An implied term is a term that the parties have crossed out.",
       "why": "An implied term is read into the contract, not deleted from it."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-express-term",
@@ -571,7 +683,11 @@
     "misuse": {
       "sentence": "An express term is a term that applies only to urgent deliveries.",
       "why": "Express means stated explicitly, not fast."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-waiver",
@@ -591,7 +707,11 @@
     "misuse": {
       "sentence": "She signed a waiver to receive the payment faster.",
       "why": "A waiver gives up a right; it does not speed up payment."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-estoppel",
@@ -611,7 +731,11 @@
     "misuse": {
       "sentence": "Estoppel is the place where buses stop.",
       "why": "Estoppel is a legal doctrine, not a bus stop."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-good-faith",
@@ -629,7 +753,11 @@
     "misuse": {
       "sentence": "They signed the contract in good faith, so it does not bind them.",
       "why": "Acting in good faith does not release anyone from a contract."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-best-endeavours",
@@ -650,7 +778,11 @@
     "misuse": {
       "sentence": "Best endeavours means the party guarantees the result.",
       "why": "Best endeavours is an obligation of effort, not a guarantee of the outcome."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-reasonable-endeavours",
@@ -670,7 +802,11 @@
     "misuse": {
       "sentence": "Reasonable endeavours means doing absolutely everything possible.",
       "why": "That is closer to best endeavours; reasonable endeavours is weaker."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-limitation-of-liability",
@@ -690,7 +826,11 @@
     "misuse": {
       "sentence": "The limitation of liability means the supplier is not responsible for anything at all.",
       "why": "A limitation restricts liability; excluding it entirely is an exclusion clause."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-exclusion-clause",
@@ -710,7 +850,11 @@
     "misuse": {
       "sentence": "The exclusion clause excludes certain people from signing.",
       "why": "It excludes liability, not signatories."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-consequential-loss",
@@ -728,7 +872,11 @@
     "misuse": {
       "sentence": "The consequential loss was the most important loss in the meeting.",
       "why": "Consequential loss is about indirect damage, not importance."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-mitigation",
@@ -745,7 +893,11 @@
     "misuse": {
       "sentence": "Mitigation means the injured party can increase its claim.",
       "why": "Mitigation reduces the loss, it does not increase the claim."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-specific-performance",
@@ -766,7 +918,11 @@
     "misuse": {
       "sentence": "Specific performance means the party must perform very specifically and slowly.",
       "why": "It is an order to perform the contract, not a style of performing."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-liquidated-damages",
@@ -787,7 +943,11 @@
     "misuse": {
       "sentence": "Liquidated damages are damages paid in cash.",
       "why": "They are pre-agreed damages, not damages paid in a certain form."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-penalty-clause",
@@ -807,7 +967,11 @@
     "misuse": {
       "sentence": "The penalty clause is the clause that lists the price.",
       "why": "A penalty clause punishes breach; the price is a different term."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-force-majeure",
@@ -828,7 +992,11 @@
     "misuse": {
       "sentence": "Force majeure means the stronger party can change the contract.",
       "why": "Force majeure excuses performance after events beyond control; it does not favour the stronger party."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-frustration",
@@ -848,7 +1016,11 @@
     "misuse": {
       "sentence": "The client's frustration with the delay frustrated the contract.",
       "why": "Annoyance does not frustrate a contract; the doctrine needs an event that makes performance impossible or radically different."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-retention-of-title",
@@ -865,7 +1037,11 @@
     "misuse": {
       "sentence": "Retention of title means the buyer keeps the title of the book.",
       "why": "It is about ownership staying with the seller, not the name of a product."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-termination-for-convenience",
@@ -885,7 +1061,11 @@
     "misuse": {
       "sentence": "Termination for convenience means ending the contract when the office is closed.",
       "why": "It allows ending the contract without cause, not at a convenient time of day."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-notice-period",
@@ -902,7 +1082,11 @@
     "misuse": {
       "sentence": "The notice period is when the notice is printed in the newspaper.",
       "why": "It is the time to wait after giving notice, not a publication date."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-counterparts",
@@ -919,7 +1103,11 @@
     "misuse": {
       "sentence": "Our counterparts in the other firm signed the counterparts.",
       "why": "Both senses exist: “counterparts” can be people in equivalent roles or copies of a contract."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-hold-harmless",
@@ -940,7 +1128,11 @@
     "misuse": {
       "sentence": "Please hold the documents harmless on your desk.",
       "why": "Hold harmless means protecting someone from liability, not keeping objects safe."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-invitation-to-treat",
@@ -960,7 +1152,11 @@
     "misuse": {
       "sentence": "The invitation to treat was a card for the client's birthday dinner.",
       "why": "An invitation to treat is an invitation to make offers, not a dinner invitation."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-counter-offer",
@@ -981,6 +1177,10 @@
     "misuse": {
       "sentence": "After the counter-offer, the original offer was still open to accept.",
       "why": "A counter-offer rejects the original offer, which can no longer be accepted."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   }
 ]

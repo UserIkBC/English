@@ -14,7 +14,10 @@
     "misuse": {
       "sentence": "The actual government was elected in 2023.",
       "why": "Actual means real, not current; for \"actual\" in Spanish use \"current\" or \"present\"."
-    }
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
   },
   {
     "id": "v-ff-eventually",
@@ -31,7 +34,10 @@
     "misuse": {
       "sentence": "Eventually I'll call you, if I have time.",
       "why": "Eventually means in the end; for \"eventualmente\" (possibly) use \"possibly\" or \"if necessary\"."
-    }
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
   },
   {
     "id": "v-ff-assist",
@@ -48,7 +54,11 @@
     "misuse": {
       "sentence": "I assisted the conference in Barcelona.",
       "why": "Assist means help; to be present at an event is \"attend\"."
-    }
+    },
+    "topics": [
+      "travel-daily-life",
+      "work-business"
+    ]
   },
   {
     "id": "v-ff-attend",
@@ -65,7 +75,11 @@
     "misuse": {
       "sentence": "The shop assistant attended me very kindly.",
       "why": "Attend means be present at; to serve a customer is \"serve\" or \"help\"; \"attend to\" means deal with."
-    }
+    },
+    "topics": [
+      "travel-daily-life",
+      "work-business"
+    ]
   },
   {
     "id": "v-ff-carpet",
@@ -82,7 +96,10 @@
     "misuse": {
       "sentence": "Please put the documents in the blue carpet.",
       "why": "A carpet covers a floor; a document holder is a \"folder\" or \"file\"."
-    }
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
   },
   {
     "id": "v-ff-embarrassed",
@@ -99,7 +116,11 @@
     "misuse": {
       "sentence": "My sister is embarrassed and the baby is due in May.",
       "why": "Embarrassed means ashamed; a woman expecting a baby is \"pregnant\"."
-    }
+    },
+    "topics": [
+      "emotions-character",
+      "health"
+    ]
   },
   {
     "id": "v-ff-library",
@@ -116,7 +137,10 @@
     "misuse": {
       "sentence": "I bought a new novel at the library.",
       "why": "You buy books in a \"bookshop\"; a library lends them."
-    }
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
   },
   {
     "id": "v-ff-sensible",
@@ -133,7 +157,10 @@
     "misuse": {
       "sentence": "He is very sensible and cries at every film.",
       "why": "Sensible means reasonable; someone easily moved is \"sensitive\"."
-    }
+    },
+    "topics": [
+      "emotions-character"
+    ]
   },
   {
     "id": "v-ff-sympathetic",
@@ -150,7 +177,11 @@
     "misuse": {
       "sentence": "The new associate is very sympathetic; everybody likes him.",
       "why": "Sympathetic means showing compassion; a pleasant person is \"nice\" or \"likeable\"."
-    }
+    },
+    "topics": [
+      "emotions-character",
+      "relationships"
+    ]
   },
   {
     "id": "v-ff-realise",
@@ -167,7 +198,10 @@
     "misuse": {
       "sentence": "The firm realised a seminar on tax law.",
       "why": "Realise means become aware of; to hold an event is \"hold\" or \"organise\"."
-    }
+    },
+    "topics": [
+      "communication"
+    ]
   },
   {
     "id": "v-ff-pretend",
@@ -184,7 +218,10 @@
     "misuse": {
       "sentence": "I pretend to become a partner in ten years.",
       "why": "Pretend means fake; to plan or hope is \"intend\" or \"aim\"."
-    }
+    },
+    "topics": [
+      "emotions-character"
+    ]
   },
   {
     "id": "v-ff-record",
@@ -201,7 +238,11 @@
     "misuse": {
       "sentence": "I don't record his name; can you tell me?",
       "why": "Record means keep a written account; to bring to mind is \"remember\"."
-    }
+    },
+    "topics": [
+      "technology",
+      "communication"
+    ]
   },
   {
     "id": "v-ff-career",
@@ -218,7 +259,10 @@
     "misuse": {
       "sentence": "I'm studying the career of law at university.",
       "why": "A career is a professional life; a university course is a \"degree\"."
-    }
+    },
+    "topics": [
+      "work-business"
+    ]
   },
   {
     "id": "v-ff-college",
@@ -235,7 +279,11 @@
     "misuse": {
       "sentence": "My little brother is eight and goes to college every morning.",
       "why": "College is for adults; a primary or secondary school is \"school\"."
-    }
+    },
+    "topics": [
+      "travel-daily-life",
+      "society-politics"
+    ]
   },
   {
     "id": "v-ff-commodity",
@@ -252,7 +300,10 @@
     "misuse": {
       "sentence": "This flat is a real commodity with its big windows.",
       "why": "A commodity is a tradable product; a comfortable place is \"comfortable\" or has \"comfort\"."
-    }
+    },
+    "topics": [
+      "money"
+    ]
   },
   {
     "id": "v-ff-compromise",
@@ -269,7 +320,11 @@
     "misuse": {
       "sentence": "I have a compromise with my client at five o'clock.",
       "why": "A compromise is a mutual concession; a meeting is an \"appointment\" or \"commitment\"."
-    }
+    },
+    "topics": [
+      "relationships",
+      "work-business"
+    ]
   },
   {
     "id": "v-ff-conductor",
@@ -286,7 +341,10 @@
     "misuse": {
       "sentence": "The bus conductor parked the bus outside the hotel.",
       "why": "The person who drives is the \"driver\"; a conductor checks tickets or leads an orchestra."
-    }
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
   },
   {
     "id": "v-ff-contest",
@@ -303,7 +361,10 @@
     "misuse": {
       "sentence": "Please contest the phone; it's for you.",
       "why": "Contest means compete or challenge; to answer is \"answer\" the phone."
-    }
+    },
+    "topics": [
+      "society-politics"
+    ]
   },
   {
     "id": "v-ff-deception",
@@ -320,7 +381,11 @@
     "misuse": {
       "sentence": "It was a big deception when they didn't offer me the job.",
       "why": "Deception means trickery; a feeling of let-down is \"disappointment\"."
-    }
+    },
+    "topics": [
+      "relationships",
+      "emotions-character"
+    ]
   },
   {
     "id": "v-ff-disgust",
@@ -337,7 +402,10 @@
     "misuse": {
       "sentence": "I had a big disgust with my brother yesterday.",
       "why": "Disgust is revulsion; an argument is a \"row\" or \"quarrel\"."
-    }
+    },
+    "topics": [
+      "emotions-character"
+    ]
   },
   {
     "id": "v-ff-educated",
@@ -354,7 +422,10 @@
     "misuse": {
       "sentence": "The child is very educated; he always says thank you.",
       "why": "Educated refers to schooling; good manners are \"polite\" or \"well-mannered\"."
-    }
+    },
+    "topics": [
+      "society-politics"
+    ]
   },
   {
     "id": "v-ff-exciting",
@@ -371,7 +442,10 @@
     "misuse": {
       "sentence": "That film was very exciting, you know, sexually.",
       "why": "Exciting means thrilling; for sexual arousal English uses \"arousing\"."
-    }
+    },
+    "topics": [
+      "emotions-character"
+    ]
   },
   {
     "id": "v-ff-fabric",
@@ -388,7 +462,10 @@
     "misuse": {
       "sentence": "My father works in a car fabric near Valencia.",
       "why": "A place that makes goods is a \"factory\"."
-    }
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
   },
   {
     "id": "v-ff-large",
@@ -405,7 +482,10 @@
     "misuse": {
       "sentence": "The trial was very large; it lasted three months.",
       "why": "Large refers to size; for duration use \"long\"."
-    }
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
   },
   {
     "id": "v-ff-lecture",
@@ -422,7 +502,11 @@
     "misuse": {
       "sentence": "I love the lecture of novels in the evening.",
       "why": "A lecture is a talk; the activity of reading is \"reading\"."
-    }
+    },
+    "topics": [
+      "travel-daily-life",
+      "communication"
+    ]
   },
   {
     "id": "v-ff-notice",
@@ -439,7 +523,11 @@
     "misuse": {
       "sentence": "I watched the notice on TV at nine.",
       "why": "A notice is a warning or announcement; TV reports are the \"news\"."
-    }
+    },
+    "topics": [
+      "work-business",
+      "law"
+    ]
   },
   {
     "id": "v-ff-parents",
@@ -456,7 +544,10 @@
     "misuse": {
       "sentence": "All my parents came to the wedding: aunts, uncles and cousins.",
       "why": "Parents are only mother and father; other family members are \"relatives\"."
-    }
+    },
+    "topics": [
+      "relationships"
+    ]
   },
   {
     "id": "v-ff-preservative",
@@ -473,7 +564,10 @@
     "misuse": {
       "sentence": "Always use a preservative if you want to avoid a pregnancy.",
       "why": "A preservative keeps food fresh; the contraceptive is a \"condom\"."
-    }
+    },
+    "topics": [
+      "health"
+    ]
   },
   {
     "id": "v-ff-prevent",
@@ -490,7 +584,10 @@
     "misuse": {
       "sentence": "I prevented him that the deadline was Monday.",
       "why": "Prevent means stop; to give a warning is \"warn\"."
-    }
+    },
+    "topics": [
+      "health"
+    ]
   },
   {
     "id": "v-ff-quiet",
@@ -507,7 +604,10 @@
     "misuse": {
       "sentence": "The witness was very quiet and didn't move a muscle.",
       "why": "Quiet means silent; not moving is \"still\"."
-    }
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
   },
   {
     "id": "v-ff-relative",
@@ -523,7 +623,10 @@
     "misuse": {
       "sentence": "The relative of the matter is that we may lose.",
       "why": "For \"lo relativo a\" use \"regarding\" or \"as regards\"; a relative is a family member."
-    }
+    },
+    "topics": [
+      "relationships"
+    ]
   },
   {
     "id": "v-ff-resume",
@@ -540,7 +643,10 @@
     "misuse": {
       "sentence": "Can you resume the judgment in two lines?",
       "why": "Resume means restart; to give the main points is \"summarise\"."
-    }
+    },
+    "topics": [
+      "work-business"
+    ]
   },
   {
     "id": "v-ff-rope",
@@ -557,7 +663,10 @@
     "misuse": {
       "sentence": "I need to wash my rope before the interview.",
       "why": "Rope is cord; garments are \"clothes\"."
-    }
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
   },
   {
     "id": "v-ff-success",
@@ -574,7 +683,10 @@
     "misuse": {
       "sentence": "The success happened at midnight near the station.",
       "why": "Success is a good result; an incident is an \"event\" or \"incident\"."
-    }
+    },
+    "topics": [
+      "work-business"
+    ]
   },
   {
     "id": "v-ff-support",
@@ -591,7 +703,11 @@
     "misuse": {
       "sentence": "I can't support my neighbour's loud music any more.",
       "why": "Support means back; to endure is \"stand\" or \"put up with\"."
-    }
+    },
+    "topics": [
+      "relationships",
+      "work-business"
+    ]
   },
   {
     "id": "v-ff-advice",
@@ -608,7 +724,10 @@
     "misuse": {
       "sentence": "The bank sent an advice that my card would expire.",
       "why": "Advice is a recommendation; a notification is a \"notice\" or \"warning\"."
-    }
+    },
+    "topics": [
+      "communication"
+    ]
   },
   {
     "id": "v-ff-argument",
@@ -625,7 +744,11 @@
     "misuse": {
       "sentence": "The argument of the film is about a lawyer in New York.",
       "why": "The story of a film is its \"plot\"."
-    }
+    },
+    "topics": [
+      "communication",
+      "relationships"
+    ]
   },
   {
     "id": "v-ff-casualty",
@@ -642,7 +765,10 @@
     "misuse": {
       "sentence": "By casualty, I met my old professor on the train.",
       "why": "Casualty means a victim; for \"por casualidad\" use \"by chance\"."
-    }
+    },
+    "topics": [
+      "health"
+    ]
   },
   {
     "id": "v-ff-intend",
@@ -659,7 +785,10 @@
     "misuse": {
       "sentence": "I intended to open the door, but it was locked.",
       "why": "Intend means plan; for an attempt use \"tried\"."
-    }
+    },
+    "topics": [
+      "communication"
+    ]
   },
   {
     "id": "v-ff-introduce",
@@ -676,7 +805,10 @@
     "misuse": {
       "sentence": "Introduce your card in the machine.",
       "why": "You \"insert\" a card into a machine."
-    }
+    },
+    "topics": [
+      "relationships"
+    ]
   },
   {
     "id": "v-ff-misery",
@@ -693,7 +825,10 @@
     "misuse": {
       "sentence": "There is a lot of misery in that poor neighbourhood.",
       "why": "Misery means unhappiness; lack of money is \"poverty\"."
-    }
+    },
+    "topics": [
+      "emotions-character"
+    ]
   },
   {
     "id": "v-ff-petrol",
@@ -710,7 +845,10 @@
     "misuse": {
       "sentence": "Spain imports a lot of petrol from the Middle East to make plastics.",
       "why": "Crude oil is \"oil\" or \"petroleum\"; petrol is the fuel for cars."
-    }
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
   },
   {
     "id": "v-ff-policy",
@@ -727,7 +865,11 @@
     "misuse": {
       "sentence": "The policy arrested the thief.",
       "why": "The force that arrests people is the \"police\"."
-    }
+    },
+    "topics": [
+      "society-politics",
+      "money"
+    ]
   },
   {
     "id": "v-ff-regular",
@@ -744,7 +886,10 @@
     "misuse": {
       "sentence": "The exam was regular, not very good and not very bad.",
       "why": "Regular means usual or periodic; \"so-so\" means average."
-    }
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
   },
   {
     "id": "v-ff-remove",
@@ -761,7 +906,10 @@
     "misuse": {
       "sentence": "Remove the soup so it doesn't burn.",
       "why": "To mix a liquid is \"stir\"."
-    }
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
   },
   {
     "id": "v-ff-constipated",
@@ -778,7 +926,10 @@
     "misuse": {
       "sentence": "I'm constipated: I have a cold and a runny nose.",
       "why": "Having a cold is \"have a cold\"; constipated refers to digestion."
-    }
+    },
+    "topics": [
+      "health"
+    ]
   },
   {
     "id": "v-ff-demand",
@@ -795,7 +946,11 @@
     "misuse": {
       "sentence": "We will demand the company in court next month.",
       "why": "To start a court action is \"sue\" or \"bring a claim against\"."
-    }
+    },
+    "topics": [
+      "law",
+      "money"
+    ]
   },
   {
     "id": "v-ff-sentence",
@@ -812,7 +967,10 @@
     "misuse": {
       "sentence": "The civil court gave its sentence in favour of the buyer.",
       "why": "A court's decision is its \"judgment\"; \"sentence\" is only the criminal punishment."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-ff-jurisprudence",
@@ -829,7 +987,10 @@
     "misuse": {
       "sentence": "According to the Supreme Court's jurisprudence, the clause is void.",
       "why": "In English, court decisions are \"case law\"; jurisprudence is legal theory."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-ff-magistrate",
@@ -846,7 +1007,10 @@
     "misuse": {
       "sentence": "He is a magistrate of the Supreme Court.",
       "why": "A judge of a higher court is a \"judge\" or \"justice\"."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-ff-instance",
@@ -863,7 +1027,10 @@
     "misuse": {
       "sentence": "We filed an instance with the town hall.",
       "why": "An application to an authority is an \"application\" or \"request\"."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-ff-process",
@@ -880,7 +1047,10 @@
     "misuse": {
       "sentence": "The process against the minister starts in May.",
       "why": "A criminal case is a \"trial\" or \"proceedings\"."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-ff-notary",
@@ -896,7 +1066,10 @@
     "misuse": {
       "sentence": "In England, the notary drafts the conveyance when you buy a house.",
       "why": "In England, property transfers are handled by \"solicitors\" or \"conveyancers\"; notaries have a narrow role."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-ff-lawyer",
@@ -913,7 +1086,10 @@
     "misuse": {
       "sentence": "My father is a lawyer: he is a judge at the High Court.",
       "why": "Judges are not usually called lawyers in everyday speech; use \"judge\"."
-    }
+    },
+    "topics": [
+      "law"
+    ]
   },
   {
     "id": "v-ff-injury",
@@ -930,7 +1106,11 @@
     "misuse": {
       "sentence": "Calling him a liar was an injury and he sued for it.",
       "why": "An insult that harms reputation is \"defamation\" or an \"insult\"."
-    }
+    },
+    "topics": [
+      "health",
+      "law"
+    ]
   },
   {
     "id": "v-ff-mayor",
@@ -947,7 +1127,10 @@
     "misuse": {
       "sentence": "My mayor brother is a judge.",
       "why": "For age, use \"older\" or \"elder\"."
-    }
+    },
+    "topics": [
+      "society-politics"
+    ]
   },
   {
     "id": "v-ff-tuna",
@@ -964,7 +1147,11 @@
     "misuse": {
       "sentence": "The university tuna sang outside the cathedral.",
       "why": "A student band is a \"student music group\"; tuna is a fish."
-    }
+    },
+    "topics": [
+      "travel-daily-life",
+      "health"
+    ]
   },
   {
     "id": "v-ff-sane",
@@ -981,7 +1168,10 @@
     "misuse": {
       "sentence": "I eat vegetables because they are very sane.",
       "why": "For good for your health, use \"healthy\"."
-    }
+    },
+    "topics": [
+      "health"
+    ]
   },
   {
     "id": "v-ff-recipient",
@@ -998,7 +1188,10 @@
     "misuse": {
       "sentence": "Put the soup in a large recipient.",
       "why": "A container is a \"container\" or \"bowl\"."
-    }
+    },
+    "topics": [
+      "money"
+    ]
   },
   {
     "id": "v-ff-billion",
@@ -1015,7 +1208,10 @@
     "misuse": {
       "sentence": "Spain has about forty-eight billion inhabitants.",
       "why": "In English a billion is a thousand million; a \"billón\" is a \"trillion\"."
-    }
+    },
+    "topics": [
+      "money"
+    ]
   },
   {
     "id": "v-ff-exit",
@@ -1032,7 +1228,11 @@
     "misuse": {
       "sentence": "The deal was a big exit for everyone; we are so happy.",
       "why": "For a good result use \"success\"; an exit is a way out or an investor's sale."
-    }
+    },
+    "topics": [
+      "work-business",
+      "money"
+    ]
   },
   {
     "id": "v-ff-facility",
@@ -1049,7 +1249,11 @@
     "misuse": {
       "sentence": "The exam was a facility; I passed easily.",
       "why": "To describe something easy, say \"it was easy\" or \"a piece of cake\"."
-    }
+    },
+    "topics": [
+      "work-business",
+      "money"
+    ]
   },
   {
     "id": "v-ff-consistent",
@@ -1066,7 +1270,10 @@
     "misuse": {
       "sentence": "This sauce is very consistent; you can stand a spoon in it.",
       "why": "Thick food is \"thick\" or \"firm\"."
-    }
+    },
+    "topics": [
+      "communication"
+    ]
   },
   {
     "id": "v-ff-destitute",
@@ -1083,6 +1290,10 @@
     "misuse": {
       "sentence": "The minister was destitute after the scandal.",
       "why": "Removed from office is \"dismissed\" or \"removed\"."
-    }
+    },
+    "topics": [
+      "society-politics",
+      "money"
+    ]
   }
 ]

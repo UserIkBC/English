@@ -17,7 +17,11 @@
     "misuse": {
       "sentence": "The seller carried out due diligence on the buyer's lunch order.",
       "why": "Due diligence is a structured investigation before a transaction, not any casual check."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-target",
@@ -34,7 +38,11 @@
     "misuse": {
       "sentence": "We sent the target of the meeting to all the attendees.",
       "why": "In M&A, the target is the company being acquired; for a meeting you would say “agenda” or “aim”."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-share-purchase-agreement",
@@ -55,7 +63,11 @@
     "misuse": {
       "sentence": "We need a share purchase agreement to buy the factory building.",
       "why": "A share purchase agreement transfers shares; buying a building on its own is an asset or property purchase."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-asset-purchase",
@@ -75,7 +87,11 @@
     "misuse": {
       "sentence": "After the asset purchase, the buyer owned all the shares of the target.",
       "why": "In an asset purchase the buyer acquires assets, not shares; owning the shares means it was a share deal."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-representation",
@@ -96,7 +112,11 @@
     "misuse": {
       "sentence": "The company sent a representation of fifty people to the trade fair.",
       "why": "In contract law a representation is a statement of fact; a group of people sent somewhere is a “delegation”."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-warranty",
@@ -118,7 +138,11 @@
     "misuse": {
       "sentence": "The seller gave a warranty that it might consider lowering the price.",
       "why": "A warranty states a fact about the present or past; a vague intention to negotiate is not a warranty."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-indemnity",
@@ -139,7 +163,11 @@
     "misuse": {
       "sentence": "The seller paid an indemnity to celebrate the signing.",
       "why": "An indemnity compensates for a loss; it is not a payment made for a celebration."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-disclosure-letter",
@@ -159,7 +187,11 @@
     "misuse": {
       "sentence": "The buyer sent a disclosure letter to announce the deal to the press.",
       "why": "A disclosure letter goes from seller to buyer against the warranties; a press announcement is a different document."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-data-room",
@@ -176,7 +208,11 @@
     "misuse": {
       "sentence": "We booked a data room at the hotel for the team dinner.",
       "why": "A data room holds deal documents; it is not a venue for social events."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-signing",
@@ -196,7 +232,11 @@
     "misuse": {
       "sentence": "After the signing of the coffee, we went back to the office.",
       "why": "Signing refers to executing documents, not to having a drink."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-completion",
@@ -217,7 +257,11 @@
     "misuse": {
       "sentence": "The completion of the contract is the first page with the parties' names.",
       "why": "Completion is the closing of the deal, not the opening part of a document."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-condition-precedent",
@@ -238,7 +282,11 @@
     "misuse": {
       "sentence": "The CEO's speech was a condition precedent to the party, so everybody listened.",
       "why": "A condition precedent must be satisfied for an obligation to arise; a speech before a party is just something that happens first."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-long-stop-date",
@@ -258,7 +306,11 @@
     "misuse": {
       "sentence": "The long-stop date was the day they stopped for a long lunch.",
       "why": "A long-stop date is a contractual deadline, not a rest day."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-material-adverse-change",
@@ -276,7 +328,11 @@
     "misuse": {
       "sentence": "A material adverse change to the font made the contract harder to read.",
       "why": "A material adverse change concerns the target's business, not the formatting of a document."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-locked-box",
@@ -297,7 +353,11 @@
     "misuse": {
       "sentence": "The lawyers kept the signed contract in a locked box at the bank.",
       "why": "A locked box is a price mechanism, not a physical safe."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-completion-accounts",
@@ -317,7 +377,11 @@
     "misuse": {
       "sentence": "We printed the completion accounts on the invitation for the closing dinner.",
       "why": "Completion accounts are financial statements used to adjust the price, not something decorative."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-leakage",
@@ -337,7 +401,11 @@
     "misuse": {
       "sentence": "There was some leakage in the meeting room after the storm.",
       "why": "In M&A, leakage is value extracted by the seller; water coming in is a different, literal sense."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-earn-out",
@@ -357,7 +425,11 @@
     "misuse": {
       "sentence": "The employees went to an earn-out after work to celebrate.",
       "why": "An earn-out is deferred, performance-based price, not a place or an outing."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-deferred-consideration",
@@ -377,7 +449,11 @@
     "misuse": {
       "sentence": "Her deferred consideration for her colleagues made her late to every meeting.",
       "why": "Deferred consideration is postponed payment, not thoughtfulness."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-escrow",
@@ -397,7 +473,11 @@
     "misuse": {
       "sentence": "He put his car in escrow while he went on holiday.",
       "why": "Escrow holds money or documents for parties to a deal; parking a car is not escrow."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-retention",
@@ -417,7 +497,11 @@
     "misuse": {
       "sentence": "The retention of the employees after the deal was the buyer's main concern.",
       "why": "Here, retention means holding back part of the price; keeping staff is “employee retention”, a different sense."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-de-minimis",
@@ -439,7 +523,11 @@
     "misuse": {
       "sentence": "The de minimis of the company was its very small office.",
       "why": "De minimis is a claims threshold in the contract, not a description of size."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-basket",
@@ -461,7 +549,11 @@
     "misuse": {
       "sentence": "The seller put the shares in a basket and gave them to the buyer.",
       "why": "A basket is a financial threshold, not a container."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-cap",
@@ -482,7 +574,11 @@
     "misuse": {
       "sentence": "The buyer wore a cap to the completion meeting.",
       "why": "In a contract, a cap is a limit on liability, not a piece of clothing."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-sandbagging",
@@ -500,7 +596,11 @@
     "misuse": {
       "sentence": "The company spent the weekend sandbagging its competitors' prices.",
       "why": "In M&A, sandbagging is about claiming for a known breach, not undercutting prices."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-w-i-insurance",
@@ -521,7 +621,11 @@
     "misuse": {
       "sentence": "The company took out W&I insurance against fire in its warehouse.",
       "why": "W&I insurance covers warranty breaches in a deal, not property damage."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-heads-of-terms",
@@ -542,7 +646,11 @@
     "misuse": {
       "sentence": "The heads of terms were the managers who led each department.",
       "why": "Heads of terms is a document listing key terms, not a group of people."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-letter-of-intent",
@@ -562,7 +670,11 @@
     "misuse": {
       "sentence": "She wrote a letter of intent to her landlord saying she would pay the rent.",
       "why": "A letter of intent sets out the basis of a proposed deal; a promise to pay rent is just a letter or an undertaking."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-exclusivity",
@@ -579,7 +691,11 @@
     "misuse": {
       "sentence": "The exclusivity of the restaurant meant the food was expensive.",
       "why": "In a deal, exclusivity is a promise not to negotiate with others; a luxury feeling is a different sense."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-non-disclosure-agreement",
@@ -597,7 +713,11 @@
     "misuse": {
       "sentence": "He signed a non-disclosure agreement and then posted the figures online to share them.",
       "why": "A non-disclosure agreement forbids sharing information, so posting it online breaches it."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-break-fee",
@@ -614,7 +734,11 @@
     "misuse": {
       "sentence": "They paid a break fee to the café for using their wifi.",
       "why": "A break fee compensates for a failed deal, not for a service."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-merger-control",
@@ -631,7 +755,11 @@
     "misuse": {
       "sentence": "Merger control means checking that two departments do not merge without permission.",
       "why": "Merger control is a regulatory review by competition authorities, not an internal approval."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-takeover",
@@ -651,7 +779,11 @@
     "misuse": {
       "sentence": "The takeover of the meeting room by the cleaning staff was scheduled.",
       "why": "A takeover is the acquisition of control of a company, not a casual occupation of a room."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-takeover-bid",
@@ -672,7 +804,11 @@
     "misuse": {
       "sentence": "She made a takeover bid for the last piece of cake.",
       "why": "A takeover bid is a formal offer for a company's shares, not a joke about food."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-mandatory-bid",
@@ -692,7 +828,11 @@
     "misuse": {
       "sentence": "The manager made a mandatory bid for everyone to attend the training.",
       "why": "A mandatory bid is a takeover offer required by law, not a compulsory instruction to staff."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-squeeze-out",
@@ -712,7 +852,11 @@
     "misuse": {
       "sentence": "There was a squeeze-out on the train, so we stood all the way.",
       "why": "A squeeze-out forces minority shareholders to sell; a crowded train is just packed."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-drag-along",
@@ -733,7 +877,11 @@
     "misuse": {
       "sentence": "He used a drag-along to pull his suitcase through the airport.",
       "why": "A drag-along is a shareholder right, not a luggage strap."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-tag-along",
@@ -753,7 +901,11 @@
     "misuse": {
       "sentence": "Can I tag-along to the meeting with the directors?",
       "why": "As a legal term, tag-along is a shareholder right; the verb “tag along” (no hyphen) means go with someone."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-management-buy-out",
@@ -774,7 +926,11 @@
     "misuse": {
       "sentence": "The management buy-out of new chairs cost the company a fortune.",
       "why": "A management buy-out is managers buying the company, not managers buying furniture."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-leveraged-buy-out",
@@ -796,7 +952,11 @@
     "misuse": {
       "sentence": "A leveraged buy-out means buying a company at a discount price.",
       "why": "A leveraged buy-out is financed mostly with debt; it says nothing about the price being low."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-financial-assistance",
@@ -817,7 +977,11 @@
     "misuse": {
       "sentence": "The company gave financial assistance to its employees for their gym membership.",
       "why": "In company law, financial assistance means helping someone buy the company's own shares, not an employee benefit."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-private-equity",
@@ -837,7 +1001,11 @@
     "misuse": {
       "sentence": "She works in private equity, so she keeps all her savings at home.",
       "why": "Private equity is a type of investment fund, not keeping money privately."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-venture-capital",
@@ -857,7 +1025,11 @@
     "misuse": {
       "sentence": "Venture capital is the money you need to travel abroad.",
       "why": "Venture capital funds start-ups; it has nothing to do with travel."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-exit",
@@ -874,7 +1046,11 @@
     "misuse": {
       "sentence": "The investors used the emergency exit to leave the board meeting.",
       "why": "In finance, an exit is how investors sell their stake, not a door."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-cap-table",
@@ -892,7 +1068,11 @@
     "misuse": {
       "sentence": "The cap table is where directors leave their caps during meetings.",
       "why": "A cap table lists shareholdings; it is not furniture."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-vesting",
@@ -909,7 +1089,11 @@
     "misuse": {
       "sentence": "The vesting of the new office took two weeks of decorating.",
       "why": "Vesting concerns rights becoming unconditional, not decorating."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-transfer-of-undertakings",
@@ -930,7 +1114,11 @@
     "misuse": {
       "sentence": "The transfer of undertakings means moving funeral services to a new town.",
       "why": "Transfer of undertakings is an employment law concept, not about undertakers."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-non-compete",
@@ -950,7 +1138,11 @@
     "misuse": {
       "sentence": "The non-compete meant the two runners agreed not to race each other for fun.",
       "why": "A non-compete restricts competing business activity, not friendly races."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-non-solicitation",
@@ -970,7 +1162,11 @@
     "misuse": {
       "sentence": "Her non-solicitation of advice meant she never asked anyone for help.",
       "why": "Non-solicitation is a covenant not to approach staff or customers, not a personal habit."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-anti-embarrassment",
@@ -987,7 +1183,11 @@
     "misuse": {
       "sentence": "The anti-embarrassment clause banned anyone from making jokes in meetings.",
       "why": "An anti-embarrassment clause concerns resale profit, not behaviour."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-vendor",
@@ -1008,7 +1208,11 @@
     "misuse": {
       "sentence": "The vendor of the deal was the lawyer who drafted the documents.",
       "why": "The vendor is the seller, not the lawyer."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-purchaser",
@@ -1029,7 +1233,11 @@
     "misuse": {
       "sentence": "The purchaser sold the shares to the vendor.",
       "why": "The purchaser buys; the vendor sells."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-trade-sale",
@@ -1049,7 +1257,11 @@
     "misuse": {
       "sentence": "The trade sale was a market where traders sold fruit.",
       "why": "A trade sale is selling a company to an industry buyer, not a market."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-scheme-of-arrangement",
@@ -1066,6 +1278,10 @@
     "misuse": {
       "sentence": "They drew up a scheme of arrangement for the office flowers.",
       "why": "A scheme of arrangement is a court procedure, not a decoration plan."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   }
 ]

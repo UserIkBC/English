@@ -18,7 +18,11 @@
     "misuse": {
       "sentence": "The articles of association of the newspaper were all about football.",
       "why": "Articles of association are a company's internal rulebook, not newspaper articles."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-shareholders-agreement",
@@ -39,7 +43,11 @@
     "misuse": {
       "sentence": "The shareholders' agreement was that the coffee at the meeting was terrible.",
       "why": "A shareholders' agreement is a binding contract, not a shared opinion."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-board-of-directors",
@@ -57,7 +65,11 @@
     "misuse": {
       "sentence": "The board of directors was made of oak and seated twelve people.",
       "why": "The board of directors is a body of people; the table they sit at is a boardroom table."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-non-executive-director",
@@ -75,7 +87,11 @@
     "misuse": {
       "sentence": "As a non-executive director, she ran the warehouse every day.",
       "why": "A non-executive director does not run daily operations; that is the job of executive directors and managers."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-fiduciary-duty",
@@ -96,7 +112,11 @@
     "misuse": {
       "sentence": "I have a fiduciary duty to finish my homework before dinner.",
       "why": "A fiduciary duty arises from a legal relationship of trust, not from ordinary personal tasks."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-duty-of-care",
@@ -117,7 +137,11 @@
     "misuse": {
       "sentence": "The hotel had a duty of care to serve breakfast until eleven.",
       "why": "A duty of care is a legal standard of reasonable conduct, not a service promise."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-conflict-of-interest",
@@ -135,7 +159,11 @@
     "misuse": {
       "sentence": "There was a conflict of interest because the two teams were playing at the same time.",
       "why": "A conflict of interest concerns competing loyalties, not a scheduling clash."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-quorum",
@@ -153,7 +181,11 @@
     "misuse": {
       "sentence": "We ordered a quorum of pizzas for the meeting.",
       "why": "A quorum is a minimum attendance requirement, not a quantity of anything."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-general-meeting",
@@ -172,7 +204,11 @@
     "misuse": {
       "sentence": "The general meeting with my friends was at the pub on Friday.",
       "why": "A general meeting is a formal shareholders' meeting, not a casual get-together."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-ordinary-resolution",
@@ -193,7 +229,11 @@
     "misuse": {
       "sentence": "It was an ordinary resolution to go to the gym every Monday.",
       "why": "An ordinary resolution is a formal vote of shareholders, not a personal promise to yourself."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-special-resolution",
@@ -214,7 +254,11 @@
     "misuse": {
       "sentence": "My special resolution for the new year is to learn the piano.",
       "why": "A special resolution is a shareholder decision with a qualified majority, not a personal plan."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-proxy",
@@ -232,7 +276,11 @@
     "misuse": {
       "sentence": "I used a proxy to open the jar of pickles.",
       "why": "A proxy is someone authorised to vote for another, not a tool or helper for physical tasks."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-pre-emption-rights",
@@ -250,7 +298,11 @@
     "misuse": {
       "sentence": "The pre-emption rights allowed me to choose my seat on the plane first.",
       "why": "Pre-emption rights concern shares, not general priority or boarding."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-share-capital",
@@ -268,7 +320,11 @@
     "misuse": {
       "sentence": "My share capital in the friendship is that I always pay for lunch.",
       "why": "Share capital is a legal and accounting figure for shares issued, not a metaphor for contributions."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-dividend",
@@ -289,7 +345,11 @@
     "misuse": {
       "sentence": "My dividend from the gym membership is that I feel healthier.",
       "why": "In law and finance, a dividend is a distribution of company profits to shareholders."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-distributable-reserves",
@@ -310,7 +370,11 @@
     "misuse": {
       "sentence": "We kept distributable reserves of water in the fridge for the party.",
       "why": "Distributable reserves are an accounting concept tied to lawful distributions, not physical supplies."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-subsidiary",
@@ -331,7 +395,11 @@
     "misuse": {
       "sentence": "Tomatoes are a subsidiary of the salad.",
       "why": "A subsidiary is a company controlled by another, not any part of something."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-holding-company",
@@ -352,7 +420,11 @@
     "misuse": {
       "sentence": "The holding company kept my coat while I was at the concert.",
       "why": "A holding company holds shares in other companies, not belongings in a cloakroom."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-piercing-the-corporate-veil",
@@ -374,7 +446,11 @@
     "misuse": {
       "sentence": "Piercing the corporate veil was part of the wedding ceremony.",
       "why": "Piercing the corporate veil is a legal doctrine, not a literal act with a veil."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-limited-liability",
@@ -395,7 +471,11 @@
     "misuse": {
       "sentence": "The shop has limited liability, so it closes early on Sundays.",
       "why": "Limited liability is about the extent of shareholders' financial exposure, not opening hours."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-registered-office",
@@ -413,7 +493,11 @@
     "misuse": {
       "sentence": "My registered office is the kitchen table, where I study every night.",
       "why": "A registered office is a company's official legal address, not a personal workspace."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-company-secretary",
@@ -431,7 +515,11 @@
     "misuse": {
       "sentence": "The company secretary types letters for whoever is in the office.",
       "why": "A company secretary is a senior officer with legal duties, not simply an administrative assistant."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-minutes",
@@ -449,7 +537,11 @@
     "misuse": {
       "sentence": "The board meeting lasted forty minutes.",
       "why": "In this sense, \"the minutes\" is the written record, not a unit of time; the context and the article \"the\" usually make it clear."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-annual-accounts",
@@ -467,7 +559,11 @@
     "misuse": {
       "sentence": "My annual accounts show that I read thirty books this year.",
       "why": "Annual accounts are statutory financial statements, not a personal yearly summary."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-auditor",
@@ -485,7 +581,11 @@
     "misuse": {
       "sentence": "The auditor checked whether the students were listening in class.",
       "why": "An auditor examines financial statements; \"auditor\" in a class sense would be a student who attends without taking credit."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-ultra-vires",
@@ -504,7 +604,11 @@
     "misuse": {
       "sentence": "Eating the last biscuit was totally ultra vires of me.",
       "why": "Ultra vires is a precise legal concept about exceeding legal powers, not a jokey word for bad manners."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-ultimate-beneficial-owner",
@@ -523,7 +627,11 @@
     "misuse": {
       "sentence": "The ultimate beneficial owner of this sandwich is me.",
       "why": "An ultimate beneficial owner is a concept from anti-money laundering law about corporate control."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-deadlock",
@@ -544,7 +652,11 @@
     "misuse": {
       "sentence": "My door has a deadlock, so I feel safe at night.",
       "why": "A deadlock in corporate law is a decision-making stalemate; the lock on a door is a different meaning."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-casting-vote",
@@ -565,7 +677,11 @@
     "misuse": {
       "sentence": "I cast my casting vote for the new mayor at the polling station.",
       "why": "A casting vote is a tie-breaker held by the chair, not an ordinary vote in an election."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-written-resolution",
@@ -583,7 +699,11 @@
     "misuse": {
       "sentence": "My written resolution was to post a letter to my aunt.",
       "why": "A written resolution is a formal corporate decision taken without a meeting."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-capital-increase",
@@ -604,7 +724,11 @@
     "misuse": {
       "sentence": "The capital increase in Madrid is caused by more tourists.",
       "why": "A capital increase refers to a company's share capital, not the growth of a capital city."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-share-buyback",
@@ -625,7 +749,11 @@
     "misuse": {
       "sentence": "I made a share buyback of my brother's football cards.",
       "why": "A share buyback is a company purchasing its own shares, not a swap of collectibles."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-treasury-shares",
@@ -646,7 +774,11 @@
     "misuse": {
       "sentence": "The treasury shares are kept in the national bank's vault.",
       "why": "Treasury shares are a company's own repurchased shares, unrelated to a state treasury."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-preference-shares",
@@ -667,7 +799,11 @@
     "misuse": {
       "sentence": "My preference shares are the ones with pictures of cats.",
       "why": "Preference shares are a class with priority rights, not shares you happen to like."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-ordinary-shares",
@@ -688,7 +824,11 @@
     "misuse": {
       "sentence": "We sat in the ordinary shares of the stadium.",
       "why": "Ordinary shares are a class of company shares, not seats."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-convertible-note",
@@ -706,7 +846,11 @@
     "misuse": {
       "sentence": "I wrote a convertible note to my landlord about the car.",
       "why": "A convertible note is a financing instrument, not a written message."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-corporate-governance",
@@ -724,7 +868,11 @@
     "misuse": {
       "sentence": "Corporate governance is the political party that governs the country.",
       "why": "Corporate governance concerns how companies are run, not national government."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-compliance",
@@ -743,7 +891,11 @@
     "misuse": {
       "sentence": "Thank you for the compliance about my new haircut.",
       "why": "Compliance means adherence to rules; a kind remark is a \"compliment\"."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-whistleblower",
@@ -761,7 +913,11 @@
     "misuse": {
       "sentence": "The whistleblower blew the whistle to start the football match.",
       "why": "A whistleblower reports misconduct; the person with the whistle at a match is the referee."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-memorandum-of-association",
@@ -782,7 +938,11 @@
     "misuse": {
       "sentence": "The memorandum of association reminded us to buy milk.",
       "why": "A memorandum of association is a formal incorporation document, not a reminder note."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-listed-company",
@@ -800,7 +960,11 @@
     "misuse": {
       "sentence": "The listed company is the one at the top of my shopping list.",
       "why": "A listed company is quoted on a stock exchange, not written on a list."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-insider-dealing",
@@ -819,7 +983,11 @@
     "misuse": {
       "sentence": "There was insider dealing at the card game because my cousin saw my hand.",
       "why": "Insider dealing is a securities offence involving non-public information."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-directors-and-officers-insurance",
@@ -838,7 +1006,11 @@
     "misuse": {
       "sentence": "Directors' and officers' insurance covers the company cars against theft.",
       "why": "It protects individuals against management liability claims, not property."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   },
   {
     "id": "v-legal-shadow-director",
@@ -856,6 +1028,10 @@
     "misuse": {
       "sentence": "The shadow director stood in the corner of the theatre all night.",
       "why": "A shadow director is someone who controls the board informally, not a figure in the shadows."
-    }
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
   }
 ]
