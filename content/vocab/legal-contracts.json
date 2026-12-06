@@ -1,0 +1,986 @@
+[
+  {
+    "id": "v-legal-offer",
+    "term": "offer",
+    "category": "legal",
+    "level": "B2",
+    "translation": "oferta",
+    "definition": "A definite proposal which, if accepted, creates a binding contract.",
+    "examples": [
+      "The email was an offer, not an invitation to treat, so the reply created a contract."
+    ],
+    "legalArea": "contracts",
+    "spanishLaw": "Oferta contractual (art. 1262 CC).",
+    "confusables": [
+      "v-legal-acceptance"
+    ],
+    "misuse": {
+      "sentence": "The shop's window display was an offer that bound it to sell to anyone.",
+      "why": "Goods in a shop window are usually an invitation to treat, not an offer."
+    }
+  },
+  {
+    "id": "v-legal-acceptance",
+    "term": "acceptance",
+    "category": "legal",
+    "level": "B2",
+    "translation": "aceptación",
+    "definition": "Unconditional agreement to all the terms of an offer.",
+    "examples": [
+      "Acceptance must mirror the offer; new terms make it a counter-offer."
+    ],
+    "legalArea": "contracts",
+    "spanishLaw": "Aceptación (art. 1262 CC).",
+    "confusables": [
+      "v-legal-offer"
+    ],
+    "misuse": {
+      "sentence": "His acceptance of the offer added three new conditions.",
+      "why": "An acceptance with new conditions is a counter-offer, not an acceptance."
+    }
+  },
+  {
+    "id": "v-legal-consideration",
+    "term": "consideration",
+    "category": "legal",
+    "level": "C1",
+    "translation": "contraprestación (consideration)",
+    "definition": "Something of value each party gives in exchange for the other's promise; required for a contract in English law.",
+    "examples": [
+      "A promise without consideration is not enforceable unless it is made by deed."
+    ],
+    "notes": "“Thank you for your consideration” uses the everyday sense.",
+    "legalArea": "contracts",
+    "spanishLaw": "No hay equivalente exacto: el Derecho español exige «causa» (art. 1274 CC), concepto distinto.",
+    "confusables": [
+      "v-legal-deed"
+    ],
+    "misuse": {
+      "sentence": "Thank you for your consideration of a contract with no price at all.",
+      "why": "In contract law, consideration is the value exchanged, not thoughtfulness."
+    }
+  },
+  {
+    "id": "v-legal-deed",
+    "term": "deed",
+    "category": "legal",
+    "level": "C1",
+    "translation": "escritura / documento formal (deed)",
+    "definition": "A formal written document, signed and delivered, that binds without consideration.",
+    "examples": [
+      "The guarantee was executed as a deed to avoid any argument about consideration."
+    ],
+    "notes": "A deed in English law does not need a notary.",
+    "legalArea": "contracts",
+    "spanishLaw": "Parecido a la escritura, pero no exige notario: no equivale a la escritura pública española.",
+    "confusables": [
+      "v-legal-consideration"
+    ],
+    "misuse": {
+      "sentence": "You need a deed to buy a coffee.",
+      "why": "A deed is a formal instrument for important transactions, not an everyday receipt."
+    }
+  },
+  {
+    "id": "v-legal-misrepresentation",
+    "term": "misrepresentation",
+    "category": "legal",
+    "level": "C1",
+    "translation": "declaración falsa (misrepresentation)",
+    "definition": "A false statement of fact that induces someone to enter into a contract.",
+    "examples": [
+      "The buyer sued for misrepresentation after discovering the profits were invented."
+    ],
+    "legalArea": "contracts",
+    "spanishLaw": "Sin equivalente exacto: según el caso, dolo (art. 1269 CC) o error (art. 1266 CC).",
+    "confusables": [
+      "v-legal-representation"
+    ],
+    "misuse": {
+      "sentence": "There was a misrepresentation in the printing, so the logo looked blurred.",
+      "why": "Misrepresentation is a false statement that induces a contract, not a printing defect."
+    }
+  },
+  {
+    "id": "v-legal-duress",
+    "term": "duress",
+    "category": "legal",
+    "level": "C2",
+    "translation": "intimidación / coacción",
+    "definition": "Illegitimate pressure, such as threats, that forces someone into a contract.",
+    "examples": [
+      "The contract was set aside because it was signed under duress."
+    ],
+    "legalArea": "contracts",
+    "spanishLaw": "Violencia o intimidación como vicio del consentimiento (art. 1267 CC).",
+    "confusables": [
+      "v-legal-undue-influence"
+    ],
+    "misuse": {
+      "sentence": "She signed the contract under duress because she was in a hurry.",
+      "why": "Being in a hurry is not duress; duress requires illegitimate pressure such as threats."
+    }
+  },
+  {
+    "id": "v-legal-undue-influence",
+    "term": "undue influence",
+    "category": "legal",
+    "level": "C2",
+    "translation": "influencia indebida",
+    "definition": "Unfair pressure from someone in a position of trust that taints another's consent.",
+    "examples": [
+      "The court found undue influence because the carer had drafted the will herself."
+    ],
+    "legalArea": "contracts",
+    "spanishLaw": "Sin equivalente exacto; se aproxima a la intimidación o al dolo, según el caso.",
+    "confusables": [
+      "v-legal-duress"
+    ],
+    "misuse": {
+      "sentence": "The undue influence of the weather made us cancel the picnic.",
+      "why": "Undue influence is about abuse of a relationship of trust, not about bad weather."
+    }
+  },
+  {
+    "id": "v-legal-void",
+    "term": "void",
+    "category": "legal",
+    "level": "C1",
+    "translation": "nulo",
+    "definition": "Having no legal effect at all from the start.",
+    "examples": [
+      "A contract to commit a crime is void."
+    ],
+    "legalArea": "contracts",
+    "spanishLaw": "Nulo de pleno derecho.",
+    "confusables": [
+      "v-legal-voidable"
+    ],
+    "misuse": {
+      "sentence": "The contract was void, so the parties had to perform it.",
+      "why": "A void contract has no effect; nobody has to perform it."
+    }
+  },
+  {
+    "id": "v-legal-voidable",
+    "term": "voidable",
+    "category": "legal",
+    "level": "C2",
+    "translation": "anulable",
+    "definition": "Valid until one party chooses to set it aside, for example because of misrepresentation.",
+    "examples": [
+      "A contract induced by misrepresentation is voidable, not void."
+    ],
+    "legalArea": "contracts",
+    "spanishLaw": "Anulable (arts. 1300 y ss. CC).",
+    "confusables": [
+      "v-legal-void"
+    ],
+    "misuse": {
+      "sentence": "The voidable contract never existed in law.",
+      "why": "A voidable contract exists until it is set aside; one that never existed is void."
+    }
+  },
+  {
+    "id": "v-legal-rescission",
+    "term": "rescission",
+    "category": "legal",
+    "level": "C2",
+    "translation": "rescisión / anulación (rescission)",
+    "definition": "Setting a contract aside and putting the parties back where they were before it.",
+    "examples": [
+      "The buyer sought rescission of the contract and the return of the price."
+    ],
+    "notes": "False friend: Spanish “rescisión” is narrower (arts. 1290 y ss. CC).",
+    "legalArea": "contracts",
+    "spanishLaw": "Ojo: no coincide con la «rescisión» del CC (lesión o fraude); suele equivaler a «anulación» o restitución.",
+    "confusables": [
+      "v-legal-termination"
+    ],
+    "misuse": {
+      "sentence": "After rescission, the parties continued to perform the contract.",
+      "why": "Rescission undoes the contract; performance does not continue."
+    }
+  },
+  {
+    "id": "v-legal-termination",
+    "term": "termination",
+    "category": "legal",
+    "level": "C1",
+    "translation": "resolución / terminación",
+    "definition": "Ending a contract for the future, for breach or under a contractual right.",
+    "examples": [
+      "The supplier's repeated delays gave the customer a right of termination."
+    ],
+    "legalArea": "contracts",
+    "spanishLaw": "Resolución por incumplimiento (art. 1124 CC) o extinción pactada.",
+    "confusables": [
+      "v-legal-rescission"
+    ],
+    "misuse": {
+      "sentence": "Termination of the contract means signing it for a second time.",
+      "why": "Termination ends the contract; it does not renew it."
+    }
+  },
+  {
+    "id": "v-legal-breach",
+    "term": "breach",
+    "category": "legal",
+    "level": "B2",
+    "translation": "incumplimiento",
+    "definition": "Failure to perform a contractual obligation.",
+    "examples": [
+      "Late delivery was a breach of clause 4."
+    ],
+    "legalArea": "contracts",
+    "spanishLaw": "Incumplimiento contractual (art. 1101 CC).",
+    "confusables": [
+      "v-legal-material-breach"
+    ],
+    "misuse": {
+      "sentence": "The breach of the contract was signed by both parties.",
+      "why": "A breach is a failure to perform, not a document that gets signed."
+    }
+  },
+  {
+    "id": "v-legal-material-breach",
+    "term": "material breach",
+    "category": "legal",
+    "level": "C1",
+    "translation": "incumplimiento esencial",
+    "definition": "A breach serious enough to justify termination.",
+    "examples": [
+      "Non-payment for three months was a material breach."
+    ],
+    "legalArea": "contracts",
+    "spanishLaw": "Incumplimiento esencial o grave, que permite resolver (art. 1124 CC).",
+    "confusables": [
+      "v-legal-breach",
+      "v-legal-repudiatory-breach"
+    ],
+    "misuse": {
+      "sentence": "Spilling coffee on the contract was a material breach.",
+      "why": "A material breach is a serious failure to perform, not physical damage to the paper."
+    }
+  },
+  {
+    "id": "v-legal-repudiatory-breach",
+    "term": "repudiatory breach",
+    "category": "legal",
+    "level": "C2",
+    "translation": "incumplimiento resolutorio grave",
+    "definition": "A breach so serious that the innocent party may treat the contract as ended.",
+    "examples": [
+      "Refusing to deliver at all was a repudiatory breach."
+    ],
+    "legalArea": "contracts",
+    "spanishLaw": "Incumplimiento esencial que habilita la resolución (art. 1124 CC).",
+    "confusables": [
+      "v-legal-material-breach"
+    ],
+    "misuse": {
+      "sentence": "A repudiatory breach is a breach that the parties forget about.",
+      "why": "A repudiatory breach goes to the root of the contract; it is not a forgotten one."
+    }
+  },
+  {
+    "id": "v-legal-anticipatory-breach",
+    "term": "anticipatory breach",
+    "category": "legal",
+    "level": "C2",
+    "translation": "incumplimiento anticipado",
+    "definition": "A party's clear statement, before performance is due, that it will not perform.",
+    "examples": [
+      "The supplier's email saying it would not deliver was an anticipatory breach."
+    ],
+    "legalArea": "contracts",
+    "spanishLaw": "Sin figura legal expresa; la jurisprudencia admite la resolución ante una negativa clara a cumplir.",
+    "confusables": [
+      "v-legal-repudiatory-breach"
+    ],
+    "misuse": {
+      "sentence": "An anticipatory breach is a breach that everybody expected to happen.",
+      "why": "It means refusing in advance to perform, not a predictable breach."
+    }
+  },
+  {
+    "id": "v-legal-privity-of-contract",
+    "term": "privity of contract",
+    "category": "legal",
+    "level": "C2",
+    "translation": "relatividad de los contratos",
+    "definition": "The rule that only the parties to a contract can enforce it or be bound by it.",
+    "examples": [
+      "Because of privity of contract, the subcontractor could not sue the client."
+    ],
+    "legalArea": "contracts",
+    "spanishLaw": "Relatividad de los contratos (art. 1257 CC).",
+    "misuse": {
+      "sentence": "Privity of contract means the contract must be kept private.",
+      "why": "Privity of contract concerns who is bound, not confidentiality."
+    }
+  },
+  {
+    "id": "v-legal-assignment",
+    "term": "assignment",
+    "category": "legal",
+    "level": "C1",
+    "translation": "cesión",
+    "definition": "The transfer of contractual rights (not obligations) to a third party.",
+    "examples": [
+      "The bank took an assignment of the receivables."
+    ],
+    "notes": "In everyday English, an assignment is also a piece of homework.",
+    "legalArea": "contracts",
+    "spanishLaw": "Cesión de créditos (arts. 1526 y ss. CC).",
+    "confusables": [
+      "v-legal-novation"
+    ],
+    "misuse": {
+      "sentence": "By assignment, the company transferred all its duties to the buyer.",
+      "why": "Assignment transfers rights; transferring obligations needs novation."
+    }
+  },
+  {
+    "id": "v-legal-novation",
+    "term": "novation",
+    "category": "legal",
+    "level": "C2",
+    "translation": "novación (subrogación)",
+    "definition": "Replacing a contract or a party with a new one, with everyone's consent.",
+    "examples": [
+      "The novation replaced the original supplier with its new subsidiary."
+    ],
+    "notes": "In English law, novation creates a new contract.",
+    "legalArea": "contracts",
+    "spanishLaw": "Novación (arts. 1203 y ss. CC), en particular la subjetiva.",
+    "confusables": [
+      "v-legal-assignment"
+    ],
+    "misuse": {
+      "sentence": "The novation was signed by only one party.",
+      "why": "Novation needs the consent of all parties involved."
+    }
+  },
+  {
+    "id": "v-legal-set-off",
+    "term": "set-off",
+    "category": "legal",
+    "level": "C2",
+    "translation": "compensación",
+    "definition": "The right to deduct a sum owed to you from a sum you owe the other party.",
+    "examples": [
+      "The customer exercised its right of set-off against the overdue invoices."
+    ],
+    "legalArea": "contracts",
+    "spanishLaw": "Compensación (arts. 1195 y ss. CC).",
+    "misuse": {
+      "sentence": "The set-off was the moment the ship left the port.",
+      "why": "Set-off is netting debts; the departure of a ship is “setting off”."
+    }
+  },
+  {
+    "id": "v-legal-lien",
+    "term": "lien",
+    "category": "legal",
+    "level": "C2",
+    "translation": "derecho de retención",
+    "definition": "A right to keep someone's property until a debt is paid.",
+    "examples": [
+      "The garage had a lien over the car until the repair bill was paid."
+    ],
+    "legalArea": "contracts",
+    "spanishLaw": "Derecho de retención (p. ej., art. 1600 CC).",
+    "misuse": {
+      "sentence": "She had a lien on the sofa, so she lay down for a nap.",
+      "why": "A lien is a security right, not leaning on something."
+    }
+  },
+  {
+    "id": "v-legal-guarantee",
+    "term": "guarantee",
+    "category": "legal",
+    "level": "B2",
+    "translation": "fianza / garantía personal",
+    "definition": "A promise to pay another person's debt if they fail to pay.",
+    "examples": [
+      "The parent company gave a guarantee of its subsidiary's obligations."
+    ],
+    "legalArea": "contracts",
+    "spanishLaw": "Fianza (arts. 1822 y ss. CC); en la práctica, aval o garantía a primer requerimiento.",
+    "confusables": [
+      "v-legal-indemnity"
+    ],
+    "misuse": {
+      "sentence": "The guarantee meant the company was guaranteed to make a profit.",
+      "why": "A guarantee secures someone else's obligation; it does not guarantee results."
+    }
+  },
+  {
+    "id": "v-legal-entire-agreement-clause",
+    "term": "entire agreement clause",
+    "category": "legal",
+    "level": "C1",
+    "translation": "cláusula de acuerdo íntegro",
+    "definition": "A clause stating that the written contract contains everything agreed, replacing earlier discussions.",
+    "examples": [
+      "The entire agreement clause excluded the promises made at dinner."
+    ],
+    "legalArea": "contracts",
+    "spanishLaw": "Cláusula de integridad; válida, aunque no excluye la responsabilidad por dolo.",
+    "confusables": [
+      "v-legal-boilerplate"
+    ],
+    "misuse": {
+      "sentence": "The entire agreement clause means the parties agree about everything in life.",
+      "why": "It limits the contract to its written terms; it says nothing about general agreement."
+    }
+  },
+  {
+    "id": "v-legal-severability-clause",
+    "term": "severability clause",
+    "category": "legal",
+    "level": "C1",
+    "translation": "cláusula de divisibilidad",
+    "definition": "A clause saying that if one provision is invalid, the rest of the contract survives.",
+    "examples": [
+      "Thanks to the severability clause, the rest of the agreement stayed in force."
+    ],
+    "legalArea": "contracts",
+    "spanishLaw": "Cláusula de salvaguarda o nulidad parcial.",
+    "confusables": [
+      "v-legal-boilerplate"
+    ],
+    "misuse": {
+      "sentence": "The severability clause allows either party to cut the contract in half.",
+      "why": "It keeps the valid provisions alive; it does not split the contract physically."
+    }
+  },
+  {
+    "id": "v-legal-governing-law-clause",
+    "term": "governing law clause",
+    "category": "legal",
+    "level": "C1",
+    "translation": "cláusula de ley aplicable",
+    "definition": "A clause choosing which country's law applies to the contract.",
+    "examples": [
+      "The governing law clause chose English law."
+    ],
+    "legalArea": "contracts",
+    "spanishLaw": "Elección de ley aplicable (Reglamento Roma I).",
+    "confusables": [
+      "v-legal-jurisdiction-clause"
+    ],
+    "misuse": {
+      "sentence": "The governing law clause names the judge who will hear any case.",
+      "why": "It chooses the applicable law; the forum is chosen by a jurisdiction clause."
+    }
+  },
+  {
+    "id": "v-legal-jurisdiction-clause",
+    "term": "jurisdiction clause",
+    "category": "legal",
+    "level": "C1",
+    "translation": "cláusula de sumisión a jurisdicción",
+    "definition": "A clause choosing which courts will hear disputes.",
+    "examples": [
+      "The jurisdiction clause gave the English courts exclusive jurisdiction."
+    ],
+    "legalArea": "contracts",
+    "spanishLaw": "Cláusula de sumisión (Reglamento Bruselas I bis).",
+    "confusables": [
+      "v-legal-governing-law-clause"
+    ],
+    "misuse": {
+      "sentence": "The jurisdiction clause decides which law applies to the contract.",
+      "why": "It chooses the courts; the applicable law is chosen by a governing law clause."
+    }
+  },
+  {
+    "id": "v-legal-boilerplate",
+    "term": "boilerplate",
+    "category": "legal",
+    "level": "C1",
+    "translation": "cláusulas estándar (boilerplate)",
+    "definition": "Standard clauses that appear at the end of most contracts, such as notices and governing law.",
+    "examples": [
+      "Nobody negotiated the boilerplate, but it decided the case."
+    ],
+    "legalArea": "contracts",
+    "spanishLaw": "Cláusulas generales o estándar; sin régimen propio.",
+    "confusables": [
+      "v-legal-entire-agreement-clause"
+    ],
+    "misuse": {
+      "sentence": "The boilerplate in the contract was the price and the delivery date.",
+      "why": "Boilerplate means standard general clauses, not the key commercial terms."
+    }
+  },
+  {
+    "id": "v-legal-time-is-of-the-essence",
+    "term": "time is of the essence",
+    "category": "legal",
+    "level": "C2",
+    "translation": "el plazo es esencial",
+    "definition": "A phrase making a deadline an essential term, so missing it allows termination.",
+    "examples": [
+      "Time is of the essence for delivery, so a day's delay allows termination."
+    ],
+    "legalArea": "contracts",
+    "spanishLaw": "Término esencial: su incumplimiento permite resolver (art. 1124 CC).",
+    "misuse": {
+      "sentence": "Time is of the essence, so let's take our time with the drafting.",
+      "why": "It means deadlines are essential, the opposite of taking your time."
+    }
+  },
+  {
+    "id": "v-legal-implied-term",
+    "term": "implied term",
+    "category": "legal",
+    "level": "C2",
+    "translation": "término implícito",
+    "definition": "A term not written in the contract but read into it by law or necessity.",
+    "examples": [
+      "The court found an implied term that the software would be reasonably fit for purpose."
+    ],
+    "legalArea": "contracts",
+    "spanishLaw": "Integración del contrato (art. 1258 CC).",
+    "confusables": [
+      "v-legal-express-term"
+    ],
+    "misuse": {
+      "sentence": "An implied term is a term that the parties have crossed out.",
+      "why": "An implied term is read into the contract, not deleted from it."
+    }
+  },
+  {
+    "id": "v-legal-express-term",
+    "term": "express term",
+    "category": "legal",
+    "level": "C1",
+    "translation": "término expreso",
+    "definition": "A term clearly stated in the contract, orally or in writing.",
+    "examples": [
+      "The price was an express term in clause 3."
+    ],
+    "legalArea": "contracts",
+    "spanishLaw": "Pacto expreso.",
+    "confusables": [
+      "v-legal-implied-term"
+    ],
+    "misuse": {
+      "sentence": "An express term is a term that applies only to urgent deliveries.",
+      "why": "Express means stated explicitly, not fast."
+    }
+  },
+  {
+    "id": "v-legal-waiver",
+    "term": "waiver",
+    "category": "legal",
+    "level": "C1",
+    "translation": "renuncia",
+    "definition": "Giving up a right, either expressly or by conduct.",
+    "examples": [
+      "Accepting late payment once was not a waiver of the right to terminate."
+    ],
+    "legalArea": "contracts",
+    "spanishLaw": "Renuncia de derechos (art. 6.2 CC).",
+    "confusables": [
+      "v-legal-estoppel"
+    ],
+    "misuse": {
+      "sentence": "She signed a waiver to receive the payment faster.",
+      "why": "A waiver gives up a right; it does not speed up payment."
+    }
+  },
+  {
+    "id": "v-legal-estoppel",
+    "term": "estoppel",
+    "category": "legal",
+    "level": "C2",
+    "translation": "doctrina de los actos propios (estoppel)",
+    "definition": "A rule preventing someone from going back on a position others have relied on.",
+    "examples": [
+      "Estoppel prevented the landlord from claiming rent he had said he would waive."
+    ],
+    "legalArea": "contracts",
+    "spanishLaw": "Parecido a la doctrina de los actos propios (art. 7 CC), aunque no idéntico.",
+    "confusables": [
+      "v-legal-waiver"
+    ],
+    "misuse": {
+      "sentence": "Estoppel is the place where buses stop.",
+      "why": "Estoppel is a legal doctrine, not a bus stop."
+    }
+  },
+  {
+    "id": "v-legal-good-faith",
+    "term": "good faith",
+    "category": "legal",
+    "level": "C1",
+    "translation": "buena fe",
+    "definition": "Honesty and fair dealing in performing contracts.",
+    "examples": [
+      "English law has no general duty of good faith in commercial contracts."
+    ],
+    "notes": "English law recognises it only in specific contexts.",
+    "legalArea": "contracts",
+    "spanishLaw": "Buena fe (arts. 7.1 y 1258 CC), principio general en Derecho español.",
+    "misuse": {
+      "sentence": "They signed the contract in good faith, so it does not bind them.",
+      "why": "Acting in good faith does not release anyone from a contract."
+    }
+  },
+  {
+    "id": "v-legal-best-endeavours",
+    "term": "best endeavours",
+    "category": "legal",
+    "level": "C2",
+    "translation": "máximos esfuerzos",
+    "definition": "An obligation to take all reasonable steps, and possibly act against your own interests, to achieve something.",
+    "examples": [
+      "The seller agreed to use best endeavours to obtain the landlord's consent."
+    ],
+    "notes": "Stronger than “reasonable endeavours”.",
+    "legalArea": "contracts",
+    "spanishLaw": "Obligación de medios reforzada; no garantiza el resultado.",
+    "confusables": [
+      "v-legal-reasonable-endeavours"
+    ],
+    "misuse": {
+      "sentence": "Best endeavours means the party guarantees the result.",
+      "why": "Best endeavours is an obligation of effort, not a guarantee of the outcome."
+    }
+  },
+  {
+    "id": "v-legal-reasonable-endeavours",
+    "term": "reasonable endeavours",
+    "category": "legal",
+    "level": "C2",
+    "translation": "esfuerzos razonables",
+    "definition": "An obligation to take one reasonable course of action, without sacrificing your own commercial interests.",
+    "examples": [
+      "Reasonable endeavours did not require the buyer to start litigation."
+    ],
+    "legalArea": "contracts",
+    "spanishLaw": "Obligación de medios.",
+    "confusables": [
+      "v-legal-best-endeavours"
+    ],
+    "misuse": {
+      "sentence": "Reasonable endeavours means doing absolutely everything possible.",
+      "why": "That is closer to best endeavours; reasonable endeavours is weaker."
+    }
+  },
+  {
+    "id": "v-legal-limitation-of-liability",
+    "term": "limitation of liability",
+    "category": "legal",
+    "level": "C1",
+    "translation": "limitación de responsabilidad",
+    "definition": "A clause capping or restricting the damages one party can claim.",
+    "examples": [
+      "The limitation of liability clause capped damages at the annual fees."
+    ],
+    "legalArea": "contracts",
+    "spanishLaw": "Cláusulas limitativas; nulas para el dolo (art. 1102 CC).",
+    "confusables": [
+      "v-legal-exclusion-clause"
+    ],
+    "misuse": {
+      "sentence": "The limitation of liability means the supplier is not responsible for anything at all.",
+      "why": "A limitation restricts liability; excluding it entirely is an exclusion clause."
+    }
+  },
+  {
+    "id": "v-legal-exclusion-clause",
+    "term": "exclusion clause",
+    "category": "legal",
+    "level": "C1",
+    "translation": "cláusula de exclusión de responsabilidad",
+    "definition": "A clause excluding liability for certain losses or events.",
+    "examples": [
+      "The exclusion clause did not cover losses caused by fraud."
+    ],
+    "legalArea": "contracts",
+    "spanishLaw": "Cláusula de exoneración; nula para el dolo (art. 1102 CC) y limitada frente a consumidores.",
+    "confusables": [
+      "v-legal-limitation-of-liability"
+    ],
+    "misuse": {
+      "sentence": "The exclusion clause excludes certain people from signing.",
+      "why": "It excludes liability, not signatories."
+    }
+  },
+  {
+    "id": "v-legal-consequential-loss",
+    "term": "consequential loss",
+    "category": "legal",
+    "level": "C2",
+    "translation": "daños indirectos",
+    "definition": "Loss that does not flow directly from the breach, such as lost profits on other contracts.",
+    "examples": [
+      "The supplier excluded liability for consequential loss."
+    ],
+    "notes": "English case law gives it a narrow meaning; drafting should list what is excluded.",
+    "legalArea": "contracts",
+    "spanishLaw": "Se aproxima a daños indirectos o lucro cesante (art. 1106 CC), pero el alcance no coincide: conviene enumerar las partidas.",
+    "misuse": {
+      "sentence": "The consequential loss was the most important loss in the meeting.",
+      "why": "Consequential loss is about indirect damage, not importance."
+    }
+  },
+  {
+    "id": "v-legal-mitigation",
+    "term": "mitigation",
+    "category": "legal",
+    "level": "C2",
+    "translation": "mitigación del daño",
+    "definition": "The injured party's duty to take reasonable steps to reduce its loss.",
+    "examples": [
+      "Damages were reduced because the buyer made no effort at mitigation."
+    ],
+    "legalArea": "contracts",
+    "spanishLaw": "Deber de mitigar el daño (principio admitido por la jurisprudencia).",
+    "misuse": {
+      "sentence": "Mitigation means the injured party can increase its claim.",
+      "why": "Mitigation reduces the loss, it does not increase the claim."
+    }
+  },
+  {
+    "id": "v-legal-specific-performance",
+    "term": "specific performance",
+    "category": "legal",
+    "level": "C2",
+    "translation": "cumplimiento forzoso en forma específica",
+    "definition": "A court order requiring a party to do what it promised, rather than paying damages.",
+    "examples": [
+      "Because the painting was unique, the court ordered specific performance."
+    ],
+    "notes": "Discretionary in English law.",
+    "legalArea": "contracts",
+    "spanishLaw": "Cumplimiento in natura (arts. 1096 y 1098 CC), que en Derecho español es la regla y no la excepción.",
+    "confusables": [
+      "v-legal-injunction"
+    ],
+    "misuse": {
+      "sentence": "Specific performance means the party must perform very specifically and slowly.",
+      "why": "It is an order to perform the contract, not a style of performing."
+    }
+  },
+  {
+    "id": "v-legal-liquidated-damages",
+    "term": "liquidated damages",
+    "category": "legal",
+    "level": "C2",
+    "translation": "cláusula penal / daños preestablecidos",
+    "definition": "A fixed sum agreed in advance as compensation for a specific breach, such as delay.",
+    "examples": [
+      "The contractor paid liquidated damages of £5,000 per week of delay."
+    ],
+    "notes": "Must not be a penalty under English law.",
+    "legalArea": "contracts",
+    "spanishLaw": "Cláusula penal (art. 1152 CC), que en España puede tener función punitiva; en Derecho inglés no.",
+    "confusables": [
+      "v-legal-penalty-clause"
+    ],
+    "misuse": {
+      "sentence": "Liquidated damages are damages paid in cash.",
+      "why": "They are pre-agreed damages, not damages paid in a certain form."
+    }
+  },
+  {
+    "id": "v-legal-penalty-clause",
+    "term": "penalty clause",
+    "category": "legal",
+    "level": "C2",
+    "translation": "cláusula penal punitiva",
+    "definition": "A clause requiring a payment out of proportion to the legitimate interest protected; unenforceable in English law.",
+    "examples": [
+      "The court struck down the payment as a penalty clause."
+    ],
+    "legalArea": "contracts",
+    "spanishLaw": "En España la cláusula penal es válida (arts. 1152-1155 CC); en Derecho inglés no se ejecutan las penalties.",
+    "confusables": [
+      "v-legal-liquidated-damages"
+    ],
+    "misuse": {
+      "sentence": "The penalty clause is the clause that lists the price.",
+      "why": "A penalty clause punishes breach; the price is a different term."
+    }
+  },
+  {
+    "id": "v-legal-force-majeure",
+    "term": "force majeure",
+    "category": "legal",
+    "level": "C1",
+    "translation": "fuerza mayor",
+    "definition": "A clause excusing performance when events beyond a party's control, such as war or natural disasters, prevent it.",
+    "examples": [
+      "The supplier invoked force majeure after the floods closed the factory."
+    ],
+    "notes": "There is no general doctrine in English law; it must be written into the contract.",
+    "legalArea": "contracts",
+    "spanishLaw": "Fuerza mayor y caso fortuito (art. 1105 CC), que en España operan aunque no se pacten.",
+    "confusables": [
+      "v-legal-frustration"
+    ],
+    "misuse": {
+      "sentence": "Force majeure means the stronger party can change the contract.",
+      "why": "Force majeure excuses performance after events beyond control; it does not favour the stronger party."
+    }
+  },
+  {
+    "id": "v-legal-frustration",
+    "term": "frustration",
+    "category": "legal",
+    "level": "C2",
+    "translation": "imposibilidad sobrevenida (frustration)",
+    "definition": "The automatic ending of a contract when an unforeseen event makes performance impossible or radically different.",
+    "examples": [
+      "The contract ended by frustration when the concert hall burned down."
+    ],
+    "legalArea": "contracts",
+    "spanishLaw": "Sin equivalente exacto: imposibilidad sobrevenida (art. 1182 CC) o, excepcionalmente, la rebus sic stantibus.",
+    "confusables": [
+      "v-legal-force-majeure"
+    ],
+    "misuse": {
+      "sentence": "The client's frustration with the delay frustrated the contract.",
+      "why": "Annoyance does not frustrate a contract; the doctrine needs an event that makes performance impossible or radically different."
+    }
+  },
+  {
+    "id": "v-legal-retention-of-title",
+    "term": "retention of title",
+    "category": "legal",
+    "level": "C2",
+    "translation": "reserva de dominio",
+    "definition": "A clause under which the seller keeps ownership of goods until they are paid for.",
+    "examples": [
+      "The retention of title clause let the supplier recover its goods from the insolvent buyer."
+    ],
+    "legalArea": "contracts",
+    "spanishLaw": "Reserva de dominio; oponible en concurso si consta inscrita en el Registro de Bienes Muebles.",
+    "misuse": {
+      "sentence": "Retention of title means the buyer keeps the title of the book.",
+      "why": "It is about ownership staying with the seller, not the name of a product."
+    }
+  },
+  {
+    "id": "v-legal-termination-for-convenience",
+    "term": "termination for convenience",
+    "category": "legal",
+    "level": "C2",
+    "translation": "desistimiento unilateral",
+    "definition": "A right to end a contract without any breach, usually on notice.",
+    "examples": [
+      "The client used its termination for convenience right and paid the agreed fee."
+    ],
+    "legalArea": "contracts",
+    "spanishLaw": "Desistimiento unilateral pactado; debe respetar la buena fe.",
+    "confusables": [
+      "v-legal-termination"
+    ],
+    "misuse": {
+      "sentence": "Termination for convenience means ending the contract when the office is closed.",
+      "why": "It allows ending the contract without cause, not at a convenient time of day."
+    }
+  },
+  {
+    "id": "v-legal-notice-period",
+    "term": "notice period",
+    "category": "legal",
+    "level": "B2",
+    "translation": "plazo de preaviso",
+    "definition": "The time a party must give before ending a contract.",
+    "examples": [
+      "The agreement had a ninety-day notice period."
+    ],
+    "legalArea": "contracts",
+    "spanishLaw": "Plazo de preaviso.",
+    "misuse": {
+      "sentence": "The notice period is when the notice is printed in the newspaper.",
+      "why": "It is the time to wait after giving notice, not a publication date."
+    }
+  },
+  {
+    "id": "v-legal-counterparts",
+    "term": "counterparts",
+    "category": "legal",
+    "level": "C2",
+    "translation": "ejemplares (counterparts)",
+    "definition": "Separate copies of a contract, each signed by different parties, which together form one agreement.",
+    "examples": [
+      "The agreement was signed in counterparts, one in London and one in Madrid."
+    ],
+    "legalArea": "contracts",
+    "spanishLaw": "Ejemplares; en España se firma «por duplicado» o en ejemplares separados.",
+    "misuse": {
+      "sentence": "Our counterparts in the other firm signed the counterparts.",
+      "why": "Both senses exist: “counterparts” can be people in equivalent roles or copies of a contract."
+    }
+  },
+  {
+    "id": "v-legal-hold-harmless",
+    "term": "hold harmless",
+    "category": "legal",
+    "level": "C2",
+    "translation": "mantener indemne",
+    "definition": "To promise to protect another party from liability or loss.",
+    "examples": [
+      "The contractor agreed to hold the client harmless against third-party claims."
+    ],
+    "notes": "Usually appears as “indemnify and hold harmless”, especially in US contracts.",
+    "legalArea": "contracts",
+    "spanishLaw": "Obligación de mantener indemne; se pacta.",
+    "confusables": [
+      "v-legal-indemnity"
+    ],
+    "misuse": {
+      "sentence": "Please hold the documents harmless on your desk.",
+      "why": "Hold harmless means protecting someone from liability, not keeping objects safe."
+    }
+  },
+  {
+    "id": "v-legal-invitation-to-treat",
+    "term": "invitation to treat",
+    "category": "legal",
+    "level": "C2",
+    "translation": "invitación a contratar",
+    "definition": "An invitation to make offers, such as an advertisement or a price list, which is not itself an offer.",
+    "examples": [
+      "The advert was an invitation to treat, so the shop could refuse the order."
+    ],
+    "legalArea": "contracts",
+    "spanishLaw": "Invitación a ofrecer; no vincula.",
+    "confusables": [
+      "v-legal-offer"
+    ],
+    "misuse": {
+      "sentence": "The invitation to treat was a card for the client's birthday dinner.",
+      "why": "An invitation to treat is an invitation to make offers, not a dinner invitation."
+    }
+  },
+  {
+    "id": "v-legal-counter-offer",
+    "term": "counter-offer",
+    "category": "legal",
+    "level": "B2",
+    "translation": "contraoferta",
+    "definition": "A reply to an offer that changes its terms; it rejects the original offer.",
+    "examples": [
+      "Their counter-offer at a lower price killed the original offer."
+    ],
+    "legalArea": "contracts",
+    "spanishLaw": "Contraoferta: rechazo de la oferta inicial.",
+    "confusables": [
+      "v-legal-offer",
+      "v-legal-acceptance"
+    ],
+    "misuse": {
+      "sentence": "After the counter-offer, the original offer was still open to accept.",
+      "why": "A counter-offer rejects the original offer, which can no longer be accepted."
+    }
+  }
+]

@@ -67,3 +67,26 @@ export function getStories(): StoryWithMinutes[] {
 export function getStory(id: string): StoryWithMinutes | undefined {
   return STORIES.find((s) => s.id === id);
 }
+
+import { vocabEntrySchema, type VocabEntry } from "./schema/vocab";
+import vocabLegalMa from "../../content/vocab/legal-ma.json";
+import vocabLegalContracts from "../../content/vocab/legal-contracts.json";
+import vocabLegalCorporate from "../../content/vocab/legal-corporate.json";
+import vocabLegalOther from "../../content/vocab/legal-other.json";
+import vocabPhrasalVerbs from "../../content/vocab/phrasal-verbs.json";
+import vocabFalseFriends from "../../content/vocab/false-friends.json";
+import vocabCollocations from "../../content/vocab/collocations.json";
+import vocabIdioms from "../../content/vocab/idioms.json";
+import vocabLinkingFormal from "../../content/vocab/linking-formal.json";
+import vocabGeneral from "../../content/vocab/general.json";
+
+const VOCAB: VocabEntry[] = z.array(vocabEntrySchema).parse([...vocabLegalMa, ...vocabLegalContracts, ...vocabLegalCorporate, ...vocabLegalOther, ...vocabPhrasalVerbs, ...vocabFalseFriends, ...vocabCollocations, ...vocabIdioms, ...vocabLinkingFormal, ...vocabGeneral]);
+const VOCAB_BY_ID = new Map(VOCAB.map((e) => [e.id, e]));
+
+export function getVocab(): VocabEntry[] {
+  return VOCAB;
+}
+
+export function getVocabEntry(id: string): VocabEntry | undefined {
+  return VOCAB_BY_ID.get(id);
+}

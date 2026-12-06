@@ -4,6 +4,7 @@ import type { z } from "zod";
 import { readingItemSchema, type Level } from "./schema/reading";
 import { listeningItemSchema } from "./schema/listening";
 import { storySchema } from "./schema/story";
+import { vocabEntrySchema } from "./schema/vocab";
 
 export type BankReport = {
   files: { type: string; count: number; levels: Partial<Record<Level, number>> }[];
@@ -88,6 +89,56 @@ export function validateStories(root = path.join(process.cwd(), "content")): Sto
       report.count++;
       report.levels[parsed.data.level] = (report.levels[parsed.data.level] ?? 0) + 1;
       report.scenes[parsed.data.cover.scene] = (report.scenes[parsed.data.cover.scene] ?? 0) + 1;
+    });
+  }
+  return report;
+}
+
+export type VocabReport = {
+  count: number;
+  errors: string[];
+  duplicateIds: string[];
+  duplicateTerms: string[];
+  byCategory: Record<string, number>;
+  byLevel: Record<string, number>;
+  byLegalArea: Record<string, number>;
+};
+
+/** Validates content/vocab/*.json (each file an array of entries). */
+export function validateVocab(root = path.join(process.cwd(), "content")): VocabReport {
+  const dir = path.join(root, "vocab");
+  const report: VocabReport = { count: 0, errors: [], duplicateIds: [], duplicateTerms: [], byCategory: {}, byLevel: {}, byLegalArea: {} };
+  const ids = new Set<string>();
+  const terms = new Set<string>();
+  for (const file of readdirSync(dir).filter((f) => f.endsWith(".json")).sort()) {
+    let raw: unknown;
+    try {
+      raw = JSON.parse(readFileSync(path.join(dir, file), "utf8"));
+    } catch (e) {
+      report.errors.push(`${file}: invalid JSON (${(e as Error).message})`);
+      continue;
+    }
+    if (!Array.isArray(raw)) {
+      report.errors.push(`${file}: must be an array`);
+      continue;
+    }
+    raw.forEach((x, i) => {
+      const parsed = vocabEntrySchema.safeParse(x);
+      const id = (x as { id?: string })?.id ?? `#${i}`;
+      if (!parsed.success) {
+        report.errors.push(`${file} ${id}: ${parsed.error.issues.map((m) => `${m.path.join(".")}: ${m.message}`).join("; ")}`);
+        return;
+      }
+      const e = parsed.data;
+      if (ids.has(e.id)) report.duplicateIds.push(e.id);
+      ids.add(e.id);
+      const key = `${e.category}:${e.term.toLowerCase()}`;
+      if (terms.has(key)) report.duplicateTerms.push(key);
+      terms.add(key);
+      report.count++;
+      report.byCategory[e.category] = (report.byCategory[e.category] ?? 0) + 1;
+      report.byLevel[e.level] = (report.byLevel[e.level] ?? 0) + 1;
+      if (e.legalArea) report.byLegalArea[e.legalArea] = (report.byLegalArea[e.legalArea] ?? 0) + 1;
     });
   }
   return report;

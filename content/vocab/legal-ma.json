@@ -1,0 +1,1071 @@
+[
+  {
+    "id": "v-legal-due-diligence",
+    "term": "due diligence",
+    "category": "legal",
+    "level": "C1",
+    "translation": "revisión legal (due diligence)",
+    "definition": "The investigation a buyer carries out into a target's legal, financial and commercial position before committing to a deal.",
+    "examples": [
+      "The buyer's lawyers spent six weeks on due diligence before the price was agreed."
+    ],
+    "legalArea": "ma",
+    "spanishLaw": "No tiene regulación específica: es práctica contractual. Su resultado influye en las manifestaciones y garantías y en el precio.",
+    "confusables": [
+      "v-legal-disclosure-letter"
+    ],
+    "misuse": {
+      "sentence": "The seller carried out due diligence on the buyer's lunch order.",
+      "why": "Due diligence is a structured investigation before a transaction, not any casual check."
+    }
+  },
+  {
+    "id": "v-legal-target",
+    "term": "target",
+    "category": "legal",
+    "level": "B2",
+    "translation": "sociedad objetivo (target)",
+    "definition": "The company that a buyer intends to acquire.",
+    "examples": [
+      "The target had three subsidiaries in Portugal."
+    ],
+    "legalArea": "ma",
+    "spanishLaw": "Se usa el anglicismo «target» o «sociedad objetivo». No es un concepto legal, sino de práctica.",
+    "misuse": {
+      "sentence": "We sent the target of the meeting to all the attendees.",
+      "why": "In M&A, the target is the company being acquired; for a meeting you would say “agenda” or “aim”."
+    }
+  },
+  {
+    "id": "v-legal-share-purchase-agreement",
+    "term": "share purchase agreement",
+    "category": "legal",
+    "level": "C1",
+    "translation": "contrato de compraventa de acciones/participaciones (SPA)",
+    "definition": "The contract under which a buyer acquires the shares of a company from its shareholders.",
+    "examples": [
+      "The share purchase agreement ran to ninety pages, plus schedules."
+    ],
+    "notes": "Often shortened to SPA.",
+    "legalArea": "ma",
+    "spanishLaw": "Contrato de compraventa de participaciones (S.L.) o acciones (S.A.). En España suele elevarse a escritura pública, obligatorio para transmitir participaciones de S.L. (art. 106 LSC).",
+    "confusables": [
+      "v-legal-asset-purchase"
+    ],
+    "misuse": {
+      "sentence": "We need a share purchase agreement to buy the factory building.",
+      "why": "A share purchase agreement transfers shares; buying a building on its own is an asset or property purchase."
+    }
+  },
+  {
+    "id": "v-legal-asset-purchase",
+    "term": "asset purchase",
+    "category": "legal",
+    "level": "C1",
+    "translation": "compraventa de activos (asset deal)",
+    "definition": "A deal in which the buyer acquires specific assets and liabilities of a business rather than the company itself.",
+    "examples": [
+      "An asset purchase let the buyer leave the old pension liabilities behind."
+    ],
+    "legalArea": "ma",
+    "spanishLaw": "Compraventa de activos o de unidad productiva. Los trabajadores pasan al comprador si hay sucesión de empresa (art. 44 ET).",
+    "confusables": [
+      "v-legal-share-purchase-agreement"
+    ],
+    "misuse": {
+      "sentence": "After the asset purchase, the buyer owned all the shares of the target.",
+      "why": "In an asset purchase the buyer acquires assets, not shares; owning the shares means it was a share deal."
+    }
+  },
+  {
+    "id": "v-legal-representation",
+    "term": "representation",
+    "category": "legal",
+    "level": "C1",
+    "translation": "manifestación",
+    "definition": "A statement of fact made by one party to induce the other to enter into a contract.",
+    "examples": [
+      "The seller's representation that there was no litigation turned out to be false."
+    ],
+    "notes": "In English law, a false representation can give rise to a claim for misrepresentation.",
+    "legalArea": "ma",
+    "spanishLaw": "Manifestaciones (en R&W). En Derecho español no hay figura típica: su falsedad puede tratarse como incumplimiento contractual o, según el caso, como dolo o error.",
+    "confusables": [
+      "v-legal-warranty"
+    ],
+    "misuse": {
+      "sentence": "The company sent a representation of fifty people to the trade fair.",
+      "why": "In contract law a representation is a statement of fact; a group of people sent somewhere is a “delegation”."
+    }
+  },
+  {
+    "id": "v-legal-warranty",
+    "term": "warranty",
+    "category": "legal",
+    "level": "C1",
+    "translation": "garantía contractual (manifestación y garantía)",
+    "definition": "A contractual promise that a statement of fact is true; if it is not, the buyer can claim damages.",
+    "examples": [
+      "The warranties in the SPA covered tax, employment and intellectual property."
+    ],
+    "notes": "In sale-of-goods contexts, “warranty” also means a product guarantee.",
+    "legalArea": "ma",
+    "spanishLaw": "Se traduce como «manifestaciones y garantías». No hay régimen legal específico: se pactan al amparo del art. 1255 CC y su incumplimiento se reclama como daños.",
+    "confusables": [
+      "v-legal-representation",
+      "v-legal-indemnity"
+    ],
+    "misuse": {
+      "sentence": "The seller gave a warranty that it might consider lowering the price.",
+      "why": "A warranty states a fact about the present or past; a vague intention to negotiate is not a warranty."
+    }
+  },
+  {
+    "id": "v-legal-indemnity",
+    "term": "indemnity",
+    "category": "legal",
+    "level": "C1",
+    "translation": "indemnidad / obligación de indemnizar",
+    "definition": "A promise to compensate the other party pound for pound for a specified loss, whether or not there was a breach.",
+    "examples": [
+      "The buyer insisted on a specific indemnity for the ongoing tax dispute."
+    ],
+    "notes": "Unlike a warranty claim, an indemnity claim usually does not require proof of breach or a duty to mitigate.",
+    "legalArea": "ma",
+    "spanishLaw": "Obligación de mantener indemne. No hay figura típica; se pacta como obligación de pago autónoma.",
+    "confusables": [
+      "v-legal-warranty"
+    ],
+    "misuse": {
+      "sentence": "The seller paid an indemnity to celebrate the signing.",
+      "why": "An indemnity compensates for a loss; it is not a payment made for a celebration."
+    }
+  },
+  {
+    "id": "v-legal-disclosure-letter",
+    "term": "disclosure letter",
+    "category": "legal",
+    "level": "C2",
+    "translation": "carta de revelación",
+    "definition": "A letter from the seller listing exceptions to the warranties, so that the buyer cannot claim for matters fairly disclosed.",
+    "examples": [
+      "The disclosure letter revealed two employment claims the buyer had not known about."
+    ],
+    "legalArea": "ma",
+    "spanishLaw": "Práctica contractual sin regulación. Lo revelado suele excluir la reclamación por esa manifestación.",
+    "confusables": [
+      "v-legal-due-diligence"
+    ],
+    "misuse": {
+      "sentence": "The buyer sent a disclosure letter to announce the deal to the press.",
+      "why": "A disclosure letter goes from seller to buyer against the warranties; a press announcement is a different document."
+    }
+  },
+  {
+    "id": "v-legal-data-room",
+    "term": "data room",
+    "category": "legal",
+    "level": "B2",
+    "translation": "sala de datos (data room)",
+    "definition": "A secure, usually virtual, place where the seller makes documents available for due diligence.",
+    "examples": [
+      "The data room contained over eight thousand documents."
+    ],
+    "legalArea": "ma",
+    "spanishLaw": "Sala de datos. Práctica sin regulación; su contenido suele delimitar qué se considera revelado.",
+    "misuse": {
+      "sentence": "We booked a data room at the hotel for the team dinner.",
+      "why": "A data room holds deal documents; it is not a venue for social events."
+    }
+  },
+  {
+    "id": "v-legal-signing",
+    "term": "signing",
+    "category": "legal",
+    "level": "B2",
+    "translation": "firma",
+    "definition": "The moment the parties execute the transaction documents.",
+    "examples": [
+      "There were three months between signing and completion because of merger control."
+    ],
+    "legalArea": "ma",
+    "spanishLaw": "Firma del contrato. Si hay condiciones suspensivas, la transmisión se produce después, en el cierre.",
+    "confusables": [
+      "v-legal-completion"
+    ],
+    "misuse": {
+      "sentence": "After the signing of the coffee, we went back to the office.",
+      "why": "Signing refers to executing documents, not to having a drink."
+    }
+  },
+  {
+    "id": "v-legal-completion",
+    "term": "completion",
+    "category": "legal",
+    "level": "C1",
+    "translation": "cierre (closing)",
+    "definition": "The moment ownership passes and the price is paid, often after conditions have been met.",
+    "examples": [
+      "Completion took place on 30 June, once the regulator had cleared the deal."
+    ],
+    "notes": "US English usually says “closing”.",
+    "legalArea": "ma",
+    "spanishLaw": "Cierre de la operación: transmisión efectiva y pago. Equivale al cumplimiento de las condiciones suspensivas.",
+    "confusables": [
+      "v-legal-signing"
+    ],
+    "misuse": {
+      "sentence": "The completion of the contract is the first page with the parties' names.",
+      "why": "Completion is the closing of the deal, not the opening part of a document."
+    }
+  },
+  {
+    "id": "v-legal-condition-precedent",
+    "term": "condition precedent",
+    "category": "legal",
+    "level": "C2",
+    "translation": "condición suspensiva",
+    "definition": "An event that must happen before an obligation becomes binding, such as regulatory clearance.",
+    "examples": [
+      "Merger clearance was a condition precedent to completion."
+    ],
+    "notes": "Often abbreviated to CP.",
+    "legalArea": "ma",
+    "spanishLaw": "Condición suspensiva (art. 1113 y ss. CC).",
+    "confusables": [
+      "v-legal-long-stop-date"
+    ],
+    "misuse": {
+      "sentence": "The CEO's speech was a condition precedent to the party, so everybody listened.",
+      "why": "A condition precedent must be satisfied for an obligation to arise; a speech before a party is just something that happens first."
+    }
+  },
+  {
+    "id": "v-legal-long-stop-date",
+    "term": "long-stop date",
+    "category": "legal",
+    "level": "C2",
+    "translation": "fecha límite (long stop date)",
+    "definition": "The date by which the conditions must be satisfied, failing which either party may walk away.",
+    "examples": [
+      "If the conditions are not met by the long-stop date, the agreement will terminate."
+    ],
+    "legalArea": "ma",
+    "spanishLaw": "Fecha límite para el cumplimiento de condiciones; sin regulación específica.",
+    "confusables": [
+      "v-legal-condition-precedent"
+    ],
+    "misuse": {
+      "sentence": "The long-stop date was the day they stopped for a long lunch.",
+      "why": "A long-stop date is a contractual deadline, not a rest day."
+    }
+  },
+  {
+    "id": "v-legal-material-adverse-change",
+    "term": "material adverse change",
+    "category": "legal",
+    "level": "C2",
+    "translation": "cambio material adverso (MAC)",
+    "definition": "A significant negative event affecting the target which may allow the buyer to withdraw before completion.",
+    "examples": [
+      "The buyer argued that the pandemic was a material adverse change."
+    ],
+    "notes": "Often called a MAC or MAE clause; courts apply it narrowly.",
+    "legalArea": "ma",
+    "spanishLaw": "Cláusula MAC. Sin regulación; se pacta. Comparable en parte a la cláusula rebus sic stantibus, de aplicación muy restrictiva.",
+    "misuse": {
+      "sentence": "A material adverse change to the font made the contract harder to read.",
+      "why": "A material adverse change concerns the target's business, not the formatting of a document."
+    }
+  },
+  {
+    "id": "v-legal-locked-box",
+    "term": "locked box",
+    "category": "legal",
+    "level": "C2",
+    "translation": "caja cerrada (locked box)",
+    "definition": "A pricing mechanism where the price is fixed by reference to past accounts and the seller promises no value will leak out afterwards.",
+    "examples": [
+      "With a locked box, the price is agreed by reference to the accounts at 31 December."
+    ],
+    "legalArea": "ma",
+    "spanishLaw": "Mecanismo de precio cerrado. Práctica contractual; se complementa con un pacto de no extracción de valor (leakage).",
+    "confusables": [
+      "v-legal-completion-accounts",
+      "v-legal-leakage"
+    ],
+    "misuse": {
+      "sentence": "The lawyers kept the signed contract in a locked box at the bank.",
+      "why": "A locked box is a price mechanism, not a physical safe."
+    }
+  },
+  {
+    "id": "v-legal-completion-accounts",
+    "term": "completion accounts",
+    "category": "legal",
+    "level": "C2",
+    "translation": "cuentas de cierre",
+    "definition": "Accounts prepared after completion to adjust the price to the target's actual position on that date.",
+    "examples": [
+      "The completion accounts showed less working capital than expected, so the price went down."
+    ],
+    "legalArea": "ma",
+    "spanishLaw": "Mecanismo de ajuste de precio. Práctica contractual sin regulación.",
+    "confusables": [
+      "v-legal-locked-box"
+    ],
+    "misuse": {
+      "sentence": "We printed the completion accounts on the invitation for the closing dinner.",
+      "why": "Completion accounts are financial statements used to adjust the price, not something decorative."
+    }
+  },
+  {
+    "id": "v-legal-leakage",
+    "term": "leakage",
+    "category": "legal",
+    "level": "C2",
+    "translation": "extracción de valor (leakage)",
+    "definition": "Value passing from the target to the seller after the locked-box date, such as dividends or bonuses.",
+    "examples": [
+      "The seller indemnified the buyer for any leakage since the locked-box date."
+    ],
+    "legalArea": "ma",
+    "spanishLaw": "Sin figura propia; se pacta como obligación de reembolso.",
+    "confusables": [
+      "v-legal-locked-box"
+    ],
+    "misuse": {
+      "sentence": "There was some leakage in the meeting room after the storm.",
+      "why": "In M&A, leakage is value extracted by the seller; water coming in is a different, literal sense."
+    }
+  },
+  {
+    "id": "v-legal-earn-out",
+    "term": "earn-out",
+    "category": "legal",
+    "level": "C2",
+    "translation": "precio contingente (earn-out)",
+    "definition": "Part of the price that is paid later only if the business hits agreed targets.",
+    "examples": [
+      "The founders could receive an earn-out of up to ten million if revenue doubled."
+    ],
+    "legalArea": "ma",
+    "spanishLaw": "Precio aplazado y condicionado. Sin regulación; frecuente causa de litigios.",
+    "confusables": [
+      "v-legal-deferred-consideration"
+    ],
+    "misuse": {
+      "sentence": "The employees went to an earn-out after work to celebrate.",
+      "why": "An earn-out is deferred, performance-based price, not a place or an outing."
+    }
+  },
+  {
+    "id": "v-legal-deferred-consideration",
+    "term": "deferred consideration",
+    "category": "legal",
+    "level": "C2",
+    "translation": "precio aplazado",
+    "definition": "Part of the price that is paid at a later date, without depending on performance.",
+    "examples": [
+      "Thirty per cent of the price was deferred consideration, payable in two years."
+    ],
+    "legalArea": "ma",
+    "spanishLaw": "Precio aplazado. Puede garantizarse con aval o con una cuenta escrow.",
+    "confusables": [
+      "v-legal-earn-out"
+    ],
+    "misuse": {
+      "sentence": "Her deferred consideration for her colleagues made her late to every meeting.",
+      "why": "Deferred consideration is postponed payment, not thoughtfulness."
+    }
+  },
+  {
+    "id": "v-legal-escrow",
+    "term": "escrow",
+    "category": "legal",
+    "level": "C1",
+    "translation": "depósito en garantía (escrow)",
+    "definition": "An arrangement in which money or documents are held by a third party until conditions are met.",
+    "examples": [
+      "Ten per cent of the price was paid into escrow for eighteen months."
+    ],
+    "legalArea": "ma",
+    "spanishLaw": "Depósito en garantía o cuenta escrow; sin regulación típica, se articula como depósito con instrucciones a un banco o notario.",
+    "confusables": [
+      "v-legal-retention"
+    ],
+    "misuse": {
+      "sentence": "He put his car in escrow while he went on holiday.",
+      "why": "Escrow holds money or documents for parties to a deal; parking a car is not escrow."
+    }
+  },
+  {
+    "id": "v-legal-retention",
+    "term": "retention",
+    "category": "legal",
+    "level": "C1",
+    "translation": "retención (de parte del precio)",
+    "definition": "An amount of the price that the buyer holds back to cover possible claims.",
+    "examples": [
+      "The buyer kept a retention of two million to cover warranty claims."
+    ],
+    "legalArea": "ma",
+    "spanishLaw": "Retención de precio. Se pacta; a veces se combina con una cuenta escrow.",
+    "confusables": [
+      "v-legal-escrow"
+    ],
+    "misuse": {
+      "sentence": "The retention of the employees after the deal was the buyer's main concern.",
+      "why": "Here, retention means holding back part of the price; keeping staff is “employee retention”, a different sense."
+    }
+  },
+  {
+    "id": "v-legal-de-minimis",
+    "term": "de minimis",
+    "category": "legal",
+    "level": "C2",
+    "translation": "umbral mínimo (de minimis)",
+    "definition": "A threshold below which individual claims cannot be brought.",
+    "examples": [
+      "Claims below the de minimis threshold of £10,000 are excluded."
+    ],
+    "notes": "Latin: “about minimal things”.",
+    "legalArea": "ma",
+    "spanishLaw": "Umbral individual de reclamación. Práctica contractual.",
+    "confusables": [
+      "v-legal-basket",
+      "v-legal-cap"
+    ],
+    "misuse": {
+      "sentence": "The de minimis of the company was its very small office.",
+      "why": "De minimis is a claims threshold in the contract, not a description of size."
+    }
+  },
+  {
+    "id": "v-legal-basket",
+    "term": "basket",
+    "category": "legal",
+    "level": "C2",
+    "translation": "franquicia (basket)",
+    "definition": "An aggregate amount that claims must exceed before the buyer can recover anything.",
+    "examples": [
+      "The basket was set at one per cent of the purchase price."
+    ],
+    "notes": "A “tipping” basket allows recovery from the first pound once exceeded; a “deductible” one only of the excess.",
+    "legalArea": "ma",
+    "spanishLaw": "Franquicia global. Práctica contractual.",
+    "confusables": [
+      "v-legal-de-minimis",
+      "v-legal-cap"
+    ],
+    "misuse": {
+      "sentence": "The seller put the shares in a basket and gave them to the buyer.",
+      "why": "A basket is a financial threshold, not a container."
+    }
+  },
+  {
+    "id": "v-legal-cap",
+    "term": "cap",
+    "category": "legal",
+    "level": "C1",
+    "translation": "límite de responsabilidad",
+    "definition": "The maximum amount the seller can be liable for under the warranties.",
+    "examples": [
+      "The cap on warranty claims was thirty per cent of the price."
+    ],
+    "legalArea": "ma",
+    "spanishLaw": "Límite cuantitativo de responsabilidad. Válido salvo dolo (art. 1102 CC).",
+    "confusables": [
+      "v-legal-basket",
+      "v-legal-de-minimis"
+    ],
+    "misuse": {
+      "sentence": "The buyer wore a cap to the completion meeting.",
+      "why": "In a contract, a cap is a limit on liability, not a piece of clothing."
+    }
+  },
+  {
+    "id": "v-legal-sandbagging",
+    "term": "sandbagging",
+    "category": "legal",
+    "level": "C2",
+    "translation": "sandbagging (reclamar pese a conocer el incumplimiento)",
+    "definition": "A buyer's right to claim for a breach it already knew about before completion.",
+    "examples": [
+      "The seller asked for an anti-sandbagging clause so the buyer could not claim for known issues."
+    ],
+    "notes": "Pro-sandbagging clauses are common in the US; in the UK the position is less settled.",
+    "legalArea": "ma",
+    "spanishLaw": "Sin figura propia; el conocimiento previo del comprador puede afectar a la reclamación según el pacto y la buena fe.",
+    "misuse": {
+      "sentence": "The company spent the weekend sandbagging its competitors' prices.",
+      "why": "In M&A, sandbagging is about claiming for a known breach, not undercutting prices."
+    }
+  },
+  {
+    "id": "v-legal-w-i-insurance",
+    "term": "W&I insurance",
+    "category": "legal",
+    "level": "C2",
+    "translation": "seguro de manifestaciones y garantías (W&I)",
+    "definition": "Insurance that covers losses from breaches of warranty, so the buyer claims against the insurer rather than the seller.",
+    "examples": [
+      "With W&I insurance, the sellers could walk away with a clean exit."
+    ],
+    "notes": "Stands for warranty and indemnity insurance.",
+    "legalArea": "ma",
+    "spanishLaw": "Seguro de manifestaciones y garantías; cada vez más común en operaciones con fondos.",
+    "confusables": [
+      "v-legal-warranty"
+    ],
+    "misuse": {
+      "sentence": "The company took out W&I insurance against fire in its warehouse.",
+      "why": "W&I insurance covers warranty breaches in a deal, not property damage."
+    }
+  },
+  {
+    "id": "v-legal-heads-of-terms",
+    "term": "heads of terms",
+    "category": "legal",
+    "level": "C1",
+    "translation": "carta de intenciones / term sheet",
+    "definition": "A short, mostly non-binding document setting out the main agreed terms before the full contract is drafted.",
+    "examples": [
+      "The heads of terms were agreed in a week; the SPA took three months."
+    ],
+    "notes": "Also called a term sheet or letter of intent.",
+    "legalArea": "ma",
+    "spanishLaw": "Carta de intenciones o term sheet; normalmente no vinculante salvo exclusividad y confidencialidad.",
+    "confusables": [
+      "v-legal-letter-of-intent"
+    ],
+    "misuse": {
+      "sentence": "The heads of terms were the managers who led each department.",
+      "why": "Heads of terms is a document listing key terms, not a group of people."
+    }
+  },
+  {
+    "id": "v-legal-letter-of-intent",
+    "term": "letter of intent",
+    "category": "legal",
+    "level": "C1",
+    "translation": "carta de intenciones",
+    "definition": "A document recording the parties' intention to do a deal, usually not legally binding.",
+    "examples": [
+      "The letter of intent gave the buyer six weeks of exclusivity."
+    ],
+    "legalArea": "ma",
+    "spanishLaw": "Carta de intenciones. Puede generar responsabilidad precontractual si se rompen las negociaciones de mala fe.",
+    "confusables": [
+      "v-legal-heads-of-terms"
+    ],
+    "misuse": {
+      "sentence": "She wrote a letter of intent to her landlord saying she would pay the rent.",
+      "why": "A letter of intent sets out the basis of a proposed deal; a promise to pay rent is just a letter or an undertaking."
+    }
+  },
+  {
+    "id": "v-legal-exclusivity",
+    "term": "exclusivity",
+    "category": "legal",
+    "level": "C1",
+    "translation": "exclusividad",
+    "definition": "An agreement that the seller will not negotiate with anyone else for a set period.",
+    "examples": [
+      "The buyer asked for eight weeks of exclusivity before spending money on due diligence."
+    ],
+    "legalArea": "ma",
+    "spanishLaw": "Pacto de exclusividad negocial; vinculante si se pacta.",
+    "misuse": {
+      "sentence": "The exclusivity of the restaurant meant the food was expensive.",
+      "why": "In a deal, exclusivity is a promise not to negotiate with others; a luxury feeling is a different sense."
+    }
+  },
+  {
+    "id": "v-legal-non-disclosure-agreement",
+    "term": "non-disclosure agreement",
+    "category": "legal",
+    "level": "B2",
+    "translation": "acuerdo de confidencialidad (NDA)",
+    "definition": "A contract in which parties agree to keep shared information confidential.",
+    "examples": [
+      "Nobody saw the data room before signing a non-disclosure agreement."
+    ],
+    "notes": "Often called an NDA or confidentiality agreement.",
+    "legalArea": "ma",
+    "spanishLaw": "Acuerdo de confidencialidad. Vinculante; su incumplimiento genera responsabilidad por daños.",
+    "misuse": {
+      "sentence": "He signed a non-disclosure agreement and then posted the figures online to share them.",
+      "why": "A non-disclosure agreement forbids sharing information, so posting it online breaches it."
+    }
+  },
+  {
+    "id": "v-legal-break-fee",
+    "term": "break fee",
+    "category": "legal",
+    "level": "C2",
+    "translation": "comisión de ruptura (break fee)",
+    "definition": "A sum payable by one party if the deal does not complete for specified reasons.",
+    "examples": [
+      "The target agreed to pay a break fee if its board recommended a rival offer."
+    ],
+    "legalArea": "ma",
+    "spanishLaw": "Comisión de ruptura. En OPAs está limitada por la normativa del mercado de valores.",
+    "misuse": {
+      "sentence": "They paid a break fee to the café for using their wifi.",
+      "why": "A break fee compensates for a failed deal, not for a service."
+    }
+  },
+  {
+    "id": "v-legal-merger-control",
+    "term": "merger control",
+    "category": "legal",
+    "level": "C1",
+    "translation": "control de concentraciones",
+    "definition": "The review by competition authorities of deals that may reduce competition.",
+    "examples": [
+      "The deal needed merger control clearance in Brussels and Madrid."
+    ],
+    "legalArea": "ma",
+    "spanishLaw": "Control de concentraciones: Ley 15/2007 de Defensa de la Competencia (CNMC) y Reglamento UE de concentraciones.",
+    "misuse": {
+      "sentence": "Merger control means checking that two departments do not merge without permission.",
+      "why": "Merger control is a regulatory review by competition authorities, not an internal approval."
+    }
+  },
+  {
+    "id": "v-legal-takeover",
+    "term": "takeover",
+    "category": "legal",
+    "level": "B2",
+    "translation": "adquisición / toma de control",
+    "definition": "The acquisition of control of a company, especially a listed one.",
+    "examples": [
+      "The takeover valued the company at three billion euros."
+    ],
+    "legalArea": "ma",
+    "spanishLaw": "Toma de control; en sociedades cotizadas, OPA (oferta pública de adquisición).",
+    "confusables": [
+      "v-legal-takeover-bid"
+    ],
+    "misuse": {
+      "sentence": "The takeover of the meeting room by the cleaning staff was scheduled.",
+      "why": "A takeover is the acquisition of control of a company, not a casual occupation of a room."
+    }
+  },
+  {
+    "id": "v-legal-takeover-bid",
+    "term": "takeover bid",
+    "category": "legal",
+    "level": "C1",
+    "translation": "oferta pública de adquisición (OPA)",
+    "definition": "A public offer to the shareholders of a listed company to buy their shares.",
+    "examples": [
+      "The board rejected the takeover bid as too low."
+    ],
+    "legalArea": "ma",
+    "spanishLaw": "OPA (Ley del Mercado de Valores y RD 1066/2007).",
+    "confusables": [
+      "v-legal-takeover",
+      "v-legal-mandatory-bid"
+    ],
+    "misuse": {
+      "sentence": "She made a takeover bid for the last piece of cake.",
+      "why": "A takeover bid is a formal offer for a company's shares, not a joke about food."
+    }
+  },
+  {
+    "id": "v-legal-mandatory-bid",
+    "term": "mandatory bid",
+    "category": "legal",
+    "level": "C2",
+    "translation": "OPA obligatoria",
+    "definition": "An offer that must be made to all shareholders once a buyer crosses a control threshold.",
+    "examples": [
+      "Crossing thirty per cent triggered a mandatory bid."
+    ],
+    "legalArea": "ma",
+    "spanishLaw": "OPA obligatoria al alcanzar el 30 % de los derechos de voto (RD 1066/2007).",
+    "confusables": [
+      "v-legal-takeover-bid"
+    ],
+    "misuse": {
+      "sentence": "The manager made a mandatory bid for everyone to attend the training.",
+      "why": "A mandatory bid is a takeover offer required by law, not a compulsory instruction to staff."
+    }
+  },
+  {
+    "id": "v-legal-squeeze-out",
+    "term": "squeeze-out",
+    "category": "legal",
+    "level": "C2",
+    "translation": "venta forzosa (squeeze-out)",
+    "definition": "The right of a majority shareholder to force the remaining minority to sell after a successful bid.",
+    "examples": [
+      "After reaching ninety per cent, the bidder used the squeeze-out to buy the remaining shares."
+    ],
+    "legalArea": "ma",
+    "spanishLaw": "Derecho de venta forzosa tras OPA (umbral del 90 %).",
+    "confusables": [
+      "v-legal-drag-along"
+    ],
+    "misuse": {
+      "sentence": "There was a squeeze-out on the train, so we stood all the way.",
+      "why": "A squeeze-out forces minority shareholders to sell; a crowded train is just packed."
+    }
+  },
+  {
+    "id": "v-legal-drag-along",
+    "term": "drag-along",
+    "category": "legal",
+    "level": "C2",
+    "translation": "derecho de arrastre (drag-along)",
+    "definition": "A right allowing majority shareholders to force minority shareholders to join a sale of the company.",
+    "examples": [
+      "The drag-along meant the founders could not block the sale."
+    ],
+    "legalArea": "ma",
+    "spanishLaw": "Derecho de arrastre; se incluye en estatutos o pactos parasociales.",
+    "confusables": [
+      "v-legal-tag-along",
+      "v-legal-squeeze-out"
+    ],
+    "misuse": {
+      "sentence": "He used a drag-along to pull his suitcase through the airport.",
+      "why": "A drag-along is a shareholder right, not a luggage strap."
+    }
+  },
+  {
+    "id": "v-legal-tag-along",
+    "term": "tag-along",
+    "category": "legal",
+    "level": "C2",
+    "translation": "derecho de acompañamiento (tag-along)",
+    "definition": "A right allowing minority shareholders to sell their shares on the same terms if the majority sells.",
+    "examples": [
+      "The tag-along protected the angel investors if the founders sold out."
+    ],
+    "legalArea": "ma",
+    "spanishLaw": "Derecho de acompañamiento; se pacta en estatutos o pacto parasocial.",
+    "confusables": [
+      "v-legal-drag-along"
+    ],
+    "misuse": {
+      "sentence": "Can I tag-along to the meeting with the directors?",
+      "why": "As a legal term, tag-along is a shareholder right; the verb “tag along” (no hyphen) means go with someone."
+    }
+  },
+  {
+    "id": "v-legal-management-buy-out",
+    "term": "management buy-out",
+    "category": "legal",
+    "level": "C1",
+    "translation": "compra por los directivos (MBO)",
+    "definition": "The purchase of a company by its existing managers, usually with outside finance.",
+    "examples": [
+      "The management buy-out was backed by a private equity fund."
+    ],
+    "notes": "Often abbreviated to MBO.",
+    "legalArea": "ma",
+    "spanishLaw": "Adquisición por directivos; cuidado con la prohibición de asistencia financiera (arts. 143 y 150 LSC).",
+    "confusables": [
+      "v-legal-leveraged-buy-out"
+    ],
+    "misuse": {
+      "sentence": "The management buy-out of new chairs cost the company a fortune.",
+      "why": "A management buy-out is managers buying the company, not managers buying furniture."
+    }
+  },
+  {
+    "id": "v-legal-leveraged-buy-out",
+    "term": "leveraged buy-out",
+    "category": "legal",
+    "level": "C2",
+    "translation": "compra apalancada (LBO)",
+    "definition": "An acquisition financed largely with debt, often secured on the target's assets.",
+    "examples": [
+      "The leveraged buy-out left the company with heavy interest payments."
+    ],
+    "notes": "Often abbreviated to LBO.",
+    "legalArea": "ma",
+    "spanishLaw": "Compra apalancada. En España, la fusión posterior está regulada (art. 42 RDL 5/2023, antes art. 35 LME) por la asistencia financiera.",
+    "confusables": [
+      "v-legal-management-buy-out",
+      "v-legal-financial-assistance"
+    ],
+    "misuse": {
+      "sentence": "A leveraged buy-out means buying a company at a discount price.",
+      "why": "A leveraged buy-out is financed mostly with debt; it says nothing about the price being low."
+    }
+  },
+  {
+    "id": "v-legal-financial-assistance",
+    "term": "financial assistance",
+    "category": "legal",
+    "level": "C2",
+    "translation": "asistencia financiera",
+    "definition": "Help given by a company, such as loans or security, for the purchase of its own shares.",
+    "examples": [
+      "The bank's lawyers checked the deal for unlawful financial assistance."
+    ],
+    "notes": "In the UK it is now prohibited mainly for public companies.",
+    "legalArea": "ma",
+    "spanishLaw": "Prohibición de asistencia financiera (art. 143.2 LSC para S.L., art. 150 LSC para S.A.).",
+    "confusables": [
+      "v-legal-leveraged-buy-out"
+    ],
+    "misuse": {
+      "sentence": "The company gave financial assistance to its employees for their gym membership.",
+      "why": "In company law, financial assistance means helping someone buy the company's own shares, not an employee benefit."
+    }
+  },
+  {
+    "id": "v-legal-private-equity",
+    "term": "private equity",
+    "category": "legal",
+    "level": "C1",
+    "translation": "capital privado (private equity)",
+    "definition": "Investment funds that buy companies, usually to improve and sell them within a few years.",
+    "examples": [
+      "A private equity fund bought the chain and sold it five years later."
+    ],
+    "legalArea": "ma",
+    "spanishLaw": "Entidades de capital riesgo y fondos de inversión (Ley 22/2014).",
+    "confusables": [
+      "v-legal-venture-capital"
+    ],
+    "misuse": {
+      "sentence": "She works in private equity, so she keeps all her savings at home.",
+      "why": "Private equity is a type of investment fund, not keeping money privately."
+    }
+  },
+  {
+    "id": "v-legal-venture-capital",
+    "term": "venture capital",
+    "category": "legal",
+    "level": "C1",
+    "translation": "capital riesgo (venture capital)",
+    "definition": "Investment in young, high-growth companies in exchange for equity.",
+    "examples": [
+      "The start-up raised five million in venture capital."
+    ],
+    "legalArea": "ma",
+    "spanishLaw": "Capital riesgo (Ley 22/2014); en España «capital riesgo» abarca también el private equity.",
+    "confusables": [
+      "v-legal-private-equity"
+    ],
+    "misuse": {
+      "sentence": "Venture capital is the money you need to travel abroad.",
+      "why": "Venture capital funds start-ups; it has nothing to do with travel."
+    }
+  },
+  {
+    "id": "v-legal-exit",
+    "term": "exit",
+    "category": "legal",
+    "level": "C1",
+    "translation": "desinversión (salida)",
+    "definition": "The way an investor realises its investment, for example by a sale or IPO.",
+    "examples": [
+      "The fund planned its exit through a trade sale in 2027."
+    ],
+    "legalArea": "ma",
+    "spanishLaw": "Desinversión; se prevé en pactos parasociales con cláusulas de liquidez.",
+    "misuse": {
+      "sentence": "The investors used the emergency exit to leave the board meeting.",
+      "why": "In finance, an exit is how investors sell their stake, not a door."
+    }
+  },
+  {
+    "id": "v-legal-cap-table",
+    "term": "cap table",
+    "category": "legal",
+    "level": "C1",
+    "translation": "tabla de capitalización",
+    "definition": "A table showing who owns what percentage of a company's shares.",
+    "examples": [
+      "The cap table showed the founders still held sixty per cent."
+    ],
+    "notes": "Short for capitalisation table.",
+    "legalArea": "ma",
+    "spanishLaw": "Tabla de capitalización; reflejo del libro registro de socios.",
+    "misuse": {
+      "sentence": "The cap table is where directors leave their caps during meetings.",
+      "why": "A cap table lists shareholdings; it is not furniture."
+    }
+  },
+  {
+    "id": "v-legal-vesting",
+    "term": "vesting",
+    "category": "legal",
+    "level": "C2",
+    "translation": "consolidación (vesting)",
+    "definition": "The process by which rights, such as share options, become unconditional over time.",
+    "examples": [
+      "The founder's shares were subject to four-year vesting."
+    ],
+    "legalArea": "ma",
+    "spanishLaw": "Consolidación de derechos (planes de incentivos); sin régimen legal específico.",
+    "misuse": {
+      "sentence": "The vesting of the new office took two weeks of decorating.",
+      "why": "Vesting concerns rights becoming unconditional, not decorating."
+    }
+  },
+  {
+    "id": "v-legal-transfer-of-undertakings",
+    "term": "transfer of undertakings",
+    "category": "legal",
+    "level": "C2",
+    "translation": "sucesión de empresa",
+    "definition": "The automatic transfer of employees when a business or part of it changes hands.",
+    "examples": [
+      "Under the transfer of undertakings rules, all the staff moved to the buyer."
+    ],
+    "notes": "In the UK called TUPE.",
+    "legalArea": "ma",
+    "spanishLaw": "Sucesión de empresa: art. 44 del Estatuto de los Trabajadores.",
+    "confusables": [
+      "v-legal-asset-purchase"
+    ],
+    "misuse": {
+      "sentence": "The transfer of undertakings means moving funeral services to a new town.",
+      "why": "Transfer of undertakings is an employment law concept, not about undertakers."
+    }
+  },
+  {
+    "id": "v-legal-non-compete",
+    "term": "non-compete",
+    "category": "legal",
+    "level": "C1",
+    "translation": "pacto de no competencia",
+    "definition": "A promise not to carry on a competing business for a period after the sale.",
+    "examples": [
+      "The sellers signed a three-year non-compete covering Spain and Portugal."
+    ],
+    "legalArea": "ma",
+    "spanishLaw": "Pacto de no competencia; debe ser proporcionado (y en el ámbito laboral, art. 21 ET exige compensación).",
+    "confusables": [
+      "v-legal-non-solicitation"
+    ],
+    "misuse": {
+      "sentence": "The non-compete meant the two runners agreed not to race each other for fun.",
+      "why": "A non-compete restricts competing business activity, not friendly races."
+    }
+  },
+  {
+    "id": "v-legal-non-solicitation",
+    "term": "non-solicitation",
+    "category": "legal",
+    "level": "C2",
+    "translation": "pacto de no captación",
+    "definition": "A promise not to approach the target's employees or customers for a set period.",
+    "examples": [
+      "The non-solicitation clause stopped the seller from hiring back key staff."
+    ],
+    "legalArea": "ma",
+    "spanishLaw": "Pacto de no captación de empleados o clientes; se pacta.",
+    "confusables": [
+      "v-legal-non-compete"
+    ],
+    "misuse": {
+      "sentence": "Her non-solicitation of advice meant she never asked anyone for help.",
+      "why": "Non-solicitation is a covenant not to approach staff or customers, not a personal habit."
+    }
+  },
+  {
+    "id": "v-legal-anti-embarrassment",
+    "term": "anti-embarrassment",
+    "category": "legal",
+    "level": "C2",
+    "translation": "cláusula antiembarazo (anti-embarrassment)",
+    "definition": "A clause entitling the seller to share in any profit if the buyer resells the business soon after for more.",
+    "examples": [
+      "The anti-embarrassment clause gave the seller half of any gain on a resale within a year."
+    ],
+    "legalArea": "ma",
+    "spanishLaw": "Sin figura propia; se pacta como precio adicional contingente.",
+    "misuse": {
+      "sentence": "The anti-embarrassment clause banned anyone from making jokes in meetings.",
+      "why": "An anti-embarrassment clause concerns resale profit, not behaviour."
+    }
+  },
+  {
+    "id": "v-legal-vendor",
+    "term": "vendor",
+    "category": "legal",
+    "level": "C1",
+    "translation": "vendedor",
+    "definition": "The seller in a transaction, especially of a business or property.",
+    "examples": [
+      "The vendor gave limited warranties because it was a fund."
+    ],
+    "notes": "Formal; “seller” is more common in modern drafting.",
+    "legalArea": "ma",
+    "spanishLaw": "Vendedor / parte transmitente.",
+    "confusables": [
+      "v-legal-purchaser"
+    ],
+    "misuse": {
+      "sentence": "The vendor of the deal was the lawyer who drafted the documents.",
+      "why": "The vendor is the seller, not the lawyer."
+    }
+  },
+  {
+    "id": "v-legal-purchaser",
+    "term": "purchaser",
+    "category": "legal",
+    "level": "C1",
+    "translation": "comprador",
+    "definition": "The buyer in a transaction.",
+    "examples": [
+      "The purchaser paid the price into the vendor's account at completion."
+    ],
+    "notes": "Formal; “buyer” is common in modern drafting.",
+    "legalArea": "ma",
+    "spanishLaw": "Comprador / parte adquirente.",
+    "confusables": [
+      "v-legal-vendor"
+    ],
+    "misuse": {
+      "sentence": "The purchaser sold the shares to the vendor.",
+      "why": "The purchaser buys; the vendor sells."
+    }
+  },
+  {
+    "id": "v-legal-trade-sale",
+    "term": "trade sale",
+    "category": "legal",
+    "level": "C2",
+    "translation": "venta a un comprador industrial",
+    "definition": "The sale of a company to another company in the same or a related business.",
+    "examples": [
+      "The fund preferred a trade sale to an IPO."
+    ],
+    "legalArea": "ma",
+    "spanishLaw": "Venta a comprador industrial o estratégico; término de práctica.",
+    "confusables": [
+      "v-legal-exit"
+    ],
+    "misuse": {
+      "sentence": "The trade sale was a market where traders sold fruit.",
+      "why": "A trade sale is selling a company to an industry buyer, not a market."
+    }
+  },
+  {
+    "id": "v-legal-scheme-of-arrangement",
+    "term": "scheme of arrangement",
+    "category": "legal",
+    "level": "C2",
+    "translation": "scheme of arrangement (acuerdo aprobado judicialmente)",
+    "definition": "A court-approved procedure used to take over a company or restructure its debt with the approval of shareholders or creditors.",
+    "examples": [
+      "The takeover was carried out by a scheme of arrangement rather than a contractual offer."
+    ],
+    "legalArea": "ma",
+    "spanishLaw": "Sin equivalente exacto; recuerda en parte a los planes de reestructuración del TRLC o a una fusión aprobada por la junta.",
+    "misuse": {
+      "sentence": "They drew up a scheme of arrangement for the office flowers.",
+      "why": "A scheme of arrangement is a court procedure, not a decoration plan."
+    }
+  }
+]
