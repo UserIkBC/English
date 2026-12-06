@@ -1,5 +1,6 @@
 "use client";
 
+import { useAiScreen } from "@/ai/AiScreenContext";
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { EXPRESSION_TYPE_LABEL, segmentStory, type Story } from "@/content/schema/story";
@@ -25,6 +26,7 @@ export function StoryReader({ story }: { story: Story }) {
   const exprId = (text: string) => bankIdForTerm(text) ?? storyItemId(story.id, text);
   const allAdded = story.expressions.every((x) => inDeck.has(exprId(x.text)));
   const [adding, setAdding] = useState(false);
+  useAiScreen(`Reading story "${story.title}" (${story.level})\n${story.paragraphs.join("\n").slice(0, 2500)}`);
 
   useEffect(() => {
     const onScroll = () => {

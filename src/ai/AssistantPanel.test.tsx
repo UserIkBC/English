@@ -1,0 +1,199 @@
+import "fake-indexeddb/auto";
+import { act, render, screen, waitFor, within } from "@testing-library/react";
+import userEvent from "@testing-library/user-event";
+import Dexie from "dexie";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import { resetDb } from "@/progress/db";
+import { getDeck } from "@/vocab/deck";
+import { AiScreenProvider, useAiScreen } from "./AiScreenContext";
+import { AssistantPanel } from "./AssistantPanel";
+import { getChats } from "./chats";
+import { openAssistant } from "./explain";
+
+const push = vi.fn();
+vi.mock("next/navigation", () => ({ useRouter: () => ({ push }), usePathname: () => "/vocab" }));
+
+type Chunk = Record<string, unknown>;
+const sse = (chunks: Chunk[]) =>
+  new Response([...chunks.map((c) => `data: ${JSON.stringify(c)}\n\n`), "data: [DONE]\n\n"].join(""), {
+    headers: { "Content-Type": "text/event-stream", "x-vercel-ai-ui-message-stream": "v1" },
+  });
+const textReply = (text: string): Chunk[] => [
+  { type: "start" },
+  { type: "start-step" },
+  { type: "text-start", id: "t" },
+  { type: "text-delta", id: "t", delta: text },
+  { type: "text-end", id: "t" },
+  { type: "finish-step" },
+  { type: "finish" },
+];
+const toolReply = (toolName: string, input: unknown): Chunk[] => [
+  { type: "start" },
+  { type: "start-step" },
+  { type: "tool-input-available", toolCallId: `call-${toolName}`, toolName, input },
+  { type: "finish-step" },
+  { type: "finish" },
+];
+
+type Status = { signedIn: boolean; configured: boolean; used: number; limit: number };
+function mockFetch(replies: (() => Response)[], status: Status = { signedIn: true, configured: true, used: 3, limit: 50 }) {
+  const chat: { messages: { role: string; parts: { type: string; text?: string }[] }[]; screen?: string }[] = [];
+  vi.stubGlobal(
+    "fetch",
+    vi.fn(async (url: string, init?: RequestInit) => {
+      if (String(url).includes("/api/ai/status")) return Response.json(status);
+      chat.push(JSON.parse(String(init?.body)));
+      return (replies[chat.length - 1] ?? replies.at(-1)!)();
+    }),
+  );
+  return chat;
+}
+
+function Screen({ summary }: { summary: string }) {
+  useAiScreen(summary);
+  return null;
+}
+const setup = (summary = "Practice: put off") =>
+  render(
+    <AiScreenProvider>
+      <Screen summary={summary} />
+      <AssistantPanel />
+    </AiScreenProvider>,
+  );
+
+async function openAndSend(user: ReturnType<typeof userEvent.setup>, text: string) {
+  await user.click(screen.getByRole("button", { name: "Open assistant" }));
+  const box = await screen.findByLabelText("Message");
+  await waitFor(() => expect(box).toBeEnabled());
+  await user.type(box, text);
+  await user.click(screen.getByRole("button", { name: "Send" }));
+}
+
+beforeEach(() => {
+  push.mockReset();
+  Object.defineProperty(navigator, "onLine", { value: true, configurable: true });
+});
+afterEach(async () => {
+  vi.unstubAllGlobals();
+  localStorage.clear();
+  await resetDb();
+  await Dexie.delete("english");
+});
+
+describe("AssistantPanel", () => {
+  it("floating button opens a right-side panel with chat list and New chat", async () => {
+    mockFetch([() => sse(textReply("Hola"))]);
+    const user = userEvent.setup();
+    setup();
+    expect(screen.queryByRole("complementary", { name: "Assistant" })).toBeNull();
+    await user.click(screen.getByRole("button", { name: "Open assistant" }));
+    const panel = screen.getByRole("complementary", { name: "Assistant" });
+    expect(within(panel).getByRole("button", { name: "New chat" })).toBeInTheDocument();
+    expect(within(panel).getByRole("navigation", { name: "Conversations" })).toBeInTheDocument();
+  });
+
+  it("panel shows AI today: N / limit", async () => {
+    mockFetch([() => sse(textReply("Hola"))]);
+    const user = userEvent.setup();
+    setup();
+    await user.click(screen.getByRole("button", { name: "Open assistant" }));
+    expect(await screen.findByText("AI today: 3 / 50")).toBeInTheDocument();
+  });
+
+  it("sends the screen summary with each message", async () => {
+    const chat = mockFetch([() => sse(textReply("Claro."))]);
+    const user = userEvent.setup();
+    setup("Practice: put off");
+    await openAndSend(user, "¿Qué significa?");
+    expect(await screen.findByText("Claro.")).toBeInTheDocument();
+    expect(chat[0].screen).toContain("Practice: put off");
+    expect(chat[0].screen).toContain("/vocab");
+    expect(chat[0].messages.at(-1)!.parts[0].text).toBe("¿Qué significa?");
+  });
+
+  it("add to deck shows a Confirm card; Confirm adds and shows the local message without calling the model again", async () => {
+    const chat = mockFetch([() => sse(toolReply("addToDeck", { terms: [{ term: "albeit", translation: "aunque" }, { term: "zzz novelword", translation: "palabra nueva" }] }))]);
+    const user = userEvent.setup();
+    setup();
+    await openAndSend(user, "Añade albeit");
+    expect(await screen.findByText("albeit")).toBeInTheDocument();
+    expect(screen.getByRole("checkbox", { name: /zzz novelword.*Not in the bank — add as my word/ })).toBeChecked();
+    expect(await getDeck()).toEqual([]);
+    await user.click(screen.getByRole("button", { name: "Confirm" }));
+    expect(await screen.findByText("Added 2 words.")).toBeInTheDocument();
+    expect((await getDeck()).map((c) => c.itemId)).toContain("v-lnk-albeit");
+    await new Promise((r) => setTimeout(r, 50));
+    expect(chat).toHaveLength(1);
+  });
+
+  it("startPractice navigates and does not call the model again", async () => {
+    const chat = mockFetch([() => sse(toolReply("startPractice", { filters: { categories: ["idiom"] } }))]);
+    const user = userEvent.setup();
+    setup();
+    await openAndSend(user, "Quiero practicar idioms");
+    await waitFor(() => expect(push).toHaveBeenCalledWith("/vocab/practice?category=idiom"));
+    await new Promise((r) => setTimeout(r, 50));
+    expect(chat).toHaveLength(1);
+  });
+
+  it("getMyProgress lets the model continue with the summary", async () => {
+    const chat = mockFetch([() => sse(toolReply("getMyProgress", {})), () => sse(textReply("Repasa los phrasal verbs."))]);
+    const user = userEvent.setup();
+    setup();
+    await openAndSend(user, "¿Qué fallo más?");
+    expect(await screen.findByText("Repasa los phrasal verbs.")).toBeInTheDocument();
+    expect(chat).toHaveLength(2);
+    expect(JSON.stringify(chat[1].messages)).toContain("No vocabulary mistakes recorded yet.");
+  });
+
+  it("a 429 shows the limit message and keeps the typed text", async () => {
+    mockFetch([() => Response.json({ error: "Daily AI limit reached — try again tomorrow.", kind: "limit" }, { status: 429 })]);
+    const user = userEvent.setup();
+    setup();
+    await openAndSend(user, "Hola, una duda");
+    expect(await screen.findByRole("alert")).toHaveTextContent("Daily AI limit reached — try again tomorrow.");
+    expect(screen.getByLabelText("Message")).toHaveValue("Hola, una duda");
+  });
+
+  it("signed out shows Sign in to use AI; unconfigured shows AI not configured", async () => {
+    mockFetch([() => sse(textReply("x"))], { signedIn: false, configured: true, used: 0, limit: 50 });
+    const user = userEvent.setup();
+    const first = setup();
+    await user.click(screen.getByRole("button", { name: "Open assistant" }));
+    expect(await screen.findByText("Sign in to use AI.")).toBeInTheDocument();
+    expect(screen.getByLabelText("Message")).toBeDisabled();
+    first.unmount();
+    vi.unstubAllGlobals();
+
+    mockFetch([() => sse(textReply("x"))], { signedIn: true, configured: false, used: 0, limit: 50 });
+    setup();
+    await user.click(screen.getByRole("button", { name: "Open assistant" }));
+    expect(await screen.findByText("AI not configured.")).toBeInTheDocument();
+  });
+
+  it("conversations are saved with saveChat and listed newest first", async () => {
+    mockFetch([() => sse(textReply("Primera respuesta.")), () => sse(textReply("Segunda respuesta."))]);
+    const user = userEvent.setup();
+    setup();
+    await openAndSend(user, "First question");
+    await screen.findByText("Primera respuesta.");
+    await waitFor(async () => expect((await getChats()).map((c) => c.title)).toEqual(["First question"]));
+    await user.click(screen.getByRole("button", { name: "New chat" }));
+    const box = screen.getByLabelText("Message");
+    await user.type(box, "Second question");
+    await user.click(screen.getByRole("button", { name: "Send" }));
+    await screen.findByText("Segunda respuesta.");
+    await waitFor(async () => expect((await getChats()).map((c) => c.title)).toEqual(["Second question", "First question"]));
+    const list = screen.getByRole("navigation", { name: "Conversations" });
+    await waitFor(() => expect(within(list).getAllByRole("button").map((b) => b.textContent)).toEqual(["Second question", "First question"]));
+  });
+
+  it("openAssistant opens the panel and sends the message", async () => {
+    const chat = mockFetch([() => sse(textReply("Porque…"))]);
+    setup();
+    await act(async () => openAssistant("Explícame este fallo"));
+    expect(screen.getByRole("complementary", { name: "Assistant" })).toBeInTheDocument();
+    expect(await screen.findByText("Porque…")).toBeInTheDocument();
+    expect(chat[0].messages.at(-1)!.parts[0].text).toBe("Explícame este fallo");
+  });
+});

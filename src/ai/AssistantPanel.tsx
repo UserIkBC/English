@@ -1,0 +1,309 @@
+"use client";
+
+import { useChat } from "@ai-sdk/react";
+import { DefaultChatTransport, getToolName, isToolUIPart, lastAssistantMessageIsCompleteWithToolCalls, type UIMessage } from "ai";
+import { useRouter } from "next/navigation";
+import { useEffect, useRef, useState } from "react";
+import { newUid } from "@/progress/db";
+import { useAiScreenReader, type ScreenNow } from "./AiScreenContext";
+import { AI_CHATS_CHANGED, getChats, saveChat, type AiChat } from "./chats";
+import { handleToolCall, type PendingAction } from "./clientTools";
+import { ConfirmCard } from "./ConfirmCard";
+import { OPEN_ASSISTANT } from "./explain";
+import { QuizCard, type Quiz } from "./QuizCard";
+import { CLIENT_FINISHING_TOOLS, type AiToolName } from "./tools";
+import { AI_STATE_MESSAGE, aiUsed, useAiStatus, type AiState } from "./useAiStatus";
+import styles from "./assistant.module.css";
+
+const MAX_HISTORY = 20;
+const MAX_SCREEN = 3000;
+const MAX_TEXT = 2000;
+const FAILED = "Couldn't get an answer, try again.";
+
+type ToolPart = Extract<UIMessage["parts"][number], { toolCallId: string }>;
+const resolved = (p: ToolPart) => p.state === "output-available" || p.state === "output-error";
+
+/** The last 20 messages, without tool calls the user has not answered (a pending Confirm). */
+export function forServer(messages: UIMessage[]): UIMessage[] {
+  return messages.slice(-MAX_HISTORY).map((m) => ({ ...m, parts: m.parts.filter((p) => !isToolUIPart(p) || resolved(p)) }));
+}
+
+/** Only getMyProgress hands its result back to the model; after any other tool the chat waits for the user. */
+export function shouldContinue({ messages }: { messages: UIMessage[] }): boolean {
+  if (!lastAssistantMessageIsCompleteWithToolCalls({ messages })) return false;
+  const last = messages.at(-1)!;
+  return !last.parts.some((p) => isToolUIPart(p) && CLIENT_FINISHING_TOOLS.includes(getToolName(p) as AiToolName));
+}
+
+function errorText(e: Error): string {
+  try {
+    const body = JSON.parse(e.message) as { error?: unknown };
+    if (typeof body.error === "string") return body.error;
+  } catch {
+    if (e.message && e.message.length < 200 && !e.message.startsWith("{")) return e.message;
+  }
+  return FAILED;
+}
+
+const titleOf = (messages: UIMessage[]) => {
+  const first = messages.find((m) => m.role === "user")?.parts.find((p) => p.type === "text");
+  return (first && "text" in first ? first.text : "New chat").slice(0, 60);
+};
+
+function screenText({ path, summary }: ScreenNow): string {
+  const head = `Page: ${path}${typeof document === "undefined" ? "" : ` — ${document.title}`}`;
+  return [head, summary ?? ""].filter(Boolean).join("\n").slice(0, MAX_SCREEN);
+}
+
+function ToolView({ part, pending, onDone }: { part: ToolPart; pending?: PendingAction; onDone: (output: unknown) => void }) {
+  const name = getToolName(part as never) as AiToolName;
+  const output = (part.state === "output-available" ? part.output : null) as Record<string, unknown> | null;
+  if (output?.error) return <p className={styles.note}>I couldn&apos;t do that.</p>;
+  switch (name) {
+    case "addToDeck":
+    case "removeFromDeck":
+      if (output) return <p className={styles.note}>{typeof output.done === "string" ? output.done : "Cancelled."}</p>;
+      return pending ? <ConfirmCard action={pending} onDone={onDone} /> : null;
+    case "showQuiz":
+      return output ? <QuizCard quiz={part.input as Quiz} /> : null;
+    case "startPractice":
+    case "openExamTask":
+      return output ? <p className={styles.note}>Opened {String(output.opened)}.</p> : null;
+    case "getMyProgress":
+      return <p className={styles.note}>Checked your progress.</p>;
+    default:
+      return null;
+  }
+}
+
+function ChatView({ given, initial, autoSend, state }: { given?: string; initial: UIMessage[]; autoSend?: string; state: AiState }) {
+  // A new chat gets its id here, in the browser (the panel only renders this once opened).
+  const [chatId] = useState(() => given ?? newUid());
+  const router = useRouter();
+  const readScreen = useAiScreenReader();
+  const [input, setInput] = useState("");
+  const [failure, setFailure] = useState<string | null>(null);
+  const [pending, setPending] = useState<Record<string, PendingAction>>({});
+  const lastSent = useRef("");
+  /** Whether the answer to the last message started arriving (then a failure keeps the message). */
+  const streamed = useRef(false);
+  const saved = useRef(JSON.stringify(initial));
+  const autoSent = useRef(false);
+  const end = useRef<HTMLDivElement>(null);
+
+  const [transport] = useState(
+    () =>
+      new DefaultChatTransport<UIMessage>({
+        api: "/api/ai/chat",
+        prepareSendMessagesRequest: ({ messages }) => ({ body: { messages: forServer(messages), screen: screenText(readScreen()) } }),
+      }),
+  );
+
+  const chat = useChat({
+    id: chatId,
+    messages: initial,
+    transport,
+    sendAutomaticallyWhen: shouldContinue,
+    onToolCall: async ({ toolCall }) => {
+      if (toolCall.dynamic) return;
+      const r = await handleToolCall(
+        { toolName: toolCall.toolName, input: toolCall.input },
+        {
+          navigate: (path) => router.push(path),
+          askConfirm: (a) => setPending((p) => ({ ...p, [toolCall.toolCallId]: a })),
+        },
+      );
+      if ("output" in r) void chat.addToolOutput({ tool: toolCall.toolName, toolCallId: toolCall.toolCallId, output: r.output });
+    },
+    onError: (e) => {
+      setFailure(errorText(e));
+      if (!streamed.current) {
+        // Nothing came back: take the message out of the chat and put it back in the box.
+        chat.setMessages((ms) => (ms.at(-1)?.role === "user" ? ms.slice(0, -1) : ms));
+        setInput((v) => v || lastSent.current);
+      }
+      aiUsed();
+    },
+    onFinish: () => aiUsed(),
+  });
+
+  useEffect(() => {
+    if (!autoSend || autoSent.current) return;
+    autoSent.current = true;
+    lastSent.current = autoSend;
+    streamed.current = false;
+    void chat.sendMessage({ text: autoSend });
+  }, [autoSend, chat]);
+
+  useEffect(() => {
+    if (chat.status !== "ready" || !chat.messages.length) return;
+    const json = JSON.stringify(chat.messages);
+    if (json === saved.current) return;
+    saved.current = json;
+    saveChat({ id: chatId, title: titleOf(chat.messages), messages: chat.messages }).catch(() => {});
+  }, [chat.messages, chat.status, chatId]);
+
+  useEffect(() => {
+    if (chat.status === "streaming") streamed.current = true;
+  }, [chat.status]);
+
+  useEffect(() => {
+    end.current?.scrollIntoView?.({ block: "end" });
+  }, [chat.messages]);
+
+  const busy = chat.status === "submitted" || chat.status === "streaming";
+  const send = () => {
+    const text = input.trim();
+    if (!text || busy) return;
+    lastSent.current = text;
+    streamed.current = false;
+    setInput("");
+    setFailure(null);
+    void chat.sendMessage({ text });
+  };
+
+  const note = AI_STATE_MESSAGE[state];
+  return (
+    <>
+      <div className={styles.messages}>
+        {chat.messages.length === 0 && <p className={styles.muted}>Ask about grammar, vocabulary or the exam. I can also open practice, add words to your deck or quiz you.</p>}
+        {chat.messages.map((m) => (
+          <div key={m.id} className={m.role === "user" ? styles.user : styles.bot}>
+            {m.parts.map((p, i) => {
+              if (p.type === "text") return <p key={i}>{p.text}</p>;
+              if (!isToolUIPart(p)) return null;
+              return (
+                <ToolView
+                  key={p.toolCallId}
+                  part={p}
+                  pending={pending[p.toolCallId]}
+                  onDone={(output) => {
+                    void chat.addToolOutput({ tool: getToolName(p), toolCallId: p.toolCallId, output });
+                    setPending((all) => Object.fromEntries(Object.entries(all).filter(([id]) => id !== p.toolCallId)));
+                  }}
+                />
+              );
+            })}
+          </div>
+        ))}
+        {chat.status === "submitted" && <p className={styles.muted}>Thinking…</p>}
+        <div ref={end} />
+      </div>
+      {failure && (
+        <p className={styles.error} role="alert">
+          {failure}
+        </p>
+      )}
+      {note && <p className={styles.muted}>{note}</p>}
+      <form
+        className={styles.form}
+        onSubmit={(e) => {
+          e.preventDefault();
+          send();
+        }}
+      >
+        <textarea
+          aria-label="Message"
+          value={input}
+          maxLength={MAX_TEXT}
+          rows={3}
+          disabled={state !== "ready"}
+          onChange={(e) => setInput(e.target.value)}
+          onKeyDown={(e) => {
+            if (e.key === "Enter" && !e.shiftKey) {
+              e.preventDefault();
+              send();
+            }
+          }}
+        />
+        <button type="submit" className={styles.send} disabled={state !== "ready" || busy || !input.trim()}>
+          Send
+        </button>
+      </form>
+    </>
+  );
+}
+
+function ChatIcon() {
+  return (
+    <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z" />
+    </svg>
+  );
+}
+
+/** The assistant: a floating button and a right-hand panel with saved conversations. */
+export function AssistantPanel() {
+  const ai = useAiStatus();
+  const [open, setOpen] = useState(false);
+  const [chats, setChats] = useState<AiChat[]>([]);
+  /** The open chat; a new one has no id until its view creates it. `n` makes each New chat a fresh view. */
+  const [current, setCurrent] = useState<{ id?: string; n: number; messages: UIMessage[]; autoSend?: string }>({ n: 0, messages: [] });
+  const fresh = (autoSend?: string) => setCurrent((c) => ({ n: c.n + 1, messages: [], autoSend }));
+
+  useEffect(() => {
+    let alive = true;
+    const load = () =>
+      void getChats()
+        .then((l) => alive && setChats(l))
+        .catch(() => {});
+    load();
+    window.addEventListener(AI_CHATS_CHANGED, load);
+    return () => {
+      alive = false;
+      window.removeEventListener(AI_CHATS_CHANGED, load);
+    };
+  }, []);
+
+  useEffect(() => {
+    const onOpen = (e: Event) => {
+      setOpen(true);
+      const message = (e as CustomEvent<{ message?: string }>).detail?.message;
+      if (message) setCurrent((c) => ({ n: c.n + 1, messages: [], autoSend: message }));
+    };
+    window.addEventListener(OPEN_ASSISTANT, onOpen);
+    return () => window.removeEventListener(OPEN_ASSISTANT, onOpen);
+  }, []);
+
+  return (
+    <>
+      <button type="button" className={styles.fab} aria-label={open ? "Close assistant" : "Open assistant"} aria-expanded={open} onClick={() => setOpen(!open)}>
+        <ChatIcon />
+      </button>
+      {open && (
+        <aside className={styles.panel} aria-label="Assistant">
+          <header className={styles.head}>
+            <div>
+              <h2 className={styles.title}>Assistant</h2>
+              {ai.limit > 0 && (
+                <p className={styles.usage}>
+                  AI today: {ai.used} / {ai.limit}
+                </p>
+              )}
+            </div>
+            <button type="button" className={styles.link} onClick={() => fresh()}>
+              New chat
+            </button>
+            <button type="button" className={styles.close} aria-label="Close" onClick={() => setOpen(false)}>
+              ×
+            </button>
+          </header>
+          <nav className={styles.chats} aria-label="Conversations">
+            {chats.map((c) => (
+              <button
+                key={c.id}
+                type="button"
+                className={c.id === current.id ? styles.chatOn : styles.chat}
+                aria-current={c.id === current.id ? "true" : undefined}
+                onClick={() => setCurrent((x) => ({ id: c.id, n: x.n + 1, messages: c.messages as UIMessage[] }))}
+              >
+                {c.title}
+              </button>
+            ))}
+          </nav>
+          <ChatView key={current.n} given={current.id} initial={current.messages} autoSend={current.autoSend} state={ai.state} />
+        </aside>
+      )}
+    </>
+  );
+}

@@ -1,6 +1,9 @@
 "use client";
 
 import { useState } from "react";
+import { useAiScreen } from "@/ai/AiScreenContext";
+import { explainMessage, openAssistant, questionParts } from "@/ai/explain";
+import { useAiStatus } from "@/ai/useAiStatus";
 import { Button } from "@/components/ui/Button";
 import { ChoiceList } from "@/exam/renderers/ChoiceList";
 import type { VocabItem } from "./items";
@@ -39,7 +42,59 @@ export function Reveal({ step, correct }: { step: QuestionStep; correct: boolean
   );
 }
 
+/** After a wrong answer: asks the assistant to explain it (only when AI can be used). */
+function WhyWrong({ step, given }: { step: QuestionStep; given: string }) {
+  const ai = useAiStatus();
+  if (ai.state !== "ready") return null;
+  return (
+    <button type="button" className={styles.linkButton} onClick={() => openAssistant(explainMessage(step, given))}>
+      Why is this wrong?
+    </button>
+  );
+}
+
+/** What the assistant sees of a question: the term, the question and, once answered, both answers. */
+function screenSummary(step: QuestionStep, given: string | null): string {
+  const { text, options, correct } = questionParts(step.question);
+  return [
+    `Vocabulary exercise — ${MODE_TITLE[step.question.mode]}`,
+    `Word: ${step.item.term} (${step.item.translation})`,
+    ...(text ? [`Question: ${text}`] : []),
+    ...(options ? [`Options: ${options.join(" / ")}`] : []),
+    ...(given !== null ? [`Answer given: ${given}`, `Correct answer: ${correct}`] : []),
+  ].join("\n");
+}
+
 export function QuestionView({ step, onAnswer, answered }: { step: QuestionStep; onAnswer: (correct: boolean | null) => void; answered: boolean }) {
+  return <QuestionInner key={`${step.item.id}-${step.question.mode}`} step={step} onAnswer={onAnswer} answered={answered} />;
+}
+
+function QuestionInner({ step, onAnswer, answered }: { step: QuestionStep; onAnswer: (correct: boolean | null) => void; answered: boolean }) {
+  const [given, setGiven] = useState<{ text: string; correct: boolean } | null>(null);
+  useAiScreen(screenSummary(step, given?.text ?? null));
+  const answer = (text: string, correct: boolean) => {
+    setGiven({ text, correct });
+    onAnswer(correct);
+  };
+  return (
+    <>
+      <QuestionBody step={step} onAnswer={onAnswer} onGiven={answer} answered={answered} />
+      {given && !given.correct && <WhyWrong step={step} given={given.text} />}
+    </>
+  );
+}
+
+function QuestionBody({
+  step,
+  onAnswer,
+  onGiven,
+  answered,
+}: {
+  step: QuestionStep;
+  onAnswer: (correct: boolean | null) => void;
+  onGiven: (text: string, correct: boolean) => void;
+  answered: boolean;
+}) {
   const q = step.question;
   const [value, setValue] = useState<number | null>(null);
   const [typed, setTyped] = useState("");
@@ -80,7 +135,7 @@ export function QuestionView({ step, onAnswer, answered }: { step: QuestionStep;
             onChange={(i) => {
               if (answered) return;
               setValue(i);
-              onAnswer(i === answerIdx);
+              onGiven(q.options[i], i === answerIdx);
             }}
             correctIndex={answered ? answerIdx : undefined}
           />
@@ -95,7 +150,7 @@ export function QuestionView({ step, onAnswer, answered }: { step: QuestionStep;
         <form
           onSubmit={(e) => {
             e.preventDefault();
-            if (!answered && typed.trim()) onAnswer(isCorrectTyped(typed, q.accepted));
+            if (!answered && typed.trim()) onGiven(typed.trim(), isCorrectTyped(typed, q.accepted));
           }}
         >
           <p className={styles.qprompt} data-testid="prompt">
@@ -120,7 +175,7 @@ export function QuestionView({ step, onAnswer, answered }: { step: QuestionStep;
       );
     }
     case "match":
-      return <MatchPairs pairs={q.pairs} onDone={(ok) => onAnswer(ok)} />;
+      return <MatchPairs pairs={q.pairs} onDone={(ok) => onGiven("I matched some pairs wrongly", ok)} />;
   }
 }
 

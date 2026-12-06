@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
+import { useAiScreen } from "@/ai/AiScreenContext";
 import { LEVELS, type Level } from "@/content/schema/reading";
 import type { ExamItem, ExamType } from "@/content/schema/exam";
 import { getAttempts, recordAttempt, storageAvailable, type Attempt } from "@/progress/attempts";
@@ -46,6 +47,11 @@ export function PracticeSession({ type, items }: { type: ExamType; items: ExamIt
   const [response, setResponse] = useState<ReadingResponse>(null);
   const [result, setResult] = useState<GradeResult | null>(null);
   const [error, setError] = useState<string | null>(null);
+  useAiScreen(
+    item
+      ? [`Exam practice — task type ${type}`, `Task: ${JSON.stringify(item).slice(0, 2200)}`, `My answers: ${JSON.stringify(response)}`, ...(result ? [`Checked: ${result.correct}/${result.total} correct`] : [])].join("\n")
+      : null,
+  );
 
   const choose = useCallback(
     (lv: Level | undefined, all: Attempt[], excludeId?: string) => {

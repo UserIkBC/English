@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { useAiScreen } from "@/ai/AiScreenContext";
 import { Button } from "@/components/ui/Button";
 import { AI_STATE_MESSAGE, useAiStatus } from "@/ai/useAiStatus";
 import { WRITING_PARTS, type WritingPart, type WritingPrompt } from "@/content/schema/writing";
@@ -92,6 +93,7 @@ export function WritingSession({ part, prompts }: { part: WritingPart; prompts: 
   const [message, setMessage] = useState<string | null>(null);
   const [result, setResult] = useState<{ text: string; feedback: WritingFeedback } | null>(null);
   const startedAt = useRef<number | null>(null);
+  useAiScreen(prompt ? [`Writing ${info.label}, at least ${info.minWords} words`, `Task: ${JSON.stringify(prompt).slice(0, 1200)}`, `My draft (${countWords(text)} words): ${text.slice(0, 1500)}`].join("\n") : null);
 
   const show = (p: WritingPrompt) => {
     setPrompt(p);
