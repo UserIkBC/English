@@ -31,6 +31,7 @@ describe("vocabulary bank", () => {
     expect(count((e) => e.category === "idiom")).toBeGreaterThanOrEqual(90);
     expect(count((e) => e.category === "linking-formal")).toBeGreaterThanOrEqual(25);
     expect(count((e) => e.category === "general-c1")).toBeGreaterThanOrEqual(25);
+    expect(count((e) => e.category === "confusable")).toBeGreaterThanOrEqual(60);
   });
 
   it("leans towards C1-C2 (at least 60%)", () => {

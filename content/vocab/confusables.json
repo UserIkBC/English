@@ -1,0 +1,2699 @@
+[
+  {
+    "id": "v-cf-affect",
+    "term": "affect",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "afectar (verbo)",
+    "definition": "To have an influence on something (verb).",
+    "examples": [
+      "The new rules will affect small firms.",
+      "Stress can affect your sleep."
+    ],
+    "notes": "Affect = verb, effect = noun (usually).",
+    "confusables": [
+      "v-cf-effect"
+    ],
+    "misuse": {
+      "sentence": "The affect of the new law was huge.",
+      "why": "The noun is \"effect\"; affect is normally a verb."
+    },
+    "topics": [
+      "communication",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-cf-effect",
+    "term": "effect",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "efecto (sustantivo)",
+    "definition": "A result or change caused by something (noun).",
+    "examples": [
+      "The law came into effect in May.",
+      "The drug had no effect on him."
+    ],
+    "confusables": [
+      "v-cf-affect"
+    ],
+    "misuse": {
+      "sentence": "The crisis will effect everyone in the region.",
+      "why": "To have an influence is \"affect\"; effect is normally a noun (the verb \"to effect\" means to bring about)."
+    },
+    "topics": [
+      "communication",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-cf-economic",
+    "term": "economic",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "económico (relativo a la economía)",
+    "definition": "Relating to the economy or trade.",
+    "examples": [
+      "The country faces an economic crisis.",
+      "Economic growth slowed last year."
+    ],
+    "notes": "Spanish \"económico\" covers both meanings.",
+    "confusables": [
+      "v-cf-economical"
+    ],
+    "misuse": {
+      "sentence": "This car is very economic, it uses little fuel.",
+      "why": "For saving money say \"economical\"; economic is about the economy."
+    },
+    "topics": [
+      "money",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-cf-economical",
+    "term": "economical",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "económico (que ahorra dinero)",
+    "definition": "Using little money or resources.",
+    "examples": [
+      "An economical car uses less fuel.",
+      "It's more economical to buy in bulk."
+    ],
+    "confusables": [
+      "v-cf-economic"
+    ],
+    "misuse": {
+      "sentence": "The government's economical policy raised taxes.",
+      "why": "For things related to the economy say \"economic\"; economical means cheap to run."
+    },
+    "topics": [
+      "money",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-cf-historic",
+    "term": "historic",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "histórico (importante, que hace historia)",
+    "definition": "Important in history; likely to be remembered.",
+    "examples": [
+      "It was a historic victory.",
+      "The treaty marked a historic moment."
+    ],
+    "notes": "Historic = memorable; historical = about history.",
+    "confusables": [
+      "v-cf-historical"
+    ],
+    "misuse": {
+      "sentence": "She teaches historic novels at university.",
+      "why": "For things about the past say \"historical\"; historic means very important."
+    },
+    "topics": [
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-cf-historical",
+    "term": "historical",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "histórico (relativo a la historia)",
+    "definition": "Connected with the study of the past.",
+    "examples": [
+      "He writes historical novels.",
+      "We studied the historical records."
+    ],
+    "confusables": [
+      "v-cf-historic"
+    ],
+    "misuse": {
+      "sentence": "Winning the final was a historical moment for the club.",
+      "why": "For a very important event say \"historic\"; historical means about the past."
+    },
+    "topics": [
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-cf-classic",
+    "term": "classic",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "clásico (típico, de referencia)",
+    "definition": "Typical, or of high quality and lasting value.",
+    "examples": [
+      "It's a classic mistake.",
+      "Casablanca is a classic film."
+    ],
+    "confusables": [
+      "v-cf-classical"
+    ],
+    "misuse": {
+      "sentence": "She plays classic music on the violin.",
+      "why": "For Mozart and orchestras say \"classical music\"; classic means typical or excellent."
+    },
+    "topics": [
+      "travel-daily-life",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-cf-classical",
+    "term": "classical",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "clásico (de la música culta o la Antigüedad)",
+    "definition": "Relating to ancient Greece and Rome, or to serious traditional music.",
+    "examples": [
+      "She studied classical Greek.",
+      "He listens to classical music while working."
+    ],
+    "confusables": [
+      "v-cf-classic"
+    ],
+    "misuse": {
+      "sentence": "Forgetting your keys is a classical mistake.",
+      "why": "For a typical example say \"classic\"; classical refers to tradition or antiquity."
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-cf-principal",
+    "term": "principal",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "principal; director (de un centro); (legal) mandante",
+    "definition": "Most important; in law, the person an agent acts for.",
+    "examples": [
+      "The principal reason is cost.",
+      "The agent signed on behalf of his principal."
+    ],
+    "notes": "In agency law the principal is the person represented.",
+    "confusables": [
+      "v-cf-principle"
+    ],
+    "misuse": {
+      "sentence": "Freedom of speech is a basic principal of democracy.",
+      "why": "For a rule or belief say \"principle\"; principal means main."
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-cf-principle",
+    "term": "principle",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "principio (norma, valor)",
+    "definition": "A basic rule or belief.",
+    "examples": [
+      "It's against my principles.",
+      "The principle of good faith applies."
+    ],
+    "confusables": [
+      "v-cf-principal"
+    ],
+    "misuse": {
+      "sentence": "The principle reason for the delay was cost.",
+      "why": "For \"main\" use \"principal\"; principle is a rule or belief."
+    },
+    "topics": [
+      "law",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-cf-stationary",
+    "term": "stationary",
+    "category": "confusable",
+    "level": "C2",
+    "translation": "inmóvil, parado",
+    "definition": "Not moving.",
+    "examples": [
+      "The car was stationary when it was hit.",
+      "Prices remained stationary."
+    ],
+    "notes": "Tip: stationEry has E for envelopes.",
+    "confusables": [
+      "v-cf-stationery"
+    ],
+    "misuse": {
+      "sentence": "I bought some stationary: pens, paper and envelopes.",
+      "why": "For office supplies say \"stationery\"; stationary means not moving."
+    },
+    "topics": [
+      "travel-daily-life",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-cf-stationery",
+    "term": "stationery",
+    "category": "confusable",
+    "level": "C2",
+    "translation": "material de oficina/papelería",
+    "definition": "Paper, pens and other things for writing.",
+    "examples": [
+      "Order more stationery for the office.",
+      "The firm's stationery shows its logo."
+    ],
+    "confusables": [
+      "v-cf-stationary"
+    ],
+    "misuse": {
+      "sentence": "The traffic was stationery for an hour.",
+      "why": "For not moving say \"stationary\"; stationery is paper and pens."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-cf-complement",
+    "term": "complement",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "complemento; complementar",
+    "definition": "Something that goes well with something else; to complete.",
+    "examples": [
+      "The wine is a perfect complement to the fish.",
+      "Her skills complement mine."
+    ],
+    "confusables": [
+      "v-cf-compliment"
+    ],
+    "misuse": {
+      "sentence": "He paid me a complement on my speech.",
+      "why": "For praise say \"compliment\"; complement means complete or go well with."
+    },
+    "topics": [
+      "work-business",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-cf-compliment",
+    "term": "compliment",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "cumplido, halago; elogiar",
+    "definition": "Something nice you say about someone.",
+    "examples": [
+      "She paid me a compliment on my work.",
+      "Thank you for the compliment."
+    ],
+    "confusables": [
+      "v-cf-complement"
+    ],
+    "misuse": {
+      "sentence": "The sauce is the perfect compliment to the steak.",
+      "why": "For something that goes well with something else say \"complement\"."
+    },
+    "topics": [
+      "relationships",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-cf-council",
+    "term": "council",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "ayuntamiento, consejo (órgano)",
+    "definition": "A group of people elected to manage an area or organisation.",
+    "examples": [
+      "The city council approved the plan.",
+      "She sits on the security council."
+    ],
+    "confusables": [
+      "v-cf-counsel"
+    ],
+    "misuse": {
+      "sentence": "My lawyer gave me good council about the contract.",
+      "why": "For advice say \"counsel\"; a council is an elected body."
+    },
+    "topics": [
+      "society-politics",
+      "law"
+    ]
+  },
+  {
+    "id": "v-cf-counsel",
+    "term": "counsel",
+    "category": "confusable",
+    "level": "C2",
+    "translation": "asesoramiento; (legal) abogado en juicio",
+    "definition": "Advice; in court, the lawyer representing a party.",
+    "examples": [
+      "Counsel for the defence objected.",
+      "She sought counsel from a mentor."
+    ],
+    "notes": "\"Counsel\" for a lawyer has no plural -s: \"both counsel agreed\".",
+    "confusables": [
+      "v-cf-council"
+    ],
+    "misuse": {
+      "sentence": "The counsel voted to close the park.",
+      "why": "For an elected body say \"council\"; counsel is advice or a lawyer."
+    },
+    "topics": [
+      "law",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-cf-elicit",
+    "term": "elicit",
+    "category": "confusable",
+    "level": "C2",
+    "translation": "obtener, provocar (una respuesta)",
+    "definition": "To get information or a reaction from someone.",
+    "examples": [
+      "The lawyer elicited a confession.",
+      "The question elicited no response."
+    ],
+    "confusables": [
+      "v-cf-illicit"
+    ],
+    "misuse": {
+      "sentence": "Selling drugs is an elicit activity.",
+      "why": "For illegal say \"illicit\"; elicit is a verb meaning draw out."
+    },
+    "topics": [
+      "law",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-cf-illicit",
+    "term": "illicit",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "ilícito",
+    "definition": "Illegal or not allowed.",
+    "examples": [
+      "He was arrested for illicit trading.",
+      "They had an illicit affair."
+    ],
+    "confusables": [
+      "v-cf-elicit"
+    ],
+    "misuse": {
+      "sentence": "The interview tried to illicit more details.",
+      "why": "To draw out information say \"elicit\"; illicit means illegal."
+    },
+    "topics": [
+      "law"
+    ]
+  },
+  {
+    "id": "v-cf-ensure",
+    "term": "ensure",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "asegurar, garantizar (que algo pase)",
+    "definition": "To make certain that something happens.",
+    "examples": [
+      "Please ensure the doors are locked.",
+      "We must ensure compliance."
+    ],
+    "notes": "Ensure = make sure; insure = take out insurance; assure = tell someone confidently.",
+    "confusables": [
+      "v-cf-insure",
+      "v-cf-assure"
+    ],
+    "misuse": {
+      "sentence": "You should ensure your house against fire.",
+      "why": "For protection against loss say \"insure\"; ensure means make certain."
+    },
+    "topics": [
+      "work-business",
+      "law"
+    ]
+  },
+  {
+    "id": "v-cf-insure",
+    "term": "insure",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "asegurar (con una póliza)",
+    "definition": "To buy insurance to protect against loss.",
+    "examples": [
+      "We insured the house against flooding.",
+      "Is your car insured?"
+    ],
+    "confusables": [
+      "v-cf-ensure",
+      "v-cf-assure"
+    ],
+    "misuse": {
+      "sentence": "Please insure that the windows are closed.",
+      "why": "To make certain say \"ensure\"; insure is about insurance."
+    },
+    "topics": [
+      "money",
+      "law"
+    ]
+  },
+  {
+    "id": "v-cf-assure",
+    "term": "assure",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "asegurar (a alguien), garantizar",
+    "definition": "To tell someone confidently that something is true.",
+    "examples": [
+      "I assure you it's safe.",
+      "She assured the client that the deal was legal."
+    ],
+    "confusables": [
+      "v-cf-ensure",
+      "v-cf-insure"
+    ],
+    "misuse": {
+      "sentence": "We need to assure the building against earthquakes.",
+      "why": "For protection by policy say \"insure\"; assure means promise someone."
+    },
+    "topics": [
+      "communication",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-cf-imply",
+    "term": "imply",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "insinuar, implicar",
+    "definition": "To suggest something without saying it directly.",
+    "examples": [
+      "Are you implying I lied?",
+      "The contract implies a duty of care."
+    ],
+    "confusables": [
+      "v-cf-infer"
+    ],
+    "misuse": {
+      "sentence": "From his tone I implied that he was angry.",
+      "why": "The listener \"infers\"; the speaker implies."
+    },
+    "topics": [
+      "communication",
+      "law"
+    ]
+  },
+  {
+    "id": "v-cf-infer",
+    "term": "infer",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "deducir, inferir",
+    "definition": "To reach a conclusion from evidence.",
+    "examples": [
+      "We can infer from the email that he knew.",
+      "What do you infer from the data?"
+    ],
+    "confusables": [
+      "v-cf-imply"
+    ],
+    "misuse": {
+      "sentence": "Are you inferring that I'm lying?",
+      "why": "The speaker \"implies\"; the listener infers."
+    },
+    "topics": [
+      "communication",
+      "law"
+    ]
+  },
+  {
+    "id": "v-cf-continual",
+    "term": "continual",
+    "category": "confusable",
+    "level": "C2",
+    "translation": "continuo (que se repite con interrupciones)",
+    "definition": "Happening again and again, often annoyingly.",
+    "examples": [
+      "I'm tired of his continual complaints.",
+      "There were continual interruptions."
+    ],
+    "confusables": [
+      "v-cf-continuous"
+    ],
+    "misuse": {
+      "sentence": "The river makes a continual flow without a single break.",
+      "why": "For no break at all say \"continuous\"; continual means repeated."
+    },
+    "topics": [
+      "emotions-character",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-cf-continuous",
+    "term": "continuous",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "continuo (sin interrupción)",
+    "definition": "Without any pause or break.",
+    "examples": [
+      "Continuous rain flooded the town.",
+      "The process needs continuous monitoring."
+    ],
+    "confusables": [
+      "v-cf-continual"
+    ],
+    "misuse": {
+      "sentence": "The phone rang in continuous bursts all morning, with long gaps.",
+      "why": "For repeated events with gaps say \"continual\"; continuous means without a break."
+    },
+    "topics": [
+      "work-business",
+      "technology"
+    ]
+  },
+  {
+    "id": "v-cf-discreet",
+    "term": "discreet",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "discreto, prudente",
+    "definition": "Careful not to attract attention or reveal secrets.",
+    "examples": [
+      "Please be discreet about the merger.",
+      "He made discreet enquiries."
+    ],
+    "confusables": [
+      "v-cf-discrete"
+    ],
+    "misuse": {
+      "sentence": "The data is divided into discreet categories.",
+      "why": "For separate parts say \"discrete\"; discreet means tactful."
+    },
+    "topics": [
+      "relationships",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-cf-discrete",
+    "term": "discrete",
+    "category": "confusable",
+    "level": "C2",
+    "translation": "diferenciado, independiente",
+    "definition": "Separate and distinct.",
+    "examples": [
+      "The project has three discrete stages.",
+      "These are discrete issues."
+    ],
+    "confusables": [
+      "v-cf-discreet"
+    ],
+    "misuse": {
+      "sentence": "Our lawyer is very discrete and never gossips.",
+      "why": "For tactful say \"discreet\"; discrete means separate."
+    },
+    "topics": [
+      "work-business",
+      "technology"
+    ]
+  },
+  {
+    "id": "v-cf-disinterested",
+    "term": "disinterested",
+    "category": "confusable",
+    "level": "C2",
+    "translation": "imparcial, desinteresado",
+    "definition": "Not influenced by personal advantage; impartial.",
+    "examples": [
+      "We need a disinterested arbitrator.",
+      "A disinterested observer would agree."
+    ],
+    "notes": "Many native speakers use it to mean uninterested, but in legal and formal English it means impartial.",
+    "confusables": [
+      "v-cf-uninterested"
+    ],
+    "misuse": {
+      "sentence": "My students are disinterested in grammar, they never listen.",
+      "why": "For bored say \"uninterested\"; disinterested means impartial."
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-cf-uninterested",
+    "term": "uninterested",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "desinteresado (sin interés), aburrido",
+    "definition": "Not interested.",
+    "examples": [
+      "He seemed uninterested in the offer.",
+      "She was uninterested in politics."
+    ],
+    "confusables": [
+      "v-cf-disinterested"
+    ],
+    "misuse": {
+      "sentence": "The judge must be uninterested in the outcome of the case.",
+      "why": "For impartial say \"disinterested\"; uninterested means bored."
+    },
+    "topics": [
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-cf-eminent",
+    "term": "eminent",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "eminente, ilustre",
+    "definition": "Famous and respected in a profession.",
+    "examples": [
+      "She's an eminent judge.",
+      "Eminent scientists signed the letter."
+    ],
+    "confusables": [
+      "v-cf-imminent"
+    ],
+    "misuse": {
+      "sentence": "The storm is eminent, close the windows!",
+      "why": "For something about to happen say \"imminent\"; eminent means distinguished."
+    },
+    "topics": [
+      "work-business",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-cf-imminent",
+    "term": "imminent",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "inminente",
+    "definition": "About to happen.",
+    "examples": [
+      "An agreement is imminent.",
+      "They warned of imminent danger."
+    ],
+    "confusables": [
+      "v-cf-eminent"
+    ],
+    "misuse": {
+      "sentence": "He's an imminent professor of law.",
+      "why": "For famous say \"eminent\"; imminent means about to happen."
+    },
+    "topics": [
+      "society-politics",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-cf-lose",
+    "term": "lose",
+    "category": "confusable",
+    "level": "B2",
+    "translation": "perder",
+    "definition": "To no longer have something; to be defeated.",
+    "examples": [
+      "Don't lose your passport.",
+      "We'll lose the case without witnesses."
+    ],
+    "confusables": [
+      "v-cf-loose"
+    ],
+    "misuse": {
+      "sentence": "My shoes are too lose, I need a smaller size.",
+      "why": "For not tight say \"loose\"; lose means fail to keep."
+    },
+    "topics": [
+      "travel-daily-life",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-cf-loose",
+    "term": "loose",
+    "category": "confusable",
+    "level": "B2",
+    "translation": "suelto, flojo",
+    "definition": "Not tight or fixed.",
+    "examples": [
+      "This screw is loose.",
+      "She wore a loose dress."
+    ],
+    "confusables": [
+      "v-cf-lose"
+    ],
+    "misuse": {
+      "sentence": "Don't loose your keys again!",
+      "why": "For misplace say \"lose\"; loose means not tight."
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-cf-raise",
+    "term": "raise",
+    "category": "confusable",
+    "level": "B2",
+    "translation": "levantar, subir (algo); plantear",
+    "definition": "To lift or increase something (needs an object).",
+    "examples": [
+      "They raised prices again.",
+      "She raised an important point."
+    ],
+    "notes": "Raise + object; rise without object.",
+    "confusables": [
+      "v-cf-rise"
+    ],
+    "misuse": {
+      "sentence": "Prices raise every January.",
+      "why": "Without an object say \"rise\"; raise needs an object."
+    },
+    "topics": [
+      "money",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-cf-rise",
+    "term": "rise",
+    "category": "confusable",
+    "level": "B2",
+    "translation": "subir, aumentar (sin objeto)",
+    "definition": "To go up or increase (no object).",
+    "examples": [
+      "Prices rise every January.",
+      "The sun rises at seven."
+    ],
+    "confusables": [
+      "v-cf-raise"
+    ],
+    "misuse": {
+      "sentence": "The company will rise salaries next year.",
+      "why": "With an object say \"raise\"; rise has no object."
+    },
+    "topics": [
+      "money",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-cf-borrow",
+    "term": "borrow",
+    "category": "confusable",
+    "level": "B2",
+    "translation": "pedir prestado",
+    "definition": "To take something that you will give back.",
+    "examples": [
+      "Can I borrow your pen?",
+      "He borrowed money from the bank."
+    ],
+    "notes": "Spanish \"prestar\" = lend; \"pedir prestado\" = borrow.",
+    "confusables": [
+      "v-cf-lend"
+    ],
+    "misuse": {
+      "sentence": "Can you borrow me twenty euros?",
+      "why": "To give temporarily say \"lend\"; you borrow from someone."
+    },
+    "topics": [
+      "money",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-cf-lend",
+    "term": "lend",
+    "category": "confusable",
+    "level": "B2",
+    "translation": "prestar",
+    "definition": "To give something to someone for a time.",
+    "examples": [
+      "Can you lend me your car?",
+      "Banks lend money to firms."
+    ],
+    "confusables": [
+      "v-cf-borrow"
+    ],
+    "misuse": {
+      "sentence": "Can I lend your umbrella for the weekend?",
+      "why": "To receive something temporarily say \"borrow\"; lend means give temporarily."
+    },
+    "topics": [
+      "money",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-cf-rob",
+    "term": "rob",
+    "category": "confusable",
+    "level": "B2",
+    "translation": "robar (a una persona o un lugar)",
+    "definition": "To take money or property from a person or place illegally.",
+    "examples": [
+      "They robbed a bank in Madrid.",
+      "He was robbed on the train."
+    ],
+    "notes": "Rob + person/place; steal + thing.",
+    "confusables": [
+      "v-cf-steal"
+    ],
+    "misuse": {
+      "sentence": "Someone robbed my wallet on the bus.",
+      "why": "You steal a thing; you rob a person or place."
+    },
+    "topics": [
+      "law",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-cf-steal",
+    "term": "steal",
+    "category": "confusable",
+    "level": "B2",
+    "translation": "robar (un objeto)",
+    "definition": "To take something that isn't yours.",
+    "examples": [
+      "Someone is stealing our ideas.",
+      "It's a crime to steal data."
+    ],
+    "confusables": [
+      "v-cf-rob"
+    ],
+    "misuse": {
+      "sentence": "Thieves tried to steal the bank last night.",
+      "why": "You rob a bank; you steal money from it."
+    },
+    "topics": [
+      "law",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-cf-remember",
+    "term": "remember",
+    "category": "confusable",
+    "level": "B2",
+    "translation": "recordar, acordarse",
+    "definition": "To have something in your memory.",
+    "examples": [
+      "I remember the day we met.",
+      "Remember to lock the door."
+    ],
+    "confusables": [
+      "v-cf-remind"
+    ],
+    "misuse": {
+      "sentence": "Please remember me to call the lawyer tomorrow.",
+      "why": "To make someone remember say \"remind someone to\"; remember is about your own memory."
+    },
+    "topics": [
+      "communication",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-cf-remind",
+    "term": "remind",
+    "category": "confusable",
+    "level": "B2",
+    "translation": "recordar (a alguien), hacer pensar en",
+    "definition": "To make someone remember something.",
+    "examples": [
+      "Remind me to call the lawyer.",
+      "She reminds me of my sister."
+    ],
+    "notes": "Spanish \"recordar\" covers both; English splits it.",
+    "confusables": [
+      "v-cf-remember"
+    ],
+    "misuse": {
+      "sentence": "I don't remind his name, sorry.",
+      "why": "For your own memory say \"remember\"; remind is to make someone else remember."
+    },
+    "topics": [
+      "communication",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-cf-sensitive",
+    "term": "sensitive",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "sensible (que siente o reacciona mucho); delicado",
+    "definition": "Easily upset; needing careful handling; reacting strongly.",
+    "examples": [
+      "She's very sensitive to criticism.",
+      "This is commercially sensitive information."
+    ],
+    "notes": "Spanish \"sensible\" = sensitive.",
+    "confusables": [
+      "v-ff-sensible"
+    ],
+    "misuse": {
+      "sentence": "Taking an umbrella was a very sensitive decision.",
+      "why": "For a wise decision say \"sensible\"; sensitive means easily affected."
+    },
+    "topics": [
+      "emotions-character",
+      "law"
+    ]
+  },
+  {
+    "id": "v-cf-beside",
+    "term": "beside",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "al lado de, junto a",
+    "definition": "Next to.",
+    "examples": [
+      "She sat beside me.",
+      "The house is beside the river."
+    ],
+    "confusables": [
+      "v-cf-besides"
+    ],
+    "misuse": {
+      "sentence": "Beside English, he speaks French and German.",
+      "why": "For \"in addition to\" say \"besides\"; beside means next to."
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-cf-besides",
+    "term": "besides",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "además (de), aparte de",
+    "definition": "In addition to; also.",
+    "examples": [
+      "Besides English, he speaks French.",
+      "I'm busy; besides, I'm tired."
+    ],
+    "confusables": [
+      "v-cf-beside"
+    ],
+    "misuse": {
+      "sentence": "Come and sit besides me.",
+      "why": "For \"next to\" say \"beside\"; besides means in addition."
+    },
+    "topics": [
+      "communication",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-cf-alternate",
+    "term": "alternate",
+    "category": "confusable",
+    "level": "C2",
+    "translation": "alterno, uno sí y otro no",
+    "definition": "Every second one; happening by turns.",
+    "examples": [
+      "We meet on alternate Mondays.",
+      "Do alternate rows in red and blue."
+    ],
+    "notes": "In US English \"alternate\" can mean alternative.",
+    "confusables": [
+      "v-cf-alternative"
+    ],
+    "misuse": {
+      "sentence": "We need an alternate plan if this one fails.",
+      "why": "For another option say \"alternative\" (British English)."
+    },
+    "topics": [
+      "work-business",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-cf-alternative",
+    "term": "alternative",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "alternativa; alternativo",
+    "definition": "Another possible option.",
+    "examples": [
+      "Is there an alternative?",
+      "We need an alternative supplier."
+    ],
+    "confusables": [
+      "v-cf-alternate"
+    ],
+    "misuse": {
+      "sentence": "We work from home on alternative days: Monday, Wednesday, Friday.",
+      "why": "For every other day say \"alternate days\"."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-cf-averse",
+    "term": "averse",
+    "category": "confusable",
+    "level": "C2",
+    "translation": "reacio, contrario a",
+    "definition": "Strongly disliking or opposed to something.",
+    "examples": [
+      "He's not averse to risk.",
+      "Investors are averse to uncertainty."
+    ],
+    "notes": "Averse to = reacio a; adverse = desfavorable.",
+    "confusables": [
+      "v-gen-adverse"
+    ],
+    "misuse": {
+      "sentence": "The averse weather delayed all flights.",
+      "why": "For harmful conditions say \"adverse\"; averse describes a person's dislike."
+    },
+    "topics": [
+      "emotions-character",
+      "money"
+    ]
+  },
+  {
+    "id": "v-cf-considerable",
+    "term": "considerable",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "considerable, importante",
+    "definition": "Large in size or amount.",
+    "examples": [
+      "It cost a considerable sum.",
+      "She has considerable experience."
+    ],
+    "confusables": [
+      "v-cf-considerate"
+    ],
+    "misuse": {
+      "sentence": "It was very considerable of you to wait for me.",
+      "why": "For thoughtful behaviour say \"considerate\"; considerable means large."
+    },
+    "topics": [
+      "money",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-cf-considerate",
+    "term": "considerate",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "considerado, atento",
+    "definition": "Thoughtful about other people's feelings.",
+    "examples": [
+      "It was considerate of you to call.",
+      "Be considerate to your neighbours."
+    ],
+    "confusables": [
+      "v-cf-considerable"
+    ],
+    "misuse": {
+      "sentence": "The firm made a considerate profit last year.",
+      "why": "For a large amount say \"considerable\"; considerate means thoughtful."
+    },
+    "topics": [
+      "relationships",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-cf-definite",
+    "term": "definite",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "claro, concreto, seguro",
+    "definition": "Clear and certain.",
+    "examples": [
+      "We need a definite answer by Friday.",
+      "There's a definite improvement."
+    ],
+    "confusables": [
+      "v-cf-definitive"
+    ],
+    "misuse": {
+      "sentence": "This is the definite edition of the works, it will never change.",
+      "why": "For final and authoritative say \"definitive\"."
+    },
+    "topics": [
+      "communication",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-cf-definitive",
+    "term": "definitive",
+    "category": "confusable",
+    "level": "C2",
+    "translation": "definitivo, de referencia",
+    "definition": "Final and impossible to improve or change.",
+    "examples": [
+      "The court gave a definitive ruling.",
+      "It's the definitive guide to tax."
+    ],
+    "notes": "Spanish \"definitivo\" often = final (definitive); \"definite\" = claro, concreto.",
+    "confusables": [
+      "v-cf-definite"
+    ],
+    "misuse": {
+      "sentence": "I'd like a definitive time for the meeting, like three or four.",
+      "why": "For clear and fixed say \"definite\"; definitive means final and authoritative."
+    },
+    "topics": [
+      "law",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-cf-flaunt",
+    "term": "flaunt",
+    "category": "confusable",
+    "level": "C2",
+    "translation": "alardear de, lucir con ostentación",
+    "definition": "To show something off proudly.",
+    "examples": [
+      "He likes to flaunt his wealth.",
+      "She flaunted her new car."
+    ],
+    "confusables": [
+      "v-cf-flout"
+    ],
+    "misuse": {
+      "sentence": "The company flaunted the regulations and was fined.",
+      "why": "For disobeying rules say \"flout\"; flaunt means show off."
+    },
+    "topics": [
+      "emotions-character",
+      "money"
+    ]
+  },
+  {
+    "id": "v-cf-flout",
+    "term": "flout",
+    "category": "confusable",
+    "level": "C2",
+    "translation": "incumplir abiertamente (una norma)",
+    "definition": "To break a rule openly.",
+    "examples": [
+      "They flouted the law.",
+      "Drivers flout the speed limit."
+    ],
+    "confusables": [
+      "v-cf-flaunt"
+    ],
+    "misuse": {
+      "sentence": "She loves to flout her designer bags on Instagram.",
+      "why": "For showing off say \"flaunt\"; flout means disobey openly."
+    },
+    "topics": [
+      "law",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-cf-prescribe",
+    "term": "prescribe",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "recetar; prescribir, establecer",
+    "definition": "To order medicine; to set a rule.",
+    "examples": [
+      "The doctor prescribed antibiotics.",
+      "The law prescribes a fine."
+    ],
+    "confusables": [
+      "v-cf-proscribe"
+    ],
+    "misuse": {
+      "sentence": "The regime prescribed all opposition parties.",
+      "why": "For banning say \"proscribe\"; prescribe means order or recommend."
+    },
+    "topics": [
+      "health",
+      "law"
+    ]
+  },
+  {
+    "id": "v-cf-proscribe",
+    "term": "proscribe",
+    "category": "confusable",
+    "level": "C2",
+    "translation": "prohibir, proscribir",
+    "definition": "To officially forbid something.",
+    "examples": [
+      "The group was proscribed as a terrorist organisation.",
+      "The rules proscribe gifts to officials."
+    ],
+    "confusables": [
+      "v-cf-prescribe"
+    ],
+    "misuse": {
+      "sentence": "My doctor proscribed some pills for my headache.",
+      "why": "For medicine say \"prescribe\"; proscribe means ban."
+    },
+    "topics": [
+      "law",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-cf-precede",
+    "term": "precede",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "preceder",
+    "definition": "To come before something.",
+    "examples": [
+      "A short speech preceded the dinner.",
+      "The days preceding the trial were tense."
+    ],
+    "confusables": [
+      "v-cf-proceed"
+    ],
+    "misuse": {
+      "sentence": "Please precede to gate twelve.",
+      "why": "For continue or go forward say \"proceed\"; precede means come before."
+    },
+    "topics": [
+      "work-business",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-cf-proceed",
+    "term": "proceed",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "proceder, continuar; dirigirse a",
+    "definition": "To continue; to go to a place.",
+    "examples": [
+      "Please proceed to gate twelve.",
+      "We can proceed with the sale."
+    ],
+    "confusables": [
+      "v-cf-precede"
+    ],
+    "misuse": {
+      "sentence": "The introduction will proceed the main talk.",
+      "why": "For come before say \"precede\"; proceed means continue."
+    },
+    "topics": [
+      "work-business",
+      "law"
+    ]
+  },
+  {
+    "id": "v-cf-personal",
+    "term": "personal",
+    "category": "confusable",
+    "level": "B2",
+    "translation": "personal, privado",
+    "definition": "Belonging to or about a particular person.",
+    "examples": [
+      "That's a personal question.",
+      "Keep your personal data safe."
+    ],
+    "confusables": [
+      "v-cf-personnel"
+    ],
+    "misuse": {
+      "sentence": "Please contact our personal department about your contract.",
+      "why": "For a company's staff say \"personnel\"; personal means private."
+    },
+    "topics": [
+      "relationships",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-cf-personnel",
+    "term": "personnel",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "personal (plantilla); recursos humanos",
+    "definition": "The people employed in an organisation.",
+    "examples": [
+      "All personnel must wear badges.",
+      "He works in personnel."
+    ],
+    "confusables": [
+      "v-cf-personal"
+    ],
+    "misuse": {
+      "sentence": "My diary is very personnel, don't read it.",
+      "why": "For private say \"personal\"; personnel means staff."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-cf-prospective",
+    "term": "prospective",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "posible, futuro (cliente, comprador)",
+    "definition": "Expected or likely to become something.",
+    "examples": [
+      "We met a prospective buyer.",
+      "Prospective students visited the campus."
+    ],
+    "confusables": [
+      "v-cf-perspective"
+    ],
+    "misuse": {
+      "sentence": "From my prospective, the plan is risky.",
+      "why": "For a point of view say \"perspective\"; prospective means potential."
+    },
+    "topics": [
+      "work-business",
+      "money"
+    ]
+  },
+  {
+    "id": "v-cf-perspective",
+    "term": "perspective",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "perspectiva, punto de vista",
+    "definition": "A way of thinking about something.",
+    "examples": [
+      "From a legal perspective, it's risky.",
+      "Try to see it from her perspective."
+    ],
+    "confusables": [
+      "v-cf-prospective"
+    ],
+    "misuse": {
+      "sentence": "The perspective tenants visited the flat.",
+      "why": "For potential say \"prospective\"; perspective is a point of view."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-cf-respectful",
+    "term": "respectful",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "respetuoso",
+    "definition": "Showing respect.",
+    "examples": [
+      "Be respectful to the judge.",
+      "They kept a respectful silence."
+    ],
+    "confusables": [
+      "v-cf-respectable",
+      "v-cf-respective"
+    ],
+    "misuse": {
+      "sentence": "She comes from a very respectful family of doctors.",
+      "why": "For socially acceptable say \"respectable\"; respectful means showing respect."
+    },
+    "topics": [
+      "relationships",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-cf-respectable",
+    "term": "respectable",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "respetable, decente",
+    "definition": "Socially acceptable; fairly good.",
+    "examples": [
+      "He has a respectable job.",
+      "They scored a respectable 70%."
+    ],
+    "confusables": [
+      "v-cf-respectful",
+      "v-cf-respective"
+    ],
+    "misuse": {
+      "sentence": "Please be respectable to your teachers.",
+      "why": "For polite behaviour say \"respectful\"; respectable means decent."
+    },
+    "topics": [
+      "society-politics",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-cf-respective",
+    "term": "respective",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "respectivo",
+    "definition": "Belonging to each one separately.",
+    "examples": [
+      "They returned to their respective homes.",
+      "The parties and their respective lawyers met."
+    ],
+    "confusables": [
+      "v-cf-respectful",
+      "v-cf-respectable"
+    ],
+    "misuse": {
+      "sentence": "He was very respective and listened carefully.",
+      "why": "For showing respect say \"respectful\"; respective means each one's own."
+    },
+    "topics": [
+      "law",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-cf-emigrate",
+    "term": "emigrate",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "emigrar",
+    "definition": "To leave your country to live in another.",
+    "examples": [
+      "They emigrated to Canada.",
+      "Many young people emigrate for work."
+    ],
+    "confusables": [
+      "v-cf-immigrate"
+    ],
+    "misuse": {
+      "sentence": "Thousands emigrate into Spain every year.",
+      "why": "From the arriving country's view say \"immigrate\"; emigrate means leave."
+    },
+    "topics": [
+      "society-politics",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-cf-immigrate",
+    "term": "immigrate",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "inmigrar",
+    "definition": "To come to live in a new country.",
+    "examples": [
+      "They immigrated to the US in 1990.",
+      "Fewer people immigrate now."
+    ],
+    "confusables": [
+      "v-cf-emigrate"
+    ],
+    "misuse": {
+      "sentence": "From Spain's point of view, thousands of young people immigrate every year to work abroad.",
+      "why": "Seen from the country they leave, people \"emigrate\"; immigrate is from the arriving country's view."
+    },
+    "topics": [
+      "society-politics",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-cf-ingenious",
+    "term": "ingenious",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "ingenioso",
+    "definition": "Very clever and original.",
+    "examples": [
+      "What an ingenious solution!",
+      "He has an ingenious mind."
+    ],
+    "confusables": [
+      "v-cf-ingenuous"
+    ],
+    "misuse": {
+      "sentence": "She's so ingenious, she believes everything people say.",
+      "why": "For innocent and trusting say \"ingenuous\"; ingenious means clever."
+    },
+    "topics": [
+      "technology",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-cf-ingenuous",
+    "term": "ingenuous",
+    "category": "confusable",
+    "level": "C2",
+    "translation": "ingenuo",
+    "definition": "Innocent and trusting.",
+    "examples": [
+      "It was ingenuous of him to believe them.",
+      "An ingenuous question."
+    ],
+    "notes": "Spanish \"ingenuo\" = ingenuous/naive; \"ingenioso\" = ingenious.",
+    "confusables": [
+      "v-cf-ingenious"
+    ],
+    "misuse": {
+      "sentence": "The engineer came up with an ingenuous machine.",
+      "why": "For clever say \"ingenious\"; ingenuous means naive."
+    },
+    "topics": [
+      "emotions-character",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-cf-militate",
+    "term": "militate",
+    "category": "confusable",
+    "level": "C2",
+    "translation": "influir en contra (de)",
+    "definition": "To be a strong reason against something.",
+    "examples": [
+      "Several factors militate against a settlement.",
+      "Cost militates against the plan."
+    ],
+    "confusables": [
+      "v-cf-mitigate"
+    ],
+    "misuse": {
+      "sentence": "The lawyer tried to militate the damage with an apology.",
+      "why": "To reduce harm say \"mitigate\"; militate against means work against."
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-cf-mitigate",
+    "term": "mitigate",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "atenuar, mitigar",
+    "definition": "To make something less harmful.",
+    "examples": [
+      "The judge considered mitigating factors.",
+      "We must mitigate the risk."
+    ],
+    "notes": "Legal: \"duty to mitigate loss\".",
+    "confusables": [
+      "v-cf-militate"
+    ],
+    "misuse": {
+      "sentence": "These factors mitigate against an agreement.",
+      "why": "For \"work against\" say \"militate against\"; mitigate means reduce harm."
+    },
+    "topics": [
+      "law",
+      "health"
+    ]
+  },
+  {
+    "id": "v-cf-moral",
+    "term": "moral",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "moral, ético; moraleja",
+    "definition": "Relating to right and wrong; the lesson of a story.",
+    "examples": [
+      "It's a moral duty.",
+      "The moral of the story is clear."
+    ],
+    "confusables": [
+      "v-cf-morale"
+    ],
+    "misuse": {
+      "sentence": "The team's moral is low after the defeat.",
+      "why": "For confidence and spirit say \"morale\"; moral is about ethics."
+    },
+    "topics": [
+      "emotions-character",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-cf-morale",
+    "term": "morale",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "moral (ánimo)",
+    "definition": "The confidence and enthusiasm of a group.",
+    "examples": [
+      "Staff morale is low.",
+      "The win boosted morale."
+    ],
+    "confusables": [
+      "v-cf-moral"
+    ],
+    "misuse": {
+      "sentence": "He has strong morale values and never lies.",
+      "why": "For ethics say \"moral\"; morale is the spirit of a group."
+    },
+    "topics": [
+      "work-business",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-cf-eligible",
+    "term": "eligible",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "que reúne los requisitos, elegible",
+    "definition": "Allowed or qualified to do or receive something.",
+    "examples": [
+      "You're eligible for a refund.",
+      "Only residents are eligible to vote."
+    ],
+    "confusables": [
+      "v-cf-illegible"
+    ],
+    "misuse": {
+      "sentence": "His handwriting is so eligible that nobody can read it.",
+      "why": "For writing you can't read say \"illegible\"; eligible means qualified."
+    },
+    "topics": [
+      "work-business",
+      "law"
+    ]
+  },
+  {
+    "id": "v-cf-illegible",
+    "term": "illegible",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "ilegible",
+    "definition": "Impossible to read.",
+    "examples": [
+      "The signature is illegible.",
+      "His notes were illegible."
+    ],
+    "confusables": [
+      "v-cf-eligible"
+    ],
+    "misuse": {
+      "sentence": "Only illegible candidates can apply.",
+      "why": "For qualified say \"eligible\"; illegible means unreadable."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-cf-allusion",
+    "term": "allusion",
+    "category": "confusable",
+    "level": "C2",
+    "translation": "alusión, referencia indirecta",
+    "definition": "An indirect reference.",
+    "examples": [
+      "The speech made an allusion to the scandal.",
+      "There's an allusion to Shakespeare."
+    ],
+    "confusables": [
+      "v-cf-illusion"
+    ],
+    "misuse": {
+      "sentence": "The magician created an allusion of a floating woman.",
+      "why": "For a false impression say \"illusion\"; an allusion is a reference."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-cf-illusion",
+    "term": "illusion",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "ilusión (engaño); espejismo",
+    "definition": "A false idea or image.",
+    "examples": [
+      "It's an illusion that money brings happiness.",
+      "An optical illusion."
+    ],
+    "notes": "Spanish \"ilusión\" = excitement/hope; English illusion = false impression.",
+    "confusables": [
+      "v-cf-allusion"
+    ],
+    "misuse": {
+      "sentence": "I have a lot of illusion about my new job.",
+      "why": "For excitement say \"I'm really looking forward to\"; illusion means false belief."
+    },
+    "topics": [
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-cf-exhausting",
+    "term": "exhausting",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "agotador",
+    "definition": "Making you very tired.",
+    "examples": [
+      "The trial was exhausting.",
+      "It's an exhausting job."
+    ],
+    "confusables": [
+      "v-cf-exhaustive"
+    ],
+    "misuse": {
+      "sentence": "The report is exhausting: it covers every detail.",
+      "why": "For complete and thorough say \"exhaustive\"; exhausting means tiring."
+    },
+    "topics": [
+      "work-business",
+      "health"
+    ]
+  },
+  {
+    "id": "v-cf-exhaustive",
+    "term": "exhaustive",
+    "category": "confusable",
+    "level": "C2",
+    "translation": "exhaustivo",
+    "definition": "Complete and thorough.",
+    "examples": [
+      "They did an exhaustive search.",
+      "This list is not exhaustive."
+    ],
+    "confusables": [
+      "v-cf-exhausting"
+    ],
+    "misuse": {
+      "sentence": "After the marathon I felt exhaustive.",
+      "why": "For tired say \"exhausted\"; exhaustive means thorough."
+    },
+    "topics": [
+      "work-business",
+      "law"
+    ]
+  },
+  {
+    "id": "v-cf-judicial",
+    "term": "judicial",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "judicial",
+    "definition": "Relating to courts and judges.",
+    "examples": [
+      "They sought judicial review.",
+      "Judicial independence is vital."
+    ],
+    "confusables": [
+      "v-cf-judicious"
+    ],
+    "misuse": {
+      "sentence": "Saving some money each month is very judicial.",
+      "why": "For wise say \"judicious\"; judicial is about courts."
+    },
+    "topics": [
+      "law"
+    ]
+  },
+  {
+    "id": "v-cf-judicious",
+    "term": "judicious",
+    "category": "confusable",
+    "level": "C2",
+    "translation": "juicioso, prudente",
+    "definition": "Showing good judgement.",
+    "examples": [
+      "A judicious use of resources.",
+      "It was a judicious decision."
+    ],
+    "confusables": [
+      "v-cf-judicial"
+    ],
+    "misuse": {
+      "sentence": "She applied for a judicious post at the High Court.",
+      "why": "For courts say \"judicial\"; judicious means wise."
+    },
+    "topics": [
+      "work-business",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-cf-official",
+    "term": "official",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "oficial",
+    "definition": "Approved by authority; formal.",
+    "examples": [
+      "The official figures come out tomorrow.",
+      "He made an official complaint."
+    ],
+    "confusables": [
+      "v-ff-officious"
+    ],
+    "misuse": {
+      "sentence": "The waiter was very official and kept telling us where to sit.",
+      "why": "For bossy say \"officious\"; official means formally approved."
+    },
+    "topics": [
+      "work-business",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-cf-regretful",
+    "term": "regretful",
+    "category": "confusable",
+    "level": "C2",
+    "translation": "arrepentido, pesaroso",
+    "definition": "Feeling sorry about something.",
+    "examples": [
+      "She gave a regretful smile.",
+      "He was regretful about his choice."
+    ],
+    "confusables": [
+      "v-cf-regrettable"
+    ],
+    "misuse": {
+      "sentence": "The accident was very regretful.",
+      "why": "For a situation that is a pity say \"regrettable\"; regretful describes a person's feeling."
+    },
+    "topics": [
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-cf-regrettable",
+    "term": "regrettable",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "lamentable",
+    "definition": "Unfortunate and causing regret.",
+    "examples": [
+      "It's regrettable that the talks failed.",
+      "A regrettable error."
+    ],
+    "confusables": [
+      "v-cf-regretful"
+    ],
+    "misuse": {
+      "sentence": "I feel regrettable about what I said.",
+      "why": "For your feeling say \"regretful\" or \"I regret\"; regrettable describes a situation."
+    },
+    "topics": [
+      "emotions-character",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-cf-cite",
+    "term": "cite",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "citar (una fuente, una ley); emplazar",
+    "definition": "To mention as an example or authority.",
+    "examples": [
+      "The judge cited three previous cases.",
+      "She cited lack of funds as the reason."
+    ],
+    "notes": "Spanish \"citar a alguien\" for a meeting is \"arrange to meet\".",
+    "confusables": [
+      "v-cf-site",
+      "v-cf-sight"
+    ],
+    "misuse": {
+      "sentence": "The new office cite is in the business park.",
+      "why": "For a place say \"site\"; cite means quote."
+    },
+    "topics": [
+      "law",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-cf-site",
+    "term": "site",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "emplazamiento, obra, sitio web",
+    "definition": "A place where something is, or a website.",
+    "examples": [
+      "The construction site is closed.",
+      "Visit our site for details."
+    ],
+    "confusables": [
+      "v-cf-cite",
+      "v-cf-sight"
+    ],
+    "misuse": {
+      "sentence": "Please site the source of your information.",
+      "why": "To quote a source say \"cite\"; site is a place."
+    },
+    "topics": [
+      "work-business",
+      "technology"
+    ]
+  },
+  {
+    "id": "v-cf-sight",
+    "term": "sight",
+    "category": "confusable",
+    "level": "B2",
+    "translation": "vista; visión",
+    "definition": "The ability to see; something you see.",
+    "examples": [
+      "She lost her sight in an accident.",
+      "The sunset was a beautiful sight."
+    ],
+    "confusables": [
+      "v-cf-cite",
+      "v-cf-site"
+    ],
+    "misuse": {
+      "sentence": "We bought land on a beautiful sight near the sea.",
+      "why": "For a location say \"site\"; sight is about seeing."
+    },
+    "topics": [
+      "travel-daily-life",
+      "health"
+    ]
+  },
+  {
+    "id": "v-cf-accept",
+    "term": "accept",
+    "category": "confusable",
+    "level": "B2",
+    "translation": "aceptar",
+    "definition": "To agree to take or believe something.",
+    "examples": [
+      "We accept your offer.",
+      "He accepted the blame."
+    ],
+    "confusables": [
+      "v-cf-except"
+    ],
+    "misuse": {
+      "sentence": "Everyone came accept my brother.",
+      "why": "For \"apart from\" say \"except\"; accept means agree to."
+    },
+    "topics": [
+      "relationships",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-cf-except",
+    "term": "except",
+    "category": "confusable",
+    "level": "B2",
+    "translation": "excepto, salvo",
+    "definition": "Not including.",
+    "examples": [
+      "Everyone came except my brother.",
+      "The office is open every day except Sunday."
+    ],
+    "confusables": [
+      "v-cf-accept"
+    ],
+    "misuse": {
+      "sentence": "I except your apology.",
+      "why": "For agreeing to something say \"accept\"; except means apart from."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-cf-advise",
+    "term": "advise",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "aconsejar, asesorar",
+    "definition": "To give advice (verb).",
+    "examples": [
+      "I advise you to read the contract.",
+      "She advises companies on tax."
+    ],
+    "notes": "Advise /z/ verb; advice /s/ noun.",
+    "confusables": [
+      "v-ff-advice"
+    ],
+    "misuse": {
+      "sentence": "Thanks for your advise, it helped a lot.",
+      "why": "The noun is \"advice\"; advise is the verb."
+    },
+    "topics": [
+      "work-business",
+      "law"
+    ]
+  },
+  {
+    "id": "v-cf-persecute",
+    "term": "persecute",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "perseguir (por motivos de raza, religión…), acosar",
+    "definition": "To treat people cruelly because of their beliefs or race.",
+    "examples": [
+      "Minorities were persecuted for centuries.",
+      "He was persecuted for his religion."
+    ],
+    "notes": "Spanish \"perseguir un delito\" = prosecute a crime.",
+    "confusables": [
+      "v-cf-prosecute"
+    ],
+    "misuse": {
+      "sentence": "The state will persecute him for fraud next month.",
+      "why": "For taking someone to court say \"prosecute\"; persecute means oppress."
+    },
+    "topics": [
+      "society-politics",
+      "law"
+    ]
+  },
+  {
+    "id": "v-cf-prosecute",
+    "term": "prosecute",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "procesar, enjuiciar",
+    "definition": "To take legal action against someone for a crime.",
+    "examples": [
+      "He was prosecuted for fraud.",
+      "The CPS will prosecute the case."
+    ],
+    "confusables": [
+      "v-cf-persecute"
+    ],
+    "misuse": {
+      "sentence": "The regime prosecuted journalists by following them everywhere and threatening them.",
+      "why": "For cruel treatment say \"persecute\"; prosecute means bring criminal charges."
+    },
+    "topics": [
+      "law"
+    ]
+  },
+  {
+    "id": "v-cf-quite",
+    "term": "quite",
+    "category": "confusable",
+    "level": "B2",
+    "translation": "bastante; completamente",
+    "definition": "Fairly, or completely (depending on the word).",
+    "examples": [
+      "The film was quite good.",
+      "I'm not quite sure."
+    ],
+    "confusables": [
+      "v-ff-quiet"
+    ],
+    "misuse": {
+      "sentence": "Please be quite, the baby is asleep.",
+      "why": "For silent say \"quiet\"; quite means fairly."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-cf-especially",
+    "term": "especially",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "especialmente, sobre todo",
+    "definition": "Particularly; more than usual.",
+    "examples": [
+      "I love Spain, especially Seville.",
+      "It's especially cold today."
+    ],
+    "confusables": [
+      "v-cf-specially"
+    ],
+    "misuse": {
+      "sentence": "Especially, I would like to thank my parents.",
+      "why": "Especially can't open a sentence like this; say \"In particular\" or \"Above all\"."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-cf-specially",
+    "term": "specially",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "especialmente (con un propósito)",
+    "definition": "For a particular purpose.",
+    "examples": [
+      "The car was specially designed for the disabled.",
+      "I came specially to see you."
+    ],
+    "confusables": [
+      "v-cf-especially"
+    ],
+    "misuse": {
+      "sentence": "I like all fruit, specially mangoes.",
+      "why": "For \"particularly\" say \"especially\"; specially means for a purpose."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-cf-intense",
+    "term": "intense",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "intenso",
+    "definition": "Very strong or extreme.",
+    "examples": [
+      "The pain was intense.",
+      "There's intense pressure on the team."
+    ],
+    "confusables": [
+      "v-cf-intensive"
+    ],
+    "misuse": {
+      "sentence": "He's in an intense care unit after the accident.",
+      "why": "For hospital care say \"intensive care\"; intense means very strong."
+    },
+    "topics": [
+      "emotions-character",
+      "health"
+    ]
+  },
+  {
+    "id": "v-cf-intensive",
+    "term": "intensive",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "intensivo",
+    "definition": "Involving a lot of work in a short time.",
+    "examples": [
+      "An intensive course in English.",
+      "He's in intensive care."
+    ],
+    "confusables": [
+      "v-cf-intense"
+    ],
+    "misuse": {
+      "sentence": "The heat was intensive in August.",
+      "why": "For very strong feelings or conditions say \"intense\"; intensive means concentrated effort."
+    },
+    "topics": [
+      "health",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-cf-compulsive",
+    "term": "compulsive",
+    "category": "confusable",
+    "level": "C2",
+    "translation": "compulsivo",
+    "definition": "Unable to stop doing something.",
+    "examples": [
+      "He's a compulsive liar.",
+      "Compulsive gambling ruins families."
+    ],
+    "confusables": [
+      "v-cf-compulsory"
+    ],
+    "misuse": {
+      "sentence": "Military service was compulsive in Spain until 2001.",
+      "why": "For required by law say \"compulsory\"; compulsive describes an urge."
+    },
+    "topics": [
+      "health",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-cf-compulsory",
+    "term": "compulsory",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "obligatorio",
+    "definition": "Required by law or rules.",
+    "examples": [
+      "School is compulsory until sixteen.",
+      "Wearing a helmet is compulsory."
+    ],
+    "confusables": [
+      "v-cf-compulsive"
+    ],
+    "misuse": {
+      "sentence": "He's a compulsory gambler.",
+      "why": "For an uncontrollable urge say \"compulsive\"; compulsory means obligatory."
+    },
+    "topics": [
+      "law",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-cf-efficient",
+    "term": "efficient",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "eficiente",
+    "definition": "Working well without wasting time or money.",
+    "examples": [
+      "An efficient system saves money.",
+      "She's very efficient."
+    ],
+    "notes": "Spanish \"eficaz\" = effective; \"eficiente\" = efficient.",
+    "confusables": [
+      "v-ff-effective"
+    ],
+    "misuse": {
+      "sentence": "This medicine is very efficient against headaches.",
+      "why": "For a medicine that works say \"effective\"; efficient means not wasteful."
+    },
+    "topics": [
+      "work-business",
+      "technology"
+    ]
+  },
+  {
+    "id": "v-cf-hardly",
+    "term": "hardly",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "apenas",
+    "definition": "Almost not.",
+    "examples": [
+      "I can hardly hear you.",
+      "She hardly ever calls."
+    ],
+    "confusables": [
+      "v-cf-hard"
+    ],
+    "misuse": {
+      "sentence": "He works hardly every day, from eight to eight.",
+      "why": "For a lot of effort say \"works hard\"; hardly means almost not."
+    },
+    "topics": [
+      "communication",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-cf-hard",
+    "term": "hard",
+    "category": "confusable",
+    "level": "B2",
+    "translation": "duro, difícil; mucho (con esfuerzo)",
+    "definition": "Difficult; with a lot of effort.",
+    "examples": [
+      "She works hard every day.",
+      "The exam was hard."
+    ],
+    "confusables": [
+      "v-cf-hardly"
+    ],
+    "misuse": {
+      "sentence": "I can hard see without my glasses.",
+      "why": "For \"almost not\" say \"hardly\"; hard as an adverb means with effort."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-cf-further",
+    "term": "further",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "más (adicional); más lejos",
+    "definition": "Additional; more; at a greater distance.",
+    "examples": [
+      "For further information, call us.",
+      "We need further evidence."
+    ],
+    "confusables": [
+      "v-cf-farther"
+    ],
+    "misuse": {
+      "sentence": "We need further two weeks to finish the report.",
+      "why": "Say \"a further two weeks\" or \"two more weeks\"; further needs \"a\" before a number."
+    },
+    "topics": [
+      "communication",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-cf-farther",
+    "term": "farther",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "más lejos (distancia física)",
+    "definition": "At a greater physical distance.",
+    "examples": [
+      "The station is farther than I thought.",
+      "We walked farther along the beach."
+    ],
+    "confusables": [
+      "v-cf-further"
+    ],
+    "misuse": {
+      "sentence": "We need to discuss this farther at the next meeting.",
+      "why": "For \"more\" in abstract senses say \"further\"."
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-cf-fewer",
+    "term": "fewer",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "menos (con contables)",
+    "definition": "A smaller number of (countable nouns).",
+    "examples": [
+      "Fewer people voted this year.",
+      "There are fewer cars in August."
+    ],
+    "confusables": [
+      "v-cf-less"
+    ],
+    "misuse": {
+      "sentence": "There is fewer traffic in August.",
+      "why": "With uncountable nouns say \"less\"; fewer goes with plurals."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-cf-less",
+    "term": "less",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "menos (con incontables)",
+    "definition": "A smaller amount of (uncountable nouns).",
+    "examples": [
+      "I drink less coffee now.",
+      "Less time, more stress."
+    ],
+    "confusables": [
+      "v-cf-fewer"
+    ],
+    "misuse": {
+      "sentence": "Less people came than we expected.",
+      "why": "With countable plurals say \"fewer\" in careful English."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-cf-defuse",
+    "term": "defuse",
+    "category": "confusable",
+    "level": "C2",
+    "translation": "desactivar (una bomba); calmar (una situación)",
+    "definition": "To make a situation less dangerous.",
+    "examples": [
+      "He tried to defuse the tension.",
+      "The army defused the bomb."
+    ],
+    "confusables": [
+      "v-cf-diffuse"
+    ],
+    "misuse": {
+      "sentence": "The light was defused by the curtains.",
+      "why": "For spread out say \"diffuse\"; defuse means make safe."
+    },
+    "topics": [
+      "society-politics",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-cf-diffuse",
+    "term": "diffuse",
+    "category": "confusable",
+    "level": "C2",
+    "translation": "difuminar, difundir; difuso",
+    "definition": "To spread out; spread widely.",
+    "examples": [
+      "The curtains diffuse the light.",
+      "Power is diffuse in the system."
+    ],
+    "confusables": [
+      "v-cf-defuse"
+    ],
+    "misuse": {
+      "sentence": "The mediator tried to diffuse the argument between them.",
+      "why": "For calming a situation say \"defuse\"; diffuse means spread."
+    },
+    "topics": [
+      "technology",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-cf-waive",
+    "term": "waive",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "renunciar a (un derecho), eximir de",
+    "definition": "To choose not to demand something you are entitled to.",
+    "examples": [
+      "The bank waived the fee.",
+      "He waived his right to a jury."
+    ],
+    "confusables": [
+      "v-cf-wave"
+    ],
+    "misuse": {
+      "sentence": "She waived at me from across the street.",
+      "why": "For moving your hand say \"wave\"; waive means give up a right."
+    },
+    "topics": [
+      "law",
+      "money"
+    ]
+  },
+  {
+    "id": "v-cf-wave",
+    "term": "wave",
+    "category": "confusable",
+    "level": "B2",
+    "translation": "saludar con la mano; ola",
+    "definition": "To move your hand to greet; a moving ridge of water.",
+    "examples": [
+      "She waved at me.",
+      "A huge wave hit the boat."
+    ],
+    "confusables": [
+      "v-cf-waive"
+    ],
+    "misuse": {
+      "sentence": "The landlord agreed to wave the late fee.",
+      "why": "For giving up a right say \"waive\"; wave is a hand movement."
+    },
+    "topics": [
+      "travel-daily-life",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-cf-tortuous",
+    "term": "tortuous",
+    "category": "confusable",
+    "level": "C2",
+    "translation": "tortuoso, enrevesado",
+    "definition": "Full of twists; very complicated.",
+    "examples": [
+      "A tortuous mountain road.",
+      "The negotiations were tortuous."
+    ],
+    "confusables": [
+      "v-cf-torturous"
+    ],
+    "misuse": {
+      "sentence": "The pain in my leg was tortuous.",
+      "why": "For extremely painful say \"torturous\"; tortuous means winding or complex."
+    },
+    "topics": [
+      "travel-daily-life",
+      "law"
+    ]
+  },
+  {
+    "id": "v-cf-torturous",
+    "term": "torturous",
+    "category": "confusable",
+    "level": "C2",
+    "translation": "tortuoso (como una tortura), muy penoso",
+    "definition": "Extremely painful or unpleasant.",
+    "examples": [
+      "It was a torturous wait.",
+      "The torturous heat made it hard to sleep."
+    ],
+    "confusables": [
+      "v-cf-tortuous"
+    ],
+    "misuse": {
+      "sentence": "The torturous mountain road had fifty bends.",
+      "why": "For winding say \"tortuous\"; torturous means painful."
+    },
+    "topics": [
+      "emotions-character",
+      "health"
+    ]
+  },
+  {
+    "id": "v-cf-credible",
+    "term": "credible",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "creíble, verosímil",
+    "definition": "Able to be believed.",
+    "examples": [
+      "The witness was credible.",
+      "We need a credible plan."
+    ],
+    "confusables": [
+      "v-cf-credulous"
+    ],
+    "misuse": {
+      "sentence": "He's so credible, he believes anything you tell him.",
+      "why": "For someone who believes too easily say \"credulous\"; credible means believable."
+    },
+    "topics": [
+      "law",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-cf-credulous",
+    "term": "credulous",
+    "category": "confusable",
+    "level": "C2",
+    "translation": "crédulo",
+    "definition": "Too ready to believe things.",
+    "examples": [
+      "Credulous investors lost money.",
+      "Don't be so credulous."
+    ],
+    "confusables": [
+      "v-cf-credible"
+    ],
+    "misuse": {
+      "sentence": "The judge found the witness's story very credulous.",
+      "why": "For believable say \"credible\"; credulous describes a person who believes too easily."
+    },
+    "topics": [
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-cf-unsociable",
+    "term": "unsociable",
+    "category": "confusable",
+    "level": "C2",
+    "translation": "poco sociable",
+    "definition": "Not enjoying the company of others.",
+    "examples": [
+      "He's unsociable and rarely goes out.",
+      "Night shifts are unsociable hours."
+    ],
+    "confusables": [
+      "v-cf-antisocial"
+    ],
+    "misuse": {
+      "sentence": "The gang was arrested for unsociable behaviour like vandalism.",
+      "why": "For harmful behaviour say \"antisocial\"; unsociable means not friendly."
+    },
+    "topics": [
+      "relationships",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-cf-antisocial",
+    "term": "antisocial",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "antisocial, incívico",
+    "definition": "Harmful to society; also, avoiding others (informal).",
+    "examples": [
+      "Antisocial behaviour is a problem in the park.",
+      "Graffiti is antisocial."
+    ],
+    "confusables": [
+      "v-cf-unsociable"
+    ],
+    "misuse": {
+      "sentence": "She's very antisocial: she loves parties and meeting new people.",
+      "why": "Antisocial means harmful to others or avoiding company; it can't describe someone who loves parties."
+    },
+    "topics": [
+      "society-politics",
+      "law"
+    ]
+  },
+  {
+    "id": "v-cf-comprehensive",
+    "term": "comprehensive",
+    "category": "confusable",
+    "level": "C1",
+    "translation": "completo, exhaustivo, integral",
+    "definition": "Including everything.",
+    "examples": [
+      "A comprehensive report.",
+      "We offer comprehensive insurance."
+    ],
+    "notes": "Spanish \"comprensivo\" = understanding (person).",
+    "confusables": [
+      "v-cf-comprehensible"
+    ],
+    "misuse": {
+      "sentence": "The lecture was very comprehensive, I understood every word.",
+      "why": "For easy to understand say \"comprehensible\"; comprehensive means complete."
+    },
+    "topics": [
+      "work-business",
+      "law"
+    ]
+  },
+  {
+    "id": "v-cf-comprehensible",
+    "term": "comprehensible",
+    "category": "confusable",
+    "level": "C2",
+    "translation": "comprensible",
+    "definition": "Able to be understood.",
+    "examples": [
+      "The text is barely comprehensible.",
+      "Make the rules comprehensible to clients."
+    ],
+    "confusables": [
+      "v-cf-comprehensive"
+    ],
+    "misuse": {
+      "sentence": "We bought a comprehensible insurance policy that covers everything.",
+      "why": "For complete say \"comprehensive\"; comprehensible means understandable."
+    },
+    "topics": [
+      "communication"
+    ]
+  }
+]

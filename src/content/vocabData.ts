@@ -14,8 +14,9 @@ import vocabPhrasalVerbs2 from "../../content/vocab/phrasal-verbs-2.json";
 import vocabCollocations2 from "../../content/vocab/collocations-2.json";
 import vocabFalseFriends2 from "../../content/vocab/false-friends-2.json";
 import vocabIdioms2 from "../../content/vocab/idioms-2.json";
+import vocabConfusables from "../../content/vocab/confusables.json";
 
-const VOCAB = [...vocabLegalMa, ...vocabLegalContracts, ...vocabLegalCorporate, ...vocabLegalOther, ...vocabPhrasalVerbs, ...vocabFalseFriends, ...vocabCollocations, ...vocabIdioms, ...vocabLinkingFormal, ...vocabGeneral, ...vocabPhrasalVerbs2, ...vocabCollocations2, ...vocabFalseFriends2, ...vocabIdioms2] as VocabEntry[];
+const VOCAB = [...vocabLegalMa, ...vocabLegalContracts, ...vocabLegalCorporate, ...vocabLegalOther, ...vocabPhrasalVerbs, ...vocabFalseFriends, ...vocabCollocations, ...vocabIdioms, ...vocabLinkingFormal, ...vocabGeneral, ...vocabPhrasalVerbs2, ...vocabCollocations2, ...vocabFalseFriends2, ...vocabIdioms2, ...vocabConfusables] as VocabEntry[];
 const VOCAB_BY_ID = new Map(VOCAB.map((e) => [e.id, e]));
 
 /** Entries are validated by the schema in tests and in `npm run validate:content`. */
