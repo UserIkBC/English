@@ -76,10 +76,15 @@ export function ReviewSession({ filter = {}, rng = Math.random }: { filter?: Rev
   const [stats, setStats] = useState({ reviewed: 0, correct: 0 });
   const { category, legalArea, origin } = filter;
   const saving = useRef(false);
+  const loadId = useRef(0);
 
   const load = useCallback(
     async (c: LevelChoice) => {
-      setSteps(await buildSteps({ category, legalArea, origin }, c, rng));
+      // Only the latest request wins: an earlier "Auto" load must not overwrite a level picked meanwhile.
+      const id = ++loadId.current;
+      const next = await buildSteps({ category, legalArea, origin }, c, rng);
+      if (id !== loadId.current) return;
+      setSteps(next);
       setIndex(0);
       setResult(null);
     },

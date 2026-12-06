@@ -39,7 +39,7 @@ describe("ReviewSession", () => {
 
   it("with Recall forced the mode is typing or gap-fill", async () => {
     await startRecall();
-    expect(await screen.findByTestId("mode")).toHaveTextContent(/type|gap/);
+    await waitFor(() => expect(screen.getByTestId("mode")).toHaveTextContent(/type|gap/), { timeout: 3000 });
   });
 
   it("shows the summary after the last card", async () => {

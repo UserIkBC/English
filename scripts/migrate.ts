@@ -49,6 +49,42 @@ async function main() {
     );
   `);
   console.log("Tabla story_read lista");
+
+  await pool.query(`
+    create table if not exists vocab_card (
+      user_id text not null references "user"(id) on delete cascade,
+      item_id text not null,
+      data jsonb not null,
+      updated_at bigint not null,
+      primary key (user_id, item_id)
+    );
+    create table if not exists vocab_review (
+      id text primary key,
+      user_id text not null references "user"(id) on delete cascade,
+      item_id text not null,
+      at bigint not null,
+      rating text not null,
+      mode text not null,
+      correct boolean not null
+    );
+    create index if not exists vocab_review_user_idx on vocab_review (user_id);
+    create table if not exists vocab_custom (
+      user_id text not null references "user"(id) on delete cascade,
+      id text not null,
+      data jsonb not null,
+      updated_at bigint not null,
+      primary key (user_id, id)
+    );
+    create table if not exists content_report (
+      id text primary key,
+      user_id text not null references "user"(id) on delete cascade,
+      item_id text not null,
+      comment text not null,
+      at bigint not null
+    );
+    create index if not exists content_report_user_idx on content_report (user_id);
+  `);
+  console.log("Tablas de vocabulario listas");
   await pool.end();
 }
 

@@ -29,3 +29,56 @@ export const syncMocksBodySchema = z.object({ mocks: z.array(mock).max(5000) });
 
 export const STORY_ID = /^s-[a-z0-9-]{1,78}$/;
 export const syncReadsBodySchema = z.object({ reads: z.array(z.string().regex(STORY_ID)).max(2000) });
+
+const id = z.string().min(1).max(200);
+const ms = z.number().int().min(0);
+const cardState = z.object({
+  due: ms,
+  stability: z.number(),
+  difficulty: z.number(),
+  elapsedDays: z.number(),
+  scheduledDays: z.number(),
+  learningSteps: z.number(),
+  reps: z.number().int().min(0),
+  lapses: z.number().int().min(0),
+  state: z.union([z.literal(0), z.literal(1), z.literal(2), z.literal(3)]),
+  lastReview: ms.nullable(),
+});
+const level = z.enum(["recognise", "recall", "use"]);
+const vocabCard = z.object({
+  itemId: id,
+  origin: z.string().min(1).max(120),
+  addedAt: ms,
+  removedAt: ms.nullable(),
+  card: cardState,
+  progress: z.object({ level, streak: z.number().int().min(0).max(10), lastCorrectAt: ms.nullable() }),
+  updatedAt: ms,
+});
+const vocabReview = z.object({
+  uid: z.string().min(8).max(64),
+  itemId: id,
+  at: ms,
+  rating: z.enum(["again", "hard", "good", "easy"]),
+  mode: z.string().min(1).max(20),
+  correct: z.boolean(),
+});
+const short = (n: number) => z.string().max(n).optional();
+const customWord = z.object({
+  id,
+  term: z.string().min(1).max(200),
+  translation: z.string().min(1).max(300),
+  definition: short(1000),
+  category: short(40),
+  example: short(1000),
+  notes: short(2000),
+  updatedAt: ms,
+  deletedAt: ms.nullable(),
+});
+const contentReport = z.object({ uid: z.string().min(8).max(64), itemId: id, comment: z.string().max(2000), at: ms });
+
+export const syncVocabBodySchema = z.object({
+  cards: z.array(vocabCard).max(20000),
+  reviews: z.array(vocabReview).max(200000),
+  custom: z.array(customWord).max(10000),
+  reports: z.array(contentReport).max(5000),
+});

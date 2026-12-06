@@ -26,3 +26,8 @@ test("sin sesión la API de simulacros se niega", async ({ request }) => {
   const res = await request.post("/api/sync/mocks", { data: { mocks: [] } });
   expect(res.status()).toBe(401);
 });
+
+test("without a session the vocabulary sync API refuses", async ({ request }) => {
+  const res = await request.post("/api/sync/vocab", { data: { cards: [], reviews: [], custom: [], reports: [] } });
+  expect(res.status()).toBe(401);
+});
