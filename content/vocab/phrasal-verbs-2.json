@@ -1,0 +1,4419 @@
+[
+  {
+    "id": "v-pv-get-by",
+    "term": "get by",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "arreglárselas / apañarse",
+    "definition": "To manage to live or do something with what you have, often very little.",
+    "examples": [
+      "They get by on one salary.",
+      "I can get by in German, but I'm far from fluent."
+    ],
+    "misuse": {
+      "sentence": "I get by in French: I'm completely fluent.",
+      "why": "Get by means manage with limited money or ability, so it does not fit \"completely fluent\"."
+    },
+    "topics": [
+      "money",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-pv-get-over",
+    "term": "get over",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "superar (un problema, una enfermedad, una decepción)",
+    "definition": "To recover from an illness, a shock or a disappointment.",
+    "examples": [
+      "It took her months to get over losing the case.",
+      "He never really got over the divorce."
+    ],
+    "misuse": {
+      "sentence": "I got over my notes before the meeting started.",
+      "why": "To review notes you \"go over\" them; get over means recover from something."
+    },
+    "topics": [
+      "emotions-character",
+      "health"
+    ]
+  },
+  {
+    "id": "v-pv-get-away-with",
+    "term": "get away with",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "salirse con la suya / irse de rositas",
+    "definition": "To do something wrong without being punished or criticised.",
+    "examples": [
+      "He thought he could get away with backdating the invoices.",
+      "Nobody gets away with insider dealing for long."
+    ],
+    "misuse": {
+      "sentence": "She got away with her friends to the beach for the weekend.",
+      "why": "Get away with means escape punishment; going on a trip with people is \"go away with\"."
+    },
+    "topics": [
+      "law",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-pv-get-through",
+    "term": "get through",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "superar, pasar (un periodo difícil); terminar",
+    "definition": "To survive a difficult period, or to finish a large amount of work.",
+    "examples": [
+      "We got through the audit without a single finding.",
+      "I have three hundred pages to get through before the hearing."
+    ],
+    "misuse": {
+      "sentence": "Can you get through the salt, please?",
+      "why": "To hand something to someone you \"pass\" it; get through means survive or finish."
+    },
+    "topics": [
+      "work-business",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-pv-get-on-with",
+    "term": "get on with",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "seguir con (una tarea); llevarse bien con",
+    "definition": "To continue doing something, or to have a friendly relationship with someone.",
+    "examples": [
+      "Let's stop chatting and get on with the drafting.",
+      "She gets on well with the other associates."
+    ],
+    "misuse": {
+      "sentence": "Get on with the bus, it's leaving!",
+      "why": "Get on with means continue a task or relate to someone; you simply \"get on\" a bus."
+    },
+    "topics": [
+      "work-business",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-pv-get-at",
+    "term": "get at",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "insinuar, querer decir; criticar",
+    "definition": "To try to express or suggest something, often indirectly.",
+    "examples": [
+      "I'm not sure what the judge was getting at with that question.",
+      "What exactly are you getting at?"
+    ],
+    "misuse": {
+      "sentence": "I'm getting at the office at nine.",
+      "why": "Arriving is \"get to the office\"; get at means suggest or criticise."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-pv-get-down-to",
+    "term": "get down to",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "ponerse en serio con, centrarse en",
+    "definition": "To start doing something seriously and with full attention.",
+    "examples": [
+      "Let's get down to business.",
+      "After the coffee we got down to the details of the indemnity."
+    ],
+    "misuse": {
+      "sentence": "We got down to an agreement quickly.",
+      "why": "You \"come to\" or \"reach\" an agreement; get down to means start working seriously."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-get-ahead",
+    "term": "get ahead",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "progresar, prosperar (en la carrera)",
+    "definition": "To be successful and progress faster than others, especially at work.",
+    "examples": [
+      "You won't get ahead in this firm without a good network.",
+      "She got ahead by specialising early."
+    ],
+    "misuse": {
+      "sentence": "Get ahead with the presentation, we're listening.",
+      "why": "To tell someone to continue you say \"go ahead\"; get ahead means progress in your career."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-put-up-with",
+    "term": "put up with",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "aguantar, soportar",
+    "definition": "To accept something unpleasant without complaining.",
+    "examples": [
+      "I can't put up with these delays any longer.",
+      "Junior lawyers often put up with very long hours."
+    ],
+    "misuse": {
+      "sentence": "We put up with my aunt in her flat when we visited Paris.",
+      "why": "Put up with means tolerate; staying at someone's home is \"stay with\" or \"be put up by\"."
+    },
+    "topics": [
+      "emotions-character",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-pv-put-across",
+    "term": "put across",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "transmitir, hacer entender (una idea)",
+    "definition": "To explain an idea clearly so that people understand it.",
+    "examples": [
+      "She puts her arguments across very persuasively.",
+      "He struggled to put across the risks to the board."
+    ],
+    "misuse": {
+      "sentence": "They put the bridge across the river in two years.",
+      "why": "Put across is about communicating ideas; for building a bridge use \"build\"."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-pv-put-aside",
+    "term": "put aside",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "dejar de lado; ahorrar",
+    "definition": "To ignore a feeling or difference for now, or to save money for later.",
+    "examples": [
+      "Let's put aside our differences and close the deal.",
+      "We put aside a little every month."
+    ],
+    "misuse": {
+      "sentence": "Put aside the salt, please, I want to use it.",
+      "why": "Put aside means set apart or ignore for now; to pass something to someone say \"pass\"."
+    },
+    "topics": [
+      "money",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-pv-put-down-to",
+    "term": "put down to",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "atribuir a",
+    "definition": "To think that something is caused by a particular thing.",
+    "examples": [
+      "The partner put the mistake down to inexperience.",
+      "I put the delay down to the bank holiday."
+    ],
+    "misuse": {
+      "sentence": "He put the box down to the floor carefully.",
+      "why": "Put something down to a cause means attribute it; putting an object on the floor is \"put it down on the floor\"."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-pv-put-in-for",
+    "term": "put in for",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "solicitar (formalmente)",
+    "definition": "To make a formal request for something, especially at work.",
+    "examples": [
+      "She put in for a transfer to the Madrid office.",
+      "You should put in for the secondment."
+    ],
+    "misuse": {
+      "sentence": "He put in for the milk before the tea.",
+      "why": "Put in for means apply for; adding milk is \"put the milk in\"."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-put-through",
+    "term": "put through",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "pasar (una llamada); hacer pasar por (algo duro)",
+    "definition": "To connect someone by phone, or to make someone experience something difficult.",
+    "examples": [
+      "Could you put me through to the litigation team?",
+      "The cross-examination put her through hell."
+    ],
+    "misuse": {
+      "sentence": "Put through the light, it's dark.",
+      "why": "Lights are \"put on\" or \"turned on\"; put through is for phone calls or hard experiences."
+    },
+    "topics": [
+      "communication",
+      "technology"
+    ]
+  },
+  {
+    "id": "v-pv-put-out",
+    "term": "put out",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "molestar, causar molestias; publicar",
+    "definition": "To cause someone extra trouble, or to issue a statement or product.",
+    "examples": [
+      "I hope I'm not putting you out by staying late.",
+      "The regulator put out a statement on Monday."
+    ],
+    "misuse": {
+      "sentence": "Put out the TV, I'm going to bed.",
+      "why": "Devices are \"turned off\"; put out is for fires and cigarettes, or for publishing statements."
+    },
+    "topics": [
+      "communication",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-pv-put-together",
+    "term": "put together",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "preparar, montar, reunir",
+    "definition": "To prepare or create something by collecting parts or information.",
+    "examples": [
+      "We put together a team for the due diligence.",
+      "Can you put together a short memo on the issue?"
+    ],
+    "misuse": {
+      "sentence": "They put together on the sofa to watch the film.",
+      "why": "Put together needs an object (a team, a memo); people sitting together \"sit together\"."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-take-up",
+    "term": "take up",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "empezar (una afición); ocupar (tiempo o espacio); aceptar (una oferta)",
+    "definition": "To start a new activity, to fill time or space, or to accept an offer.",
+    "examples": [
+      "The negotiations took up most of the week.",
+      "She took up the offer of a training contract."
+    ],
+    "misuse": {
+      "sentence": "Please take up the stairs to the third floor.",
+      "why": "Take up means start, occupy or accept; to climb stairs you \"go up\" or \"take the stairs\"."
+    },
+    "topics": [
+      "work-business",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-pv-take-back",
+    "term": "take back",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "retirar (lo dicho); devolver",
+    "definition": "To admit that something you said was wrong, or to return something.",
+    "examples": [
+      "I take back what I said about the contract.",
+      "You can take it back to the shop within thirty days."
+    ],
+    "misuse": {
+      "sentence": "Take back your seat, the film is starting.",
+      "why": "Take back is about withdrawing words or returning goods; to sit down again is \"go back to your seat\"."
+    },
+    "topics": [
+      "communication",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-pv-take-in",
+    "term": "take in",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "engañar; asimilar; acoger",
+    "definition": "To deceive someone, to understand something fully, or to give someone a place to stay.",
+    "examples": [
+      "Many investors were taken in by the scheme.",
+      "It was a lot of information to take in."
+    ],
+    "misuse": {
+      "sentence": "Take in the meeting at five, the client is waiting.",
+      "why": "Take in means deceive, absorb or house; attending is \"go to the meeting\"."
+    },
+    "topics": [
+      "communication",
+      "money"
+    ]
+  },
+  {
+    "id": "v-pv-take-down",
+    "term": "take down",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "anotar; desmontar, retirar",
+    "definition": "To write down what someone says, or to remove a structure.",
+    "examples": [
+      "The clerk took down every word of the statement.",
+      "The website was taken down after the complaint."
+    ],
+    "misuse": {
+      "sentence": "Take down the stairs carefully with the boxes.",
+      "why": "Take down means write or remove; walking downstairs is \"go down the stairs\"."
+    },
+    "topics": [
+      "communication",
+      "technology"
+    ]
+  },
+  {
+    "id": "v-pv-take-apart",
+    "term": "take apart",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "desmontar; destrozar (un argumento)",
+    "definition": "To separate something into pieces, or to criticise an argument completely.",
+    "examples": [
+      "Opposing counsel took his theory apart.",
+      "The engineer took the device apart to find the fault."
+    ],
+    "misuse": {
+      "sentence": "We took apart for a few days after the argument.",
+      "why": "Take apart needs an object; people separating \"spend time apart\"."
+    },
+    "topics": [
+      "communication",
+      "technology"
+    ]
+  },
+  {
+    "id": "v-pv-take-after",
+    "term": "take after",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "parecerse a (un familiar)",
+    "definition": "To be similar to an older relative in character or appearance.",
+    "examples": [
+      "She takes after her mother, who was also a judge.",
+      "He takes after his grandfather in his patience."
+    ],
+    "misuse": {
+      "sentence": "The puppy took after the ball across the garden.",
+      "why": "Take after is about family resemblance; chasing is \"run after\"."
+    },
+    "topics": [
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-pv-come-across",
+    "term": "come across",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "encontrarse con, dar con; dar la impresión de",
+    "definition": "To find something by chance, or to seem a particular way to others.",
+    "examples": [
+      "I came across an old precedent in the archive.",
+      "He comes across as very confident in meetings."
+    ],
+    "misuse": {
+      "sentence": "I came across my keys in my pocket, where I always keep them.",
+      "why": "Come across means find by chance, not find something where you always keep it."
+    },
+    "topics": [
+      "communication",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-pv-come-up",
+    "term": "come up",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "surgir, presentarse",
+    "definition": "To be mentioned, or to happen unexpectedly.",
+    "examples": [
+      "The issue of costs came up at the hearing.",
+      "Something urgent has come up, so I'll be late."
+    ],
+    "misuse": {
+      "sentence": "Come up the volume, I can't hear.",
+      "why": "Volume is \"turned up\"; come up means arise or be mentioned."
+    },
+    "topics": [
+      "communication",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-come-down-to",
+    "term": "come down to",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "reducirse a, depender de",
+    "definition": "To be the most important factor in a situation.",
+    "examples": [
+      "In the end it comes down to who signed first.",
+      "The decision came down to cost."
+    ],
+    "misuse": {
+      "sentence": "We came down to an agreement after hours of talks.",
+      "why": "You \"come to\" an agreement; come down to means depend on."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-pv-come-round",
+    "term": "come round",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "cambiar de opinión, dejarse convencer; volver en sí",
+    "definition": "To change your opinion and agree, or to become conscious again.",
+    "examples": [
+      "The client eventually came round to our view.",
+      "He came round an hour after the operation."
+    ],
+    "misuse": {
+      "sentence": "Please come round the documents by Friday.",
+      "why": "Documents are \"sent round\" or \"circulated\"; come round means change your mind or visit."
+    },
+    "topics": [
+      "communication",
+      "health"
+    ]
+  },
+  {
+    "id": "v-pv-come-forward",
+    "term": "come forward",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "presentarse, ofrecerse (como testigo)",
+    "definition": "To offer help or information, especially to the police or a court.",
+    "examples": [
+      "Two witnesses came forward after the appeal.",
+      "Nobody has come forward to claim the money."
+    ],
+    "misuse": {
+      "sentence": "The meeting has come forward to the next item.",
+      "why": "A meeting \"moves on\" to the next item; come forward means offer information."
+    },
+    "topics": [
+      "law",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-pv-come-about",
+    "term": "come about",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "ocurrir, producirse",
+    "definition": "To happen, especially in a way that is not planned.",
+    "examples": [
+      "How did the merger come about?",
+      "The change came about because of new regulation."
+    ],
+    "misuse": {
+      "sentence": "The meeting came about at five o'clock.",
+      "why": "Meetings \"take place\"; come about means happen as a result of something."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-pv-come-in-for",
+    "term": "come in for",
+    "category": "phrasal-verb",
+    "level": "C2",
+    "translation": "ser objeto de (críticas)",
+    "definition": "To receive criticism or blame.",
+    "examples": [
+      "The board came in for heavy criticism after the scandal.",
+      "The new rules have come in for some praise."
+    ],
+    "misuse": {
+      "sentence": "The plan came in for force on 1 January.",
+      "why": "Laws \"come into force\"; come in for means receive criticism or blame."
+    },
+    "topics": [
+      "society-politics",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-pv-go-through",
+    "term": "go through",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "pasar por (una experiencia); revisar a fondo",
+    "definition": "To experience something difficult, or to examine something carefully.",
+    "examples": [
+      "We went through the contract clause by clause.",
+      "The company is going through a difficult period."
+    ],
+    "misuse": {
+      "sentence": "I went through the exam with top marks.",
+      "why": "You \"pass\" an exam; go through means experience or examine."
+    },
+    "topics": [
+      "work-business",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-pv-go-ahead",
+    "term": "go ahead",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "seguir adelante, llevarse a cabo",
+    "definition": "To start or continue with something that was planned.",
+    "examples": [
+      "The merger will go ahead despite the objections.",
+      "Go ahead, ask your question."
+    ],
+    "misuse": {
+      "sentence": "Go ahead the meeting without me.",
+      "why": "You \"go ahead with\" the meeting; go ahead alone means proceed."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-go-back-on",
+    "term": "go back on",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "faltar a (una promesa), echarse atrás",
+    "definition": "To fail to keep a promise or an agreement.",
+    "examples": [
+      "They went back on their promise to pay the deposit.",
+      "I never go back on my word."
+    ],
+    "misuse": {
+      "sentence": "I went back on my word and kept my promise.",
+      "why": "Go back on your word means break it, so it contradicts \"kept my promise\"."
+    },
+    "topics": [
+      "relationships",
+      "law"
+    ]
+  },
+  {
+    "id": "v-pv-go-along-with",
+    "term": "go along with",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "aceptar, estar de acuerdo con",
+    "definition": "To accept a plan or idea, often without being very enthusiastic.",
+    "examples": [
+      "The minority shareholders went along with the proposal.",
+      "I'll go along with whatever you decide."
+    ],
+    "misuse": {
+      "sentence": "I go along with my colleague: we argue about everything.",
+      "why": "Go along with means agree with, which contradicts arguing about everything."
+    },
+    "topics": [
+      "relationships",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-go-for",
+    "term": "go for",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "optar por, elegir; atacar",
+    "definition": "To choose something, or to attack someone.",
+    "examples": [
+      "We decided to go for the cheaper option.",
+      "The dog went for the postman."
+    ],
+    "misuse": {
+      "sentence": "Let's go for the cinema tonight.",
+      "why": "Go for means choose or attack; for an outing say \"go to the cinema\"."
+    },
+    "topics": [
+      "work-business",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-pv-go-under",
+    "term": "go under",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "quebrar, irse a pique",
+    "definition": "To fail financially and stop trading.",
+    "examples": [
+      "Three suppliers went under during the crisis.",
+      "The firm went under owing millions."
+    ],
+    "misuse": {
+      "sentence": "The company went under because profits doubled.",
+      "why": "Go under means fail financially, so it cannot be caused by rising profits."
+    },
+    "topics": [
+      "money",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-go-off",
+    "term": "go off",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "sonar (una alarma); estropearse (comida); explotar",
+    "definition": "To start ringing, to become bad, or to explode.",
+    "examples": [
+      "The fire alarm went off during the deposition.",
+      "The milk has gone off."
+    ],
+    "misuse": {
+      "sentence": "He went off the meeting angry.",
+      "why": "Alarms and food \"go off\"; leaving a meeting is \"walk out of\"."
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-pv-bring-about",
+    "term": "bring about",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "provocar, ocasionar",
+    "definition": "To cause something to happen.",
+    "examples": [
+      "The scandal brought about major reforms.",
+      "What brought about the change of policy?"
+    ],
+    "misuse": {
+      "sentence": "Bring about your documents tomorrow.",
+      "why": "Bring about means cause; carrying documents is \"bring your documents\"."
+    },
+    "topics": [
+      "society-politics",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-pv-bring-forward",
+    "term": "bring forward",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "adelantar (una fecha); presentar (una propuesta)",
+    "definition": "To move an event to an earlier date, or to propose something.",
+    "examples": [
+      "The hearing has been brought forward to Monday.",
+      "The minister brought forward new proposals."
+    ],
+    "misuse": {
+      "sentence": "Bring forward the chairs to the front row.",
+      "why": "Bring forward is about dates or proposals; for furniture \"move the chairs forward\"."
+    },
+    "topics": [
+      "work-business",
+      "law"
+    ]
+  },
+  {
+    "id": "v-pv-bring-in",
+    "term": "bring in",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "introducir (una ley o norma); traer, contratar",
+    "definition": "To introduce a new law or system, or to involve someone.",
+    "examples": [
+      "The government brought in new data rules.",
+      "We brought in an expert on valuation."
+    ],
+    "misuse": {
+      "sentence": "The company brought in losses last year.",
+      "why": "Companies \"make\" or \"suffer\" losses; bring in means introduce a rule or earn money."
+    },
+    "topics": [
+      "society-politics",
+      "law"
+    ]
+  },
+  {
+    "id": "v-pv-bring-down",
+    "term": "bring down",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "derribar (un gobierno); reducir (precios)",
+    "definition": "To cause a government to fall, or to reduce something.",
+    "examples": [
+      "The scandal brought down the government.",
+      "The new supplier brought down our costs."
+    ],
+    "misuse": {
+      "sentence": "Bring down your voice, the baby is sleeping.",
+      "why": "Bring down prices or a government; with a voice you \"lower\" it or \"keep it down\"."
+    },
+    "topics": [
+      "society-politics",
+      "money"
+    ]
+  },
+  {
+    "id": "v-pv-bring-round",
+    "term": "bring round",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "convencer; reanimar",
+    "definition": "To persuade someone to agree, or to make someone conscious again.",
+    "examples": [
+      "We eventually brought them round to our view.",
+      "The paramedics brought him round quickly."
+    ],
+    "misuse": {
+      "sentence": "I brought round the meeting to an end.",
+      "why": "You \"bring the meeting to an end\"; bring round means persuade or revive."
+    },
+    "topics": [
+      "communication",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-pv-bring-out",
+    "term": "bring out",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "sacar (al mercado); hacer resaltar",
+    "definition": "To produce a product, or to make a quality more noticeable.",
+    "examples": [
+      "The firm is bringing out a new guide to the rules.",
+      "Pressure brings out the best in her."
+    ],
+    "misuse": {
+      "sentence": "Bring out the lights when you leave.",
+      "why": "Lights are \"turned off\"; bring out means launch a product or reveal a quality."
+    },
+    "topics": [
+      "work-business",
+      "technology"
+    ]
+  },
+  {
+    "id": "v-pv-set-off",
+    "term": "set off",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "salir (de viaje); provocar, desencadenar",
+    "definition": "To start a journey, or to cause something to start.",
+    "examples": [
+      "We set off for the airport at dawn.",
+      "The announcement set off a wave of selling."
+    ],
+    "misuse": {
+      "sentence": "She set off the table for dinner.",
+      "why": "Set off means leave or trigger; preparing a table is \"set the table\"."
+    },
+    "topics": [
+      "travel-daily-life",
+      "money"
+    ]
+  },
+  {
+    "id": "v-pv-set-back",
+    "term": "set back",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "retrasar; costar (dinero)",
+    "definition": "To delay progress, or to cost someone a lot of money.",
+    "examples": [
+      "The strike set the project back by months.",
+      "That watch must have set you back a fortune."
+    ],
+    "misuse": {
+      "sentence": "Set back in your chair and relax.",
+      "why": "Set back means delay or cost; to relax in a chair you \"sit back\"."
+    },
+    "topics": [
+      "work-business",
+      "money"
+    ]
+  },
+  {
+    "id": "v-pv-set-in",
+    "term": "set in",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "instalarse, comenzar (algo desagradable)",
+    "definition": "To begin and seem likely to continue, especially something unpleasant.",
+    "examples": [
+      "Panic set in when the server crashed.",
+      "Winter has set in early this year."
+    ],
+    "misuse": {
+      "sentence": "We set in the hotel at six.",
+      "why": "Set in describes bad conditions beginning; arriving at a hotel is \"check in\"."
+    },
+    "topics": [
+      "emotions-character",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-pv-set-about",
+    "term": "set about",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "ponerse a, emprender",
+    "definition": "To start doing something, especially with energy.",
+    "examples": [
+      "She set about reorganising the department.",
+      "How should we set about drafting the policy?"
+    ],
+    "misuse": {
+      "sentence": "We set about the park for a walk.",
+      "why": "Set about means start a task; walking around a park is \"walk around the park\"."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-turn-out",
+    "term": "turn out",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "resultar; acudir",
+    "definition": "To happen in a particular way or be discovered to be true, or to come to an event.",
+    "examples": [
+      "The witness turned out to be lying.",
+      "Thousands turned out to vote."
+    ],
+    "misuse": {
+      "sentence": "Turn out the page and read the next clause.",
+      "why": "Turn out means prove to be or attend; for pages \"turn the page\"."
+    },
+    "topics": [
+      "communication",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-pv-turn-up",
+    "term": "turn up",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "aparecer, presentarse; subir (el volumen)",
+    "definition": "To arrive, often unexpectedly, or to increase volume or heat.",
+    "examples": [
+      "He turned up an hour late to the closing.",
+      "Could you turn up the heating?"
+    ],
+    "misuse": {
+      "sentence": "The price of shares turned up the stairs.",
+      "why": "Turn up is for people arriving or volume rising; prices \"go up\" or \"rise\"."
+    },
+    "topics": [
+      "travel-daily-life",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-pv-turn-to",
+    "term": "turn to",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "recurrir a, acudir a",
+    "definition": "To go to someone for help or advice.",
+    "examples": [
+      "She had nobody to turn to.",
+      "Many investors turned to gold."
+    ],
+    "misuse": {
+      "sentence": "Turn to the light, it's dark.",
+      "why": "Lights are \"turned on\"; turn to someone means ask them for help."
+    },
+    "topics": [
+      "relationships",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-pv-turn-around",
+    "term": "turn around",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "sacar a flote, dar la vuelta (a un negocio)",
+    "definition": "To make an unsuccessful business or situation successful.",
+    "examples": [
+      "The new CEO turned the company around in two years.",
+      "We need to turn this situation around."
+    ],
+    "misuse": {
+      "sentence": "Please turn around the meeting to Friday.",
+      "why": "Turn around a business means rescue it; moving a meeting is \"move\" or \"reschedule\"."
+    },
+    "topics": [
+      "work-business",
+      "money"
+    ]
+  },
+  {
+    "id": "v-pv-turn-over",
+    "term": "turn over",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "facturar; entregar (a la autoridad)",
+    "definition": "To have a particular amount of sales, or to give someone to the police.",
+    "examples": [
+      "The company turns over five million a year.",
+      "The suspect was turned over to the police."
+    ],
+    "misuse": {
+      "sentence": "Turn over the light, it's too dark.",
+      "why": "Turn over means have a turnover or hand over; lights are \"turned on\"."
+    },
+    "topics": [
+      "money",
+      "law"
+    ]
+  },
+  {
+    "id": "v-pv-turn-into",
+    "term": "turn into",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "convertirse en, transformar en",
+    "definition": "To change and become something different.",
+    "examples": [
+      "The dispute turned into a full-scale lawsuit.",
+      "They turned the warehouse into offices."
+    ],
+    "misuse": {
+      "sentence": "The meeting turned into two hours.",
+      "why": "A meeting \"lasts\" two hours; turn into means become something different."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-pv-carry-on",
+    "term": "carry on",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "continuar, seguir",
+    "definition": "To continue doing something.",
+    "examples": [
+      "Carry on with your presentation, please.",
+      "The business carried on trading during the dispute."
+    ],
+    "misuse": {
+      "sentence": "Carry on your bag, it's light.",
+      "why": "Carry on means continue; carrying a bag is simply \"carry your bag\"."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-carry-over",
+    "term": "carry over",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "trasladar, arrastrar (al periodo siguiente)",
+    "definition": "To move something to a later time or period.",
+    "examples": [
+      "Unused holiday can be carried over to next year.",
+      "Losses were carried over to the following tax year."
+    ],
+    "misuse": {
+      "sentence": "Carry over the boxes to the car.",
+      "why": "Carry over is about moving to the next period; moving boxes is \"carry the boxes to the car\"."
+    },
+    "topics": [
+      "work-business",
+      "money"
+    ]
+  },
+  {
+    "id": "v-pv-carry-through",
+    "term": "carry through",
+    "category": "phrasal-verb",
+    "level": "C2",
+    "translation": "llevar a cabo, completar",
+    "definition": "To complete something that was planned, despite difficulties.",
+    "examples": [
+      "The government failed to carry through its reforms.",
+      "She carried the deal through single-handed."
+    ],
+    "misuse": {
+      "sentence": "He carried through the airport with two suitcases.",
+      "why": "Carry through means complete a plan; walking through an airport is \"walk through\"."
+    },
+    "topics": [
+      "work-business",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-pv-carry-off",
+    "term": "carry off",
+    "category": "phrasal-verb",
+    "level": "C2",
+    "translation": "lograr, salir airoso de",
+    "definition": "To succeed in doing something difficult.",
+    "examples": [
+      "It was a risky strategy, but she carried it off.",
+      "He carried off the presentation with ease."
+    ],
+    "misuse": {
+      "sentence": "The thief carried off on a motorbike.",
+      "why": "Carry off a difficult task means succeed; escaping is \"get away\"."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-carry-forward",
+    "term": "carry forward",
+    "category": "phrasal-verb",
+    "level": "C2",
+    "translation": "trasladar (a cuenta nueva o ejercicio siguiente)",
+    "definition": "To move an amount to the next page, account or period.",
+    "examples": [
+      "The balance is carried forward to next year's accounts.",
+      "Tax losses can be carried forward indefinitely."
+    ],
+    "misuse": {
+      "sentence": "Carry forward the chair to the front.",
+      "why": "Carry forward is an accounting term; moving furniture is \"move it forward\"."
+    },
+    "topics": [
+      "money",
+      "law"
+    ]
+  },
+  {
+    "id": "v-pv-break-up",
+    "term": "break up",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "romper (una relación); disolver, dispersar; desmembrar",
+    "definition": "To end a relationship, or to separate into smaller parts.",
+    "examples": [
+      "The regulator broke up the monopoly.",
+      "They broke up after ten years together."
+    ],
+    "misuse": {
+      "sentence": "The glass broke up when it hit the floor.",
+      "why": "Break up is for relationships or splitting organisations; glass just \"breaks\" or \"smashes\"."
+    },
+    "topics": [
+      "relationships",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-pv-break-into",
+    "term": "break into",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "entrar (a robar); irrumpir en (un mercado)",
+    "definition": "To enter a building illegally, or to start being successful in a new area.",
+    "examples": [
+      "Someone broke into the office last night.",
+      "They are trying to break into the Asian market."
+    ],
+    "misuse": {
+      "sentence": "She broke into tears into the meeting.",
+      "why": "You \"burst into tears\"; break into is for buildings and markets."
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-break-off",
+    "term": "break off",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "romper (negociaciones), interrumpir",
+    "definition": "To end something suddenly, especially talks or a relationship.",
+    "examples": [
+      "The buyer broke off negotiations without warning.",
+      "She broke off in mid-sentence."
+    ],
+    "misuse": {
+      "sentence": "Break off the light when you leave.",
+      "why": "Break off talks means end them; lights are \"switched off\"."
+    },
+    "topics": [
+      "work-business",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-pv-break-through",
+    "term": "break through",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "abrirse paso, lograr un avance",
+    "definition": "To succeed after a difficult period, or to force your way past a barrier.",
+    "examples": [
+      "The company finally broke through in the US market.",
+      "Protesters broke through the police line."
+    ],
+    "misuse": {
+      "sentence": "The sun broke through the morning and we had breakfast.",
+      "why": "The sun breaks through the clouds; \"the morning\" cannot be broken through."
+    },
+    "topics": [
+      "work-business",
+      "technology"
+    ]
+  },
+  {
+    "id": "v-pv-break-away",
+    "term": "break away",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "separarse, escindirse",
+    "definition": "To leave a group or organisation to form a new one.",
+    "examples": [
+      "Several partners broke away to set up their own firm.",
+      "The region wants to break away from the federation."
+    ],
+    "misuse": {
+      "sentence": "Break away the bread into pieces.",
+      "why": "Break away is about leaving a group; for bread \"break the bread into pieces\"."
+    },
+    "topics": [
+      "work-business",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-pv-break-out",
+    "term": "break out",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "estallar (una guerra, un incendio, una epidemia); fugarse",
+    "definition": "To start suddenly, or to escape from prison.",
+    "examples": [
+      "A fire broke out in the archive.",
+      "Two prisoners broke out last night."
+    ],
+    "misuse": {
+      "sentence": "The good news broke out at the meeting.",
+      "why": "Wars, fires and diseases \"break out\"; news \"breaks\" or \"comes out\"."
+    },
+    "topics": [
+      "society-politics",
+      "health"
+    ]
+  },
+  {
+    "id": "v-pv-look-up",
+    "term": "look up",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "buscar (información); mejorar",
+    "definition": "To search for information, or to improve.",
+    "examples": [
+      "Look up the case in the online database.",
+      "Things are looking up for the economy."
+    ],
+    "misuse": {
+      "sentence": "Look up the cupboard for the keys.",
+      "why": "Look up information in a reference; to search a place you \"look in\" it."
+    },
+    "topics": [
+      "technology",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-pv-look-up-to",
+    "term": "look up to",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "admirar, respetar",
+    "definition": "To admire and respect someone.",
+    "examples": [
+      "Junior lawyers look up to her.",
+      "He always looked up to his older brother."
+    ],
+    "misuse": {
+      "sentence": "Look up to the sky, there's a plane.",
+      "why": "Look up to someone means admire them; for the sky use \"look up at\"."
+    },
+    "topics": [
+      "relationships",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-pv-look-down-on",
+    "term": "look down on",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "menospreciar, mirar por encima del hombro",
+    "definition": "To think that you are better than someone.",
+    "examples": [
+      "She looks down on anyone without a degree.",
+      "Don't look down on small clients."
+    ],
+    "misuse": {
+      "sentence": "I look down on my boss because I admire her so much.",
+      "why": "Look down on means despise, which contradicts admiring someone."
+    },
+    "topics": [
+      "relationships",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-pv-look-forward-to",
+    "term": "look forward to",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "esperar con ganas",
+    "definition": "To feel happy about something that is going to happen.",
+    "examples": [
+      "I look forward to hearing from you.",
+      "We're looking forward to the conference."
+    ],
+    "misuse": {
+      "sentence": "I look forward to the window to see the street.",
+      "why": "Look forward to is about the future, not direction; to see the street \"look out of the window\". Note: \"to\" is followed by a noun or -ing."
+    },
+    "topics": [
+      "communication",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-pv-look-out-for",
+    "term": "look out for",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "estar atento a; cuidar de",
+    "definition": "To watch carefully for something, or to take care of someone.",
+    "examples": [
+      "Look out for any change of control clauses.",
+      "She always looks out for her trainees."
+    ],
+    "misuse": {
+      "sentence": "Look out for the window, there's a parade.",
+      "why": "Look out for means watch for or protect; for a view \"look out of the window\"."
+    },
+    "topics": [
+      "work-business",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-pv-look-back-on",
+    "term": "look back on",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "recordar, rememorar",
+    "definition": "To think about something in the past.",
+    "examples": [
+      "She looks back on her years in Brussels with affection.",
+      "Looking back on it, we should have settled."
+    ],
+    "misuse": {
+      "sentence": "Look back on the car, I left my phone there.",
+      "why": "Look back on means remember; checking a car is \"look in the car\"."
+    },
+    "topics": [
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-pv-look-over",
+    "term": "look over",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "revisar, echar un vistazo",
+    "definition": "To examine something quickly.",
+    "examples": [
+      "Could you look over this draft before I send it?",
+      "The partner looked over the figures."
+    ],
+    "misuse": {
+      "sentence": "Look over the problem, it's not important.",
+      "why": "To ignore something you \"overlook\" it; look over means review quickly."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-make-out",
+    "term": "make out",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "distinguir, entender; extender (un cheque); dar a entender",
+    "definition": "To see or hear with difficulty, to write a cheque, or to claim something.",
+    "examples": [
+      "I can't make out the signature.",
+      "Make the cheque out to the firm."
+    ],
+    "misuse": {
+      "sentence": "They made out a big lunch for the team.",
+      "why": "Make out is about seeing, writing cheques or claiming; preparing lunch is \"make a big lunch\"."
+    },
+    "topics": [
+      "communication",
+      "money"
+    ]
+  },
+  {
+    "id": "v-pv-make-up",
+    "term": "make up",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "inventar; constituir; hacer las paces",
+    "definition": "To invent a story, to form a whole, or to become friends again.",
+    "examples": [
+      "Women make up half of the partnership.",
+      "He made up an excuse."
+    ],
+    "misuse": {
+      "sentence": "She made up the stairs slowly.",
+      "why": "Make up means invent, form or reconcile; going upstairs is \"go up the stairs\"."
+    },
+    "topics": [
+      "relationships",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-pv-make-off-with",
+    "term": "make off with",
+    "category": "phrasal-verb",
+    "level": "C2",
+    "translation": "largarse con, robar",
+    "definition": "To steal something and leave quickly.",
+    "examples": [
+      "The thieves made off with the laptops.",
+      "Someone made off with my umbrella."
+    ],
+    "misuse": {
+      "sentence": "She made off with her husband to Italy.",
+      "why": "Make off with means steal; going away with someone is \"run away with\" or \"go off with\"."
+    },
+    "topics": [
+      "law"
+    ]
+  },
+  {
+    "id": "v-pv-make-for",
+    "term": "make for",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "dirigirse a; contribuir a",
+    "definition": "To go towards a place, or to help produce a result.",
+    "examples": [
+      "Clear drafting makes for fewer disputes.",
+      "We made for the exit as soon as it ended."
+    ],
+    "misuse": {
+      "sentence": "This dress makes for my sister, it's her size.",
+      "why": "Make for means lead to or head towards; a dress that suits someone is \"made for her\"."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-pv-make-over",
+    "term": "make over",
+    "category": "phrasal-verb",
+    "level": "C2",
+    "translation": "traspasar, ceder (bienes)",
+    "definition": "To transfer ownership of property to someone, usually legally.",
+    "examples": [
+      "He made the house over to his daughter.",
+      "The shares were made over to a trust."
+    ],
+    "misuse": {
+      "sentence": "We made over the bed before the guests arrived.",
+      "why": "In law, make over means transfer property; for a bed say \"make the bed\"."
+    },
+    "topics": [
+      "law",
+      "money"
+    ]
+  },
+  {
+    "id": "v-pv-give-up",
+    "term": "give up",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "dejar (de hacer algo), renunciar; rendirse",
+    "definition": "To stop doing something, or to stop trying.",
+    "examples": [
+      "She gave up smoking last year.",
+      "Don't give up, the appeal still has a chance."
+    ],
+    "misuse": {
+      "sentence": "Give up the salt, please.",
+      "why": "Give up means stop or surrender; to pass something use \"pass\"."
+    },
+    "topics": [
+      "health",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-pv-give-in",
+    "term": "give in",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "ceder, rendirse",
+    "definition": "To finally agree to something you were refusing.",
+    "examples": [
+      "The landlord finally gave in to our demands.",
+      "We won't give in to blackmail."
+    ],
+    "misuse": {
+      "sentence": "Give in your coat at the cloakroom.",
+      "why": "Give in means surrender; leaving a coat is \"leave your coat\". \"Hand in\" is for documents."
+    },
+    "topics": [
+      "relationships",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-pv-give-away",
+    "term": "give away",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "regalar; revelar, delatar",
+    "definition": "To give something free, or to reveal a secret by accident.",
+    "examples": [
+      "Her face gave away her surprise.",
+      "Don't give away our negotiating position."
+    ],
+    "misuse": {
+      "sentence": "Give away the papers to the client, they belong to him.",
+      "why": "Give away means donate or reveal; returning papers is \"give back\" or \"return\"."
+    },
+    "topics": [
+      "communication",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-pv-give-out",
+    "term": "give out",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "repartir; agotarse, fallar",
+    "definition": "To distribute something, or to stop working.",
+    "examples": [
+      "They gave out leaflets at the station.",
+      "His voice gave out halfway through the speech."
+    ],
+    "misuse": {
+      "sentence": "Give out the room when you finish.",
+      "why": "Give out means distribute or fail; leaving is \"go out of the room\"."
+    },
+    "topics": [
+      "communication",
+      "health"
+    ]
+  },
+  {
+    "id": "v-pv-give-back",
+    "term": "give back",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "devolver",
+    "definition": "To return something to its owner.",
+    "examples": [
+      "The court ordered him to give back the deposit.",
+      "Please give back the files when you've finished."
+    ],
+    "misuse": {
+      "sentence": "The client gave back on his promise.",
+      "why": "Give back is about returning things; breaking a promise is \"go back on\"."
+    },
+    "topics": [
+      "law",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-pv-give-off",
+    "term": "give off",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "desprender, emitir (olor, calor, luz)",
+    "definition": "To produce a smell, heat, light or gas.",
+    "examples": [
+      "The machine gives off a lot of heat.",
+      "She gives off an air of total confidence."
+    ],
+    "misuse": {
+      "sentence": "Give off your shoes before you come in.",
+      "why": "Give off is for smells, heat or impressions; removing shoes is \"take off\"."
+    },
+    "topics": [
+      "technology",
+      "health"
+    ]
+  },
+  {
+    "id": "v-pv-give-up-on",
+    "term": "give up on",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "dar por perdido, perder la esperanza en",
+    "definition": "To stop hoping that someone or something will succeed.",
+    "examples": [
+      "Don't give up on the settlement yet.",
+      "His family never gave up on him."
+    ],
+    "misuse": {
+      "sentence": "I gave up on the project because it was going so well.",
+      "why": "Give up on means lose hope, which contradicts things going well."
+    },
+    "topics": [
+      "emotions-character",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-pv-run-up",
+    "term": "run up",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "acumular (deudas, gastos)",
+    "definition": "To make a bill or debt bigger.",
+    "examples": [
+      "He ran up debts of over a million.",
+      "The firm ran up huge legal costs."
+    ],
+    "misuse": {
+      "sentence": "She ran up her savings by spending wisely.",
+      "why": "Savings are \"built up\"; run up is used for debts and bills."
+    },
+    "topics": [
+      "money"
+    ]
+  },
+  {
+    "id": "v-pv-run-through",
+    "term": "run through",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "repasar; ensayar",
+    "definition": "To repeat or check something quickly.",
+    "examples": [
+      "Let's run through the agenda before the meeting.",
+      "She ran through her opening statement once more."
+    ],
+    "misuse": {
+      "sentence": "I ran through my old friend at the station.",
+      "why": "Meeting someone by chance is \"run into\"; run through means review quickly."
+    },
+    "topics": [
+      "work-business",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-pv-run-over",
+    "term": "run over",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "atropellar; pasarse (de tiempo)",
+    "definition": "To hit someone with a vehicle, or to continue past the planned time.",
+    "examples": [
+      "The meeting ran over by an hour.",
+      "He was nearly run over by a bus."
+    ],
+    "misuse": {
+      "sentence": "Let's run over the agenda again later.",
+      "why": "You \"run through\" or \"go over\" an agenda; run over means overrun or hit with a vehicle."
+    },
+    "topics": [
+      "work-business",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-pv-run-down",
+    "term": "run down",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "criticar, menospreciar; agotar (batería, existencias)",
+    "definition": "To criticise someone, or to reduce slowly.",
+    "examples": [
+      "He's always running down his colleagues.",
+      "We're running down our stock before the move."
+    ],
+    "misuse": {
+      "sentence": "I ran down the bank to pay a cheque.",
+      "why": "Run down means criticise or reduce; going quickly somewhere is \"run to the bank\"."
+    },
+    "topics": [
+      "relationships",
+      "money"
+    ]
+  },
+  {
+    "id": "v-pv-run-by",
+    "term": "run by",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "consultar (algo a alguien)",
+    "definition": "To tell someone about an idea to get their opinion.",
+    "examples": [
+      "Can I run this idea by you?",
+      "Run the draft by the partner first."
+    ],
+    "misuse": {
+      "sentence": "Run by the report and tell me what's wrong.",
+      "why": "A report is \"read\" or \"run through\"; you run an idea by a person to get their opinion."
+    },
+    "topics": [
+      "communication",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-hold-back",
+    "term": "hold back",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "contener(se); frenar; ocultar",
+    "definition": "To stop yourself doing or feeling something, to stop progress, or to keep information secret.",
+    "examples": [
+      "She held back her tears.",
+      "Don't hold anything back from your lawyer."
+    ],
+    "misuse": {
+      "sentence": "Hold back the meeting until Friday.",
+      "why": "Meetings are \"postponed\" or \"put back\"; hold back means restrain or conceal."
+    },
+    "topics": [
+      "emotions-character",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-hold-on-to",
+    "term": "hold on to",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "conservar, aferrarse a",
+    "definition": "To keep something and not give or sell it to anyone.",
+    "examples": [
+      "You should hold on to those shares.",
+      "Hold on to the receipts in case of an audit."
+    ],
+    "misuse": {
+      "sentence": "Hold on to the phone, I'll transfer you.",
+      "why": "On the phone you say \"hold on\" or \"hold the line\"; hold on to means keep something."
+    },
+    "topics": [
+      "money"
+    ]
+  },
+  {
+    "id": "v-pv-hold-out",
+    "term": "hold out",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "resistir, aguantar; mantener (esperanza)",
+    "definition": "To resist, to last, or to keep hoping.",
+    "examples": [
+      "The union held out for a better offer.",
+      "I don't hold out much hope of a settlement."
+    ],
+    "misuse": {
+      "sentence": "Hold out the window and see who's there.",
+      "why": "Hold out means resist or last; looking outside is \"look out of the window\"."
+    },
+    "topics": [
+      "emotions-character",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-hold-down",
+    "term": "hold down",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "mantener (un trabajo); contener (precios)",
+    "definition": "To keep a job, or to keep something at a low level.",
+    "examples": [
+      "He couldn't hold down a job for more than a year.",
+      "The bank is trying to hold down inflation."
+    ],
+    "misuse": {
+      "sentence": "Hold down your voice, the baby is asleep.",
+      "why": "For a voice say \"keep your voice down\"; hold down is for jobs and prices."
+    },
+    "topics": [
+      "work-business",
+      "money"
+    ]
+  },
+  {
+    "id": "v-pv-keep-on",
+    "term": "keep on",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "seguir, continuar (haciendo algo)",
+    "definition": "To continue doing something.",
+    "examples": [
+      "She kept on working after the merger.",
+      "He keeps on asking the same question."
+    ],
+    "misuse": {
+      "sentence": "Keep on your coat, it's cold outside.",
+      "why": "For clothes \"keep your coat on\"; keep on + -ing means continue."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-keep-at",
+    "term": "keep at",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "perseverar, seguir dándole a",
+    "definition": "To continue working hard at something difficult.",
+    "examples": [
+      "Keep at it, your English is improving.",
+      "She kept at the research until she found the precedent."
+    ],
+    "misuse": {
+      "sentence": "Keep at the station until I arrive.",
+      "why": "Keep at something means persevere; waiting somewhere is \"wait at the station\"."
+    },
+    "topics": [
+      "work-business",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-pv-keep-back",
+    "term": "keep back",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "ocultar; retener",
+    "definition": "To not tell someone something, or to keep part of something.",
+    "examples": [
+      "He kept back important details from the auditors.",
+      "We kept back ten percent of the price as a retention."
+    ],
+    "misuse": {
+      "sentence": "Keep back the change, it's a tip.",
+      "why": "You \"keep the change\"; keep back means conceal or retain part of something."
+    },
+    "topics": [
+      "money",
+      "law"
+    ]
+  },
+  {
+    "id": "v-pv-keep-down",
+    "term": "keep down",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "mantener bajo (costes, precios)",
+    "definition": "To stop something from increasing.",
+    "examples": [
+      "We need to keep costs down this year.",
+      "They kept prices down to win market share."
+    ],
+    "misuse": {
+      "sentence": "Keep down the stairs while they clean the floor.",
+      "why": "Keep down is about limiting amounts; for stairs say \"stay downstairs\"."
+    },
+    "topics": [
+      "money"
+    ]
+  },
+  {
+    "id": "v-pv-keep-out-of",
+    "term": "keep out of",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "no meterse en, mantenerse al margen de",
+    "definition": "To avoid becoming involved in something.",
+    "examples": [
+      "Try to keep out of office politics.",
+      "The firm kept out of the dispute."
+    ],
+    "misuse": {
+      "sentence": "Keep out of the milk, it's for the coffee.",
+      "why": "Keep out of means avoid involvement; for food say \"don't touch the milk\"."
+    },
+    "topics": [
+      "relationships",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-keep-to",
+    "term": "keep to",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "cumplir, ceñirse a",
+    "definition": "To do what has been agreed or planned.",
+    "examples": [
+      "Please keep to the timetable.",
+      "We must keep to the terms of the agreement."
+    ],
+    "misuse": {
+      "sentence": "Keep to your house, it's raining.",
+      "why": "Keep to a plan or the terms; staying home is \"stay at home\"."
+    },
+    "topics": [
+      "work-business",
+      "law"
+    ]
+  },
+  {
+    "id": "v-pv-fall-behind",
+    "term": "fall behind",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "quedarse atrás, retrasarse (en pagos)",
+    "definition": "To fail to keep up, or to be late with payments.",
+    "examples": [
+      "They fell behind with the rent.",
+      "We are falling behind schedule."
+    ],
+    "misuse": {
+      "sentence": "He fell behind his promise to pay.",
+      "why": "You \"go back on\" a promise; fall behind means be late with payments or work."
+    },
+    "topics": [
+      "money",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-fall-out",
+    "term": "fall out",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "pelearse, enfadarse",
+    "definition": "To argue with someone and stop being friendly.",
+    "examples": [
+      "The two founders fell out over money.",
+      "I don't want to fall out with my neighbours."
+    ],
+    "misuse": {
+      "sentence": "The keys fell out the meeting room.",
+      "why": "Fall out with someone means quarrel; keys \"fall out of\" a pocket."
+    },
+    "topics": [
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-pv-fall-apart",
+    "term": "fall apart",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "desmoronarse, venirse abajo",
+    "definition": "To stop working or exist, or to become emotionally unable to cope.",
+    "examples": [
+      "The deal fell apart at the last minute.",
+      "After the loss, he fell apart."
+    ],
+    "misuse": {
+      "sentence": "The family fell apart for the holidays.",
+      "why": "Fall apart means collapse; travelling separately is \"go separately\"."
+    },
+    "topics": [
+      "work-business",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-pv-fall-for",
+    "term": "fall for",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "enamorarse de; tragarse (un engaño)",
+    "definition": "To fall in love with someone, or to be tricked into believing something.",
+    "examples": [
+      "Thousands fell for the investment scam.",
+      "She fell for a fellow trainee."
+    ],
+    "misuse": {
+      "sentence": "He fell for the stairs and broke his arm.",
+      "why": "Fall for means believe a trick or fall in love; tripping is \"fall down the stairs\"."
+    },
+    "topics": [
+      "relationships",
+      "money"
+    ]
+  },
+  {
+    "id": "v-pv-fall-into",
+    "term": "fall into",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "caer en (una categoría); empezar (a hacer algo sin querer)",
+    "definition": "To belong to a category, or to start doing something without planning to.",
+    "examples": [
+      "These payments fall into two categories.",
+      "He fell into the habit of working weekends."
+    ],
+    "misuse": {
+      "sentence": "The case fell into the judge yesterday.",
+      "why": "Fall into a category is correct; a case is \"assigned to\" a judge."
+    },
+    "topics": [
+      "law",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-pv-pull-off",
+    "term": "pull off",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "conseguir (algo difícil)",
+    "definition": "To succeed in doing something difficult.",
+    "examples": [
+      "They pulled off the biggest deal of the year.",
+      "I didn't think she could pull it off."
+    ],
+    "misuse": {
+      "sentence": "She pulled off the meeting because she felt ill.",
+      "why": "Withdrawing is \"pull out of\" or \"cancel\"; pull off means succeed in something difficult."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-pull-through",
+    "term": "pull through",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "recuperarse, salir adelante",
+    "definition": "To recover from a serious illness or a difficult situation.",
+    "examples": [
+      "The doctors think she'll pull through.",
+      "The company pulled through the recession."
+    ],
+    "misuse": {
+      "sentence": "Pull through the door, it's stuck.",
+      "why": "Pull through means survive; for a door \"pull the door open\"."
+    },
+    "topics": [
+      "health",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-pv-pull-back",
+    "term": "pull back",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "retirarse, echarse atrás",
+    "definition": "To decide not to do something, or to move troops away.",
+    "examples": [
+      "Investors pulled back after the profit warning.",
+      "The army pulled back from the border."
+    ],
+    "misuse": {
+      "sentence": "Pull back the money you lent me.",
+      "why": "Pull back means withdraw; for a loan say \"pay back\"."
+    },
+    "topics": [
+      "society-politics",
+      "money"
+    ]
+  },
+  {
+    "id": "v-pv-pull-together",
+    "term": "pull together",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "cooperar, unir fuerzas; recomponerse",
+    "definition": "To work together, or to control your emotions.",
+    "examples": [
+      "Everyone pulled together to meet the deadline.",
+      "Pull yourself together, the client is here."
+    ],
+    "misuse": {
+      "sentence": "Pull together the chairs into a circle.",
+      "why": "Pull together is mostly about teamwork or self-control; for chairs \"put the chairs together\"."
+    },
+    "topics": [
+      "work-business",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-pv-pull-over",
+    "term": "pull over",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "parar (un vehículo) a un lado",
+    "definition": "To move a vehicle to the side of the road and stop.",
+    "examples": [
+      "The police pulled him over for speeding.",
+      "Let's pull over and check the map."
+    ],
+    "misuse": {
+      "sentence": "Pull over your jumper, it's cold.",
+      "why": "For clothes \"pull on\" or \"put on\" a jumper; pull over is about cars."
+    },
+    "topics": [
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-pv-pull-up",
+    "term": "pull up",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "detenerse (un vehículo); reprender",
+    "definition": "To stop a vehicle, or to criticise someone for a mistake.",
+    "examples": [
+      "A taxi pulled up outside the court.",
+      "The judge pulled him up on his language."
+    ],
+    "misuse": {
+      "sentence": "Pull up the company, it's losing money.",
+      "why": "To rescue a company \"turn it around\"; pull up is for vehicles stopping or correcting someone."
+    },
+    "topics": [
+      "travel-daily-life",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-pv-back-up",
+    "term": "back up",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "respaldar, apoyar; hacer una copia de seguridad",
+    "definition": "To support someone or a claim with evidence, or to copy computer data.",
+    "examples": [
+      "Can you back up that claim with documents?",
+      "Remember to back up your files every day."
+    ],
+    "misuse": {
+      "sentence": "Please back up the music, it's too quiet.",
+      "why": "Volume is \"turned up\"; back up means support or copy data."
+    },
+    "topics": [
+      "communication",
+      "technology"
+    ]
+  },
+  {
+    "id": "v-pv-back-down",
+    "term": "back down",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "echarse atrás, ceder",
+    "definition": "To stop insisting on something after opposition.",
+    "examples": [
+      "The government backed down after the protests.",
+      "Neither side was willing to back down."
+    ],
+    "misuse": {
+      "sentence": "He backed down the volume because it was too loud.",
+      "why": "Volume is \"turned down\"; back down means stop insisting."
+    },
+    "topics": [
+      "society-politics",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-pv-back-off",
+    "term": "back off",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "dar marcha atrás, dejar en paz",
+    "definition": "To stop threatening or pressuring someone.",
+    "examples": [
+      "The regulator backed off after the company apologised.",
+      "Back off and let her decide."
+    ],
+    "misuse": {
+      "sentence": "Back off the price list, it's out of date.",
+      "why": "Back off means stop pressing; for a document say \"ignore\" or \"remove\"."
+    },
+    "topics": [
+      "relationships",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-pv-bail-out",
+    "term": "bail out",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "rescatar (financieramente)",
+    "definition": "To help a company or person out of financial trouble.",
+    "examples": [
+      "The state bailed out the banks in 2008.",
+      "His parents bailed him out again."
+    ],
+    "misuse": {
+      "sentence": "The bank bailed out the money from my account.",
+      "why": "Money is \"withdrawn\"; bail out means rescue someone financially."
+    },
+    "topics": [
+      "money",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-pv-buy-into",
+    "term": "buy into",
+    "category": "phrasal-verb",
+    "level": "C2",
+    "translation": "creerse (una idea); comprar participación en",
+    "definition": "To believe in an idea, or to buy part of a company.",
+    "examples": [
+      "I don't buy into the idea that bigger is always better.",
+      "The fund bought into the start-up."
+    ],
+    "misuse": {
+      "sentence": "We bought into the supermarket for some milk.",
+      "why": "Buy into means accept an idea or acquire a stake; shopping is \"buy at the supermarket\"."
+    },
+    "topics": [
+      "money",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-pv-sell-off",
+    "term": "sell off",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "vender (barato o por partes), liquidar",
+    "definition": "To sell all or part of something, often cheaply.",
+    "examples": [
+      "The group sold off its hotel division.",
+      "They are selling off old stock."
+    ],
+    "misuse": {
+      "sentence": "She sold off her bike to her brother for a fair price.",
+      "why": "Sell off suggests getting rid of assets, often at a low price; a normal sale is \"sell\"."
+    },
+    "topics": [
+      "money",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-shore-up",
+    "term": "shore up",
+    "category": "phrasal-verb",
+    "level": "C2",
+    "translation": "apuntalar, reforzar",
+    "definition": "To support or strengthen something that is weak.",
+    "examples": [
+      "The bank raised capital to shore up its balance sheet.",
+      "He tried to shore up support among MPs."
+    ],
+    "misuse": {
+      "sentence": "We shored up on the beach and had lunch.",
+      "why": "Shore up means strengthen; arriving by boat is \"come ashore\"."
+    },
+    "topics": [
+      "money",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-pv-cut-off",
+    "term": "cut off",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "cortar (un suministro); aislar",
+    "definition": "To stop the supply of something, or to isolate a place or person.",
+    "examples": [
+      "The supplier cut off deliveries over unpaid invoices.",
+      "The village was cut off by the floods."
+    ],
+    "misuse": {
+      "sentence": "Cut off your speech, it's too long.",
+      "why": "A speech is \"cut short\"; cut off means stop a supply or isolate."
+    },
+    "topics": [
+      "money",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-pv-cut-down",
+    "term": "cut down",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "reducir (el consumo); talar",
+    "definition": "To reduce the amount of something you do or use.",
+    "examples": [
+      "I'm trying to cut down on coffee.",
+      "We need to cut down our travel costs."
+    ],
+    "misuse": {
+      "sentence": "Cut down the meeting, we're going home.",
+      "why": "Cut down is about reducing amounts; ending a meeting is \"cut short\" or \"end\"."
+    },
+    "topics": [
+      "health",
+      "money"
+    ]
+  },
+  {
+    "id": "v-pv-drag-on",
+    "term": "drag on",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "alargarse, eternizarse",
+    "definition": "To continue for too long.",
+    "examples": [
+      "The litigation dragged on for six years.",
+      "The meeting dragged on until nine."
+    ],
+    "misuse": {
+      "sentence": "Drag on the suitcase, it's heavy.",
+      "why": "Drag on means last too long; pulling a suitcase is \"drag the suitcase\"."
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-drop-out",
+    "term": "drop out",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "abandonar (los estudios, una competición)",
+    "definition": "To stop taking part in something before it ends.",
+    "examples": [
+      "She dropped out of law school in her second year.",
+      "Two bidders dropped out of the auction."
+    ],
+    "misuse": {
+      "sentence": "The coins dropped out the window.",
+      "why": "Drop out of a course or a process means quit; objects \"fall out of\" a window."
+    },
+    "topics": [
+      "society-politics",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-ease-off",
+    "term": "ease off",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "disminuir, aflojar",
+    "definition": "To become less strong or less intense.",
+    "examples": [
+      "The pressure eased off after the closing.",
+      "The rain is easing off."
+    ],
+    "misuse": {
+      "sentence": "Ease off your jacket, it's warm here.",
+      "why": "For clothes say \"take off\"; ease off means become less intense."
+    },
+    "topics": [
+      "emotions-character",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-fill-in",
+    "term": "fill in",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "rellenar (un formulario); sustituir; poner al tanto",
+    "definition": "To complete a form, to do someone's job temporarily, or to give someone information.",
+    "examples": [
+      "Please fill in the application form.",
+      "Can you fill me in on the meeting?"
+    ],
+    "misuse": {
+      "sentence": "Fill in the glass with water.",
+      "why": "For a glass use \"fill up\"; fill in means complete a form or update someone."
+    },
+    "topics": [
+      "work-business",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-pv-find-out",
+    "term": "find out",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "averiguar, enterarse de",
+    "definition": "To discover a fact or piece of information.",
+    "examples": [
+      "We need to find out who signed the guarantee.",
+      "She found out about the merger from the press."
+    ],
+    "misuse": {
+      "sentence": "I found out my keys under the sofa.",
+      "why": "You \"found your keys\"; find out is for information, not objects."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-pv-fit-in",
+    "term": "fit in",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "encajar, integrarse; hacer un hueco",
+    "definition": "To feel accepted in a group, or to find time for something.",
+    "examples": [
+      "She fitted in quickly at the new firm.",
+      "I can fit you in at four."
+    ],
+    "misuse": {
+      "sentence": "The key doesn't fit in the door.",
+      "why": "Keys \"fit the lock\"; fit in means belong socially or find time."
+    },
+    "topics": [
+      "relationships",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-flesh-out",
+    "term": "flesh out",
+    "category": "phrasal-verb",
+    "level": "C2",
+    "translation": "desarrollar, dar más detalle a",
+    "definition": "To add more details to a plan or idea.",
+    "examples": [
+      "We need to flesh out the proposal before Friday.",
+      "The judge asked counsel to flesh out the argument."
+    ],
+    "misuse": {
+      "sentence": "The butcher fleshed out the meat for the stew.",
+      "why": "Flesh out is about adding detail to ideas; butchers \"cut\" meat."
+    },
+    "topics": [
+      "work-business",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-pv-hand-in",
+    "term": "hand in",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "entregar (un trabajo, una dimisión)",
+    "definition": "To give a document to someone in authority.",
+    "examples": [
+      "She handed in her notice on Monday.",
+      "Please hand in your reports by Friday."
+    ],
+    "misuse": {
+      "sentence": "He handed in his wife at the party to introduce her.",
+      "why": "Hand in is for documents; introducing someone is \"introduce\"."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-head-off",
+    "term": "head off",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "evitar, prevenir; salir",
+    "definition": "To prevent something bad from happening, or to leave.",
+    "examples": [
+      "They settled to head off a costly trial.",
+      "I'm heading off now, see you tomorrow."
+    ],
+    "misuse": {
+      "sentence": "Head off the ball and score a goal.",
+      "why": "Head off means prevent or leave; in football you simply \"head the ball\"."
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-hit-back",
+    "term": "hit back",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "contraatacar, responder (a críticas)",
+    "definition": "To criticise or attack someone who has criticised or attacked you.",
+    "examples": [
+      "The CEO hit back at his critics.",
+      "The company hit back with a counterclaim."
+    ],
+    "misuse": {
+      "sentence": "Hit back the ball over the net.",
+      "why": "Hit back is about responding to criticism; in tennis you \"return the ball\"."
+    },
+    "topics": [
+      "communication",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-pv-jump-at",
+    "term": "jump at",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "aceptar sin dudar, lanzarse a",
+    "definition": "To accept an opportunity eagerly.",
+    "examples": [
+      "She jumped at the chance of a secondment in London.",
+      "I'd jump at an offer like that."
+    ],
+    "misuse": {
+      "sentence": "She jumped at the chance to refuse the offer.",
+      "why": "Jump at means accept eagerly, not refuse."
+    },
+    "topics": [
+      "work-business",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-pv-lash-out",
+    "term": "lash out",
+    "category": "phrasal-verb",
+    "level": "C2",
+    "translation": "arremeter contra; despilfarrar",
+    "definition": "To criticise someone angrily, or to spend a lot of money.",
+    "examples": [
+      "He lashed out at the press after the ruling.",
+      "We lashed out on a new sofa."
+    ],
+    "misuse": {
+      "sentence": "The rain lashed out the windows all night.",
+      "why": "Rain \"lashed against\" the windows; lash out means attack verbally or spend freely."
+    },
+    "topics": [
+      "emotions-character",
+      "money"
+    ]
+  },
+  {
+    "id": "v-pv-lay-out",
+    "term": "lay out",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "exponer, detallar; desembolsar",
+    "definition": "To explain something clearly and in detail, or to spend money.",
+    "examples": [
+      "The memo lays out the options for the client.",
+      "They laid out a fortune on the renovation."
+    ],
+    "misuse": {
+      "sentence": "Lay out in the sun for an hour.",
+      "why": "People \"lie\" in the sun; lay out means set out clearly or spend."
+    },
+    "topics": [
+      "communication",
+      "money"
+    ]
+  },
+  {
+    "id": "v-pv-let-down",
+    "term": "let down",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "decepcionar, fallar",
+    "definition": "To disappoint someone by not doing what they expected.",
+    "examples": [
+      "I promised to help and I won't let you down.",
+      "The witness felt let down by the system."
+    ],
+    "misuse": {
+      "sentence": "Let down the bag on the floor.",
+      "why": "For objects say \"put down\"; let down means disappoint."
+    },
+    "topics": [
+      "relationships",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-pv-line-up",
+    "term": "line up",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "organizar, programar; alinear",
+    "definition": "To arrange for something to happen, or to put people in a row.",
+    "examples": [
+      "We have lined up three witnesses for the hearing.",
+      "She has a new job lined up."
+    ],
+    "misuse": {
+      "sentence": "Line up the coffee for everyone, please.",
+      "why": "Line up means arrange or put in a row; for coffee say \"make coffee for everyone\"."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-map-out",
+    "term": "map out",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "planificar en detalle",
+    "definition": "To plan something carefully.",
+    "examples": [
+      "We mapped out a strategy for the negotiation.",
+      "She has her career all mapped out."
+    ],
+    "misuse": {
+      "sentence": "Map out the city with a pen.",
+      "why": "Map out means plan; drawing a map is \"draw a map of the city\"."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-miss-out",
+    "term": "miss out",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "perderse (una oportunidad)",
+    "definition": "To lose the chance to do something good.",
+    "examples": [
+      "Don't miss out on the early-bird discount.",
+      "Small investors missed out on the gains."
+    ],
+    "misuse": {
+      "sentence": "I missed out the bus this morning.",
+      "why": "You \"missed the bus\"; miss out is about opportunities."
+    },
+    "topics": [
+      "money",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-pv-move-on",
+    "term": "move on",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "pasar a otra cosa, seguir adelante",
+    "definition": "To start a new topic or activity, or to accept a change.",
+    "examples": [
+      "Let's move on to the next item on the agenda.",
+      "It's time to move on from the dispute."
+    ],
+    "misuse": {
+      "sentence": "Move on the table to the left.",
+      "why": "For objects say \"move the table\"; move on means continue to something new."
+    },
+    "topics": [
+      "work-business",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-pv-open-up",
+    "term": "open up",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "abrirse, sincerarse; liberalizar",
+    "definition": "To talk more freely about feelings, or to make something available.",
+    "examples": [
+      "He finally opened up about the pressure.",
+      "The reform opened up the energy market."
+    ],
+    "misuse": {
+      "sentence": "Open up the light, please.",
+      "why": "Lights are \"turned on\"; open up means speak freely or liberalise."
+    },
+    "topics": [
+      "emotions-character",
+      "money"
+    ]
+  },
+  {
+    "id": "v-pv-pass-on",
+    "term": "pass on",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "transmitir, pasar (información, costes)",
+    "definition": "To give something to someone else, such as a message or a cost.",
+    "examples": [
+      "Please pass on my thanks to the team.",
+      "Suppliers passed on the price increase to customers."
+    ],
+    "misuse": {
+      "sentence": "He passed on the street without saying hello.",
+      "why": "You \"passed by\" or \"walked past\" someone; pass on means transmit."
+    },
+    "topics": [
+      "communication",
+      "money"
+    ]
+  },
+  {
+    "id": "v-pv-pass-over",
+    "term": "pass over",
+    "category": "phrasal-verb",
+    "level": "C2",
+    "translation": "pasar por alto (para un ascenso)",
+    "definition": "To ignore someone, especially for promotion.",
+    "examples": [
+      "She was passed over for partnership again.",
+      "The issue was passed over in silence."
+    ],
+    "misuse": {
+      "sentence": "He passed over the exam with top marks.",
+      "why": "You \"pass\" an exam; pass over means ignore someone, especially for promotion."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-phase-in",
+    "term": "phase in",
+    "category": "phrasal-verb",
+    "level": "C2",
+    "translation": "introducir gradualmente",
+    "definition": "To introduce something gradually.",
+    "examples": [
+      "The new rules will be phased in over three years.",
+      "We are phasing in electronic filing."
+    ],
+    "misuse": {
+      "sentence": "Phase in your coat, it's cold.",
+      "why": "Phase in is for gradual introduction of systems or rules; clothes are \"put on\"."
+    },
+    "topics": [
+      "society-politics",
+      "law"
+    ]
+  },
+  {
+    "id": "v-pv-pick-up",
+    "term": "pick up",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "aprender (sin esfuerzo); recoger; recuperarse",
+    "definition": "To learn something informally, to collect someone, or to improve.",
+    "examples": [
+      "She picked up Spanish while working in Madrid.",
+      "Sales picked up in the spring."
+    ],
+    "misuse": {
+      "sentence": "I picked up a decision quickly and signed.",
+      "why": "Decisions are \"made\" or \"taken\"; pick up means learn, collect or improve."
+    },
+    "topics": [
+      "work-business",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-pv-pile-up",
+    "term": "pile up",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "acumularse, amontonarse",
+    "definition": "To increase in amount, often in a way that is difficult to deal with.",
+    "examples": [
+      "Unpaid invoices are piling up.",
+      "The work piles up when you're on holiday."
+    ],
+    "misuse": {
+      "sentence": "The guests piled up in the living room for a photo.",
+      "why": "People \"gather\"; pile up is used for work, debts or objects increasing."
+    },
+    "topics": [
+      "money",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-piece-together",
+    "term": "piece together",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "reconstruir, encajar las piezas de",
+    "definition": "To understand a situation by putting separate pieces of information together.",
+    "examples": [
+      "Investigators pieced together what happened.",
+      "We are trying to piece together the timeline."
+    ],
+    "misuse": {
+      "sentence": "Piece together the cake for the guests.",
+      "why": "You \"cut\" a cake into pieces; piece together means reconstruct facts."
+    },
+    "topics": [
+      "law",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-pv-pin-down",
+    "term": "pin down",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "precisar, concretar; hacer que alguien se comprometa",
+    "definition": "To find out exactly what something is, or to make someone give a clear answer.",
+    "examples": [
+      "It's hard to pin down the cause of the loss.",
+      "I couldn't pin him down to a date."
+    ],
+    "misuse": {
+      "sentence": "Pin down the poster on the wall.",
+      "why": "For posters say \"pin up\"; pin down means define exactly or make someone commit."
+    },
+    "topics": [
+      "communication",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-rack-up",
+    "term": "rack up",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "acumular (deudas, victorias)",
+    "definition": "To get a large number or amount of something.",
+    "examples": [
+      "The firm racked up losses of ten million.",
+      "She racked up three wins in a row."
+    ],
+    "misuse": {
+      "sentence": "Rack up your coat on the hook.",
+      "why": "Coats are \"hung up\"; rack up means accumulate."
+    },
+    "topics": [
+      "money"
+    ]
+  },
+  {
+    "id": "v-pv-ramp-up",
+    "term": "ramp up",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "intensificar, aumentar",
+    "definition": "To increase the amount or speed of something.",
+    "examples": [
+      "We are ramping up production for Christmas.",
+      "The regulator ramped up its enforcement."
+    ],
+    "misuse": {
+      "sentence": "Ramp up the stairs to the second floor.",
+      "why": "Ramp up means increase; climbing stairs is \"go up\"."
+    },
+    "topics": [
+      "work-business",
+      "technology"
+    ]
+  },
+  {
+    "id": "v-pv-reach-out",
+    "term": "reach out",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "ponerse en contacto, tender la mano",
+    "definition": "To contact someone to offer or ask for help.",
+    "examples": [
+      "We reached out to the other side to propose mediation.",
+      "Feel free to reach out if you have questions."
+    ],
+    "misuse": {
+      "sentence": "Reach out the salt for me.",
+      "why": "For objects say \"pass me the salt\"; reach out means get in touch."
+    },
+    "topics": [
+      "communication",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-pv-rein-in",
+    "term": "rein in",
+    "category": "phrasal-verb",
+    "level": "C2",
+    "translation": "frenar, controlar",
+    "definition": "To control something more strictly.",
+    "examples": [
+      "The new CFO reined in spending.",
+      "The government wants to rein in the banks."
+    ],
+    "misuse": {
+      "sentence": "Rein in the car before the corner.",
+      "why": "For cars use \"slow down\"; rein in means control costs or behaviour."
+    },
+    "topics": [
+      "money",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-pv-rip-off",
+    "term": "rip off",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "timar, estafar",
+    "definition": "To cheat someone by charging too much.",
+    "examples": [
+      "Tourists get ripped off near the station.",
+      "We were ripped off by the builder."
+    ],
+    "misuse": {
+      "sentence": "The shop ripped off a discount for loyal customers.",
+      "why": "Shops \"give\" or \"offer\" discounts; rip off means overcharge."
+    },
+    "topics": [
+      "money",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-pv-roll-back",
+    "term": "roll back",
+    "category": "phrasal-verb",
+    "level": "C2",
+    "translation": "revertir, dar marcha atrás (a una política)",
+    "definition": "To reduce or remove a law, policy or change.",
+    "examples": [
+      "The new government rolled back the reforms.",
+      "The update was rolled back after the bug."
+    ],
+    "misuse": {
+      "sentence": "Roll back your sleeves before you wash up.",
+      "why": "Sleeves are \"rolled up\"; roll back means reverse a policy or change."
+    },
+    "topics": [
+      "society-politics",
+      "technology"
+    ]
+  },
+  {
+    "id": "v-pv-round-off",
+    "term": "round off",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "rematar, terminar",
+    "definition": "To end something in a pleasant or suitable way.",
+    "examples": [
+      "We rounded off the evening with a toast.",
+      "She rounded off her speech with a quote."
+    ],
+    "misuse": {
+      "sentence": "Round off the table, it's too square.",
+      "why": "Round off an event means finish it nicely; in maths you \"round off\" numbers."
+    },
+    "topics": [
+      "communication",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-pv-rush-into",
+    "term": "rush into",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "precipitarse a, lanzarse sin pensar",
+    "definition": "To do something too quickly without thinking.",
+    "examples": [
+      "Don't rush into signing anything.",
+      "They rushed into the acquisition."
+    ],
+    "misuse": {
+      "sentence": "After months of careful analysis, we rushed into the decision.",
+      "why": "Rush into means act without thinking, which contradicts careful analysis."
+    },
+    "topics": [
+      "work-business",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-pv-scale-back",
+    "term": "scale back",
+    "category": "phrasal-verb",
+    "level": "C2",
+    "translation": "reducir (la escala de)",
+    "definition": "To make something smaller than planned.",
+    "examples": [
+      "They scaled back their expansion plans.",
+      "The bank scaled back its lending."
+    ],
+    "misuse": {
+      "sentence": "Scale back the mountain carefully.",
+      "why": "You \"climb back down\" a mountain; scale back means reduce."
+    },
+    "topics": [
+      "work-business",
+      "money"
+    ]
+  },
+  {
+    "id": "v-pv-see-off",
+    "term": "see off",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "despedir (a alguien); vencer, rechazar",
+    "definition": "To say goodbye to someone leaving, or to defeat a challenge.",
+    "examples": [
+      "We saw them off at the airport.",
+      "The company saw off a hostile bid."
+    ],
+    "misuse": {
+      "sentence": "See off the TV before you go to bed.",
+      "why": "For devices say \"turn off\"; see off means say goodbye or repel."
+    },
+    "topics": [
+      "relationships",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-seize-on",
+    "term": "seize on",
+    "category": "phrasal-verb",
+    "level": "C2",
+    "translation": "aprovechar, aferrarse a",
+    "definition": "To use an opportunity or idea eagerly, often to gain advantage.",
+    "examples": [
+      "The defence seized on the inconsistency.",
+      "The press seized on his remarks."
+    ],
+    "misuse": {
+      "sentence": "Seize on the bag before someone takes it.",
+      "why": "You \"grab the bag\"; seize on means use something eagerly."
+    },
+    "topics": [
+      "law",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-pv-settle-down",
+    "term": "settle down",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "establecerse; calmarse",
+    "definition": "To start living a quiet life in one place, or to become calm.",
+    "examples": [
+      "They settled down in Valencia.",
+      "Things settled down after the takeover."
+    ],
+    "misuse": {
+      "sentence": "Settle down the bill, please.",
+      "why": "Bills are \"settled\"; settle down means become calm or establish yourself."
+    },
+    "topics": [
+      "relationships",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-pv-settle-for",
+    "term": "settle for",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "conformarse con",
+    "definition": "To accept something that is less than you wanted.",
+    "examples": [
+      "We won't settle for less than full compensation.",
+      "He settled for a smaller office."
+    ],
+    "misuse": {
+      "sentence": "Settle for the dispute out of court.",
+      "why": "You \"settle the dispute\"; settle for means accept less."
+    },
+    "topics": [
+      "money",
+      "law"
+    ]
+  },
+  {
+    "id": "v-pv-shake-up",
+    "term": "shake up",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "reorganizar a fondo; conmocionar",
+    "definition": "To make big changes to an organisation, or to shock someone.",
+    "examples": [
+      "The new partner is shaking up the department.",
+      "Scandals like this shake up the whole industry."
+    ],
+    "misuse": {
+      "sentence": "Shake up the hand of the client.",
+      "why": "You \"shake hands\"; shake up means reorganise or shock."
+    },
+    "topics": [
+      "work-business",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-pv-shell-out",
+    "term": "shell out",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "soltar, apoquinar (dinero)",
+    "definition": "To pay a lot of money for something, unwillingly.",
+    "examples": [
+      "We had to shell out for new laptops.",
+      "He shelled out a fortune on lawyers."
+    ],
+    "misuse": {
+      "sentence": "Shell out the peas into a bowl.",
+      "why": "You \"shell peas\"; shell out means pay unwillingly."
+    },
+    "topics": [
+      "money"
+    ]
+  },
+  {
+    "id": "v-pv-show-off",
+    "term": "show off",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "presumir, fardar",
+    "definition": "To try to impress people with your abilities or possessions.",
+    "examples": [
+      "He's always showing off his new car.",
+      "Stop showing off and answer the question."
+    ],
+    "misuse": {
+      "sentence": "Show off the light when you leave.",
+      "why": "Lights are \"switched off\"; show off means boast."
+    },
+    "topics": [
+      "emotions-character",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-pv-show-up",
+    "term": "show up",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "aparecer, presentarse; dejar en evidencia",
+    "definition": "To arrive, or to make someone look bad.",
+    "examples": [
+      "The defendant didn't show up for the hearing.",
+      "The audit showed up serious weaknesses."
+    ],
+    "misuse": {
+      "sentence": "Show up your passport at the border.",
+      "why": "You \"show your passport\"; show up means arrive or reveal."
+    },
+    "topics": [
+      "law",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-pv-shut-down",
+    "term": "shut down",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "cerrar (una empresa); apagar (un sistema)",
+    "definition": "To close a business, or to stop a machine or system working.",
+    "examples": [
+      "The factory was shut down after the accident.",
+      "Shut down your computer before you leave."
+    ],
+    "misuse": {
+      "sentence": "Shut down your voice in the library.",
+      "why": "In a library \"keep your voice down\"; shut down is for businesses and systems."
+    },
+    "topics": [
+      "work-business",
+      "technology"
+    ]
+  },
+  {
+    "id": "v-pv-sign-up",
+    "term": "sign up",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "apuntarse, inscribirse",
+    "definition": "To agree to take part in something, or to join a service.",
+    "examples": [
+      "I signed up for an online course.",
+      "Thousands signed up to the new service."
+    ],
+    "misuse": {
+      "sentence": "Sign up the contract on page five.",
+      "why": "You \"sign the contract\"; sign up means register."
+    },
+    "topics": [
+      "technology",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-pv-single-out",
+    "term": "single out",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "señalar, destacar",
+    "definition": "To choose one person or thing from a group for special attention.",
+    "examples": [
+      "The report singled out two directors for criticism.",
+      "She was singled out for praise."
+    ],
+    "misuse": {
+      "sentence": "Single out your shopping list for the market.",
+      "why": "Single out means pick someone out; lists are \"written\"."
+    },
+    "topics": [
+      "work-business",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-pv-slip-up",
+    "term": "slip up",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "equivocarse, meter la pata",
+    "definition": "To make a mistake.",
+    "examples": [
+      "The clerk slipped up and filed the wrong form.",
+      "If you slip up once, we could lose the case."
+    ],
+    "misuse": {
+      "sentence": "I slipped up the stairs and hurt my knee.",
+      "why": "You slip \"on\" the stairs; slip up means make a mistake."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-snap-up",
+    "term": "snap up",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "comprar rápidamente, no dejar escapar",
+    "definition": "To buy or take something quickly because it is cheap or good.",
+    "examples": [
+      "Investors snapped up the new bonds.",
+      "The tickets were snapped up in minutes."
+    ],
+    "misuse": {
+      "sentence": "Snap up your fingers to call the waiter.",
+      "why": "You \"snap your fingers\"; snap up means buy quickly."
+    },
+    "topics": [
+      "money"
+    ]
+  },
+  {
+    "id": "v-pv-sound-out",
+    "term": "sound out",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "sondear, tantear",
+    "definition": "To talk to someone to find out their opinion.",
+    "examples": [
+      "We sounded out the other side about a settlement.",
+      "I'll sound him out before the meeting."
+    ],
+    "misuse": {
+      "sentence": "Sound out the alarm, there's a fire!",
+      "why": "Alarms are \"sounded\" or \"raised\"; sound out means ask someone's opinion carefully."
+    },
+    "topics": [
+      "communication",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-speak-up",
+    "term": "speak up",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "hablar más alto; alzar la voz (para defender algo)",
+    "definition": "To speak louder, or to say what you think openly.",
+    "examples": [
+      "Could you speak up? We can't hear you at the back.",
+      "She spoke up for her colleague."
+    ],
+    "misuse": {
+      "sentence": "Speak up the stairs so they hear you.",
+      "why": "Speak up is about volume or courage; directions are not needed."
+    },
+    "topics": [
+      "communication",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-pv-spin-off",
+    "term": "spin off",
+    "category": "phrasal-verb",
+    "level": "C2",
+    "translation": "escindir (una división) como empresa independiente",
+    "definition": "To create a separate company from part of an existing one.",
+    "examples": [
+      "The group plans to spin off its pharma unit.",
+      "Universities often spin off start-ups from research projects."
+    ],
+    "misuse": {
+      "sentence": "She spins off a new dress for every party.",
+      "why": "A dress is \"made\"; spin off means create a separate company."
+    },
+    "topics": [
+      "work-business",
+      "money"
+    ]
+  },
+  {
+    "id": "v-pv-stand-by",
+    "term": "stand by",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "apoyar, respaldar; mantener (lo dicho); estar preparado",
+    "definition": "To support someone, to keep a promise or statement, or to be ready to act.",
+    "examples": [
+      "I stand by everything I said in my statement.",
+      "Her firm stood by her during the investigation."
+    ],
+    "misuse": {
+      "sentence": "Stand by the queue and wait for your turn.",
+      "why": "You \"stand in the queue\"; stand by means support or maintain."
+    },
+    "topics": [
+      "relationships",
+      "law"
+    ]
+  },
+  {
+    "id": "v-pv-stand-for",
+    "term": "stand for",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "significar (siglas); defender; tolerar",
+    "definition": "To be a short form of something, to support an idea, or to tolerate.",
+    "examples": [
+      "What does GDPR stand for?",
+      "I won't stand for this behaviour."
+    ],
+    "misuse": {
+      "sentence": "Stand for the bus, there are no seats.",
+      "why": "Standing while waiting is \"stand at the bus stop\"; stand for means represent or tolerate."
+    },
+    "topics": [
+      "communication",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-pv-stand-out",
+    "term": "stand out",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "destacar, sobresalir",
+    "definition": "To be very noticeable or better than others.",
+    "examples": [
+      "Her CV really stands out.",
+      "One point stands out in the report."
+    ],
+    "misuse": {
+      "sentence": "Stand out of the room, please, I need to talk to him.",
+      "why": "You \"step out of\" or \"leave\" the room; stand out means be noticeable."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-stand-up-for",
+    "term": "stand up for",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "defender (a alguien, unos derechos)",
+    "definition": "To support or defend someone or something.",
+    "examples": [
+      "You need to stand up for your clients.",
+      "She always stands up for her rights."
+    ],
+    "misuse": {
+      "sentence": "I stood up for the bus because there were no seats.",
+      "why": "You simply \"stood\"; stand up for means defend someone."
+    },
+    "topics": [
+      "law",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-pv-stave-off",
+    "term": "stave off",
+    "category": "phrasal-verb",
+    "level": "C2",
+    "translation": "evitar, conjurar (un peligro)",
+    "definition": "To stop something bad from happening for a time.",
+    "examples": [
+      "The loan staved off bankruptcy for a year.",
+      "They ate a snack to stave off hunger."
+    ],
+    "misuse": {
+      "sentence": "Stave off the door, it's cold.",
+      "why": "Doors are \"shut\"; stave off means delay something bad."
+    },
+    "topics": [
+      "money",
+      "health"
+    ]
+  },
+  {
+    "id": "v-pv-stick-to",
+    "term": "stick to",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "ceñirse a, mantener",
+    "definition": "To continue doing or using something and not change it.",
+    "examples": [
+      "Let's stick to the facts.",
+      "Stick to the deadlines we agreed."
+    ],
+    "misuse": {
+      "sentence": "Stick to the photo on the wall with tape.",
+      "why": "You \"stick the photo to the wall\"; stick to means keep to."
+    },
+    "topics": [
+      "work-business",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-pv-stick-up-for",
+    "term": "stick up for",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "defender, dar la cara por",
+    "definition": "To defend someone who is being criticised.",
+    "examples": [
+      "Thanks for sticking up for me in the meeting.",
+      "He always sticks up for the junior staff."
+    ],
+    "misuse": {
+      "sentence": "Stick up for the poster in the hall.",
+      "why": "Posters are \"stuck up\"; stick up for means defend."
+    },
+    "topics": [
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-pv-sum-up",
+    "term": "sum up",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "resumir",
+    "definition": "To give a summary of something.",
+    "examples": [
+      "To sum up, the claim has no merit.",
+      "The judge summed up the evidence for the jury."
+    ],
+    "misuse": {
+      "sentence": "Sum up the bill at the end of the meal.",
+      "why": "You \"add up\" a bill; sum up means summarise."
+    },
+    "topics": [
+      "communication",
+      "law"
+    ]
+  },
+  {
+    "id": "v-pv-switch-off",
+    "term": "switch off",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "apagar; desconectar (mentalmente)",
+    "definition": "To turn off a device, or to stop paying attention.",
+    "examples": [
+      "Please switch off your phones during the hearing.",
+      "I switch off completely at weekends."
+    ],
+    "misuse": {
+      "sentence": "Switch off the contract, we won't sign.",
+      "why": "Contracts are \"cancelled\" or \"terminated\"; switch off is for devices or attention."
+    },
+    "topics": [
+      "technology",
+      "health"
+    ]
+  },
+  {
+    "id": "v-pv-take-off",
+    "term": "take off",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "despegar; tener éxito repentino; quitarse (ropa)",
+    "definition": "To leave the ground (a plane), to become successful quickly, or to remove clothes.",
+    "examples": [
+      "The plane took off two hours late.",
+      "Her career took off after the trial."
+    ],
+    "misuse": {
+      "sentence": "Take off the TV, please.",
+      "why": "The TV is \"turned off\"; take off is for planes, careers and clothes."
+    },
+    "topics": [
+      "travel-daily-life",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-talk-over",
+    "term": "talk over",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "hablar de, discutir (algo a fondo)",
+    "definition": "To discuss something, often before making a decision.",
+    "examples": [
+      "Let's talk it over before we decide.",
+      "We talked over the options with the client."
+    ],
+    "misuse": {
+      "sentence": "He talked over the bridge to the station.",
+      "why": "You \"walk over\" a bridge; talk over means discuss."
+    },
+    "topics": [
+      "communication",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-pv-tear-up",
+    "term": "tear up",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "romper (en pedazos); anular (un acuerdo)",
+    "definition": "To destroy paper by tearing it, or to cancel an agreement.",
+    "examples": [
+      "The new owners want to tear up the contract.",
+      "Tear up the old copies."
+    ],
+    "misuse": {
+      "sentence": "Tear up your voice, I can't hear you.",
+      "why": "You \"raise your voice\"; tear up means rip or cancel."
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-think-over",
+    "term": "think over",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "pensar(se) bien, reflexionar sobre",
+    "definition": "To consider something carefully before deciding.",
+    "examples": [
+      "Take a few days to think the offer over.",
+      "I need to think it over."
+    ],
+    "misuse": {
+      "sentence": "Think over the bridge before crossing it.",
+      "why": "Think over means consider; for the bridge say \"think before crossing the bridge\"."
+    },
+    "topics": [
+      "communication",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-pv-think-through",
+    "term": "think through",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "reflexionar a fondo sobre, estudiar",
+    "definition": "To consider all the possible effects of something.",
+    "examples": [
+      "We haven't thought through the tax consequences.",
+      "Think it through before you sign."
+    ],
+    "misuse": {
+      "sentence": "Think through the window and see the view.",
+      "why": "You \"look through\" a window; think through means consider all consequences."
+    },
+    "topics": [
+      "work-business",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-pv-tip-off",
+    "term": "tip off",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "dar un chivatazo, avisar",
+    "definition": "To warn someone secretly about something.",
+    "examples": [
+      "Someone tipped off the police about the fraud.",
+      "We were tipped off about the raid."
+    ],
+    "misuse": {
+      "sentence": "Tip off the waiter, the service was great.",
+      "why": "You \"tip the waiter\"; tip off means warn secretly."
+    },
+    "topics": [
+      "law",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-pv-top-up",
+    "term": "top up",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "recargar, rellenar",
+    "definition": "To add more to something to make it full again.",
+    "examples": [
+      "I need to top up my phone.",
+      "The fund was topped up with new capital."
+    ],
+    "misuse": {
+      "sentence": "Top up the mountain before sunset.",
+      "why": "You \"reach the top of\" a mountain; top up means refill."
+    },
+    "topics": [
+      "money",
+      "technology"
+    ]
+  },
+  {
+    "id": "v-pv-track-down",
+    "term": "track down",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "localizar, dar con",
+    "definition": "To find someone or something after searching.",
+    "examples": [
+      "We tracked down the original contract.",
+      "The police tracked down the suspect."
+    ],
+    "misuse": {
+      "sentence": "Track down the race in the stadium.",
+      "why": "Track down means find; running is \"run on the track\"."
+    },
+    "topics": [
+      "law",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-pv-try-out",
+    "term": "try out",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "probar",
+    "definition": "To test something to see if it works or if you like it.",
+    "examples": [
+      "We're trying out new software for document review.",
+      "Let's try out the new café."
+    ],
+    "misuse": {
+      "sentence": "Try out the dress in the fitting room.",
+      "why": "Clothes are \"tried on\"; try out is for testing things."
+    },
+    "topics": [
+      "technology",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-pv-use-up",
+    "term": "use up",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "gastar, agotar",
+    "definition": "To use all of something.",
+    "examples": [
+      "We used up the budget by March.",
+      "Don't use up all the paper."
+    ],
+    "misuse": {
+      "sentence": "Use up the lift to the fourth floor.",
+      "why": "You \"take the lift up\"; use up means consume completely."
+    },
+    "topics": [
+      "money"
+    ]
+  },
+  {
+    "id": "v-pv-wear-off",
+    "term": "wear off",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "pasarse, desaparecer (un efecto)",
+    "definition": "To gradually disappear or stop having an effect.",
+    "examples": [
+      "The anaesthetic wears off after a few hours.",
+      "The novelty soon wears off."
+    ],
+    "misuse": {
+      "sentence": "Wear off your coat when you come in.",
+      "why": "Clothes are \"taken off\"; wear off means fade."
+    },
+    "topics": [
+      "health",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-pv-wear-out",
+    "term": "wear out",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "agotar (a alguien); desgastar(se)",
+    "definition": "To make someone very tired, or to use something until it is damaged.",
+    "examples": [
+      "These long hearings wear me out.",
+      "My shoes wear out quickly."
+    ],
+    "misuse": {
+      "sentence": "Wear out your jacket, it's sunny outside.",
+      "why": "You \"take off\" a jacket; wear out means exhaust or use until damaged."
+    },
+    "topics": [
+      "health",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-pv-wipe-out",
+    "term": "wipe out",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "acabar con, eliminar; arruinar",
+    "definition": "To destroy something completely, or to use all of someone's money.",
+    "examples": [
+      "The crash wiped out his savings.",
+      "The disease wiped out the crop."
+    ],
+    "misuse": {
+      "sentence": "Wipe out the table after dinner.",
+      "why": "You \"wipe the table\"; wipe out means destroy completely."
+    },
+    "topics": [
+      "money",
+      "health"
+    ]
+  },
+  {
+    "id": "v-pv-work-out",
+    "term": "work out",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "resolver, calcular; hacer ejercicio; salir bien",
+    "definition": "To solve or calculate something, to exercise, or to end well.",
+    "examples": [
+      "Can you work out the interest owed?",
+      "I hope the deal works out."
+    ],
+    "misuse": {
+      "sentence": "Work out the office at six and go home.",
+      "why": "You \"leave the office\"; work out means calculate, succeed or exercise."
+    },
+    "topics": [
+      "money",
+      "health"
+    ]
+  },
+  {
+    "id": "v-pv-write-up",
+    "term": "write up",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "redactar (un informe, una nota a partir de apuntes)",
+    "definition": "To write a full version of something using notes.",
+    "examples": [
+      "Please write up the meeting notes today.",
+      "She wrote up her findings in a report."
+    ],
+    "misuse": {
+      "sentence": "Write up the name on the board.",
+      "why": "You \"write the name on the board\"; write up means produce a full written version."
+    },
+    "topics": [
+      "work-business",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-pv-call-for",
+    "term": "call for",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "exigir, requerir; pedir",
+    "definition": "To demand something publicly, or to need something.",
+    "examples": [
+      "The situation calls for urgent action.",
+      "Shareholders called for the chairman's resignation."
+    ],
+    "misuse": {
+      "sentence": "Call for the taxi number, I'll phone them.",
+      "why": "Call for means demand or require; looking up a number is \"look up\"."
+    },
+    "topics": [
+      "society-politics",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-pv-call-on",
+    "term": "call on",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "instar, pedir; visitar",
+    "definition": "To formally ask someone to do something, or to visit someone.",
+    "examples": [
+      "The court called on both parties to cooperate.",
+      "I'll call on you tomorrow."
+    ],
+    "misuse": {
+      "sentence": "Call on the dog, it's running away.",
+      "why": "You \"call the dog\"; call on means urge formally or visit."
+    },
+    "topics": [
+      "law",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-pv-die-down",
+    "term": "die down",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "apagarse, calmarse",
+    "definition": "To become less loud, strong or active.",
+    "examples": [
+      "The controversy will die down eventually.",
+      "Wait until the noise dies down."
+    ],
+    "misuse": {
+      "sentence": "My phone died down in the meeting.",
+      "why": "A phone \"dies\" or \"runs out of battery\"; die down means fade."
+    },
+    "topics": [
+      "society-politics",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-pv-dip-into",
+    "term": "dip into",
+    "category": "phrasal-verb",
+    "level": "C2",
+    "translation": "echar mano de (ahorros); hojear",
+    "definition": "To use part of an amount of money, or to read parts of a book.",
+    "examples": [
+      "We had to dip into our reserves.",
+      "I dipped into the report on the train."
+    ],
+    "misuse": {
+      "sentence": "I dipped into my notes every evening for a month to learn them by heart.",
+      "why": "Dip into means read briefly; studying in depth is \"pore over\" or \"study\"."
+    },
+    "topics": [
+      "money",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-pv-do-away-with",
+    "term": "do away with",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "suprimir, eliminar",
+    "definition": "To get rid of something.",
+    "examples": [
+      "The reform does away with the old licensing system.",
+      "We should do away with paper invoices."
+    ],
+    "misuse": {
+      "sentence": "They did away with the hotel early to catch the train.",
+      "why": "You \"check out of\" a hotel; do away with means abolish."
+    },
+    "topics": [
+      "society-politics",
+      "law"
+    ]
+  },
+  {
+    "id": "v-pv-drum-up",
+    "term": "drum up",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "conseguir, captar (apoyo, clientes)",
+    "definition": "To get support or business by making an effort.",
+    "examples": [
+      "We're trying to drum up new clients in Latin America.",
+      "She drummed up support for the bill."
+    ],
+    "misuse": {
+      "sentence": "Drum up the music, I can't hear it.",
+      "why": "You \"turn up\" music; drum up means generate support."
+    },
+    "topics": [
+      "work-business",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-pv-end-up",
+    "term": "end up",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "acabar (en un sitio o situación)",
+    "definition": "To finally be in a place or situation, often without planning it.",
+    "examples": [
+      "The case ended up in the Supreme Court.",
+      "We ended up paying twice."
+    ],
+    "misuse": {
+      "sentence": "End up the meeting at five.",
+      "why": "You \"end the meeting\"; end up means finish in a situation."
+    },
+    "topics": [
+      "communication",
+      "travel-daily-life"
+    ]
+  },
+  {
+    "id": "v-pv-face-up-to",
+    "term": "face up to",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "afrontar, hacer frente a",
+    "definition": "To accept that a difficult situation exists and deal with it.",
+    "examples": [
+      "The company must face up to its losses.",
+      "He had to face up to the truth."
+    ],
+    "misuse": {
+      "sentence": "Face up to the camera and smile.",
+      "why": "You \"face the camera\"; face up to means accept and deal with."
+    },
+    "topics": [
+      "emotions-character",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-gear-up",
+    "term": "gear up",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "prepararse",
+    "definition": "To prepare for something.",
+    "examples": [
+      "The firm is gearing up for the new regulation.",
+      "We're gearing up for the trial."
+    ],
+    "misuse": {
+      "sentence": "Gear up the car, it's going too slowly.",
+      "why": "For cars \"change gear\" or \"speed up\"; gear up means get ready."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-home-in-on",
+    "term": "home in on",
+    "category": "phrasal-verb",
+    "level": "C2",
+    "translation": "centrarse en, ir directo a",
+    "definition": "To direct your attention towards something.",
+    "examples": [
+      "The cross-examination homed in on the missing invoices.",
+      "The audit homed in on travel expenses."
+    ],
+    "misuse": {
+      "sentence": "Home in on the house after work.",
+      "why": "You \"go home\" after work; home in on means focus on."
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-kick-in",
+    "term": "kick in",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "entrar en vigor, empezar a surtir efecto",
+    "definition": "To start to have an effect.",
+    "examples": [
+      "The new tax rules kick in next April.",
+      "The painkillers kicked in after ten minutes."
+    ],
+    "misuse": {
+      "sentence": "Kick in the ball to score.",
+      "why": "In football you \"kick the ball in\"; kick in means start working."
+    },
+    "topics": [
+      "law",
+      "health"
+    ]
+  },
+  {
+    "id": "v-pv-look-after",
+    "term": "look after",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "cuidar de, encargarse de",
+    "definition": "To take care of someone or something.",
+    "examples": [
+      "Who looks after the firm's IT?",
+      "She looks after her elderly parents."
+    ],
+    "misuse": {
+      "sentence": "Look after the word in the dictionary.",
+      "why": "You \"look up\" a word; look after means take care of."
+    },
+    "topics": [
+      "relationships",
+      "health"
+    ]
+  },
+  {
+    "id": "v-pv-mark-down",
+    "term": "mark down",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "rebajar (precio); bajar la nota o la valoración",
+    "definition": "To reduce the price or value of something.",
+    "examples": [
+      "The shares were marked down after the warning.",
+      "Prices are marked down in the sales."
+    ],
+    "misuse": {
+      "sentence": "Mark down the stairs with chalk.",
+      "why": "Mark down means reduce a price or score; drawing on stairs is literal and odd."
+    },
+    "topics": [
+      "money"
+    ]
+  },
+  {
+    "id": "v-pv-pan-out",
+    "term": "pan out",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "salir, resultar (de cierta manera)",
+    "definition": "To develop or happen in a particular way.",
+    "examples": [
+      "Let's see how the negotiations pan out.",
+      "The plan didn't pan out as we hoped."
+    ],
+    "misuse": {
+      "sentence": "Pan out the eggs for breakfast.",
+      "why": "You \"fry\" eggs in a pan; pan out means turn out."
+    },
+    "topics": [
+      "work-business",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-pv-peter-out",
+    "term": "peter out",
+    "category": "phrasal-verb",
+    "level": "C2",
+    "translation": "irse apagando, extinguirse poco a poco",
+    "definition": "To gradually become smaller or less and then end.",
+    "examples": [
+      "The protests petered out after a week.",
+      "The conversation petered out."
+    ],
+    "misuse": {
+      "sentence": "Peter out the candles before bed.",
+      "why": "Candles are \"blown out\"; peter out means fade away."
+    },
+    "topics": [
+      "society-politics",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-pv-pore-over",
+    "term": "pore over",
+    "category": "phrasal-verb",
+    "level": "C2",
+    "translation": "estudiar detenidamente",
+    "definition": "To study something very carefully.",
+    "examples": [
+      "The lawyers pored over the contract all night.",
+      "She pored over the accounts."
+    ],
+    "misuse": {
+      "sentence": "The rain pored over the city all day.",
+      "why": "Rain \"pours\"; pore over means study closely (note the spelling)."
+    },
+    "topics": [
+      "work-business",
+      "law"
+    ]
+  },
+  {
+    "id": "v-pv-prop-up",
+    "term": "prop up",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "sostener, apuntalar (artificialmente)",
+    "definition": "To support something that would otherwise fail.",
+    "examples": [
+      "The government propped up the failing airline.",
+      "Low rates are propping up house prices."
+    ],
+    "misuse": {
+      "sentence": "Prop up the music, it's too quiet.",
+      "why": "Music is \"turned up\"; prop up means support."
+    },
+    "topics": [
+      "money",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-pv-push-back",
+    "term": "push back",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "aplazar; oponerse, resistirse",
+    "definition": "To delay an event, or to resist a plan or idea.",
+    "examples": [
+      "The closing was pushed back to June.",
+      "The unions pushed back against the changes."
+    ],
+    "misuse": {
+      "sentence": "Push back the money you borrowed.",
+      "why": "Money is \"paid back\"; push back means postpone or resist."
+    },
+    "topics": [
+      "work-business",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-pv-see-to",
+    "term": "see to",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "encargarse de, ocuparse de",
+    "definition": "To deal with something or make sure it is done.",
+    "examples": [
+      "I'll see to the filing myself.",
+      "Can you see to the client's request?"
+    ],
+    "misuse": {
+      "sentence": "See to the window, there's a nice view.",
+      "why": "You \"look out of\" a window; see to means take care of."
+    },
+    "topics": [
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-sift-through",
+    "term": "sift through",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "examinar minuciosamente",
+    "definition": "To examine a large amount of material carefully.",
+    "examples": [
+      "We sifted through thousands of emails.",
+      "Investigators sifted through the documents."
+    ],
+    "misuse": {
+      "sentence": "Sift through the door quickly, it's raining.",
+      "why": "You \"rush through\" a door; sift through means examine carefully."
+    },
+    "topics": [
+      "law",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-size-up",
+    "term": "size up",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "evaluar, calibrar",
+    "definition": "To look at someone or something to form an opinion.",
+    "examples": [
+      "The negotiators sized each other up.",
+      "She quickly sized up the situation."
+    ],
+    "misuse": {
+      "sentence": "Size up your shoes, they're too small.",
+      "why": "You \"buy a bigger size\"; size up means assess."
+    },
+    "topics": [
+      "work-business",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-pv-smooth-over",
+    "term": "smooth over",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "suavizar, limar (un problema)",
+    "definition": "To make a problem or disagreement seem less serious.",
+    "examples": [
+      "The chairman smoothed over the tensions.",
+      "We tried to smooth things over with the client."
+    ],
+    "misuse": {
+      "sentence": "Smooth over the bed in the morning.",
+      "why": "You \"make the bed\"; smooth over means calm a conflict."
+    },
+    "topics": [
+      "relationships",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-step-in",
+    "term": "step in",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "intervenir",
+    "definition": "To become involved in a situation to help or stop something.",
+    "examples": [
+      "The regulator stepped in to stop the merger.",
+      "A colleague stepped in when I was ill."
+    ],
+    "misuse": {
+      "sentence": "Step in the shoes before going out.",
+      "why": "You \"put on\" shoes; step in means intervene."
+    },
+    "topics": [
+      "society-politics",
+      "work-business"
+    ]
+  },
+  {
+    "id": "v-pv-stir-up",
+    "term": "stir up",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "provocar, avivar (problemas, emociones)",
+    "definition": "To cause trouble or strong feelings.",
+    "examples": [
+      "The article stirred up controversy.",
+      "He's always stirring up trouble."
+    ],
+    "misuse": {
+      "sentence": "Stir up the coffee with a spoon.",
+      "why": "You \"stir the coffee\"; stir up means provoke."
+    },
+    "topics": [
+      "society-politics",
+      "emotions-character"
+    ]
+  },
+  {
+    "id": "v-pv-talk-up",
+    "term": "talk up",
+    "category": "phrasal-verb",
+    "level": "C2",
+    "translation": "ensalzar, hablar maravillas de",
+    "definition": "To describe something in a way that makes it seem better than it is.",
+    "examples": [
+      "The CEO talked up the company's prospects.",
+      "They talked up the deal to investors."
+    ],
+    "misuse": {
+      "sentence": "Talk up, we can't hear you at the back.",
+      "why": "For volume say \"speak up\"; talk up means promote."
+    },
+    "topics": [
+      "money",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-pv-tone-down",
+    "term": "tone down",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "suavizar, moderar",
+    "definition": "To make something less extreme or offensive.",
+    "examples": [
+      "The board asked him to tone down his statement.",
+      "You should tone down the language in the letter."
+    ],
+    "misuse": {
+      "sentence": "Tone down the stairs quietly.",
+      "why": "You \"go down the stairs quietly\"; tone down means soften."
+    },
+    "topics": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-pv-trickle-down",
+    "term": "trickle down",
+    "category": "phrasal-verb",
+    "level": "C2",
+    "translation": "filtrarse hacia abajo (la riqueza)",
+    "definition": "To spread gradually from rich people or the top of an organisation to others.",
+    "examples": [
+      "Wealth does not always trickle down to workers.",
+      "Information trickles down slowly."
+    ],
+    "misuse": {
+      "sentence": "The rain trickled down so fast that the street flooded in seconds.",
+      "why": "Trickle means a slow, small flow, so it cannot be very fast."
+    },
+    "topics": [
+      "money",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-pv-wade-through",
+    "term": "wade through",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "leer con esfuerzo (algo largo y pesado)",
+    "definition": "To deal with a large amount of boring material.",
+    "examples": [
+      "I had to wade through two hundred pages of disclosure.",
+      "We waded through the regulations."
+    ],
+    "misuse": {
+      "sentence": "We waded through the memo in a minute because it was so easy.",
+      "why": "Wade through means struggle through something long and boring."
+    },
+    "topics": [
+      "work-business",
+      "law"
+    ]
+  },
+  {
+    "id": "v-pv-weigh-in",
+    "term": "weigh in",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "intervenir, dar su opinión",
+    "definition": "To join a discussion and give an opinion.",
+    "examples": [
+      "Several experts weighed in on the debate.",
+      "The minister weighed in with a warning."
+    ],
+    "misuse": {
+      "sentence": "Weigh in the potatoes at the market.",
+      "why": "You \"weigh the potatoes\"; weigh in means join a discussion."
+    },
+    "topics": [
+      "communication",
+      "society-politics"
+    ]
+  },
+  {
+    "id": "v-pv-wind-down",
+    "term": "wind down",
+    "category": "phrasal-verb",
+    "level": "C1",
+    "translation": "relajarse; ir cerrando (un negocio)",
+    "definition": "To relax after work, or to gradually reduce a business before closing it.",
+    "examples": [
+      "The company is winding down its UK operations.",
+      "I need an hour to wind down after court."
+    ],
+    "misuse": {
+      "sentence": "Please wind down the volume, it's too loud.",
+      "why": "Volume is \"turned down\"; wind down means relax or close a business gradually."
+    },
+    "topics": [
+      "work-business",
+      "health"
+    ]
+  },
+  {
+    "id": "v-pv-write-down",
+    "term": "write down",
+    "category": "phrasal-verb",
+    "level": "B2",
+    "translation": "apuntar, anotar; depreciar (un activo)",
+    "definition": "To write something on paper, or to reduce the book value of an asset.",
+    "examples": [
+      "Write down the reference number.",
+      "The bank wrote down its loan book."
+    ],
+    "misuse": {
+      "sentence": "Write down the stairs and wait for me.",
+      "why": "You \"go down\" the stairs; write down means note or depreciate."
+    },
+    "topics": [
+      "work-business",
+      "money"
+    ]
+  }
+]

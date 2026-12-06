@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { ALLOWED_DUPLICATE_TERMS, validateVocab } from "./validate";
 import { getVocab, getVocabEntry } from "./load";
-import { TOPICS } from "./schema/vocab";
+import { phrasalParts, TOPICS } from "./schema/vocab";
 
 describe("vocabulary bank", () => {
   const report = validateVocab();
@@ -25,7 +25,7 @@ describe("vocabulary bank", () => {
   it("meets the minimum per category", () => {
     expect(count((e) => e.category === "legal")).toBeGreaterThanOrEqual(190);
     expect(count((e) => e.category === "legal" && ["ma", "contracts", "corporate"].includes(e.legalArea ?? ""))).toBeGreaterThanOrEqual(130);
-    expect(count((e) => e.category === "phrasal-verb")).toBeGreaterThanOrEqual(85);
+    expect(count((e) => e.category === "phrasal-verb")).toBeGreaterThanOrEqual(180);
     expect(count((e) => e.category === "false-friend")).toBeGreaterThanOrEqual(55);
     expect(count((e) => e.category === "collocation")).toBeGreaterThanOrEqual(45);
     expect(count((e) => e.category === "idiom")).toBeGreaterThanOrEqual(35);
@@ -50,5 +50,11 @@ describe("vocabulary bank", () => {
   it("every topic has at least 15 entries", () => {
     const short = TOPICS.filter((t) => count((e) => (e.topics ?? []).includes(t)) < 15);
     expect(short).toEqual([]);
+  });
+
+  it("the 18 core verbs have at least 6 phrasal verbs each", () => {
+    const core = ["get", "put", "take", "come", "go", "bring", "set", "turn", "carry", "break", "look", "make", "give", "run", "hold", "keep", "fall", "pull"];
+    const n = (v: string) => count((e) => e.category === "phrasal-verb" && phrasalParts(e.term).verb === v);
+    expect(core.filter((v) => n(v) < 6).map((v) => `${v}: ${n(v)}`)).toEqual([]);
   });
 });

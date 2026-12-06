@@ -37,7 +37,7 @@ export type Topic = (typeof TOPICS)[number];
 /** Closed list of particles that make a phrasal verb; may be extended with real particles only. */
 export const PARTICLES = [
   "up", "down", "off", "out", "in", "on", "over", "through", "away", "back", "across", "along", "around", "about", "by",
-  "for", "into", "after", "ahead", "apart", "forward", "together", "with", "aside", "round", "from", "to",
+  "for", "into", "after", "ahead", "apart", "forward", "together", "with", "aside", "round", "from", "to", "at", "under", "behind",
 ] as const;
 
 /** Prepositions that close a dependent-preposition entry ("rely on", "aware of"). */
