@@ -1,1 +1,487 @@
-[]
+[
+  {
+    "id": "v-lnk-notwithstanding",
+    "term": "notwithstanding",
+    "category": "linking-formal",
+    "level": "C2",
+    "translation": "no obstante / sin perjuicio de",
+    "definition": "In spite of; used in contracts to give one provision priority over another.",
+    "examples": [
+      "Notwithstanding clause 5, the seller may terminate.",
+      "The deal went ahead, notwithstanding the objections."
+    ],
+    "misuse": {
+      "sentence": "Notwithstanding I was tired, I finished the report.",
+      "why": "Notwithstanding is followed by a noun phrase, not a clause; use \"although\" before a clause."
+    }
+  },
+  {
+    "id": "v-lnk-pursuant-to",
+    "term": "pursuant to",
+    "category": "linking-formal",
+    "level": "C2",
+    "translation": "de conformidad con / en virtud de",
+    "definition": "In accordance with a rule, law or contract.",
+    "examples": [
+      "The notice was served pursuant to clause 12.",
+      "Pursuant to the agreement, the buyer paid the deposit."
+    ],
+    "misuse": {
+      "sentence": "I went to the cinema pursuant to my wishes.",
+      "why": "Pursuant to is formal legal language for acting under a rule, not personal wishes."
+    }
+  },
+  {
+    "id": "v-lnk-subject-to",
+    "term": "subject to",
+    "category": "linking-formal",
+    "level": "C1",
+    "translation": "sujeto a / a reserva de",
+    "definition": "Depending on something happening or being true; or governed by a rule.",
+    "examples": [
+      "The offer is subject to contract.",
+      "The sale is subject to regulatory approval."
+    ],
+    "misuse": {
+      "sentence": "The meeting is subject to boring.",
+      "why": "Subject to is followed by a noun (approval, contract), not an adjective."
+    }
+  },
+  {
+    "id": "v-lnk-in-accordance-with",
+    "term": "in accordance with",
+    "category": "linking-formal",
+    "level": "C1",
+    "translation": "de acuerdo con / conforme a",
+    "definition": "Following a rule, law or wish.",
+    "examples": [
+      "The shares were transferred in accordance with the articles.",
+      "Payment must be made in accordance with Schedule 2."
+    ],
+    "misuse": {
+      "sentence": "I'm in accordance with you about the film.",
+      "why": "To agree with a person, say \"I agree with you\"."
+    }
+  },
+  {
+    "id": "v-lnk-provided-that",
+    "term": "provided that",
+    "category": "linking-formal",
+    "level": "C1",
+    "translation": "siempre que / a condición de que",
+    "definition": "On the condition that.",
+    "examples": [
+      "You may assign the contract provided that the other party consents.",
+      "The bonus is payable provided that targets are met."
+    ],
+    "notes": "Also \"providing that\", \"provided\".",
+    "misuse": {
+      "sentence": "Provided that the documents arrive, the courier left.",
+      "why": "Provided that introduces a condition, not a time or cause."
+    }
+  },
+  {
+    "id": "v-lnk-insofar-as",
+    "term": "insofar as",
+    "category": "linking-formal",
+    "level": "C2",
+    "translation": "en la medida en que",
+    "definition": "To the extent that.",
+    "examples": [
+      "The clause is void insofar as it excludes liability for fraud.",
+      "I'll help insofar as I can."
+    ],
+    "notes": "Also written \"in so far as\".",
+    "misuse": {
+      "sentence": "Insofar as he arrived, we started the meeting.",
+      "why": "Insofar as expresses extent, not time; use \"as soon as\"."
+    }
+  },
+  {
+    "id": "v-lnk-whereas",
+    "term": "whereas",
+    "category": "linking-formal",
+    "level": "C1",
+    "translation": "mientras que / considerando que",
+    "definition": "Used to contrast two facts; in recitals, it introduces background facts.",
+    "examples": [
+      "The first draft was short, whereas the final version ran to fifty pages.",
+      "Whereas the parties wish to cooperate, they agree as follows."
+    ],
+    "misuse": {
+      "sentence": "Whereas I live in Madrid, I was born there.",
+      "why": "Whereas marks a contrast; there is no contrast between living and being born in the same place."
+    }
+  },
+  {
+    "id": "v-lnk-hereby",
+    "term": "hereby",
+    "category": "linking-formal",
+    "level": "C2",
+    "translation": "por la presente",
+    "definition": "By means of this document or statement.",
+    "examples": [
+      "The seller hereby assigns all rights to the buyer.",
+      "I hereby resign as director."
+    ],
+    "misuse": {
+      "sentence": "I hereby went to the shop yesterday.",
+      "why": "Hereby is used with performative verbs in the present (assign, resign, declare), not to narrate events."
+    }
+  },
+  {
+    "id": "v-lnk-herein",
+    "term": "herein",
+    "category": "linking-formal",
+    "level": "C2",
+    "translation": "en el presente (documento)",
+    "definition": "In this document.",
+    "examples": [
+      "The terms defined herein apply to all schedules.",
+      "Nothing herein shall create a partnership."
+    ],
+    "misuse": {
+      "sentence": "The keys are herein my bag.",
+      "why": "Herein refers to a document; for physical location say \"in\"."
+    }
+  },
+  {
+    "id": "v-lnk-thereby",
+    "term": "thereby",
+    "category": "linking-formal",
+    "level": "C1",
+    "translation": "de ese modo / con ello",
+    "definition": "As a result of that action.",
+    "examples": [
+      "The company breached the covenant, thereby triggering an event of default.",
+      "He signed the contract, thereby accepting all its terms."
+    ],
+    "misuse": {
+      "sentence": "I thereby woke up early and went running.",
+      "why": "Thereby must link an action to its consequence."
+    }
+  },
+  {
+    "id": "v-lnk-whereby",
+    "term": "whereby",
+    "category": "linking-formal",
+    "level": "C1",
+    "translation": "por el cual / mediante el cual",
+    "definition": "By which; according to which.",
+    "examples": [
+      "They signed an agreement whereby the debt was reduced.",
+      "A system whereby clients pay monthly."
+    ],
+    "misuse": {
+      "sentence": "Whereby are you from?",
+      "why": "Whereby is a relative adverb, not a question word; use \"Where\"."
+    }
+  },
+  {
+    "id": "v-lnk-hence",
+    "term": "hence",
+    "category": "linking-formal",
+    "level": "C1",
+    "translation": "de ahí / por lo tanto",
+    "definition": "For this reason; as a result.",
+    "examples": [
+      "The contract was unclear, hence the dispute.",
+      "The risk is high; hence the higher price."
+    ],
+    "misuse": {
+      "sentence": "Hence I'll come to your house tomorrow.",
+      "why": "Hence introduces a consequence; for future plans use \"So\" or just state the plan."
+    }
+  },
+  {
+    "id": "v-lnk-thus",
+    "term": "thus",
+    "category": "linking-formal",
+    "level": "C1",
+    "translation": "así / por consiguiente",
+    "definition": "As a result; in this way.",
+    "examples": [
+      "The parties failed to agree, and thus the matter went to court.",
+      "The clause was deleted, thus removing the cap."
+    ],
+    "misuse": {
+      "sentence": "I thus like football very much.",
+      "why": "Thus introduces a logical result, not a simple statement of preference."
+    }
+  },
+  {
+    "id": "v-lnk-moreover",
+    "term": "moreover",
+    "category": "linking-formal",
+    "level": "C1",
+    "translation": "además",
+    "definition": "In addition; used to add a further, often stronger, point.",
+    "examples": [
+      "The claim is late. Moreover, it lacks merit.",
+      "The terms are unfair; moreover, they are illegal."
+    ],
+    "misuse": {
+      "sentence": "I like coffee, moreover I don't like tea.",
+      "why": "Moreover adds a point in the same direction; for contrast use \"but\" or \"however\"."
+    }
+  },
+  {
+    "id": "v-lnk-nonetheless",
+    "term": "nonetheless",
+    "category": "linking-formal",
+    "level": "C1",
+    "translation": "no obstante / sin embargo",
+    "definition": "In spite of what has just been said.",
+    "examples": [
+      "The case was weak; nonetheless, they won.",
+      "It was expensive. Nonetheless, the client agreed."
+    ],
+    "misuse": {
+      "sentence": "The case was strong and nonetheless they won.",
+      "why": "Nonetheless needs a contrast; with no contrast use \"and so\"."
+    }
+  },
+  {
+    "id": "v-lnk-albeit",
+    "term": "albeit",
+    "category": "linking-formal",
+    "level": "C2",
+    "translation": "aunque / si bien",
+    "definition": "Although (followed by a word or phrase, not a full clause).",
+    "examples": [
+      "The deal was signed, albeit late.",
+      "He agreed, albeit reluctantly."
+    ],
+    "misuse": {
+      "sentence": "Albeit it was raining, we walked.",
+      "why": "Albeit is used before an adjective, adverb or phrase; use \"although\" before a clause."
+    }
+  },
+  {
+    "id": "v-lnk-in-the-event-that",
+    "term": "in the event that",
+    "category": "linking-formal",
+    "level": "C1",
+    "translation": "en caso de que",
+    "definition": "If something happens.",
+    "examples": [
+      "In the event that the buyer defaults, the deposit is forfeited.",
+      "Call me in the event that the court rules early."
+    ],
+    "misuse": {
+      "sentence": "In the event that, there was a lot of food.",
+      "why": "In the event that introduces a condition clause, not a description of an event."
+    }
+  },
+  {
+    "id": "v-lnk-prior-to",
+    "term": "prior to",
+    "category": "linking-formal",
+    "level": "C1",
+    "translation": "antes de",
+    "definition": "Before (formal).",
+    "examples": [
+      "Prior to signing, the parties exchanged drafts.",
+      "The notice must be given prior to completion."
+    ],
+    "misuse": {
+      "sentence": "Prior to I arrived, they had left.",
+      "why": "Prior to is followed by a noun or -ing form, not a clause; say \"before I arrived\"."
+    }
+  },
+  {
+    "id": "v-lnk-in-respect-of",
+    "term": "in respect of",
+    "category": "linking-formal",
+    "level": "C2",
+    "translation": "con respecto a / en relación con",
+    "definition": "Concerning; relating to.",
+    "examples": [
+      "The buyer has a claim in respect of the tax liability.",
+      "Fees in respect of the transaction are payable now."
+    ],
+    "misuse": {
+      "sentence": "I stood up in respect of my teacher.",
+      "why": "To show respect say \"out of respect for\"; in respect of means concerning."
+    }
+  },
+  {
+    "id": "v-lnk-with-regard-to",
+    "term": "with regard to",
+    "category": "linking-formal",
+    "level": "C1",
+    "translation": "en lo que respecta a",
+    "definition": "Concerning (formal).",
+    "examples": [
+      "With regard to your letter, we accept the offer.",
+      "There are no changes with regard to the price."
+    ],
+    "misuse": {
+      "sentence": "With regard to I am tired, I will stay at home.",
+      "why": "With regard to is followed by a noun, not a clause; for a reason use \"As\" or \"Because\"."
+    }
+  },
+  {
+    "id": "v-lnk-by-virtue-of",
+    "term": "by virtue of",
+    "category": "linking-formal",
+    "level": "C2",
+    "translation": "en virtud de",
+    "definition": "Because of; as a result of.",
+    "examples": [
+      "The fund controls the board by virtue of its shareholding.",
+      "He is liable by virtue of being a director."
+    ],
+    "misuse": {
+      "sentence": "She is kind by virtue of she is my friend.",
+      "why": "By virtue of is followed by a noun or -ing form, not a clause."
+    }
+  },
+  {
+    "id": "v-lnk-on-the-grounds-that",
+    "term": "on the grounds that",
+    "category": "linking-formal",
+    "level": "C1",
+    "translation": "por el hecho de que / alegando que",
+    "definition": "For the reason that.",
+    "examples": [
+      "The claim was dismissed on the grounds that it was out of time.",
+      "He refused on the grounds that he was ill."
+    ],
+    "misuse": {
+      "sentence": "We played on the grounds that the stadium was open.",
+      "why": "On the grounds that introduces a reason, especially a formal or legal one."
+    }
+  },
+  {
+    "id": "v-lnk-inter-alia",
+    "term": "inter alia",
+    "category": "linking-formal",
+    "level": "C2",
+    "translation": "entre otras cosas",
+    "definition": "Among other things.",
+    "examples": [
+      "The contract covers, inter alia, payment and termination.",
+      "The court considered, inter alia, the parties' conduct."
+    ],
+    "notes": "Latin; mainly used in formal and legal writing.",
+    "misuse": {
+      "sentence": "Inter alia, she is my best friend.",
+      "why": "Inter alia introduces items from a list, not an emphatic statement."
+    }
+  },
+  {
+    "id": "v-lnk-mutatis-mutandis",
+    "term": "mutatis mutandis",
+    "category": "linking-formal",
+    "level": "C2",
+    "translation": "con los cambios necesarios / mutatis mutandis",
+    "definition": "With the necessary changes having been made.",
+    "examples": [
+      "Clause 8 applies mutatis mutandis to the guarantor.",
+      "The same rules apply, mutatis mutandis, to partnerships."
+    ],
+    "notes": "Latin.",
+    "misuse": {
+      "sentence": "I'm going to the gym, mutatis mutandis.",
+      "why": "Mutatis mutandis applies one rule to a different situation with necessary adjustments."
+    }
+  },
+  {
+    "id": "v-lnk-save-as",
+    "term": "save as",
+    "category": "linking-formal",
+    "level": "C2",
+    "translation": "salvo lo",
+    "definition": "Except as (formal legal English).",
+    "examples": [
+      "Save as disclosed, there are no claims against the company.",
+      "Save as provided in clause 3, no payments are due."
+    ],
+    "misuse": {
+      "sentence": "Save as the file before closing it.",
+      "why": "In contracts \"save as\" means except as; to keep a computer file it's \"save the file as\"."
+    }
+  },
+  {
+    "id": "v-lnk-without-limitation",
+    "term": "without limitation",
+    "category": "linking-formal",
+    "level": "C2",
+    "translation": "sin carácter limitativo",
+    "definition": "Used to show that a list of examples is not complete.",
+    "examples": [
+      "Costs include, without limitation, legal and expert fees.",
+      "Losses include without limitation loss of profit."
+    ],
+    "misuse": {
+      "sentence": "I love chocolate without limitation.",
+      "why": "In legal writing it signals a non-exhaustive list, not unlimited quantity."
+    }
+  },
+  {
+    "id": "v-lnk-in-lieu-of",
+    "term": "in lieu of",
+    "category": "linking-formal",
+    "level": "C2",
+    "translation": "en lugar de / en sustitución de",
+    "definition": "Instead of.",
+    "examples": [
+      "He received payment in lieu of notice.",
+      "Shares were issued in lieu of a cash bonus."
+    ],
+    "notes": "Pronounced /lju:/ or /lu:/.",
+    "misuse": {
+      "sentence": "We met in lieu of the cafe near the court.",
+      "why": "In lieu of means instead of, not \"in the place\" as a location."
+    }
+  },
+  {
+    "id": "v-lnk-accordingly",
+    "term": "accordingly",
+    "category": "linking-formal",
+    "level": "C1",
+    "translation": "en consecuencia / por consiguiente",
+    "definition": "As a result; in a way that is suitable.",
+    "examples": [
+      "The rules changed, and we amended the contract accordingly.",
+      "He was late; accordingly, he missed the vote."
+    ],
+    "misuse": {
+      "sentence": "Accordingly to the law, this is illegal.",
+      "why": "The phrase is \"according to\"; \"accordingly\" means as a result."
+    }
+  },
+  {
+    "id": "v-lnk-whilst",
+    "term": "whilst",
+    "category": "linking-formal",
+    "level": "C1",
+    "translation": "mientras que / mientras",
+    "definition": "While (more formal, mainly British).",
+    "examples": [
+      "Whilst the claim is weak, it should be defended.",
+      "Whilst in office, he received no salary."
+    ],
+    "misuse": {
+      "sentence": "I whilst ate lunch at my desk.",
+      "why": "Whilst is a conjunction placed at the start of a clause."
+    }
+  },
+  {
+    "id": "v-lnk-as-opposed-to",
+    "term": "as opposed to",
+    "category": "linking-formal",
+    "level": "C1",
+    "translation": "en contraposición a / frente a",
+    "definition": "Used to contrast two things.",
+    "examples": [
+      "We want a settlement, as opposed to a long trial.",
+      "Real damages, as opposed to nominal damages."
+    ],
+    "misuse": {
+      "sentence": "As opposed to my opinion, I agree.",
+      "why": "As opposed to contrasts two alternatives; it cannot introduce agreement."
+    }
+  }
+]

@@ -1,1 +1,486 @@
-[]
+[
+  {
+    "id": "v-gen-ambiguous",
+    "term": "ambiguous",
+    "category": "general-c1",
+    "level": "C1",
+    "translation": "ambiguo",
+    "definition": "Having more than one possible meaning.",
+    "examples": [
+      "The clause is ambiguous and must be construed against the drafter.",
+      "Her answer was deliberately ambiguous."
+    ],
+    "misuse": {
+      "sentence": "The weather is ambiguous today: it's very hot.",
+      "why": "Ambiguous means open to more than one interpretation; hot weather is not ambiguous."
+    }
+  },
+  {
+    "id": "v-gen-scrutiny",
+    "term": "scrutiny",
+    "category": "general-c1",
+    "level": "C1",
+    "translation": "escrutinio / examen minucioso",
+    "definition": "Careful and detailed examination.",
+    "examples": [
+      "The deal came under intense regulatory scrutiny.",
+      "Her argument doesn't survive scrutiny."
+    ],
+    "misuse": {
+      "sentence": "The scrutiny of the votes was on TV.",
+      "why": "Counting votes is \"the count\"; scrutiny is close examination."
+    }
+  },
+  {
+    "id": "v-gen-leverage",
+    "term": "leverage",
+    "category": "general-c1",
+    "level": "C1",
+    "translation": "influencia / poder de negociación / apalancamiento",
+    "definition": "Power to influence people or results; also the use of borrowed money to invest.",
+    "examples": [
+      "The buyer used its leverage to cut the price.",
+      "High leverage made the company vulnerable."
+    ],
+    "misuse": {
+      "sentence": "I used leverage to open the door with my key.",
+      "why": "In business English leverage means bargaining power or debt."
+    }
+  },
+  {
+    "id": "v-gen-compelling",
+    "term": "compelling",
+    "category": "general-c1",
+    "level": "C1",
+    "translation": "convincente / de peso",
+    "definition": "Very convincing; forcing attention.",
+    "examples": [
+      "There is compelling evidence of fraud.",
+      "She made a compelling case for settlement."
+    ],
+    "misuse": {
+      "sentence": "The compelling of the witness was illegal.",
+      "why": "Compelling is an adjective here; the verb \"compel\" means force."
+    }
+  },
+  {
+    "id": "v-gen-unprecedented",
+    "term": "unprecedented",
+    "category": "general-c1",
+    "level": "C1",
+    "translation": "sin precedentes",
+    "definition": "Never having happened or existed before.",
+    "examples": [
+      "The fine was unprecedented in size.",
+      "We are living in unprecedented times."
+    ],
+    "misuse": {
+      "sentence": "The unprecedented judge decided the case.",
+      "why": "Unprecedented describes events or situations, not people."
+    }
+  },
+  {
+    "id": "v-gen-tentative",
+    "term": "tentative",
+    "category": "general-c1",
+    "level": "C1",
+    "translation": "provisional / tímido",
+    "definition": "Not certain or definite; done without confidence.",
+    "examples": [
+      "The parties reached a tentative agreement.",
+      "She made a tentative suggestion."
+    ],
+    "notes": "Spanish \"tentativa\" = attempt.",
+    "misuse": {
+      "sentence": "I made a tentative to pass the exam.",
+      "why": "Tentative is an adjective; an attempt is \"an attempt\"."
+    }
+  },
+  {
+    "id": "v-gen-feasible",
+    "term": "feasible",
+    "category": "general-c1",
+    "level": "C1",
+    "translation": "viable / factible",
+    "definition": "Possible and practical to do.",
+    "examples": [
+      "Is it feasible to close the deal by Friday?",
+      "The plan is not financially feasible."
+    ],
+    "misuse": {
+      "sentence": "The cake was very feasible and delicious.",
+      "why": "Feasible means possible to do, not tasty or easy to eat."
+    }
+  },
+  {
+    "id": "v-gen-cumbersome",
+    "term": "cumbersome",
+    "category": "general-c1",
+    "level": "C2",
+    "translation": "engorroso / farragoso",
+    "definition": "Slow and complicated; large and difficult to carry.",
+    "examples": [
+      "The approval process is cumbersome.",
+      "Cumbersome procedures delay justice."
+    ],
+    "misuse": {
+      "sentence": "The cumbersome joke made everyone laugh.",
+      "why": "Cumbersome means awkward or slow, not funny."
+    }
+  },
+  {
+    "id": "v-gen-pivotal",
+    "term": "pivotal",
+    "category": "general-c1",
+    "level": "C1",
+    "translation": "crucial / fundamental",
+    "definition": "Extremely important, with a strong effect on what happens.",
+    "examples": [
+      "Her evidence was pivotal to the outcome.",
+      "The meeting played a pivotal role."
+    ],
+    "misuse": {
+      "sentence": "The pivotal chair turns round easily.",
+      "why": "A chair that rotates is a \"swivel chair\"; pivotal means crucial."
+    }
+  },
+  {
+    "id": "v-gen-contentious",
+    "term": "contentious",
+    "category": "general-c1",
+    "level": "C1",
+    "translation": "polémico / contencioso",
+    "definition": "Likely to cause disagreement.",
+    "examples": [
+      "Pay is a contentious issue.",
+      "He works in contentious matters, mainly litigation."
+    ],
+    "notes": "Compare \"content\" (satisfied).",
+    "misuse": {
+      "sentence": "I'm contentious with my new job; I love it.",
+      "why": "Happy is \"content\"; contentious means controversial."
+    }
+  },
+  {
+    "id": "v-gen-discrepancy",
+    "term": "discrepancy",
+    "category": "general-c1",
+    "level": "C1",
+    "translation": "discrepancia / desajuste",
+    "definition": "A difference between things that should be the same.",
+    "examples": [
+      "The auditors found a discrepancy in the figures.",
+      "There are discrepancies between the two versions."
+    ],
+    "misuse": {
+      "sentence": "We had a discrepancy and stopped speaking to each other.",
+      "why": "A disagreement between people is a \"disagreement\" or \"argument\"; discrepancy is about data."
+    }
+  },
+  {
+    "id": "v-gen-exacerbate",
+    "term": "exacerbate",
+    "category": "general-c1",
+    "level": "C2",
+    "translation": "agravar / exacerbar",
+    "definition": "To make a bad situation worse.",
+    "examples": [
+      "The delay exacerbated the losses.",
+      "His comments exacerbated the dispute."
+    ],
+    "misuse": {
+      "sentence": "The good news exacerbated our happiness.",
+      "why": "Exacerbate is used for bad things; for good things use \"increase\" or \"boost\"."
+    }
+  },
+  {
+    "id": "v-gen-undermine",
+    "term": "undermine",
+    "category": "general-c1",
+    "level": "C1",
+    "translation": "socavar / minar",
+    "definition": "To make something weaker gradually.",
+    "examples": [
+      "The leak undermined trust in the board.",
+      "The new evidence undermines her credibility."
+    ],
+    "misuse": {
+      "sentence": "The miners undermine every day under the mountain.",
+      "why": "Workers \"dig\" or \"mine\"; undermine is figurative weakening."
+    }
+  },
+  {
+    "id": "v-gen-meticulous",
+    "term": "meticulous",
+    "category": "general-c1",
+    "level": "C1",
+    "translation": "meticuloso",
+    "definition": "Very careful and paying attention to every detail.",
+    "examples": [
+      "She is meticulous in her drafting.",
+      "The audit was meticulous."
+    ],
+    "misuse": {
+      "sentence": "The meticulous rain lasted all day.",
+      "why": "Meticulous describes careful people or work, not weather."
+    }
+  },
+  {
+    "id": "v-gen-plausible",
+    "term": "plausible",
+    "category": "general-c1",
+    "level": "C1",
+    "translation": "verosímil / creíble",
+    "definition": "Seeming likely to be true.",
+    "examples": [
+      "The defence offered a plausible explanation.",
+      "His story sounds plausible."
+    ],
+    "notes": "Spanish \"plausible\" can mean praiseworthy.",
+    "misuse": {
+      "sentence": "Your effort is plausible; well done.",
+      "why": "To praise effort use \"commendable\"; plausible means believable."
+    }
+  },
+  {
+    "id": "v-gen-substantiate",
+    "term": "substantiate",
+    "category": "general-c1",
+    "level": "C2",
+    "translation": "fundamentar / acreditar",
+    "definition": "To provide evidence to prove that something is true.",
+    "examples": [
+      "The claimant could not substantiate the allegations.",
+      "Please substantiate your claim with invoices."
+    ],
+    "misuse": {
+      "sentence": "We substantiate the soup with more potatoes.",
+      "why": "To make soup thicker you \"thicken\" it; substantiate means prove."
+    }
+  },
+  {
+    "id": "v-gen-alleviate",
+    "term": "alleviate",
+    "category": "general-c1",
+    "level": "C1",
+    "translation": "aliviar / mitigar",
+    "definition": "To make pain or a problem less severe.",
+    "examples": [
+      "The loan alleviated the cash-flow problem.",
+      "Measures to alleviate poverty."
+    ],
+    "misuse": {
+      "sentence": "Please alleviate the box; it's too heavy.",
+      "why": "To reduce weight say \"make it lighter\"; alleviate refers to problems or pain."
+    }
+  },
+  {
+    "id": "v-gen-inadvertently",
+    "term": "inadvertently",
+    "category": "general-c1",
+    "level": "C1",
+    "translation": "sin querer / por descuido",
+    "definition": "Without intending to.",
+    "examples": [
+      "The email was inadvertently sent to the other side.",
+      "He inadvertently disclosed privileged information."
+    ],
+    "misuse": {
+      "sentence": "She inadvertently planned the surprise party for weeks.",
+      "why": "Planning for weeks is deliberate; inadvertently means by accident."
+    }
+  },
+  {
+    "id": "v-gen-deter",
+    "term": "deter",
+    "category": "general-c1",
+    "level": "C1",
+    "translation": "disuadir",
+    "definition": "To make someone less likely to do something.",
+    "examples": [
+      "High fines deter companies from breaking the rules.",
+      "The cost deterred many claimants."
+    ],
+    "misuse": {
+      "sentence": "The rain deterred and we went outside.",
+      "why": "Deter needs an object (deter someone from something)."
+    }
+  },
+  {
+    "id": "v-gen-adverse",
+    "term": "adverse",
+    "category": "general-c1",
+    "level": "C1",
+    "translation": "adverso / desfavorable",
+    "definition": "Negative and harmful.",
+    "examples": [
+      "The ruling had an adverse effect on the share price.",
+      "Adverse weather delayed the flight."
+    ],
+    "notes": "Compare \"averse\".",
+    "misuse": {
+      "sentence": "I am adverse to spicy food.",
+      "why": "To dislike something you are \"averse to\" it."
+    }
+  },
+  {
+    "id": "v-gen-viable",
+    "term": "viable",
+    "category": "general-c1",
+    "level": "C1",
+    "translation": "viable",
+    "definition": "Capable of working successfully.",
+    "examples": [
+      "The business is no longer viable.",
+      "Arbitration is a viable alternative."
+    ],
+    "misuse": {
+      "sentence": "The bridge is viable for cars, so you can drive across.",
+      "why": "Viable means capable of success, not passable by traffic."
+    }
+  },
+  {
+    "id": "v-gen-curtail",
+    "term": "curtail",
+    "category": "general-c1",
+    "level": "C2",
+    "translation": "recortar / restringir",
+    "definition": "To reduce or limit something.",
+    "examples": [
+      "The new law curtails the powers of the police.",
+      "Spending was curtailed."
+    ],
+    "misuse": {
+      "sentence": "She curtailed the curtains in the living room.",
+      "why": "Curtail means reduce; curtains are \"drawn\" or \"closed\"."
+    }
+  },
+  {
+    "id": "v-gen-comprise",
+    "term": "comprise",
+    "category": "general-c1",
+    "level": "C1",
+    "translation": "comprender / constar de",
+    "definition": "To consist of; to be made up of.",
+    "examples": [
+      "The board comprises seven directors.",
+      "The estate comprises two houses and a farm."
+    ],
+    "misuse": {
+      "sentence": "The board is comprised by seven directors.",
+      "why": "Prefer \"comprises\" or \"is composed of\"; \"comprised by\" is wrong."
+    }
+  },
+  {
+    "id": "v-gen-warrant",
+    "term": "warrant",
+    "category": "general-c1",
+    "level": "C1",
+    "translation": "justificar / orden judicial",
+    "definition": "(Verb) to make something necessary or appropriate; (noun) a document from a court authorising action.",
+    "examples": [
+      "The facts do not warrant an appeal.",
+      "Police obtained a warrant to search the house."
+    ],
+    "misuse": {
+      "sentence": "I warrant you that I'll be there.",
+      "why": "To promise something, say \"I assure you\" or \"I promise you\"."
+    }
+  },
+  {
+    "id": "v-gen-nuance",
+    "term": "nuance",
+    "category": "general-c1",
+    "level": "C1",
+    "translation": "matiz",
+    "definition": "A very small difference in meaning, feeling or appearance.",
+    "examples": [
+      "Lawyers must notice every nuance in the wording.",
+      "The translation lost some nuances."
+    ],
+    "misuse": {
+      "sentence": "The nuance of the clothes was dark blue.",
+      "why": "For colour use \"shade\"; nuance refers to subtle differences in meaning."
+    }
+  },
+  {
+    "id": "v-gen-rigorous",
+    "term": "rigorous",
+    "category": "general-c1",
+    "level": "C1",
+    "translation": "riguroso",
+    "definition": "Careful, thorough and exact.",
+    "examples": [
+      "The firm has a rigorous hiring process.",
+      "Rigorous analysis is essential."
+    ],
+    "misuse": {
+      "sentence": "The rigorous winter made the roads icy.",
+      "why": "For harsh weather use \"severe\" or \"harsh\"."
+    }
+  },
+  {
+    "id": "v-gen-underpin",
+    "term": "underpin",
+    "category": "general-c1",
+    "level": "C2",
+    "translation": "sustentar / apuntalar",
+    "definition": "To give strength or support to an idea or system.",
+    "examples": [
+      "Trust underpins every commercial relationship.",
+      "Strong data underpins the report."
+    ],
+    "misuse": {
+      "sentence": "I underpin my hair before the meeting.",
+      "why": "For hair you \"pin up\" your hair; underpin is figurative support."
+    }
+  },
+  {
+    "id": "v-gen-overarching",
+    "term": "overarching",
+    "category": "general-c1",
+    "level": "C2",
+    "translation": "general / global / que lo abarca todo",
+    "definition": "Including or influencing everything.",
+    "examples": [
+      "The overarching goal is to reduce risk.",
+      "There is an overarching framework agreement."
+    ],
+    "misuse": {
+      "sentence": "The overarching bridge crosses the river.",
+      "why": "Overarching is figurative (all-embracing); for bridges use \"arched\"."
+    }
+  },
+  {
+    "id": "v-gen-outweigh",
+    "term": "outweigh",
+    "category": "general-c1",
+    "level": "C1",
+    "translation": "pesar más que / superar",
+    "definition": "To be greater or more important than something else.",
+    "examples": [
+      "The benefits outweigh the risks.",
+      "Her experience outweighs her age."
+    ],
+    "misuse": {
+      "sentence": "My brother outweighs me in the gym because he's fat.",
+      "why": "Outweigh is mostly used figuratively for advantages and disadvantages."
+    }
+  },
+  {
+    "id": "v-gen-foreseeable",
+    "term": "foreseeable",
+    "category": "general-c1",
+    "level": "C1",
+    "translation": "previsible",
+    "definition": "Able to be known about or predicted in advance.",
+    "examples": [
+      "The loss was a foreseeable consequence of the breach.",
+      "For the foreseeable future, rates will stay high."
+    ],
+    "misuse": {
+      "sentence": "The foreseeable glasses help me see clearly.",
+      "why": "For sight use \"glasses\" or \"lenses\"; foreseeable means predictable."
+    }
+  }
+]
