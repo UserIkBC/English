@@ -19,7 +19,7 @@ Eligió la **opción C**: práctica libre sobre cualquier selección filtrada, q
 4. **Añadir dos tipos de pregunta nuevos:**
    - `particle`: elegir la partícula o preposición que falta;
    - `form`: formación de palabras, escribiendo la forma correcta a partir de la raíz.
-5. **Recordar los filtros entre visitas.**
+5. **Recordar los filtros entre visitas, guardados en la cuenta** (decisión de Iker).
 
 ## 3. No-objetivos
 
@@ -130,7 +130,12 @@ Junto a los filtros se ve siempre «N entries match». Con 0 coincidencias se mu
 
 ### 7.3 Persistencia y entradas
 
-- **Filtros recordados:** los últimos filtros y opciones de sesión se guardan en `localStorage` (`vocab-practice-filters`). Al volver se restauran. Es una preferencia del dispositivo y no se sincroniza.
+- **Filtros recordados en la cuenta** (decisión de Iker: «quiero que se recuerden en la cuenta»).
+  - Los últimos filtros y opciones de sesión se guardan como una preferencia `practiceFilters` con `updatedAt`.
+  - En local van en una tabla nueva de Dexie, `prefs` (`&key`, versión 5 de la base). En la cuenta van en una tabla nueva, `user_pref` (`user_id`, `key`, `data jsonb`, `updated_at`; clave primaria `(user_id, key)`).
+  - Viajan en la sincronización de vocabulario como un campo opcional `prefs`. Gana el `updatedAt` más reciente, igual que las cartas. Un cliente antiguo que no envía `prefs` sigue funcionando.
+  - Al abrir la práctica se restauran, también en otro ordenador después de sincronizar.
+  - Hay que añadir la tabla a `scripts/migrate.ts` y ejecutar la migración en Neon antes de desplegar.
 - **Query string:** `/vocab/practice` acepta los parámetros `category`, `topic`, `verb`, `particle`, `level` y `area`, que tienen prioridad sobre lo recordado. Se leen con `useSearchParams` dentro de Suspense, como el resto.
 - **Enlaces que la abren ya filtrada:**
   - Vocab home: tarjeta «Practice»;
@@ -159,8 +164,8 @@ Junto a los filtros se ve siempre «N entries match». Con 0 coincidencias se mu
 - **Next.js 16 en modo cache-components:** las páginas leen la query string en el cliente dentro de Suspense.
 - **Compatibilidad hacia atrás:**
   - los ids actuales del banco no cambian, porque los usan las cartas guardadas;
-  - Dexie no necesita versión nueva, porque la práctica no guarda datos nuevos;
-  - la sincronización no cambia.
+  - Dexie pasa a la versión 5 solo añadiendo la tabla `prefs`, sin tocar las demás;
+  - la sincronización solo gana el campo opcional `prefs`; el resto no cambia.
 - **Tamaño del banco en el cliente:** pasará de ~100 KB a unos ~300 KB comprimidos. Se acepta por el uso en ordenador.
 
 ## 9. Lo que queda al constructor
