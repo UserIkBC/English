@@ -10,15 +10,15 @@ export function generateStaticParams() {
   return getStories().map((s) => ({ id: s.id }));
 }
 
-export default async function StoryPage({ params }: PageProps<"/leer/[id]">) {
+export default async function StoryPage({ params }: PageProps<"/read/[id]">) {
   const { id } = await params;
   const story = getStory(id);
   if (!story) notFound();
 
   return (
     <main className="page">
-      <Link href="/leer" style={{ color: "var(--accent)", fontSize: 15, display: "inline-block", minHeight: 44, lineHeight: "44px" }}>
-        ‹ Leer
+      <Link href="/read" style={{ color: "var(--accent)", fontSize: 15, display: "inline-block", minHeight: 44, lineHeight: "44px" }}>
+        ‹ Read
       </Link>
       <header className={styles.head}>
         <div className={styles.headCover}>

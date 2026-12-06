@@ -16,11 +16,11 @@ afterEach(async () => {
 
 describe("missingMessage", () => {
   it("formatea preguntas y huecos pendientes", () => {
-    expect(missingMessage("r-mc-5", [2, 4])).toBe("Responde la pregunta 2 y la 4 antes de comprobar.");
-    expect(missingMessage("r-mc-5", [1, 2, 4])).toBe("Responde las preguntas 1, 2 y 4 antes de comprobar.");
-    expect(missingMessage("r-open-gap-5", [3])).toBe("Responde el hueco 3 antes de comprobar.");
-    expect(missingMessage("r-missing-para", [1, 5])).toBe("Responde el hueco 1 y el 5 antes de comprobar.");
-    expect(missingMessage("r-short-mc", [1])).toBe("Elige una respuesta antes de comprobar.");
+    expect(missingMessage("r-mc-5", [2, 4])).toBe("Answer questions 2 and 4 before checking.");
+    expect(missingMessage("r-mc-5", [1, 2, 4])).toBe("Answer questions 1, 2 and 4 before checking.");
+    expect(missingMessage("r-open-gap-5", [3])).toBe("Answer gap 3 before checking.");
+    expect(missingMessage("r-missing-para", [1, 5])).toBe("Answer gaps 1 and 5 before checking.");
+    expect(missingMessage("r-short-mc", [1])).toBe("Choose an answer before checking.");
   });
 });
 
@@ -30,9 +30,9 @@ describe("PracticeSession", () => {
     render(<PracticeSession type="r-mc-2" items={[item("r-mc-2")]} />);
     await screen.findByText("Text");
     await u.click(screen.getAllByRole("radio", { name: "o0" })[0]);
-    await u.click(screen.getByRole("button", { name: "Comprobar" }));
-    expect(screen.getByRole("alert")).toHaveTextContent("Responde la pregunta 2 antes de comprobar.");
-    expect(screen.queryByText("Correcto")).not.toBeInTheDocument();
+    await u.click(screen.getByRole("button", { name: "Check" }));
+    expect(screen.getByRole("alert")).toHaveTextContent("Answer question 2 before checking.");
+    expect(screen.queryByText("Correct")).not.toBeInTheDocument();
     expect(await getAttempts()).toEqual([]);
   });
 
@@ -41,19 +41,19 @@ describe("PracticeSession", () => {
     render(<PracticeSession type="r-short-mc" items={[item("r-short-mc", { explanation: "Porque sí" })]} />);
     await screen.findByText("Notice");
     await u.click(screen.getByRole("radio", { name: "a" }));
-    await u.click(screen.getByRole("button", { name: "Comprobar" }));
-    expect(screen.getByText("Incorrecto")).toBeInTheDocument();
+    await u.click(screen.getByRole("button", { name: "Check" }));
+    expect(screen.getByText("Incorrect")).toBeInTheDocument();
     expect(screen.getByText("Porque sí")).toBeInTheDocument();
     expect(screen.getByText(/Respuesta correcta: b/)).toBeInTheDocument();
     await waitFor(async () => expect(await getAttempts()).toHaveLength(1));
-    expect(screen.getByRole("button", { name: "Siguiente" })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "Next" })).toBeInTheDocument();
   });
 
   it("avisa cuando se han completado todos los ejercicios del nivel", async () => {
     await recordAttempt({ itemId: "sm-1", type: "r-short-mc", level: "C1", correct: 1, total: 1, at: 1 });
     render(<PracticeSession type="r-short-mc" items={[item("r-short-mc")]} />);
     expect(
-      await screen.findByText("Has completado todos los ejercicios de este nivel. Repasamos empezando por los que fallaste."),
+      await screen.findByText("You have done every exercise at this level. We will go over them again, starting with the ones you got wrong."),
     ).toBeInTheDocument();
   });
 
@@ -62,8 +62,8 @@ describe("PracticeSession", () => {
     render(<PracticeSession type="r-short-mc" items={[item("r-short-mc", { level: "B1" })]} />);
     await screen.findByText("Notice");
     await u.click(screen.getByRole("button", { name: "C2" }));
-    expect(screen.getByText("Aún no hay ejercicios de este nivel")).toBeInTheDocument();
-    await u.click(screen.getByRole("button", { name: "Ver todos los niveles" }));
+    expect(screen.getByText("There are no exercises at this level yet")).toBeInTheDocument();
+    await u.click(screen.getByRole("button", { name: "Show all levels" }));
     expect(screen.getByText("Notice")).toBeInTheDocument();
   });
 
@@ -75,10 +75,10 @@ describe("PracticeSession", () => {
     try {
       const u = userEvent.setup();
       render(<PracticeSession type="r-short-mc" items={[item("r-short-mc")]} />);
-      expect(await screen.findByText("Tu progreso no se guardará en este navegador")).toBeInTheDocument();
+      expect(await screen.findByText("Your progress will not be saved in this browser")).toBeInTheDocument();
       await u.click(screen.getByRole("radio", { name: "b" }));
-      await u.click(screen.getByRole("button", { name: "Comprobar" }));
-      expect(screen.getByText("Correcto")).toBeInTheDocument();
+      await u.click(screen.getByRole("button", { name: "Check" }));
+      expect(screen.getByText("Correct")).toBeInTheDocument();
     } finally {
       globalThis.indexedDB = saved;
     }

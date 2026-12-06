@@ -6,7 +6,7 @@ import { LISTENING_TYPES } from "@/content/schema/listening";
 import { ReadingTypeList } from "@/exam/ReadingTypeList";
 import { MockRow } from "@/exam/MockRow";
 
-export default function ExamenPage() {
+export default function ExamPage() {
   const counts = Object.fromEntries(
     READING_TYPES.map((t) => [t.id, getReadingItems(t.id).filter((i) => !i.reserved).length]),
   ) as Record<ReadingType, number>;
@@ -16,8 +16,8 @@ export default function ExamenPage() {
 
   return (
     <main className="page">
-      <LargeTitle eyebrow="Linguaskill General" title="Examen" subtitle="Objetivo: C1 (180-199), y si puede ser, cerca del C2 (200-210)." />
-      <SectionLabel>Simulacros</SectionLabel>
+      <LargeTitle eyebrow="Linguaskill General" title="Exam" subtitle="Target: C1 (180-199) and, ideally, close to C2 (200-210)." />
+      <SectionLabel>Mock exams</SectionLabel>
       <GroupedList>
         <MockRow />
         <MockRow kind="listening" />

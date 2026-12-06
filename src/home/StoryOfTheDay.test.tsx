@@ -12,7 +12,7 @@ describe("StoryOfTheDay", () => {
     localStorage.setItem("english:read-stories", JSON.stringify(["s-a"]));
     render(<StoryOfTheDay stories={[card("s-a", "Alpha"), card("s-b", "Bravo")]} />);
     const link = await screen.findByRole("link", { name: /Bravo/ });
-    expect(link.getAttribute("href")).toBe("/leer/s-b");
-    expect(screen.getByText(/Historia del día · 9 min/)).toBeTruthy();
+    expect(link.getAttribute("href")).toBe("/read/s-b");
+    expect(screen.getByText(/Story of the day · 9 min/)).toBeTruthy();
   });
 });

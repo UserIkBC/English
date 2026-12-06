@@ -8,15 +8,15 @@ export const authClient = createAuthClient();
 export function authErrorMessage(code: string | undefined, fallback?: string): string {
   switch (code) {
     case "INVALID_EMAIL_OR_PASSWORD":
-      return "El email o la contraseña no son correctos.";
+      return "The email or password is incorrect.";
     case "USER_ALREADY_EXISTS":
     case "USER_ALREADY_EXISTS_USE_ANOTHER_EMAIL":
-      return "Ya existe una cuenta con ese email. Inicia sesión.";
+      return "An account with that email already exists. Sign in instead.";
     case "PASSWORD_TOO_SHORT":
-      return "La contraseña debe tener al menos 8 caracteres.";
+      return "Your password must be at least 8 characters long.";
     case "INVALID_EMAIL":
-      return "Ese email no parece válido.";
+      return "That email does not look valid.";
     default:
-      return fallback && /[áéíóúñ]/i.test(fallback) ? fallback : "No se ha podido completar. Inténtalo de nuevo.";
+      return fallback || "Something went wrong. Please try again.";
   }
 }

@@ -6,7 +6,7 @@ export function Feedback({ ok, correct, explanation }: { ok: boolean; correct?: 
     <div className={styles.feedback}>
       <span className={`${styles.verdict} ${ok ? styles.ok : styles.ko}`}>
         <Icon name={ok ? "ok" : "x"} size={16} />
-        {ok ? "Correcto" : "Incorrecto"}
+        {ok ? "Correct" : "Incorrect"}
       </span>
       {!ok && correct && <p>Respuesta correcta: {correct}</p>}
       <p>{explanation}</p>

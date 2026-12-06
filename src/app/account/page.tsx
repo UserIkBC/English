@@ -1,10 +1,10 @@
 import { LargeTitle } from "@/components/ui/LargeTitle";
 import { AccountPanel } from "@/account/AccountPanel";
 
-export default function CuentaPage() {
+export default function AccountPage() {
   return (
     <main className="page">
-      <LargeTitle title="Cuenta" subtitle="Tu progreso se guarda en este ordenador y, con la sesión iniciada, también en tu cuenta." />
+      <LargeTitle title="Account" subtitle="Your progress is saved on this computer and, when you are signed in, to your account as well." />
       <AccountPanel />
     </main>
   );

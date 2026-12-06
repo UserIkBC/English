@@ -33,7 +33,7 @@ function Players({
       {item.clips.map((clip, i) => (
         <AudioPlayer
           key={i}
-          label={many ? `Hablante ${i + 1}` : "Audio"}
+          label={many ? `Speaker ${i + 1}` : "Audio"}
           src={item.audio?.[i] ?? null}
           clip={clip}
           maxPlays={maxPlays}
@@ -47,7 +47,7 @@ function Transcript({ item }: { item: ListeningItem }) {
   const many = item.clips.length > 1;
   return (
     <details className={a.transcript}>
-      <summary>Ver la transcripción</summary>
+      <summary>Show the transcript</summary>
       {item.clips.map((clip, i) => (
         <div key={i}>
           {many && <p className={a.speaker}>Hablante {i + 1}</p>}
@@ -166,7 +166,7 @@ export function ListeningRenderer({
               <p className={styles.prompt}>{item.question}</p>
               <ChoiceList
                 seed={item.id}
-                label="Respuesta"
+                label="Answer"
                 options={item.options}
                 value={response as number | null}
                 onChange={onChange}
@@ -196,7 +196,7 @@ export function ListeningRenderer({
               </p>
               <ChoiceList
                 seed={`${item.id}-${i}`}
-                label={`Pregunta ${i + 1}`}
+                label={`Question ${i + 1}`}
                 options={q.options}
                 value={arr[i] ?? null}
                 onChange={(v) => set(i, v)}
@@ -221,7 +221,7 @@ export function ListeningRenderer({
           answers={
             <>
               <p className={styles.prompt}>
-                Completa con un máximo de 3 palabras por hueco.
+                Write no more than three words in each gap.
               </p>
               <OpenGapText
                 text={item.text.replace(/\n(?!\n)/g, "\n\n")}
@@ -291,7 +291,7 @@ export function ListeningRenderer({
             return (
               <div key={t} className={styles.question}>
                 <p className={styles.prompt}>
-                  Tarea {t + 1}. {task.question}
+                  Task {t + 1}. {task.question}
                 </p>
                 <OptionList options={task.options} order={order} />
                 {item.clips.map((_, s) => {

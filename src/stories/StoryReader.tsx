@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import { EXPRESSION_TYPE_ES, segmentStory, type Story } from "@/content/schema/story";
+import { EXPRESSION_TYPE_LABEL, segmentStory, type Story } from "@/content/schema/story";
 import { Button } from "@/components/ui/Button";
 import { ChoiceList } from "@/exam/renderers/ChoiceList";
 import { Feedback } from "@/exam/renderers/Feedback";
@@ -73,9 +73,9 @@ export function StoryReader({ story }: { story: Story }) {
       {e && (
         <div role="dialog" aria-label={e.text} className={styles.card}>
           <div className={styles.cardHead}>
-            <span className={styles.cardType}>{EXPRESSION_TYPE_ES[e.type]}</span>
+            <span className={styles.cardType}>{EXPRESSION_TYPE_LABEL[e.type]}</span>
             <button type="button" className={styles.close} onClick={() => setOpen(null)}>
-              Cerrar
+              Close
             </button>
           </div>
           <p className={styles.cardTerm}>{e.text}</p>
@@ -87,12 +87,12 @@ export function StoryReader({ story }: { story: Story }) {
 
       <section className={styles.end} aria-labelledby="exprs">
         <h2 id="exprs" className={styles.h2}>
-          Expresiones clave
+          Key expressions
         </h2>
         <ul className={styles.exprList}>
           {story.expressions.map((x, i) => (
             <li key={i}>
-              <button type="button" className={styles.exprRow} onClick={() => setOpen(i)} aria-label={`Ver ficha: ${x.text}`}>
+              <button type="button" className={styles.exprRow} onClick={() => setOpen(i)} aria-label={`See card: ${x.text}`}>
                 <span className={styles.exprTerm}>{x.text}</span>
                 <span className={styles.exprEs}>{x.translation}</span>
               </button>
@@ -103,7 +103,7 @@ export function StoryReader({ story }: { story: Story }) {
 
       <section className={styles.end} aria-labelledby="comp">
         <h2 id="comp" className={styles.h2}>
-          Comprensión <span className={styles.optional}>(opcional)</span>
+          Comprehension <span className={styles.optional}>(optional)</span>
         </h2>
         {story.questions.map((q, i) => (
           <div key={i} className={exam.question}>
@@ -112,7 +112,7 @@ export function StoryReader({ story }: { story: Story }) {
             </p>
             <ChoiceList
               seed={`${story.id}-${i}`}
-              label={`Pregunta ${i + 1}`}
+              label={`Question ${i + 1}`}
               options={q.options}
               value={answers[i]}
               onChange={(v) => !checked && setAnswers(answers.map((a, j) => (j === i ? v : a)))}
@@ -123,20 +123,20 @@ export function StoryReader({ story }: { story: Story }) {
         ))}
         {checked ? (
           <p className={styles.score}>
-            {score} de {story.questions.length} correctas
+            {score} of {story.questions.length} correct
           </p>
         ) : (
-          <Button onClick={() => setChecked(true)}>Comprobar respuestas</Button>
+          <Button onClick={() => setChecked(true)}>Check answers</Button>
         )}
       </section>
 
       <section className={styles.end} aria-labelledby="refl">
         <h2 id="refl" className={styles.h2}>
-          Para pensar
+          Something to think about
         </h2>
         <p className={styles.reflection}>{story.reflection}</p>
         {read ? (
-          <p className={styles.done}>Leída ✓</p>
+          <p className={styles.done}>Read ✓</p>
         ) : (
           <Button
             variant="primary"
@@ -145,7 +145,7 @@ export function StoryReader({ story }: { story: Story }) {
               setRead(true);
             }}
           >
-            Marcar como leída
+            Mark as read
           </Button>
         )}
       </section>

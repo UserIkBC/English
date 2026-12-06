@@ -4,7 +4,7 @@ export default function LegalPage() {
   return (
     <ComingSoon
       title="Legal English"
-      text="Vocabulario de M&A, contratos mercantiles y derecho societario, con su equivalente en derecho español."
+      text="M&A, commercial contracts and company law vocabulary, with the Spanish law equivalent."
     />
   );
 }

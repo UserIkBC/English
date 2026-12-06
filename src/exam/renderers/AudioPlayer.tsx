@@ -81,11 +81,11 @@ export function AudioPlayer({ label, src, clip, maxPlays }: Props) {
 
   const pct = duration ? (time / duration) * 100 : 0;
   const status = exhausted
-    ? "Ya has escuchado el audio las veces permitidas"
+    ? "You have used all your plays for this recording"
     : maxPlays !== undefined
-      ? `Escucha ${Math.min(plays + (playing ? 1 : 0), maxPlays) || 1} de ${maxPlays}`
+      ? `Play ${Math.min(plays + (playing ? 1 : 0), maxPlays) || 1} of ${maxPlays}`
       : plays > 0
-        ? `Escuchado ${plays} ${plays === 1 ? "vez" : "veces"}`
+        ? `Played ${plays} ${plays === 1 ? "time" : "times"}`
         : "";
 
   return (
@@ -95,7 +95,7 @@ export function AudioPlayer({ label, src, clip, maxPlays }: Props) {
         className={styles.play}
         onClick={toggle}
         disabled={exhausted}
-        aria-label={playing ? `Pausar ${label}` : `Escuchar ${label}`}
+        aria-label={playing ? `Pause ${label}` : `Play ${label}`}
       >
         <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
           {playing ? <path d="M7 5h3v14H7zM14 5h3v14h-3z" fill="currentColor" /> : <path d="M8 5l11 7-11 7z" fill="currentColor" />}
@@ -115,7 +115,7 @@ export function AudioPlayer({ label, src, clip, maxPlays }: Props) {
         </div>
         <span className={styles.status}>
           {status}
-          {tts && <span className={styles.note}> · voz del navegador mientras se genera el audio</span>}
+          {tts && <span className={styles.note}> · browser voice while the recording is generated</span>}
         </span>
       </div>
       {src && (

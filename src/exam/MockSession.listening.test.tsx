@@ -16,13 +16,13 @@ describe("MockSession de Listening", () => {
   it("explica las 2 escuchas, muestra audio con contador y guarda el resultado como Listening", async () => {
     const u = userEvent.setup();
     render(<MockSession kind="listening" items={getListeningItems()} minutes={0.02} />);
-    expect(screen.getByText(/dos veces/)).toBeInTheDocument();
+    expect(screen.getByText(/twice/)).toBeInTheDocument();
 
-    await u.click(screen.getByRole("button", { name: "Empezar simulacro" }));
-    expect(await screen.findByText(new RegExp(`Tarea 1 de ${MOCKS.listening.sequence.length}`))).toBeInTheDocument();
-    expect(screen.getByText(/de 2/)).toBeInTheDocument();
+    await u.click(screen.getByRole("button", { name: "Start mock exam" }));
+    expect(await screen.findByText(new RegExp(`Task 1 of ${MOCKS.listening.sequence.length}`))).toBeInTheDocument();
+    expect(screen.getByText(/of 2/)).toBeInTheDocument();
 
-    expect(await screen.findByText("Nota orientativa", {}, { timeout: 5000 })).toBeInTheDocument();
+    expect(await screen.findByText("Estimated score", {}, { timeout: 5000 })).toBeInTheDocument();
     await waitFor(async () => expect((await latestMock())?.kind).toBe("listening"));
   }, 10000);
 });

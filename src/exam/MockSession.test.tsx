@@ -16,20 +16,20 @@ describe("MockSession", () => {
     const u = userEvent.setup();
     render(<MockSession items={getReadingItems()} minutes={0.03} />);
 
-    await u.click(screen.getByRole("button", { name: "Empezar simulacro" }));
-    expect(await screen.findByText(/Tarea 1 de 11/)).toBeInTheDocument();
+    await u.click(screen.getByRole("button", { name: "Start mock exam" }));
+    expect(await screen.findByText(/Task 1 of 11/)).toBeInTheDocument();
     expect(screen.getByRole("timer")).toBeInTheDocument();
 
-    await u.click(screen.getByRole("button", { name: "Siguiente" }));
-    expect(screen.getByRole("alert")).toHaveTextContent("Elige una respuesta");
+    await u.click(screen.getByRole("button", { name: "Next" }));
+    expect(screen.getByRole("alert")).toHaveTextContent("Choose an answer");
 
     await u.click(within(screen.getByRole("radiogroup")).getAllByRole("radio")[0]);
-    await u.click(screen.getByRole("button", { name: "Siguiente" }));
-    expect(await screen.findByText(/Tarea 2 de 11/)).toBeInTheDocument();
+    await u.click(screen.getByRole("button", { name: "Next" }));
+    expect(await screen.findByText(/Task 2 of 11/)).toBeInTheDocument();
 
-    expect(await screen.findByText("Nota orientativa", {}, { timeout: 5000 })).toBeInTheDocument();
-    expect(screen.getByText(/tareas sin hacer por tiempo/)).toBeInTheDocument();
-    expect(screen.getByText(/no la nota oficial/)).toBeInTheDocument();
+    expect(await screen.findByText("Estimated score", {}, { timeout: 5000 })).toBeInTheDocument();
+    expect(screen.getByText(/tasks not done in time/)).toBeInTheDocument();
+    expect(screen.getByText(/not an official Cambridge score/)).toBeInTheDocument();
 
     await waitFor(async () => expect(await latestMock()).not.toBeNull());
     const mock = (await latestMock())!;

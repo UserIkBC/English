@@ -26,13 +26,13 @@ export function StoryOfTheDay({ stories }: { stories: StoryCard[] }) {
   }
 
   return (
-    <Link href={`/leer/${story.id}`} className={`${styles.card} ${styles.story}`}>
+    <Link href={`/read/${story.id}`} className={`${styles.card} ${styles.story}`}>
       <div className={styles.cover}>
         <StoryCover scene={story.scene} />
         <span className={styles.badge}>{story.level}</span>
       </div>
       <div className={styles.storyText}>
-        <p className={styles.kicker}>Historia del día · {story.minutes} min</p>
+        <p className={styles.kicker}>Story of the day · {story.minutes} min</p>
         <h2 className={styles.storyTitle}>{story.title}</h2>
         <p className={styles.small}>{story.summary}</p>
       </div>

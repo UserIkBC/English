@@ -33,23 +33,23 @@ export function ExamCard() {
   if (mock) {
     const pct = Math.max(0, Math.min(100, ((mock.score - 140) / 70) * 100));
     return (
-      <Link href="/examen" className={`${styles.card} ${styles.examCard}`}>
+      <Link href="/exam" className={`${styles.card} ${styles.examCard}`}>
         <p className={styles.kicker} style={{ color: "var(--accent-3)" }}>
-          Linguaskill · último simulacro de {mock.kind === "listening" ? "Listening" : "Reading"}
+          Linguaskill · last {mock.kind === "listening" ? "Listening" : "Reading"} mock exam
         </p>
         <p className={styles.bigNumber}>
-          {mock.score} <span>{mock.cefr} · nota estimada</span>
+          {mock.score} <span>{mock.cefr} · estimated score</span>
         </p>
         <div className={styles.track}>
           <div className={styles.fill} style={{ width: `${pct}%` }} />
         </div>
         <p className={styles.small}>
           {mock.score >= 200
-            ? "Nivel C2 · por encima del objetivo"
+            ? "C2 level · above your target"
             : mock.score >= 180
-              ? `C1 conseguido · ${200 - mock.score} puntos para el C2`
-              : `${180 - mock.score} puntos para el C1 (180)`}
-          {s?.accuracy != null && ` · ${s.accuracy}% de aciertos al practicar`}
+              ? `C1 reached · ${200 - mock.score} points to C2`
+              : `${180 - mock.score} points to C1 (180)`}
+          {s?.accuracy != null && ` · ${s.accuracy}% correct in practice`}
         </p>
       </Link>
     );
@@ -57,20 +57,20 @@ export function ExamCard() {
 
   const pct = s?.accuracy ?? 0;
   return (
-    <Link href="/examen" className={`${styles.card} ${styles.examCard}`}>
+    <Link href="/exam" className={`${styles.card} ${styles.examCard}`}>
       <p className={styles.kicker} style={{ color: "var(--accent-3)" }}>
         Linguaskill · Reading
       </p>
       <p className={styles.bigNumber}>
-        {s?.accuracy != null ? `${s.accuracy}%` : "—"} <span>de aciertos</span>
+        {s?.accuracy != null ? `${s.accuracy}%` : "—"} <span>correct</span>
       </p>
       <div className={styles.track}>
         <div className={styles.fill} style={{ width: `${pct}%` }} />
       </div>
       <p className={styles.small}>
         {s && s.done > 0
-          ? `${s.done} ${s.done === 1 ? "ejercicio hecho" : "ejercicios hechos"} · haz un simulacro para ver tu nota`
-          : "Haz tu primer ejercicio · objetivo C1 (180)"}
+          ? `${s.done} ${s.done === 1 ? "exercise done" : "exercises done"} · take a mock exam to see your score`
+          : "Do your first exercise · target C1 (180)"}
       </p>
     </Link>
   );

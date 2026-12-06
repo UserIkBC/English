@@ -22,7 +22,7 @@ export function GappedText({ text, renderGap }: { text: string; renderGap: (n: n
 
 export function GapMarker({ n }: { n: number }) {
   return (
-    <span className={styles.gap} aria-label={`Hueco ${n}`}>
+    <span className={styles.gap} aria-label={`Gap ${n}`}>
       {n}
     </span>
   );

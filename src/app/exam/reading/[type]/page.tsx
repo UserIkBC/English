@@ -10,7 +10,7 @@ export function generateStaticParams() {
   return READING_TYPES.map((t) => ({ type: t.id }));
 }
 
-export default async function ReadingTypePage({ params }: PageProps<"/examen/reading/[type]">) {
+export default async function ReadingTypePage({ params }: PageProps<"/exam/reading/[type]">) {
   const { type } = await params;
   const parsed = readingTypeSchema.safeParse(type);
   if (!parsed.success) notFound();
@@ -18,8 +18,8 @@ export default async function ReadingTypePage({ params }: PageProps<"/examen/rea
 
   return (
     <main className="page">
-      <Link href="/examen" style={{ color: "var(--accent)", fontSize: 15, display: "inline-block", minHeight: 44, lineHeight: "44px" }}>
-        ‹ Examen
+      <Link href="/exam" style={{ color: "var(--accent)", fontSize: 15, display: "inline-block", minHeight: 44, lineHeight: "44px" }}>
+        ‹ Exam
       </Link>
       <LargeTitle eyebrow="Reading" title={info.nombre} />
       <TypeInfo descripcion={info.descripcion} consejo={info.consejo} />

@@ -14,11 +14,11 @@ export function TypeInfo({ descripcion, consejo }: { descripcion: string; consej
     >
       <summary style={{ cursor: "pointer", display: "flex", alignItems: "center", gap: 8, minHeight: 28, color: "var(--accent)" }}>
         <Icon name="info" size={18} />
-        Cómo es esta tarea
+        About this task
       </summary>
       <p style={{ margin: "var(--space-3) 0 var(--space-2)", color: "var(--text)" }}>{descripcion}</p>
       <p style={{ margin: 0, color: "var(--text-2)" }}>
-        <strong style={{ fontWeight: 500 }}>Consejo:</strong> {consejo}
+        <strong style={{ fontWeight: 500 }}>Tip:</strong> {consejo}
       </p>
     </details>
   );

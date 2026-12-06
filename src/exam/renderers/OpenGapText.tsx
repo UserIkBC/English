@@ -18,7 +18,7 @@ export function OpenGapText({
       renderGap={(n) => (
         <input
           className={styles.gapInput}
-          aria-label={`Hueco ${n}`}
+          aria-label={`Gap ${n}`}
           placeholder={String(n)}
           value={value[n - 1] ?? ""}
           disabled={disabled}

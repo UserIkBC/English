@@ -10,7 +10,7 @@ export function generateStaticParams() {
   return LISTENING_TYPES.map((t) => ({ type: t.id }));
 }
 
-export default async function ListeningTypePage({ params }: PageProps<"/examen/listening/[type]">) {
+export default async function ListeningTypePage({ params }: PageProps<"/exam/listening/[type]">) {
   const { type } = await params;
   const parsed = listeningTypeSchema.safeParse(type);
   if (!parsed.success) notFound();
@@ -18,8 +18,8 @@ export default async function ListeningTypePage({ params }: PageProps<"/examen/l
 
   return (
     <main className="page">
-      <Link href="/examen" style={{ color: "var(--accent)", fontSize: 15, display: "inline-block", minHeight: 44, lineHeight: "44px" }}>
-        ‹ Examen
+      <Link href="/exam" style={{ color: "var(--accent)", fontSize: 15, display: "inline-block", minHeight: 44, lineHeight: "44px" }}>
+        ‹ Exam
       </Link>
       <LargeTitle eyebrow="Listening" title={info.nombre} />
       <TypeInfo descripcion={info.descripcion} consejo={info.consejo} />

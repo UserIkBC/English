@@ -4,7 +4,7 @@ test.use({ viewport: { width: 1280, height: 800 } });
 
 test("en el ordenador la navegación es una barra lateral", async ({ page }) => {
   await page.goto("/");
-  const nav = page.getByRole("navigation", { name: "Secciones" });
+  const nav = page.getByRole("navigation", { name: "Sections" });
   await expect(nav.getByText("English", { exact: true })).toBeVisible();
   await expect(nav.getByRole("link", { name: "Legal English" })).toBeVisible();
   const box = (await nav.boundingBox())!;
@@ -15,7 +15,7 @@ test("en el ordenador la navegación es una barra lateral", async ({ page }) => 
 });
 
 test("en el ordenador el texto queda a la izquierda y las preguntas a la derecha", async ({ page }) => {
-  await page.goto("/examen/reading/r-mc-5");
+  await page.goto("/exam/reading/r-mc-5");
   const passage = (await page.locator('[data-pane="passage"]').boundingBox())!;
   const answers = (await page.locator('[data-pane="answers"]').boundingBox())!;
   expect(passage.x + passage.width).toBeLessThanOrEqual(answers.x);
@@ -24,8 +24,8 @@ test("en el ordenador el texto queda a la izquierda y las preguntas a la derecha
 
 test("a 950px la barra lateral no tapa el contenido", async ({ page }) => {
   await page.setViewportSize({ width: 950, height: 800 });
-  await page.goto("/examen");
-  const nav = (await page.getByRole("navigation", { name: "Secciones" }).boundingBox())!;
+  await page.goto("/exam");
+  const nav = (await page.getByRole("navigation", { name: "Sections" }).boundingBox())!;
   const first = (await page.getByRole("link", { name: /Textos breves/ }).boundingBox())!;
   expect(first.x).toBeGreaterThanOrEqual(nav.width);
 });

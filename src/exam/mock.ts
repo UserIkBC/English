@@ -96,7 +96,7 @@ export function cefrFor(score: number): string {
   if (score >= 140) return "B1";
   if (score >= 120) return "A2";
   if (score >= 100) return "A1";
-  return "Por debajo de A1";
+  return "Below A1";
 }
 
 /** Preguntas habituales por tipo, para puntuar como falladas las tareas que no dio tiempo a hacer. */

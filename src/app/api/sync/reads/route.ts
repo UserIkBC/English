@@ -6,10 +6,10 @@ import { syncReadsBodySchema } from "@/server/syncSchema";
 /** Sube las historias leídas en el dispositivo y devuelve todas las de la cuenta. */
 export async function POST(req: Request) {
   const session = await auth.api.getSession({ headers: await headers() });
-  if (!session) return Response.json({ error: "No has iniciado sesión" }, { status: 401 });
+  if (!session) return Response.json({ error: "Not signed in" }, { status: 401 });
 
   const parsed = syncReadsBodySchema.safeParse(await req.json().catch(() => null));
-  if (!parsed.success) return Response.json({ error: "Datos no válidos" }, { status: 400 });
+  if (!parsed.success) return Response.json({ error: "Invalid data" }, { status: 400 });
 
   const userId = session.user.id;
   const list = parsed.data.reads;

@@ -26,10 +26,10 @@ export function StoryList({ stories }: { stories: StoryCard[] }) {
     <ul className={styles.grid}>
       {stories.map((s) => (
         <li key={s.id}>
-          <Link href={`/leer/${s.id}`} className={styles.storyCard}>
+          <Link href={`/read/${s.id}`} className={styles.storyCard}>
             <div className={styles.storyCover}>
               <StoryCover scene={s.scene} />
-              {read.has(s.id) && <span className={styles.readBadge}>Leída</span>}
+              {read.has(s.id) && <span className={styles.readBadge}>Read ✓</span>}
             </div>
             <div className={styles.storyBody}>
               <p className={styles.meta}>

@@ -58,7 +58,7 @@ describe("simulacro de Reading", () => {
     expect(cefrFor(140)).toBe("B1");
     expect(cefrFor(120)).toBe("A2");
     expect(cefrFor(100)).toBe("A1");
-    expect(cefrFor(99)).toBe("Por debajo de A1");
+    expect(cefrFor(99)).toBe("Below A1");
   });
 });
 

@@ -22,7 +22,7 @@ describe("revisión final", () => {
   it("MatchTable marca como errónea la opción elegida equivocada tras corregir", () => {
     const item = readingItemSchema.parse(valid["r-multi-match"]) as ReadingItemOf<"r-multi-match">;
     render(<MatchTable item={item} value={[1, 1, 2, 3, 0]} onChange={() => {}} perPart={[false, true, true, true, true]} />);
-    const group = screen.getByRole("radiogroup", { name: "Enunciado 1" });
+    const group = screen.getByRole("radiogroup", { name: "Statement 1" });
     const chosen = group.querySelector('[aria-checked="true"]')!;
     expect(chosen.className).toContain("segWrong");
     const right = [...group.querySelectorAll("button")][0];

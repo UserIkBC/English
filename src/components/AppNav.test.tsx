@@ -16,13 +16,13 @@ describe("AppNav", () => {
   it("muestra las seis secciones en orden", () => {
     render(<AppNav />);
     expect(screen.getAllByRole("link").map((l) => l.getAttribute("aria-label"))).toEqual([
-      "Hoy",
-      "Leer",
-      "Vocabulario",
+      "Today",
+      "Read",
+      "Vocabulary",
       "Legal English",
-      "Examen",
-      "Notas",
-      "Cuenta",
+      "Exam",
+      "Notes",
+      "Account",
     ]);
   });
 
@@ -32,15 +32,15 @@ describe("AppNav", () => {
   });
 
   it("marca como actual la sección de la ruta", () => {
-    pathname = "/examen/reading/r-mc-5";
+    pathname = "/exam/reading/r-mc-5";
     render(<AppNav />);
-    expect(screen.getByRole("link", { name: "Examen" })).toHaveAttribute("aria-current", "page");
-    expect(screen.getByRole("link", { name: "Hoy" })).not.toHaveAttribute("aria-current");
+    expect(screen.getByRole("link", { name: "Exam" })).toHaveAttribute("aria-current", "page");
+    expect(screen.getByRole("link", { name: "Today" })).not.toHaveAttribute("aria-current");
   });
 
   it("marca Hoy solo en la raíz", () => {
     render(<AppNav />);
-    expect(screen.getByRole("link", { name: "Hoy" })).toHaveAttribute("aria-current", "page");
+    expect(screen.getByRole("link", { name: "Today" })).toHaveAttribute("aria-current", "page");
     pathname = "/legal";
     render(<AppNav />);
     expect(screen.getAllByRole("link", { name: "Legal English" }).at(-1)).toHaveAttribute("aria-current", "page");

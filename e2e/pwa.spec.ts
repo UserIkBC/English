@@ -26,14 +26,14 @@ test("el service worker se sirve sin caché y la app abre sin conexión", async 
   expect(sw.ok()).toBe(true);
   expect(sw.headers()["cache-control"]).toContain("no-cache");
 
-  await page.goto("/examen");
+  await page.goto("/exam");
   await page.evaluate(async () => {
     await navigator.serviceWorker.ready;
   });
-  await page.goto("/examen/reading/r-short-mc");
-  await page.goto("/examen");
+  await page.goto("/exam/reading/r-short-mc");
+  await page.goto("/exam");
   await context.setOffline(true);
   await page.reload();
-  await expect(page.getByRole("heading", { name: "Examen" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Exam", exact: true })).toBeVisible();
   await context.setOffline(false);
 });

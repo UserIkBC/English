@@ -35,7 +35,7 @@ export function MatchTable({
           <p className={styles.prompt}>
             {i + 1}. {p.text}
           </p>
-          <div role="radiogroup" aria-label={`Enunciado ${i + 1}`} className={styles.segment}>
+          <div role="radiogroup" aria-label={`Statement ${i + 1}`} className={styles.segment}>
             {item.texts.map((t, ti) => (
               <button
                 key={t.label}

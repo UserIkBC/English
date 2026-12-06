@@ -46,7 +46,7 @@ export function ReadingRenderer({ item, response, onChange, result }: Props) {
             <>
               <ChoiceList
                 seed={item.id}
-                label="Respuesta"
+                label="Answer"
                 options={item.options}
                 value={response as number | null}
                 onChange={onChange}
@@ -66,7 +66,7 @@ export function ReadingRenderer({ item, response, onChange, result }: Props) {
             <>
               <ChoiceList
                 seed={item.id}
-                label="Respuesta"
+                label="Answer"
                 options={item.options}
                 value={response as number | null}
                 onChange={onChange}
@@ -142,7 +142,7 @@ export function ReadingRenderer({ item, response, onChange, result }: Props) {
               </p>
               <ChoiceList
                 seed={`${item.id}-${i}`}
-                label={`Pregunta ${i + 1}`}
+                label={`Question ${i + 1}`}
                 options={q.options}
                 value={arr[i] ?? null}
                 onChange={(v) => set(i, v)}

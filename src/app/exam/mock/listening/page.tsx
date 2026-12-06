@@ -6,10 +6,10 @@ import { MockSession } from "@/exam/MockSession";
 export default function ListeningMockPage() {
   return (
     <main className="page">
-      <Link href="/examen" style={{ color: "var(--accent)", fontSize: 15, display: "inline-block", minHeight: 44, lineHeight: "44px" }}>
-        ‹ Examen
+      <Link href="/exam" style={{ color: "var(--accent)", fontSize: 15, display: "inline-block", minHeight: 44, lineHeight: "44px" }}>
+        ‹ Exam
       </Link>
-      <LargeTitle eyebrow="Simulacro" title="Listening completo" />
+      <LargeTitle eyebrow="Mock exam" title="Full Listening" />
       <MockSession kind="listening" items={getListeningItems()} />
     </main>
   );

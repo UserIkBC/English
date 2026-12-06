@@ -113,7 +113,7 @@ export function MockSession({ items, kind = "reading", minutes: minutesProp }: {
     if (!item) return;
     const c = isComplete(item, response);
     if (!c.complete) {
-      setError(missingMessage(item.type, c.missing).replace("antes de comprobar", "antes de seguir"));
+      setError(missingMessage(item.type, c.missing).replace("before checking", "before moving on"));
       return;
     }
     const result = grade(item, response);
@@ -133,15 +133,15 @@ export function MockSession({ items, kind = "reading", minutes: minutesProp }: {
       <div className={styles.intro}>
         <ul className={styles.rules}>
           <li>
-            {MOCK_SEQUENCE.length} tareas de los {config.typeCount} tipos, en {minutes} minutos.
+            {MOCK_SEQUENCE.length} tasks covering all {config.typeCount} task types, in {minutes} minutes.
           </li>
-          {config.maxPlays && <li>Cada audio se puede escuchar dos veces, como en el examen. Usa auriculares si puedes.</li>}
-          <li>Es adaptativo: si aciertas, las siguientes tareas son más difíciles (hasta C2); si fallas, más fáciles.</li>
-          <li>Como en el examen, no verás si aciertas hasta el final y no puedes volver atrás.</li>
-          <li>Al acabar tendrás una nota orientativa en la escala de Cambridge: C1 de 180 a 199, C2 de 200 a 210.</li>
+          {config.maxPlays && <li>You can play each recording twice, as in the real exam. Use headphones if you can.</li>}
+          <li>It is adaptive: get answers right and the next tasks get harder (up to C2); get them wrong and they get easier.</li>
+          <li>As in the real exam, you will not see your results until the end, and you cannot go back.</li>
+          <li>At the end you get an estimated score on the Cambridge scale: C1 is 180-199, C2 is 200-210.</li>
         </ul>
         <Button variant="primary" onClick={start}>
-          Empezar simulacro
+          Start mock exam
         </Button>
       </div>
     );
@@ -150,8 +150,8 @@ export function MockSession({ items, kind = "reading", minutes: minutesProp }: {
   if (phase === "done" && summary) {
     return (
       <div>
-        <section className={styles.result} aria-label="Resultado">
-          <p className={styles.kicker}>Nota orientativa</p>
+        <section className={styles.result} aria-label="Result">
+          <p className={styles.kicker}>Estimated score</p>
           <p className={styles.score}>
             {summary.score} <span>{summary.cefr}</span>
           </p>
@@ -165,15 +165,15 @@ export function MockSession({ items, kind = "reading", minutes: minutesProp }: {
             <span>C2 200–210</span>
           </p>
           <p className={styles.small}>
-            {summary.correct} de {summary.total} respuestas correctas
-            {summary.skipped > 0 && ` · ${summary.skipped} ${summary.skipped === 1 ? "tarea sin hacer" : "tareas sin hacer"} por tiempo`}
+            {summary.correct} of {summary.total} answers correct
+            {summary.skipped > 0 && ` · ${summary.skipped} ${summary.skipped === 1 ? "task" : "tasks"} not done in time`}
           </p>
           <p className={styles.small}>
-            Es una estimación con nuestros ejercicios, no la nota oficial de Cambridge.
+            This is an estimate based on our exercises, not an official Cambridge score.
           </p>
         </section>
 
-        <h2 className={styles.h2}>Revisión</h2>
+        <h2 className={styles.h2}>Review</h2>
         <ol className={styles.review}>
           {summary.tasks.map((t, i) => (
             <li key={t.item.id}>
@@ -196,10 +196,10 @@ export function MockSession({ items, kind = "reading", minutes: minutesProp }: {
 
         <div className={styles.endActions}>
           <Button variant="primary" onClick={start}>
-            Hacer otro simulacro
+            Take another mock exam
           </Button>
-          <Link href="/examen" className={styles.link}>
-            Volver a Examen
+          <Link href="/exam" className={styles.link}>
+            Back to Exam
           </Link>
         </div>
       </div>
@@ -210,9 +210,9 @@ export function MockSession({ items, kind = "reading", minutes: minutesProp }: {
     <div>
       <div className={styles.bar}>
         <span>
-          Tarea {index + 1} de {MOCK_SEQUENCE.length} · {item ? typeName(item.type) : ""}
+          Task {index + 1} of {MOCK_SEQUENCE.length} · {item ? typeName(item.type) : ""}
         </span>
-        <span role="timer" aria-label="Tiempo restante" className={left < 5 * 60_000 ? styles.clockLow : styles.clock}>
+        <span role="timer" aria-label="Time left" className={left < 5 * 60_000 ? styles.clockLow : styles.clock}>
           {formatClock(left)}
         </span>
       </div>
@@ -234,7 +234,7 @@ export function MockSession({ items, kind = "reading", minutes: minutesProp }: {
           result={null}
         />
       ) : (
-        <p className={session.muted}>No quedan ejercicios de este tipo.</p>
+        <p className={session.muted}>There are no exercises of this type left.</p>
       )}
 
       <div className={session.actions}>
@@ -244,7 +244,7 @@ export function MockSession({ items, kind = "reading", minutes: minutesProp }: {
           </p>
         )}
         <Button variant="primary" block onClick={item ? next : () => (index + 1 >= MOCK_SEQUENCE.length ? finish() : load(index + 1, level))}>
-          {index + 1 >= MOCK_SEQUENCE.length ? "Terminar" : "Siguiente"}
+          {index + 1 >= MOCK_SEQUENCE.length ? "Finish" : "Next"}
         </Button>
       </div>
     </div>

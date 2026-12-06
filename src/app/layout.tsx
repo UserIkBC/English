@@ -6,7 +6,7 @@ import { RegisterSW } from "@/components/RegisterSW";
 
 export const metadata: Metadata = {
   title: "English",
-  description: "Lectura, vocabulario y preparación de Linguaskill.",
+  description: "Reading, vocabulary and Linguaskill preparation.",
   applicationName: "English",
   appleWebApp: { capable: true, title: "English", statusBarStyle: "default" },
   icons: {
@@ -25,7 +25,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="es">
+    <html lang="en">
       <body>
         {children}
         <AppNav />

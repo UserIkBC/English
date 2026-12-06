@@ -4,12 +4,12 @@ test.use({ viewport: { width: 1280, height: 800 } });
 
 test("desde la barra lateral se llega a la cuenta y el formulario valida", async ({ page }) => {
   await page.goto("/", { waitUntil: "networkidle" });
-  await page.getByRole("link", { name: "Cuenta" }).click();
-  await expect(page).toHaveURL(/\/cuenta$/);
-  await expect(page.getByRole("heading", { name: "Cuenta" })).toBeVisible();
+  await page.getByRole("link", { name: "Account" }).click();
+  await expect(page).toHaveURL(/\/account$/);
+  await expect(page.getByRole("heading", { name: "Account" })).toBeVisible();
   await expect(page.getByLabel("Email")).toBeVisible();
-  await page.getByRole("button", { name: "Entrar" }).click();
-  await expect(page.getByRole("main").getByRole("alert")).toHaveText("Escribe tu email y tu contraseña.");
+  await page.getByRole("button", { name: "Sign in" }).click();
+  await expect(page.getByRole("main").getByRole("alert")).toHaveText("Enter your email and your password.");
 });
 
 test("sin sesión la API de sincronización se niega", async ({ request }) => {

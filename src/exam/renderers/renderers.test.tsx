@@ -34,7 +34,7 @@ describe("SlotPicker", () => {
   it("asigna una opción al hueco seleccionado tocando primero el hueco", async () => {
     const u = userEvent.setup();
     render(<Harness />);
-    await u.click(screen.getByRole("button", { name: /Hueco 1/ }));
+    await u.click(screen.getByRole("button", { name: /Gap 1/ }));
     await u.click(screen.getByRole("button", { name: /p2/ }));
     expect(screen.getByTestId("value")).toHaveTextContent("[2,null,null,null,null]");
   });
@@ -42,13 +42,13 @@ describe("SlotPicker", () => {
   it("no permite usar una opción ya asignada sin liberarla antes", async () => {
     const u = userEvent.setup();
     render(<Harness />);
-    await u.click(screen.getByRole("button", { name: /Hueco 1/ }));
+    await u.click(screen.getByRole("button", { name: /Gap 1/ }));
     await u.click(screen.getByRole("button", { name: /p2/ }));
-    await u.click(screen.getByRole("button", { name: /Hueco 2/ }));
+    await u.click(screen.getByRole("button", { name: /Gap 2/ }));
     expect(screen.getByRole("button", { name: /p2/ })).toHaveAttribute("aria-disabled", "true");
     await u.click(screen.getByRole("button", { name: /p2/ }));
     expect(screen.getByTestId("value")).toHaveTextContent("[2,null,null,null,null]");
-    await u.click(screen.getByRole("button", { name: /Hueco 1/ }));
+    await u.click(screen.getByRole("button", { name: /Gap 1/ }));
     await u.click(screen.getByRole("button", { name: "Quitar" }));
     expect(screen.getByTestId("value")).toHaveTextContent("[null,null,null,null,null]");
   });

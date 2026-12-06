@@ -15,19 +15,19 @@ const GAP_TYPES: ExamType[] = ["r-gap-mc-5", "r-open-gap-5", "r-missing-para", "
 const SINGLE_TYPES: ExamType[] = ["r-short-mc", "r-gap-mc-1", "l-mc-1"];
 
 function listJoin(nums: number[]): string {
-  return nums.length === 1 ? String(nums[0]) : `${nums.slice(0, -1).join(", ")} y ${nums[nums.length - 1]}`;
+  return nums.length === 1 ? String(nums[0]) : `${nums.slice(0, -1).join(", ")} and ${nums[nums.length - 1]}`;
 }
 
 /** Mensaje en línea cuando faltan respuestas antes de comprobar. */
 export function missingMessage(type: ExamType, missing: number[]): string {
-  if (SINGLE_TYPES.includes(type)) return "Elige una respuesta antes de comprobar.";
+  if (SINGLE_TYPES.includes(type)) return "Choose an answer before checking.";
   const gap = GAP_TYPES.includes(type);
   let body: string;
-  if (missing.length === 1) body = gap ? `el hueco ${missing[0]}` : `la pregunta ${missing[0]}`;
+  if (missing.length === 1) body = gap ? `gap ${missing[0]}` : `question ${missing[0]}`;
   else if (missing.length === 2)
-    body = gap ? `el hueco ${missing[0]} y el ${missing[1]}` : `la pregunta ${missing[0]} y la ${missing[1]}`;
-  else body = gap ? `los huecos ${listJoin(missing)}` : `las preguntas ${listJoin(missing)}`;
-  return `Responde ${body} antes de comprobar.`;
+    body = gap ? `gaps ${missing[0]} and ${missing[1]}` : `questions ${missing[0]} and ${missing[1]}`;
+  else body = gap ? `gaps ${listJoin(missing)}` : `questions ${listJoin(missing)}`;
+  return `Answer ${body} before checking.`;
 }
 
 export function emptyResponse(item: ExamItem): ReadingResponse {
@@ -98,15 +98,15 @@ export function PracticeSession({ type, items }: { type: ExamType; items: ExamIt
 
   const next = () => choose(level, attempts, item?.id);
 
-  if (!ready) return <p className={session.muted}>Cargando…</p>;
+  if (!ready) return <p className={session.muted}>Loading…</p>;
 
   return (
     <div>
-      {!canSave && <p className={session.notice}>Tu progreso no se guardará en este navegador</p>}
+      {!canSave && <p className={session.notice}>Your progress will not be saved in this browser</p>}
 
-      <div className={session.levels} role="group" aria-label="Nivel">
+      <div className={session.levels} role="group" aria-label="Level">
         <button type="button" className={styles.segBtn} aria-pressed={level === undefined} onClick={() => changeLevel(undefined)}>
-          Todos
+          All
         </button>
         {LEVELS.map((l) => (
           <button key={l} type="button" className={styles.segBtn} aria-pressed={level === l} onClick={() => changeLevel(l)}>
@@ -117,17 +117,17 @@ export function PracticeSession({ type, items }: { type: ExamType; items: ExamIt
 
       {!item ? (
         <div className={session.empty}>
-          <p>Aún no hay ejercicios de este nivel</p>
-          <Button onClick={() => changeLevel(undefined)}>Ver todos los niveles</Button>
+          <p>There are no exercises at this level yet</p>
+          <Button onClick={() => changeLevel(undefined)}>Show all levels</Button>
         </div>
       ) : (
         <>
           {cycled && (
             <p className={session.notice}>
-              Has completado todos los ejercicios de este nivel. Repasamos empezando por los que fallaste.
+              You have done every exercise at this level. We will go over them again, starting with the ones you got wrong.
             </p>
           )}
-          <p className={session.meta}>Nivel {item.level}</p>
+          <p className={session.meta}>Level {item.level}</p>
           <ExamRenderer key={item.id} item={item} response={response} onChange={(r) => { setResponse(r); setError(null); }} result={result} />
 
           <div className={session.actions}>
@@ -139,15 +139,15 @@ export function PracticeSession({ type, items }: { type: ExamType; items: ExamIt
             {result ? (
               <>
                 <p className={session.score}>
-                  {result.correct} de {result.total} correctas
+                  {result.correct} of {result.total} correct
                 </p>
                 <Button variant="primary" block onClick={next}>
-                  Siguiente
+                  Next
                 </Button>
               </>
             ) : (
               <Button variant="primary" block onClick={check}>
-                Comprobar
+                Check
               </Button>
             )}
           </div>

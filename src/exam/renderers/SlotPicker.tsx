@@ -84,7 +84,7 @@ export function SlotPicker({
                 disabled={disabled}
                 onClick={() => setActive(active === n ? null : n)}
               >
-                Hueco {n}
+                Gap {n}
                 {v !== null && v !== undefined && <strong>· {letterOf(v)}</strong>}
               </button>
               {renderAfterGap?.(n)}
@@ -94,7 +94,7 @@ export function SlotPicker({
       />
       {!disabled && (
         <p style={{ fontSize: 13, color: "var(--text-3)", margin: "0 0 var(--space-2)" }}>
-          {active === null ? "Toca un hueco y después la opción que va en él." : `Elige la opción para el hueco ${active}.`}
+          {active === null ? "Tap a gap, then the option that goes in it." : `Choose the option for gap ${active}.`}
         </p>
       )}
       {active !== null && value[active - 1] !== null && !disabled && (

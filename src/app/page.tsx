@@ -5,7 +5,7 @@ import { ExamCard } from "@/home/ExamCard";
 import { StoryOfTheDay } from "@/home/StoryOfTheDay";
 import styles from "@/home/home.module.css";
 
-export default function HoyPage() {
+export default function TodayPage() {
   const stories = getStories().map(({ id, title, level, theme, summary, minutes, cover }) => ({ id, title, level, theme, summary, minutes, scene: cover.scene }));
   return (
     <main className="page">
@@ -15,9 +15,9 @@ export default function HoyPage() {
         <div className={styles.side}>
           <ExamCard />
           <GroupedList>
-            <GroupedList.Row href="/examen" icon="check" label="Practicar examen" sub="Reading y Listening" />
-            <GroupedList.Row href="/leer" icon="book" label="Leer" sub={`${stories.length} historias con expresiones clave`} />
-            <GroupedList.Row href="/vocab" icon="cards" label="Repaso de vocabulario" detail="Próximamente" />
+            <GroupedList.Row href="/exam" icon="check" label="Practise exam" sub="Reading and Listening" />
+            <GroupedList.Row href="/read" icon="book" label="Read" sub={`${stories.length} stories with key expressions`} />
+            <GroupedList.Row href="/vocab" icon="cards" label="Vocabulary review" detail="Coming soon" />
           </GroupedList>
         </div>
       </div>

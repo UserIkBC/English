@@ -7,12 +7,12 @@ import { Icon, type IconName } from "./ui/Icon";
 import { AccountLink } from "@/account/AccountLink";
 
 const SECTIONS: { href: string; label: string; short: string; icon: IconName }[] = [
-  { href: "/", label: "Hoy", short: "Hoy", icon: "home" },
-  { href: "/leer", label: "Leer", short: "Leer", icon: "book" },
-  { href: "/vocab", label: "Vocabulario", short: "Vocab", icon: "cards" },
+  { href: "/", label: "Today", short: "Today", icon: "home" },
+  { href: "/read", label: "Read", short: "Read", icon: "book" },
+  { href: "/vocab", label: "Vocabulary", short: "Vocab", icon: "cards" },
   { href: "/legal", label: "Legal English", short: "Legal", icon: "scale" },
-  { href: "/examen", label: "Examen", short: "Examen", icon: "check" },
-  { href: "/notas", label: "Notas", short: "Notas", icon: "notebook" },
+  { href: "/exam", label: "Exam", short: "Exam", icon: "check" },
+  { href: "/notes", label: "Notes", short: "Notes", icon: "notebook" },
 ];
 
 function isActive(pathname: string, href: string) {
@@ -23,7 +23,7 @@ function isActive(pathname: string, href: string) {
 export function AppNav() {
   const pathname = usePathname() ?? "/";
   return (
-    <nav className={styles.nav} aria-label="Secciones">
+    <nav className={styles.nav} aria-label="Sections">
       <p className={styles.brand}>English</p>
       {SECTIONS.map((s) => {
         const active = isActive(pathname, s.href);
@@ -44,8 +44,8 @@ export function AppNav() {
         );
       })}
       <AccountLink
-        className={isActive(pathname, "/cuenta") ? `${styles.item} ${styles.account} ${styles.active}` : `${styles.item} ${styles.account}`}
-        active={isActive(pathname, "/cuenta")}
+        className={isActive(pathname, "/account") ? `${styles.item} ${styles.account} ${styles.active}` : `${styles.item} ${styles.account}`}
+        active={isActive(pathname, "/account")}
       />
     </nav>
   );

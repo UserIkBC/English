@@ -8,7 +8,7 @@ export function AccountLink({ className, active }: { className?: string; active:
   const { data } = authClient.useSession();
   const name = data?.user.name;
   return (
-    <Link href="/cuenta" aria-label="Cuenta" aria-current={active ? "page" : undefined} className={className}>
+    <Link href="/account" aria-label="Account" aria-current={active ? "page" : undefined} className={className}>
       <span
         aria-hidden="true"
         style={{
@@ -26,7 +26,7 @@ export function AccountLink({ className, active }: { className?: string; active:
       >
         {name ? name.slice(0, 1).toUpperCase() : "·"}
       </span>
-      <span>{name ?? "Iniciar sesión"}</span>
+      <span>{name ?? "Sign in"}</span>
     </Link>
   );
 }

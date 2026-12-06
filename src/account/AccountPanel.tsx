@@ -14,9 +14,9 @@ function SyncStatus() {
     window.addEventListener(SYNCED, on);
     return () => window.removeEventListener(SYNCED, on);
   }, []);
-  if (!at) return <p className={styles.muted}>Sincronizando tu progreso…</p>;
-  const t = new Intl.DateTimeFormat("es-ES", { hour: "2-digit", minute: "2-digit", day: "numeric", month: "short" }).format(at);
-  return <p className={styles.muted}>Progreso guardado en tu cuenta · {t}</p>;
+  if (!at) return <p className={styles.muted}>Syncing your progress…</p>;
+  const t = new Intl.DateTimeFormat("en-GB", { hour: "2-digit", minute: "2-digit", day: "numeric", month: "short" }).format(at);
+  return <p className={styles.muted}>Progress saved to your account · {t}</p>;
 }
 
 export function AccountPanel() {
@@ -28,7 +28,7 @@ export function AccountPanel() {
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
 
-  if (isPending) return <p className={styles.muted}>Cargando…</p>;
+  if (isPending) return <p className={styles.muted}>Loading…</p>;
 
   if (data) {
     return (
@@ -43,7 +43,7 @@ export function AccountPanel() {
           </div>
         </div>
         <SyncStatus />
-        <Button onClick={() => authClient.signOut()}>Cerrar sesión</Button>
+        <Button onClick={() => authClient.signOut()}>Sign out</Button>
       </section>
     );
   }
@@ -51,11 +51,11 @@ export function AccountPanel() {
   const submit = async (e: FormEvent) => {
     e.preventDefault();
     if (!email.trim() || !password || (mode === "up" && !name.trim())) {
-      setError(mode === "up" ? "Escribe tu nombre, tu email y una contraseña." : "Escribe tu email y tu contraseña.");
+      setError(mode === "up" ? "Enter your name, your email and a password." : "Enter your email and your password.");
       return;
     }
     if (mode === "up" && password.length < 8) {
-      setError("La contraseña debe tener al menos 8 caracteres.");
+      setError("Your password must be at least 8 characters long.");
       return;
     }
     setBusy(true);
@@ -77,16 +77,16 @@ export function AccountPanel() {
     <form className={styles.card} onSubmit={submit} noValidate>
       {mode === "up" && (
         <label className={styles.field}>
-          <span>Nombre</span>
+          <span>Name</span>
           <input value={name} onChange={(e) => { setName(e.target.value); setError(null); }} autoComplete="given-name" placeholder="Iker" />
         </label>
       )}
       <label className={styles.field}>
         <span>Email</span>
-        <input type="email" value={email} onChange={(e) => { setEmail(e.target.value); setError(null); }} autoComplete="email" placeholder="nombre@ejemplo.com" />
+        <input type="email" value={email} onChange={(e) => { setEmail(e.target.value); setError(null); }} autoComplete="email" placeholder="name@example.com" />
       </label>
       <label className={styles.field}>
-        <span>Contraseña</span>
+        <span>Password</span>
         <input
           type="password"
           value={password}
@@ -100,10 +100,10 @@ export function AccountPanel() {
         </p>
       )}
       <Button variant="primary" block type="submit" disabled={busy}>
-        {mode === "in" ? "Entrar" : "Crear cuenta"}
+        {mode === "in" ? "Sign in" : "Create account"}
       </Button>
       <button type="button" className={styles.switch} onClick={switchMode}>
-        {mode === "in" ? "Crear cuenta" : "Ya tengo cuenta"}
+        {mode === "in" ? "Create account" : "I already have an account"}
       </button>
     </form>
   );

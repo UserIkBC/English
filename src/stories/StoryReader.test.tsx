@@ -37,7 +37,7 @@ describe("StoryReader", () => {
     expect(card).toHaveTextContent("dejó de / renunció a");
     expect(card).toHaveTextContent("stopped trying");
     expect(card).toHaveTextContent("He gave up smoking.");
-    await u.click(within(card).getByRole("button", { name: "Cerrar" }));
+    await u.click(within(card).getByRole("button", { name: "Close" }));
     expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
   });
 
@@ -45,17 +45,17 @@ describe("StoryReader", () => {
     const u = userEvent.setup();
     render(<StoryReader story={STORY} />);
     expect(screen.getByText("¿Cuándo vale la pena rendirse?")).toBeInTheDocument();
-    await u.click(within(screen.getByRole("radiogroup", { name: "Pregunta 1" })).getByRole("radio", { name: /Waiting/ }));
-    await u.click(screen.getByRole("button", { name: "Comprobar respuestas" }));
+    await u.click(within(screen.getByRole("radiogroup", { name: "Question 1" })).getByRole("radio", { name: /Waiting/ }));
+    await u.click(screen.getByRole("button", { name: "Check answers" }));
     expect(screen.getByText("Dejó de esperar.")).toBeInTheDocument();
-    expect(screen.getByText(/1 de 3/)).toBeInTheDocument();
+    expect(screen.getByText(/1 of 3/)).toBeInTheDocument();
   });
 
   it("marcar como leída la guarda en el dispositivo", async () => {
     const u = userEvent.setup();
     render(<StoryReader story={STORY} />);
-    await u.click(screen.getByRole("button", { name: "Marcar como leída" }));
+    await u.click(screen.getByRole("button", { name: "Mark as read" }));
     expect(getReadStories().has("s-test")).toBe(true);
-    expect(screen.getByText(/Leída/)).toBeInTheDocument();
+    expect(screen.getByText(/Read/)).toBeInTheDocument();
   });
 });

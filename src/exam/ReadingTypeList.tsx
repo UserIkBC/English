@@ -27,11 +27,11 @@ export function ReadingTypeList({ counts, kind = "reading" }: { counts: Record<s
         const total = counts[t.id];
         const done = Math.min(s?.items ?? 0, total);
         const sub =
-          s && s.accuracy !== null ? `${done} de ${total} hechos · ${s.accuracy}% de acierto` : `${total} ejercicios`;
+          s && s.accuracy !== null ? `${done} of ${total} done · ${s.accuracy}% correct` : `${total} exercises`;
         return (
           <li key={t.id}>
-            <Link href={`/examen/${kind}/${t.id}`} className={styles.card}>
-              <span className={styles.part}>Parte {i + 1}</span>
+            <Link href={`/exam/${kind}/${t.id}`} className={styles.card}>
+              <span className={styles.part}>Part {i + 1}</span>
               <span className={styles.name}>{t.nombre}</span>
               <span className={styles.sub}>{sub}</span>
               <span className={styles.track} aria-hidden="true">

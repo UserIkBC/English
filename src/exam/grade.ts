@@ -45,7 +45,7 @@ function expectedIndices(item: ExamItem): number[] {
       return item.prompts.map((p) => p.answer);
     case "r-open-gap-5":
     case "l-sentence":
-      throw new Error(`${item.type} no usa índices`);
+      throw new Error(`${item.type} does not use indices`);
   }
 }
 

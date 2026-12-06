@@ -15,7 +15,7 @@ export const authOptions = {
         before: async (user) => {
           const { rows } = await pool.query<{ n: number }>('select count(*)::int as n from "user"');
           if (!signupAllowed(rows[0].n)) {
-            throw new APIError("FORBIDDEN", { message: "Esta app ya tiene su cuenta. Inicia sesión." });
+            throw new APIError("FORBIDDEN", { message: "This app already has its account. Please sign in." });
           }
           return { data: user };
         },

@@ -21,12 +21,12 @@ export type Scene = (typeof SCENES)[number];
 export const EXPRESSION_TYPES = ["phrasal verb", "idiom", "collocation", "false friend", "word", "legal"] as const;
 export type ExpressionType = (typeof EXPRESSION_TYPES)[number];
 
-export const EXPRESSION_TYPE_ES: Record<ExpressionType, string> = {
+export const EXPRESSION_TYPE_LABEL: Record<ExpressionType, string> = {
   "phrasal verb": "Phrasal verb",
-  idiom: "Expresión idiomática",
-  collocation: "Colocación",
-  "false friend": "Falso amigo",
-  word: "Palabra",
+  idiom: "Idiom",
+  collocation: "Collocation",
+  "false friend": "False friend",
+  word: "Word",
   legal: "Legal English",
 };
 
@@ -67,10 +67,10 @@ export const storySchema = z
   })
   .superRefine((s, ctx) => {
     const words = wordCount(s.paragraphs);
-    if (words < MIN_WORDS) ctx.addIssue({ code: "custom", path: ["paragraphs"], message: `Solo ${words} palabras (mínimo ${MIN_WORDS})` });
+    if (words < MIN_WORDS) ctx.addIssue({ code: "custom", path: ["paragraphs"], message: `Only ${words} words (minimum ${MIN_WORDS})` });
     s.expressions.forEach((e, i) => {
       if (!s.paragraphs.some((p) => exprRegex(e.text).test(p)))
-        ctx.addIssue({ code: "custom", path: ["expressions", i, "text"], message: `"${e.text}" no aparece en el texto` });
+        ctx.addIssue({ code: "custom", path: ["expressions", i, "text"], message: `"${e.text}" does not appear in the text` });
     });
   });
 
