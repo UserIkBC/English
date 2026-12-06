@@ -39,6 +39,11 @@ describe("termRegex", () => {
     expect(termRegex("write off").test("The loan was written off.")).toBe(true);
   });
 
+  it("lets an article in a collocation stand for any determiner", () => {
+    expect(termRegex("breach a contract").test("The supplier breached the contract.")).toBe(true);
+    expect(termRegex("honour a commitment").test("The bank honoured its commitment.")).toBe(true);
+  });
+
   it("treats someone/something as a slot for any word", () => {
     expect(termRegex("hold someone to account").test("Shareholders must hold the board to account.")).toBe(true);
   });

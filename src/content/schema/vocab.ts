@@ -23,8 +23,13 @@ const IRREGULAR: Record<string, string[]> = {
   wind: ["wound"], write: ["wrote", "written"],
 };
 
+/** Articles in a term (“breach a contract”) match any determiner (“breached the contract”, “its commitment”). */
+const ARTICLES = new Set(["a", "an", "the"]);
+const DETERMINER = "(?:a|an|the|this|that|these|those|its|their|his|her|our|my|your|any|every|each|no)\\b";
+
 function wordPattern(word: string): string {
   if (SLOTS.has(word.toLowerCase())) return "[\\w'’-]+";
+  if (ARTICLES.has(word.toLowerCase())) return DETERMINER;
   const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   const irregular = IRREGULAR[word.toLowerCase()];
   if (irregular) return `(?:${[regularPattern(word, esc), ...irregular.map((f) => `${f}\\b`)].join("|")})`;

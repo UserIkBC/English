@@ -1,1 +1,812 @@
-[]
+[
+  {
+    "id": "v-col-reach-an-agreement",
+    "term": "reach an agreement",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "llegar a un acuerdo",
+    "definition": "To agree on something after discussion.",
+    "examples": [
+      "The parties reached an agreement after ten hours.",
+      "We hope to reach an agreement by Friday."
+    ],
+    "notes": "Spanish speakers often say \"arrive to an agreement\": use \"reach\" or \"come to\".",
+    "misuse": {
+      "sentence": "I reached an agreement on the top shelf with a ladder.",
+      "why": "Reach an agreement means agree; to get something from a shelf you \"reach for\" it."
+    }
+  },
+  {
+    "id": "v-col-raise-an-objection",
+    "term": "raise an objection",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "formular una objeción / protestar",
+    "definition": "To say formally that you disagree with something.",
+    "examples": [
+      "Counsel raised an objection to the question.",
+      "Nobody raised an objection to the plan."
+    ],
+    "misuse": {
+      "sentence": "He raised an objection above his head to show the crowd.",
+      "why": "Raise an objection is something you say; to lift an object you \"hold it up\"."
+    }
+  },
+  {
+    "id": "v-col-meet-a-deadline",
+    "term": "meet a deadline",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "cumplir un plazo",
+    "definition": "To finish something by the time it must be done.",
+    "examples": [
+      "We worked all night to meet the deadline.",
+      "If you can't meet a deadline, tell the partner early."
+    ],
+    "notes": "Spanish speakers often say \"fulfil a deadline\": use \"meet\".",
+    "misuse": {
+      "sentence": "I'll meet a deadline with my friends for dinner at nine.",
+      "why": "A deadline is a time limit you meet by finishing work; you \"arrange to meet\" friends."
+    }
+  },
+  {
+    "id": "v-col-miss-a-deadline",
+    "term": "miss a deadline",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "incumplir un plazo / no llegar a tiempo",
+    "definition": "To fail to finish something by the required time.",
+    "examples": [
+      "The claim was struck out because they missed a deadline.",
+      "Never miss a deadline for filing."
+    ],
+    "misuse": {
+      "sentence": "I miss a deadline so much since I retired.",
+      "why": "In this collocation \"miss\" means fail to meet, not feel sad about."
+    }
+  },
+  {
+    "id": "v-col-bring-a-claim",
+    "term": "bring a claim",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "interponer una demanda / reclamación",
+    "definition": "To start legal proceedings against someone.",
+    "examples": [
+      "The buyer brought a claim for breach of warranty.",
+      "You must bring a claim within six years."
+    ],
+    "misuse": {
+      "sentence": "I will bring a claim of coffee for the meeting.",
+      "why": "Bring a claim means start legal action; for drinks, \"bring some coffee\"."
+    }
+  },
+  {
+    "id": "v-col-file-a-lawsuit",
+    "term": "file a lawsuit",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "presentar una demanda",
+    "definition": "To formally start a legal case in court (especially US English).",
+    "examples": [
+      "The investors filed a lawsuit against the bank.",
+      "She plans to file a lawsuit next week."
+    ],
+    "notes": "British English prefers \"bring a claim\" or \"issue proceedings\".",
+    "misuse": {
+      "sentence": "He filed a lawsuit in the cabinet with the other papers.",
+      "why": "File a lawsuit means start a case; storing papers is \"file away\"."
+    }
+  },
+  {
+    "id": "v-col-settle-a-dispute",
+    "term": "settle a dispute",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "resolver una controversia / transigir",
+    "definition": "To end a disagreement, often by agreement.",
+    "examples": [
+      "They settled the dispute out of court.",
+      "Mediation helped settle a dispute that had lasted years."
+    ],
+    "misuse": {
+      "sentence": "We settled a dispute in the new house last month.",
+      "why": "You \"settle in\" a house; settle a dispute means resolve it."
+    }
+  },
+  {
+    "id": "v-col-waive-a-right",
+    "term": "waive a right",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "renunciar a un derecho",
+    "definition": "To give up a legal right voluntarily.",
+    "examples": [
+      "The buyer waived its right to terminate.",
+      "You cannot waive a right that has not arisen yet."
+    ],
+    "misuse": {
+      "sentence": "She waived a right hand at her friends to say hello.",
+      "why": "Waive (give up) and wave (move your hand) sound alike but are different words."
+    }
+  },
+  {
+    "id": "v-col-exercise-a-right",
+    "term": "exercise a right",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "ejercer un derecho",
+    "definition": "To use a legal right that you have.",
+    "examples": [
+      "The investor exercised its right to buy the shares.",
+      "Tenants rarely exercise a right of this kind."
+    ],
+    "misuse": {
+      "sentence": "I exercise a right arm every morning at the gym.",
+      "why": "Exercise a right means use it, not physical training."
+    }
+  },
+  {
+    "id": "v-col-breach-a-contract",
+    "term": "breach a contract",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "incumplir un contrato",
+    "definition": "To fail to do what a contract requires.",
+    "examples": [
+      "The supplier breached the contract by delivering late.",
+      "Who breached the contract first?"
+    ],
+    "misuse": {
+      "sentence": "The client breached a contract into two pieces.",
+      "why": "Breach means fail to comply, not tear."
+    }
+  },
+  {
+    "id": "v-col-draft-a-contract",
+    "term": "draft a contract",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "redactar un contrato",
+    "definition": "To write the first or a working version of a contract.",
+    "examples": [
+      "The junior associate drafted the contract.",
+      "It took a week to draft a contract of this size."
+    ],
+    "misuse": {
+      "sentence": "I'll draft a contract beer with my friends.",
+      "why": "\"Draft beer\" is beer from a barrel; draft a contract means write it."
+    }
+  },
+  {
+    "id": "v-col-grant-a-licence",
+    "term": "grant a licence",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "conceder una licencia",
+    "definition": "To formally give permission, often for intellectual property or an activity.",
+    "examples": [
+      "The owner granted a licence to use the patent.",
+      "The council refused to grant a licence for the bar."
+    ],
+    "notes": "US spelling: \"license\".",
+    "misuse": {
+      "sentence": "He granted a licence for driving the car yesterday by passing his test.",
+      "why": "You \"get\" or \"obtain\" a driving licence; authorities grant one."
+    }
+  },
+  {
+    "id": "v-col-incur-costs",
+    "term": "incur costs",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "incurrir en costes",
+    "definition": "To become responsible for paying costs because of something you do.",
+    "examples": [
+      "The company incurred costs of €1 million on the bid.",
+      "You will incur costs if the case fails."
+    ],
+    "misuse": {
+      "sentence": "We incurred costs in the restaurant with friends.",
+      "why": "Incur is formal and used for liabilities and expenses arising from an action."
+    }
+  },
+  {
+    "id": "v-col-bear-the-cost",
+    "term": "bear the cost",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "correr con los gastos / asumir el coste",
+    "definition": "To pay for something, especially something difficult.",
+    "examples": [
+      "The seller will bear the cost of the survey.",
+      "Who bears the cost of delay?"
+    ],
+    "misuse": {
+      "sentence": "I can't bear the cost of my sister's singing.",
+      "why": "Bear the cost means pay it; for tolerating, use \"stand\" or \"bear\" alone."
+    }
+  },
+  {
+    "id": "v-col-lodge-a-complaint",
+    "term": "lodge a complaint",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "presentar una queja / reclamación",
+    "definition": "To make a formal complaint to an authority.",
+    "examples": [
+      "The customer lodged a complaint with the regulator.",
+      "She lodged a complaint against the police."
+    ],
+    "misuse": {
+      "sentence": "We lodged a complaint in a hotel near the beach.",
+      "why": "Lodge a complaint means submit it; to lodge in a hotel means stay there."
+    }
+  },
+  {
+    "id": "v-col-pose-a-risk",
+    "term": "pose a risk",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "suponer un riesgo",
+    "definition": "To create a possible danger or problem.",
+    "examples": [
+      "The new rules pose a risk to small firms.",
+      "Unclear wording poses a risk of litigation."
+    ],
+    "misuse": {
+      "sentence": "The model posed a risk for the camera.",
+      "why": "Pose a risk means create one; \"pose for\" a camera is a different use."
+    }
+  },
+  {
+    "id": "v-col-carry-weight",
+    "term": "carry weight",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "tener peso / influencia",
+    "definition": "To have influence or importance.",
+    "examples": [
+      "Her opinion carries great weight with the judges.",
+      "The argument didn't carry weight."
+    ],
+    "misuse": {
+      "sentence": "He carries weight at the gym every day.",
+      "why": "Carry weight is figurative here: being influential."
+    }
+  },
+  {
+    "id": "v-col-draw-a-distinction",
+    "term": "draw a distinction",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "establecer una distinción",
+    "definition": "To show or explain how two things are different.",
+    "examples": [
+      "The court drew a distinction between warranties and indemnities.",
+      "We need to draw a distinction here."
+    ],
+    "misuse": {
+      "sentence": "The artist drew a distinction on the wall.",
+      "why": "Draw a distinction is figurative; it has nothing to do with drawing pictures."
+    }
+  },
+  {
+    "id": "v-col-strike-a-balance",
+    "term": "strike a balance",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "encontrar un equilibrio",
+    "definition": "To find a fair compromise between two different things.",
+    "examples": [
+      "The law must strike a balance between privacy and security.",
+      "We tried to strike a balance on liability."
+    ],
+    "misuse": {
+      "sentence": "The boxer struck a balance in the ring.",
+      "why": "Strike a balance means find an equilibrium, not hit something."
+    }
+  },
+  {
+    "id": "v-col-take-legal-action",
+    "term": "take legal action",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "emprender acciones legales",
+    "definition": "To start a court case against someone.",
+    "examples": [
+      "The tenant threatened to take legal action.",
+      "We may take legal action if they don't pay."
+    ],
+    "misuse": {
+      "sentence": "I took legal action and went to a dance class.",
+      "why": "Take legal action means sue, not take part in an activity."
+    }
+  },
+  {
+    "id": "v-col-seek-legal-advice",
+    "term": "seek legal advice",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "buscar asesoramiento jurídico",
+    "definition": "To ask a lawyer for an opinion.",
+    "examples": [
+      "You should seek legal advice before signing.",
+      "Many people seek legal advice too late."
+    ],
+    "notes": "Past: \"sought\".",
+    "misuse": {
+      "sentence": "He seeks legal advice in the kitchen cupboards.",
+      "why": "Seek means look for; but legal advice is obtained from a lawyer, not found in a place."
+    }
+  },
+  {
+    "id": "v-col-give-evidence",
+    "term": "give evidence",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "declarar (como testigo)",
+    "definition": "To speak as a witness in court.",
+    "examples": [
+      "The director gave evidence for two days.",
+      "She agreed to give evidence against him."
+    ],
+    "misuse": {
+      "sentence": "The police gave evidence of the stolen car to its owner.",
+      "why": "Give evidence in court means testify; returning property is \"return\"."
+    }
+  },
+  {
+    "id": "v-col-hand-down-a-judgment",
+    "term": "hand down a judgment",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "dictar sentencia",
+    "definition": "For a court to announce its decision.",
+    "examples": [
+      "The court handed down a judgment in March.",
+      "The judge will hand down a judgment next week."
+    ],
+    "misuse": {
+      "sentence": "The family hands down a judgment of furniture to the children.",
+      "why": "Families \"hand down\" heirlooms; courts hand down judgments."
+    }
+  },
+  {
+    "id": "v-col-lift-a-ban",
+    "term": "lift a ban",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "levantar una prohibición",
+    "definition": "To end an official ban.",
+    "examples": [
+      "The government lifted the ban on exports.",
+      "The court lifted a ban on the protest."
+    ],
+    "misuse": {
+      "sentence": "He lifted a ban of boxes into the van.",
+      "why": "\"Lift a ban\" means end a prohibition; it is not about carrying things."
+    }
+  },
+  {
+    "id": "v-col-impose-a-fine",
+    "term": "impose a fine",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "imponer una multa",
+    "definition": "To make someone pay money as a punishment.",
+    "examples": [
+      "The regulator imposed a fine of €5 million.",
+      "Courts may impose a fine for contempt."
+    ],
+    "misuse": {
+      "sentence": "The chef imposed a fine sauce on the pasta.",
+      "why": "Impose a fine is a penalty; a good sauce is \"fine\" in a different sense."
+    }
+  },
+  {
+    "id": "v-col-launch-an-investigation",
+    "term": "launch an investigation",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "abrir una investigación",
+    "definition": "To start an official investigation.",
+    "examples": [
+      "The police launched an investigation into the fraud.",
+      "The regulator will launch an investigation tomorrow."
+    ],
+    "misuse": {
+      "sentence": "NASA launched an investigation into space on a rocket.",
+      "why": "You launch a rocket; launch an investigation means start one."
+    }
+  },
+  {
+    "id": "v-col-conduct-a-review",
+    "term": "conduct a review",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "llevar a cabo una revisión",
+    "definition": "To carry out an examination of something.",
+    "examples": [
+      "The board conducted a review of its procedures.",
+      "We will conduct a review of all contracts."
+    ],
+    "misuse": {
+      "sentence": "The orchestra conducted a review of Mozart.",
+      "why": "Conduct a review means carry it out; conductors conduct music."
+    }
+  },
+  {
+    "id": "v-col-make-a-submission",
+    "term": "make a submission",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "formular alegaciones / presentar un escrito",
+    "definition": "To present an argument or document formally to a court or authority.",
+    "examples": [
+      "Counsel made a submission that the claim was time-barred.",
+      "Each party made a submission in writing."
+    ],
+    "misuse": {
+      "sentence": "The wrestler made a submission and lost the fight.",
+      "why": "In litigation a submission is an argument; in wrestling it means giving up."
+    }
+  },
+  {
+    "id": "v-col-put-forward-a-proposal",
+    "term": "put forward a proposal",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "presentar una propuesta",
+    "definition": "To suggest a plan for people to consider.",
+    "examples": [
+      "The buyer put forward a proposal to split the costs.",
+      "She put forward a proposal at the meeting."
+    ],
+    "misuse": {
+      "sentence": "Please put forward a proposal of the clock by one hour.",
+      "why": "Clocks are \"put forward\"; a proposal is \"put forward\" to people."
+    }
+  },
+  {
+    "id": "v-col-voice-concerns",
+    "term": "voice concerns",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "expresar preocupaciones",
+    "definition": "To say publicly that you are worried about something.",
+    "examples": [
+      "Investors voiced concerns about the CEO's pay.",
+      "Several directors voiced concerns about the deal."
+    ],
+    "misuse": {
+      "sentence": "The singer voiced concerns in a beautiful song.",
+      "why": "Voice concerns means express worries."
+    }
+  },
+  {
+    "id": "v-col-address-an-issue",
+    "term": "address an issue",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "abordar un problema",
+    "definition": "To start trying to deal with a problem.",
+    "examples": [
+      "The new policy addresses the issue of late payment.",
+      "We must address an issue that has been ignored for years."
+    ],
+    "misuse": {
+      "sentence": "I addressed an issue of the magazine to my friend.",
+      "why": "You \"send\" a magazine; address an issue means deal with it."
+    }
+  },
+  {
+    "id": "v-col-gain-access",
+    "term": "gain access",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "obtener acceso",
+    "definition": "To manage to enter a place or obtain information.",
+    "examples": [
+      "The hackers gained access to client files.",
+      "Lawyers gained access to the documents."
+    ],
+    "misuse": {
+      "sentence": "I gained access weight during the holidays.",
+      "why": "You \"gain weight\"; gain access means get into something."
+    }
+  },
+  {
+    "id": "v-col-run-a-risk",
+    "term": "run a risk",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "correr un riesgo",
+    "definition": "To be in a situation where something bad could happen.",
+    "examples": [
+      "If you don't reply, you run a risk of default judgment.",
+      "We can't run the risk of a leak."
+    ],
+    "misuse": {
+      "sentence": "I run a risk in the park every morning.",
+      "why": "Run a risk is not about running exercise."
+    }
+  },
+  {
+    "id": "v-col-pay-attention",
+    "term": "pay attention",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "prestar atención",
+    "definition": "To watch, listen or think carefully.",
+    "examples": [
+      "Pay attention to the definitions.",
+      "The jury paid attention to every word."
+    ],
+    "notes": "Not \"put attention\" or \"lend attention\".",
+    "misuse": {
+      "sentence": "I paid attention of fifty euros at the shop.",
+      "why": "Pay attention means concentrate; it is not a payment of money."
+    }
+  },
+  {
+    "id": "v-col-make-an-effort",
+    "term": "make an effort",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "hacer un esfuerzo",
+    "definition": "To try hard to do something.",
+    "examples": [
+      "She made an effort to learn the clients' names.",
+      "Please make an effort to arrive on time."
+    ],
+    "notes": "Not \"do an effort\".",
+    "misuse": {
+      "sentence": "I make an effort of coffee for everyone every morning.",
+      "why": "You \"make coffee\"; make an effort means try hard."
+    }
+  },
+  {
+    "id": "v-col-take-a-decision",
+    "term": "take a decision",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "tomar una decisión",
+    "definition": "To decide something (British English; \"make a decision\" is also common).",
+    "examples": [
+      "The board took a decision to sell.",
+      "We need to take a decision today."
+    ],
+    "notes": "\"Make a decision\" is equally correct.",
+    "misuse": {
+      "sentence": "We took a decision of the menu.",
+      "why": "You \"choose\" from a menu; take a decision about a matter."
+    }
+  },
+  {
+    "id": "v-col-fulfil-an-obligation",
+    "term": "fulfil an obligation",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "cumplir una obligación",
+    "definition": "To do what you are legally or morally required to do.",
+    "examples": [
+      "The supplier failed to fulfil an obligation under the contract.",
+      "Both parties fulfilled their obligations."
+    ],
+    "notes": "US spelling: \"fulfill\".",
+    "misuse": {
+      "sentence": "I fulfil an obligation glass with water.",
+      "why": "You \"fill\" a glass; fulfil means satisfy a duty."
+    }
+  },
+  {
+    "id": "v-col-honour-a-commitment",
+    "term": "honour a commitment",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "cumplir un compromiso",
+    "definition": "To do what you promised to do.",
+    "examples": [
+      "The bank honoured its commitment to lend.",
+      "We always honour a commitment once it is made."
+    ],
+    "notes": "US spelling: \"honor\".",
+    "misuse": {
+      "sentence": "They honour a commitment party every year.",
+      "why": "A party is \"held\" or \"celebrated\"; honour a commitment means keep it."
+    }
+  },
+  {
+    "id": "v-col-serve-a-notice",
+    "term": "serve a notice",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "notificar un aviso / requerimiento formal",
+    "definition": "To formally deliver an official notice to someone.",
+    "examples": [
+      "The landlord served a notice to quit.",
+      "You must serve a notice in writing."
+    ],
+    "misuse": {
+      "sentence": "The waiter served a notice of soup to our table.",
+      "why": "A waiter serves food; serve a notice is formal delivery of a document."
+    }
+  },
+  {
+    "id": "v-col-call-a-meeting",
+    "term": "call a meeting",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "convocar una reunión",
+    "definition": "To arrange for a meeting to take place.",
+    "examples": [
+      "The directors called a meeting for Monday.",
+      "Shareholders can call a meeting if the board refuses."
+    ],
+    "misuse": {
+      "sentence": "I called a meeting on the phone to say I'm late.",
+      "why": "Call a meeting means convene it, not telephone it."
+    }
+  },
+  {
+    "id": "v-col-chair-a-meeting",
+    "term": "chair a meeting",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "presidir una reunión",
+    "definition": "To be in charge of a meeting.",
+    "examples": [
+      "The CEO chaired the meeting.",
+      "Who will chair a meeting of this size?"
+    ],
+    "misuse": {
+      "sentence": "I chaired a meeting by bringing extra chairs.",
+      "why": "Chair a meeting means lead it, not provide furniture."
+    }
+  },
+  {
+    "id": "v-col-table-a-motion",
+    "term": "table a motion",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "presentar una moción",
+    "definition": "In British English, to formally present a proposal for discussion.",
+    "examples": [
+      "The opposition tabled a motion of no confidence.",
+      "Shareholders tabled a motion to remove the chairman."
+    ],
+    "misuse": {
+      "sentence": "The waiter tabled a motion with the salt.",
+      "why": "Table a motion is formal procedure; in US English \"table\" means postpone."
+    }
+  },
+  {
+    "id": "v-col-pass-a-resolution",
+    "term": "pass a resolution",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "aprobar un acuerdo / resolución",
+    "definition": "To approve a formal decision by voting.",
+    "examples": [
+      "The shareholders passed a resolution to change the name.",
+      "The board passed a resolution unanimously."
+    ],
+    "misuse": {
+      "sentence": "Please pass a resolution of bread to the left.",
+      "why": "You \"pass the bread\"; pass a resolution means approve it."
+    }
+  },
+  {
+    "id": "v-col-cast-doubt-on",
+    "term": "cast doubt on",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "poner en duda",
+    "definition": "To make people less certain about something.",
+    "examples": [
+      "The new evidence casts doubt on his story.",
+      "The report cast doubt on the valuation."
+    ],
+    "misuse": {
+      "sentence": "The fisherman cast doubt on the river.",
+      "why": "Fishermen cast a line; cast doubt is figurative."
+    }
+  },
+  {
+    "id": "v-col-come-into-force",
+    "term": "come into force",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "entrar en vigor",
+    "definition": "For a law or rule to start applying.",
+    "examples": [
+      "The new law comes into force in January.",
+      "The agreement came into force on signature."
+    ],
+    "misuse": {
+      "sentence": "The police come into force into the building.",
+      "why": "Police \"force their way in\"; laws come into force."
+    }
+  },
+  {
+    "id": "v-col-fall-due",
+    "term": "fall due",
+    "category": "collocation",
+    "level": "C2",
+    "translation": "vencer (un pago)",
+    "definition": "For a payment to become payable on a certain date.",
+    "examples": [
+      "The rent falls due on the first of each month.",
+      "The loan fell due in 2025."
+    ],
+    "misuse": {
+      "sentence": "The apple will fall due on the ground soon.",
+      "why": "Fall due is about payments becoming payable."
+    }
+  },
+  {
+    "id": "v-col-give-rise-to",
+    "term": "give rise to",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "dar lugar a",
+    "definition": "To cause something to happen, especially something unpleasant.",
+    "examples": [
+      "The breach gave rise to a claim for damages.",
+      "Ambiguous wording gives rise to disputes."
+    ],
+    "misuse": {
+      "sentence": "The sun gives rise to the morning.",
+      "why": "The sun \"rises\"; give rise to means cause."
+    }
+  },
+  {
+    "id": "v-col-take-effect",
+    "term": "take effect",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "surtir efecto / entrar en vigor",
+    "definition": "To start to have results, or to start applying officially.",
+    "examples": [
+      "The resignation takes effect on Friday.",
+      "The medicine took effect after an hour."
+    ],
+    "misuse": {
+      "sentence": "Please take effect of the rules before you start.",
+      "why": "For \"tener en cuenta\" use \"take note of\" or \"take into account\"."
+    }
+  },
+  {
+    "id": "v-col-bear-in-mind",
+    "term": "bear in mind",
+    "category": "collocation",
+    "level": "B2",
+    "translation": "tener en cuenta",
+    "definition": "To remember and consider something.",
+    "examples": [
+      "Bear in mind that the deadline is strict.",
+      "We bore in mind the client's budget."
+    ],
+    "misuse": {
+      "sentence": "I bear in mind a heavy bag on my head.",
+      "why": "Bear in mind is figurative: remember."
+    }
+  },
+  {
+    "id": "v-col-shed-light-on",
+    "term": "shed light on",
+    "category": "collocation",
+    "level": "C1",
+    "translation": "arrojar luz sobre",
+    "definition": "To help explain something.",
+    "examples": [
+      "The emails shed light on the directors' motives.",
+      "The report sheds light on the problem."
+    ],
+    "misuse": {
+      "sentence": "The witness shed light on the dark room by opening the curtains.",
+      "why": "Shed light on means make a matter clearer; to brighten a room you \"let light in\"."
+    }
+  }
+]
