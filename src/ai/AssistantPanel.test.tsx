@@ -244,6 +244,43 @@ describe("AssistantPanel", () => {
     await waitFor(() => expect(within(list).getAllByRole("button").map((b) => b.textContent)).toEqual(["Second question", "First question"]));
   });
 
+  it("the open chat can be deleted after confirming: it leaves the list and the account, and a new chat starts", async () => {
+    mockFetch([() => sse(textReply("Primera respuesta.")), () => sse(textReply("Otra respuesta."))]);
+    const user = userEvent.setup();
+    setup();
+    await openAndSend(user, "First question");
+    await screen.findByText("Primera respuesta.");
+    const list = screen.getByRole("navigation", { name: "Conversations" });
+    await within(list).findByRole("button", { name: "First question" });
+    await user.click(screen.getByRole("button", { name: "Delete chat" }));
+    expect(screen.getByText("Delete this chat?")).toBeInTheDocument();
+    await user.click(screen.getByRole("button", { name: "Delete" }));
+    await waitFor(() => expect(within(list).queryByRole("button", { name: "First question" })).toBeNull());
+    expect(screen.queryByText("Primera respuesta.")).toBeNull();
+    expect(await getChats()).toEqual([]);
+    // The deleted chat is not saved again by the next message: a new chat is.
+    await user.type(screen.getByLabelText("Message"), "Second question");
+    await user.click(screen.getByRole("button", { name: "Send" }));
+    await screen.findByText("Otra respuesta.");
+    await waitFor(async () => expect((await getChats()).map((c) => c.title)).toEqual(["Second question"]));
+  });
+
+  it("Cancel keeps the chat, and Delete chat only shows for a saved chat", async () => {
+    mockFetch([() => sse(textReply("Primera respuesta."))]);
+    const user = userEvent.setup();
+    setup();
+    await user.click(screen.getByRole("button", { name: "Open assistant" }));
+    expect(screen.queryByRole("button", { name: "Delete chat" })).toBeNull();
+    await user.click(screen.getByRole("button", { name: "Close" }));
+    await openAndSend(user, "First question");
+    await screen.findByText("Primera respuesta.");
+    await user.click(await screen.findByRole("button", { name: "Delete chat" }));
+    await user.click(screen.getByRole("button", { name: "Cancel" }));
+    expect(screen.queryByText("Delete this chat?")).toBeNull();
+    expect(screen.getByText("Primera respuesta.")).toBeInTheDocument();
+    expect((await getChats()).map((c) => c.title)).toEqual(["First question"]);
+  });
+
   it("closing and reopening the panel keeps the conversation and does not send it again", async () => {
     const chat = mockFetch([() => sse(textReply("Porque…")), () => sse(textReply("Segunda."))]);
     const user = userEvent.setup();

@@ -6,7 +6,7 @@ import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { newUid } from "@/progress/db";
 import { useAiScreenReader, type ScreenNow } from "./AiScreenContext";
-import { AI_CHATS_CHANGED, getChats, saveChat, type AiChat } from "./chats";
+import { AI_CHATS_CHANGED, deleteChat, getChats, saveChat, type AiChat } from "./chats";
 import { handleToolCall, type PendingAction } from "./clientTools";
 import { ConfirmCard } from "./ConfirmCard";
 import { Markdown } from "./Markdown";
@@ -87,9 +87,27 @@ function ToolView({ part, pending, onDone }: { part: ToolPart; pending?: Pending
   }
 }
 
-function ChatView({ given, initial, autoSend, state }: { given?: string; initial: UIMessage[]; autoSend?: string; state: AiState }) {
+function ChatView({
+  given,
+  initial,
+  autoSend,
+  state,
+  onId,
+}: {
+  given?: string;
+  initial: UIMessage[];
+  autoSend?: string;
+  state: AiState;
+  /** Tells the panel which chat this is, so it can delete it. */
+  onId?: (id: string) => void;
+}) {
   // A new chat gets its id here, in the browser (the panel only renders this once opened).
   const [chatId] = useState(() => given ?? newUid());
+  useEffect(() => {
+    onId?.(chatId);
+    // Only once per view: the id never changes.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [chatId]);
   const router = useRouter();
   const readScreen = useAiScreenReader();
   const [input, setInput] = useState("");
@@ -256,7 +274,16 @@ export function AssistantPanel() {
   const [chats, setChats] = useState<AiChat[]>([]);
   /** The open chat; a new one has no id until its view creates it. `n` makes each New chat a fresh view. */
   const [current, setCurrent] = useState<{ id?: string; n: number; messages: UIMessage[]; autoSend?: string }>({ n: 0, messages: [] });
-  const fresh = (autoSend?: string) => setCurrent((c) => ({ n: c.n + 1, messages: [], autoSend }));
+  const fresh = (autoSend?: string) => {
+    setConfirming(false);
+    setCurrent((c) => ({ n: c.n + 1, messages: [], autoSend }));
+  };
+  const [confirming, setConfirming] = useState(false);
+  const saved = current.id !== undefined && chats.some((c) => c.id === current.id);
+  const remove = async () => {
+    if (current.id) await deleteChat(current.id).catch(() => {});
+    fresh();
+  };
 
   useEffect(() => {
     let alive = true;
@@ -302,10 +329,26 @@ export function AssistantPanel() {
             <button type="button" className={styles.link} onClick={() => fresh()}>
               New chat
             </button>
+            {saved && !confirming && (
+              <button type="button" className={styles.linkMuted} onClick={() => setConfirming(true)}>
+                Delete chat
+              </button>
+            )}
             <button type="button" className={styles.close} aria-label="Close" onClick={() => setOpen(false)}>
               ×
             </button>
           </header>
+          {saved && confirming && (
+            <div className={styles.confirmBar}>
+              <span>Delete this chat?</span>
+              <button type="button" className={styles.danger} onClick={() => void remove()}>
+                Delete
+              </button>
+              <button type="button" className={styles.link} onClick={() => setConfirming(false)}>
+                Cancel
+              </button>
+            </div>
+          )}
           <nav className={styles.chats} aria-label="Conversations">
             {chats.map((c) => (
               <button
@@ -313,13 +356,23 @@ export function AssistantPanel() {
                 type="button"
                 className={c.id === current.id ? styles.chatOn : styles.chat}
                 aria-current={c.id === current.id ? "true" : undefined}
-                onClick={() => setCurrent((x) => ({ id: c.id, n: x.n + 1, messages: c.messages as UIMessage[] }))}
+                onClick={() => {
+                  setConfirming(false);
+                  setCurrent((x) => ({ id: c.id, n: x.n + 1, messages: c.messages as UIMessage[] }));
+                }}
               >
                 {c.title}
               </button>
             ))}
           </nav>
-          <ChatView key={current.n} given={current.id} initial={current.messages} autoSend={current.autoSend} state={ai.state} />
+          <ChatView
+            key={current.n}
+            given={current.id}
+            initial={current.messages}
+            autoSend={current.autoSend}
+            state={ai.state}
+            onId={(id) => setCurrent((c) => (c.id === id ? c : { ...c, id }))}
+          />
         </aside>
       )}
     </>

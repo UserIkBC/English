@@ -323,3 +323,30 @@
   border-radius: 4px;
   background: var(--surface-2);
 }
+
+/* Deleting a chat */
+.linkMuted {
+  composes: link;
+  color: var(--text-3);
+  font-size: 14px;
+}
+.linkMuted:hover {
+  color: var(--accent-2);
+}
+.confirmBar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-1) var(--space-4);
+  border-bottom: 0.5px solid var(--hair);
+  background: var(--accent-2-soft);
+  font-size: 14px;
+}
+.confirmBar span {
+  flex: 1;
+}
+.danger {
+  composes: link;
+  color: var(--accent-2);
+  font-weight: 600;
+}
