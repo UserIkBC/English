@@ -21,6 +21,12 @@ describe("filterExamples", () => {
 });
 
 describe("makeExamples", () => {
+  it("makeExamples asks Gemini for low thinking so it answers fast", async () => {
+    const m = textModel([json(["I put off the call.", "He put off his exam.", "We put off the trip."])]);
+    await makeExamples({ model: m.model, ...base });
+    expect(m.reasoning).toEqual(["low"]);
+  });
+
   it("returns the sentences that contain the term", async () => {
     const { model } = textModel([json(["I put off the call.", "He put off his exam.", "No term here."])]);
     expect(await makeExamples({ model, ...base })).toEqual(["I put off the call.", "He put off his exam."]);

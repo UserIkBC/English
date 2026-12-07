@@ -8,15 +8,17 @@ const usage = {
 /** A mock model that answers each call with the next text (the last one repeats) and records every prompt. */
 export function textModel(texts: string[]) {
   const prompts: unknown[] = [];
+  const reasoning: unknown[] = [];
   let i = 0;
   const model = new MockLanguageModelV4({
     doGenerate: async (options) => {
       prompts.push(options.prompt);
+      reasoning.push(options.reasoning);
       const text = texts[Math.min(i++, texts.length - 1)];
       return { content: [{ type: "text", text }], finishReason: { unified: "stop", raw: undefined }, usage, warnings: [] };
     },
   });
-  return { model, prompts, calls: () => i };
+  return { model, prompts, reasoning, calls: () => i };
 }
 
 /** All the text the model was given in one call, for assertions. */

@@ -25,10 +25,11 @@ export async function POST(req: Request) {
       stream: toUIMessageStream({
         stream,
         tools: AI_TOOLS,
-        onError: (e) => (isQuotaError(e) ? "Daily AI limit reached — try again tomorrow." : "Couldn't get an answer, try again."),
+        onError: (e) => (console.error("ai/chat stream:", e instanceof Error ? e.message : e), isQuotaError(e) ? "Daily AI limit reached — try again tomorrow." : "Couldn't get an answer, try again."),
       }),
     });
   } catch (e) {
+    console.error("ai/chat:", e instanceof Error ? e.message : e);
     return aiError(isQuotaError(e) ? "google-limit" : "failed");
   }
 }

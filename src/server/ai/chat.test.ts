@@ -81,6 +81,32 @@ describe("runChat", () => {
     expect(await result.toolResults).toEqual([]);
     expect(JSON.stringify(tools)).toContain("addToDeck");
   });
+
+  it("runChat asks Gemini for low thinking so the first words arrive fast", async () => {
+    let reasoning: unknown;
+    const model = new MockLanguageModelV4({
+      doStream: async (options) => {
+        reasoning = options.reasoning;
+        return { stream: simulateReadableStream({ chunks: [{ type: "finish", finishReason: { unified: "stop", raw: undefined }, usage }] }) };
+      },
+    });
+    await (await runChat({ model, messages: [user("hola")] })).consumeStream();
+    expect(reasoning).toBe("low");
+  });
+
+  it("a model that never answers ends in an error instead of hanging past the function limit", async () => {
+    const model = new MockLanguageModelV4({
+      doStream: async ({ abortSignal }) => ({
+        stream: new ReadableStream({
+          start(c) {
+            abortSignal?.addEventListener("abort", () => c.error(abortSignal.reason));
+          },
+        }),
+      }),
+    });
+    const result = await runChat({ model, messages: [user("hola")], firstChunkMs: 50 });
+    await expect(primeStream(result.stream)).rejects.toBeTruthy();
+  });
 });
 
 describe("primeStream", () => {

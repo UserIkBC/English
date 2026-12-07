@@ -21,6 +21,12 @@ const valid = JSON.stringify({
 const text = "It depends of many things. ".repeat(3);
 
 describe("gradeWriting", () => {
+  it("gradeWriting asks Gemini for medium thinking, not the slow default", async () => {
+    const m = textModel([valid]);
+    await gradeWriting({ model: m.model, prompt: essay, text });
+    expect(m.reasoning).toEqual(["medium"]);
+  });
+
   it("returns cleaned feedback with the cefr from the scale", async () => {
     const { model } = textModel([valid]);
     const fb = await gradeWriting({ model, prompt: essay, text });

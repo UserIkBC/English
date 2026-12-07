@@ -35,6 +35,7 @@ export async function POST(req: Request) {
     if (!sentences.length) return aiError("failed");
     return Response.json({ sentences });
   } catch (e) {
+    console.error("ai/examples:", e instanceof Error ? e.message : e);
     return aiError(isQuotaError(e) ? "google-limit" : "failed");
   }
 }

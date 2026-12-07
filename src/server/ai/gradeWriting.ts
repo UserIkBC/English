@@ -43,6 +43,7 @@ export async function gradeWriting(args: {
     const { output } = await generateText({
       model,
       maxRetries: 0,
+      reasoning: "medium",
       system: gradingSystem(prompt, countWords(text)),
       prompt: `TASK\n${taskText(prompt)}\n\nCANDIDATE'S TEXT\n${text}`,
       output: Output.object({ schema: writingFeedbackSchema }),

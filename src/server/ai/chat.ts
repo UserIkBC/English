@@ -6,6 +6,8 @@ import { buildSystemPrompt, MAX_SCREEN_CHARS } from "./systemPrompt";
 
 export const MAX_CHAT_TEXT = 2000;
 export const MAX_HISTORY = 20;
+/** How long to wait for the first words before giving up (the function stops at 60 s). */
+export const CHAT_FIRST_CHUNK_MS = 40_000;
 
 const part = z.looseObject({ type: z.string() });
 const message = z.looseObject({ id: z.string().max(100), role: z.enum(["user", "assistant"]), parts: z.array(part).max(50) });
@@ -30,10 +32,13 @@ export const chatRequestSchema = z
   .transform((b) => ({ ...b, messages: historyWindow(b.messages) as unknown as UIMessage[] }));
 
 /** Streams the assistant's answer. Tools have no execute: tool calls go to the app. */
-export async function runChat(args: { model: LanguageModel; messages: UIMessage[]; screen?: string }) {
+export async function runChat(args: { model: LanguageModel; messages: UIMessage[]; screen?: string; firstChunkMs?: number }) {
   return streamText({
     model: args.model,
     maxRetries: 0,
+    // Gemini's default is deep thinking, which can take over a minute before the first word.
+    reasoning: "low",
+    timeout: { firstChunkMs: args.firstChunkMs ?? CHAT_FIRST_CHUNK_MS },
     system: buildSystemPrompt(args.screen),
     messages: await convertToModelMessages(args.messages),
     tools: AI_TOOLS,
@@ -41,7 +46,7 @@ export async function runChat(args: { model: LanguageModel; messages: UIMessage[
 }
 
 /**
- * Reads the stream until the first real content. An error before that is thrown
+ * Reads the stream until the first real content. An error (or a timeout abort) before that is thrown
  * (so the fallback model can answer); otherwise the whole stream is returned intact.
  */
 export async function primeStream<T extends { type: string }>(stream: ReadableStream<T>): Promise<ReadableStream<T>> {
@@ -53,6 +58,10 @@ export async function primeStream<T extends { type: string }>(stream: ReadableSt
     if (value.type === "error") {
       void reader.cancel().catch(() => {});
       throw (value as unknown as { error: unknown }).error;
+    }
+    if (value.type === "abort") {
+      void reader.cancel().catch(() => {});
+      throw new Error("The model did not answer in time");
     }
     buffered.push(value);
     if (!["start", "start-step"].includes(value.type)) break;

@@ -54,7 +54,7 @@ export async function makeExamples(args: {
     .filter(Boolean)
     .join("\n");
   const run = async () => {
-    const { output } = await generateText({ model, maxRetries: 0, system: examplesSystem(legal), prompt, output: Output.object({ schema: examplesSchema }) });
+    const { output } = await generateText({ model, maxRetries: 0, reasoning: "low", system: examplesSystem(legal), prompt, output: Output.object({ schema: examplesSchema }) });
     return filterExamples(term, output.sentences);
   };
   const first = await run();

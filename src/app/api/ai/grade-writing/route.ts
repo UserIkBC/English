@@ -25,6 +25,7 @@ export async function POST(req: Request) {
     );
     return Response.json(feedback);
   } catch (e) {
+    console.error("ai/grade-writing:", e instanceof Error ? e.message : e);
     return aiError(isQuotaError(e) ? "google-limit" : "failed");
   }
 }
