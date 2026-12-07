@@ -3,7 +3,7 @@ import { z } from "zod";
 import { getVocabEntry } from "@/content/vocabData";
 import { makeExamples } from "@/server/ai/examples";
 import { aiGuard, allowExtraCall } from "@/server/ai/guard";
-import { aiError, isQuotaError, withFallback } from "@/server/ai/model";
+import { aiError, failureKind, withFallback } from "@/server/ai/model";
 
 const body = z.object({ itemId: z.string().min(1).max(120) });
 
@@ -36,6 +36,6 @@ export async function POST(req: Request) {
     return Response.json({ sentences });
   } catch (e) {
     console.error("ai/examples:", e instanceof Error ? e.message : e);
-    return aiError(isQuotaError(e) ? "google-limit" : "failed");
+    return aiError(failureKind(e));
   }
 }

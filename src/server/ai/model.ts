@@ -12,7 +12,27 @@ export function isQuotaError(e: unknown, depth = 0): boolean {
   return isQuotaError(o.lastError, depth + 1) || isQuotaError(o.cause, depth + 1);
 }
 
-/** Runs with the main model; on a quota error, once more with the fallback model if another call is allowed. */
+/** Thrown when the model gives no answer in time (it may not even have accepted the request). */
+export class NoAnswerInTime extends Error {
+  constructor() {
+    super("The model did not answer in time");
+    this.name = "NoAnswerInTime";
+  }
+}
+
+type Named = Obj & { name?: unknown };
+
+/** True when Google is overloaded ("high demand", 503) or did not answer in time. */
+export function isBusyError(e: unknown, depth = 0): boolean {
+  if (!e || typeof e !== "object" || depth > 4) return false;
+  const o = e as Named;
+  if (o.statusCode === 503) return true;
+  if (o.name === "NoAnswerInTime" || o.name === "TimeoutError") return true;
+  if (typeof o.message === "string" && /high demand|overloaded|UNAVAILABLE/i.test(o.message)) return true;
+  return isBusyError(o.lastError, depth + 1) || isBusyError(o.cause, depth + 1);
+}
+
+/** Runs with the main model; when Google is out of quota or busy, once more with the fallback model if another call is allowed. */
 export async function withFallback<T>(
   run: (modelId: string) => Promise<T>,
   onExtraCall: () => Promise<boolean>,
@@ -21,7 +41,7 @@ export async function withFallback<T>(
   try {
     return await run(cfg.model);
   } catch (e) {
-    if (!isQuotaError(e) || cfg.fallbackModel === cfg.model || !(await onExtraCall())) throw e;
+    if (!(isQuotaError(e) || isBusyError(e)) || cfg.fallbackModel === cfg.model || !(await onExtraCall())) throw e;
     return run(cfg.fallbackModel);
   }
 }
@@ -31,10 +51,14 @@ const ERRORS = {
   config: [503, "AI not configured."],
   limit: [429, "Daily AI limit reached — try again tomorrow."],
   "google-limit": [429, "Daily AI limit reached — try again tomorrow."],
+  busy: [503, "Gemini is busy right now — try again in a minute."],
   failed: [502, "Couldn't get feedback, try again."],
 } as const;
 
 export type AiErrorKind = keyof typeof ERRORS;
+
+/** The message for a failed call to Google. */
+export const failureKind = (e: unknown): AiErrorKind => (isQuotaError(e) ? "google-limit" : isBusyError(e) ? "busy" : "failed");
 
 export function aiError(kind: AiErrorKind): Response {
   const [status, error] = ERRORS[kind];

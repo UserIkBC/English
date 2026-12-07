@@ -3,7 +3,7 @@ import { z } from "zod";
 import { getWritingPrompt } from "@/content/load";
 import { gradeWriting } from "@/server/ai/gradeWriting";
 import { aiGuard, allowExtraCall } from "@/server/ai/guard";
-import { aiError, isQuotaError, withFallback } from "@/server/ai/model";
+import { aiError, failureKind, withFallback } from "@/server/ai/model";
 
 const body = z.object({ promptId: z.string().min(1).max(80), text: z.string().trim().min(1).max(4000) });
 
@@ -26,6 +26,6 @@ export async function POST(req: Request) {
     return Response.json(feedback);
   } catch (e) {
     console.error("ai/grade-writing:", e instanceof Error ? e.message : e);
-    return aiError(isQuotaError(e) ? "google-limit" : "failed");
+    return aiError(failureKind(e));
   }
 }

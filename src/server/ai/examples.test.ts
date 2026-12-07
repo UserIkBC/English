@@ -1,6 +1,8 @@
 import { describe, expect, it } from "vitest";
 import { promptText, textModel } from "@/test/mockModel";
+import { MockLanguageModelV4 } from "ai/test";
 import { filterExamples, makeExamples } from "./examples";
+import { isBusyError } from "./model";
 
 const json = (sentences: string[]) => JSON.stringify({ sentences });
 const base = { term: "put off", translation: "aplazar", definition: "To delay something.", existing: ["They put the signing off until May."], legal: false };
@@ -21,6 +23,14 @@ describe("filterExamples", () => {
 });
 
 describe("makeExamples", () => {
+  it("a model that never answers ends in a busy (timeout) error", async () => {
+    const model = new MockLanguageModelV4({
+      doGenerate: ({ abortSignal }) => new Promise((_, reject) => abortSignal?.addEventListener("abort", () => reject(abortSignal.reason))),
+    });
+    const err = await makeExamples({ model, ...base, timeoutMs: 50 }).catch((e) => e);
+    expect(isBusyError(err)).toBe(true);
+  });
+
   it("makeExamples asks Gemini for low thinking so it answers fast", async () => {
     const m = textModel([json(["I put off the call.", "He put off his exam.", "We put off the trip."])]);
     await makeExamples({ model: m.model, ...base });

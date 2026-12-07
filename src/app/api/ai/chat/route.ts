@@ -1,11 +1,12 @@
 import { google } from "@ai-sdk/google";
 import { createUIMessageStreamResponse, toUIMessageStream } from "ai";
 import { AI_TOOLS } from "@/ai/tools";
-import { chatRequestSchema, primeStream, runChat } from "@/server/ai/chat";
+import { chatRequestSchema, firstWords, runChat } from "@/server/ai/chat";
 import { aiGuard, allowExtraCall } from "@/server/ai/guard";
-import { aiError, isQuotaError, withFallback } from "@/server/ai/model";
+import { aiError, failureKind, isQuotaError, withFallback } from "@/server/ai/model";
 
-export const maxDuration = 60;
+// Up to 25 s for each model's first words, then the answer itself.
+export const maxDuration = 120;
 
 /** The assistant. Each request (and a fallback call) counts towards the daily AI limit. */
 export async function POST(req: Request) {
@@ -18,7 +19,7 @@ export async function POST(req: Request) {
 
   try {
     const stream = await withFallback(
-      async (modelId) => primeStream((await runChat({ model: google(modelId), messages, screen })).stream),
+      (modelId) => firstWords(async (abortSignal) => (await runChat({ model: google(modelId), messages, screen, abortSignal })).stream),
       () => allowExtraCall(guard.userId),
     );
     return createUIMessageStreamResponse({
@@ -30,6 +31,6 @@ export async function POST(req: Request) {
     });
   } catch (e) {
     console.error("ai/chat:", e instanceof Error ? e.message : e);
-    return aiError(isQuotaError(e) ? "google-limit" : "failed");
+    return aiError(failureKind(e));
   }
 }

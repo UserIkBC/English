@@ -37,13 +37,16 @@ export async function gradeWriting(args: {
   prompt: WritingPrompt;
   text: string;
   onRetry?: () => Promise<boolean>;
+  /** Per call to Google; a call that takes longer counts as Google being busy. */
+  timeoutMs?: number;
 }): Promise<WritingFeedback> {
-  const { model, prompt, text, onRetry = async () => true } = args;
+  const { model, prompt, text, onRetry = async () => true, timeoutMs = 90_000 } = args;
   const run = async () => {
     const { output } = await generateText({
       model,
       maxRetries: 0,
       reasoning: "medium",
+      abortSignal: AbortSignal.timeout(timeoutMs),
       system: gradingSystem(prompt, countWords(text)),
       prompt: `TASK\n${taskText(prompt)}\n\nCANDIDATE'S TEXT\n${text}`,
       output: Output.object({ schema: writingFeedbackSchema }),

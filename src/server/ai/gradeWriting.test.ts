@@ -4,6 +4,7 @@ import { describe, expect, it } from "vitest";
 import { promptText, textModel } from "@/test/mockModel";
 import type { WritingPrompt } from "@/content/schema/writing";
 import { gradeWriting } from "./gradeWriting";
+import { isBusyError } from "./model";
 
 const essay: WritingPrompt = { id: "w2-x", part: 2, topic: "work", question: "Is remote work better?", instruction: "Write an essay. Write at least 250 words." };
 const valid = JSON.stringify({
@@ -21,6 +22,14 @@ const valid = JSON.stringify({
 const text = "It depends of many things. ".repeat(3);
 
 describe("gradeWriting", () => {
+  it("a model that never answers ends in a busy (timeout) error", async () => {
+    const model = new MockLanguageModelV4({
+      doGenerate: ({ abortSignal }) => new Promise((_, reject) => abortSignal?.addEventListener("abort", () => reject(abortSignal.reason))),
+    });
+    const err = await gradeWriting({ model, prompt: essay, text, timeoutMs: 50 }).catch((e) => e);
+    expect(isBusyError(err)).toBe(true);
+  });
+
   it("gradeWriting asks Gemini for medium thinking, not the slow default", async () => {
     const m = textModel([valid]);
     await gradeWriting({ model: m.model, prompt: essay, text });

@@ -1,7 +1,8 @@
 import { simulateReadableStream, type UIMessage } from "ai";
 import { MockLanguageModelV4 } from "ai/test";
 import { describe, expect, it } from "vitest";
-import { chatRequestSchema, primeStream, runChat } from "./chat";
+import { chatRequestSchema, firstWords, primeStream, runChat } from "./chat";
+import { NoAnswerInTime } from "./model";
 import { buildSystemPrompt } from "./systemPrompt";
 
 const user = (text: string, id = "u1"): UIMessage => ({ id, role: "user", parts: [{ type: "text", text }] });
@@ -94,18 +95,44 @@ describe("runChat", () => {
     expect(reasoning).toBe("low");
   });
 
-  it("a model that never answers ends in an error instead of hanging past the function limit", async () => {
+  it("a model that never answers, not even accepting the request, ends in a NoAnswerInTime error", async () => {
+    let aborted = false;
     const model = new MockLanguageModelV4({
-      doStream: async ({ abortSignal }) => ({
-        stream: new ReadableStream({
-          start(c) {
-            abortSignal?.addEventListener("abort", () => c.error(abortSignal.reason));
-          },
+      doStream: ({ abortSignal }) =>
+        new Promise((_, reject) =>
+          abortSignal?.addEventListener("abort", () => {
+            aborted = true;
+            reject(abortSignal.reason);
+          }),
+        ),
+    });
+    const started = Date.now();
+    const err = await firstWords(async (signal) => (await runChat({ model, messages: [user("hola")], abortSignal: signal })).stream, 50).catch((e) => e);
+    expect(err).toBeInstanceOf(NoAnswerInTime);
+    expect(Date.now() - started).toBeLessThan(2000);
+    expect(aborted).toBe(true);
+  });
+
+  it("an answer that starts in time is not cut off afterwards", async () => {
+    const model = new MockLanguageModelV4({
+      doStream: async () => ({
+        stream: simulateReadableStream({
+          initialDelayInMs: 0,
+          chunkDelayInMs: 40,
+          chunks: [
+            { type: "text-start", id: "t1" },
+            { type: "text-delta", id: "t1", delta: "Hola " },
+            { type: "text-delta", id: "t1", delta: "Iker" },
+            { type: "text-end", id: "t1" },
+            { type: "finish", finishReason: { unified: "stop", raw: undefined }, usage },
+          ],
         }),
       }),
     });
-    const result = await runChat({ model, messages: [user("hola")], firstChunkMs: 50 });
-    await expect(primeStream(result.stream)).rejects.toBeTruthy();
+    const stream = await firstWords(async (signal) => (await runChat({ model, messages: [user("hola")], abortSignal: signal })).stream, 60);
+    let text = "";
+    for await (const p of stream as unknown as AsyncIterable<{ type: string; text?: string }>) if (p.type === "text-delta") text += p.text;
+    expect(text).toBe("Hola Iker");
   });
 });
 

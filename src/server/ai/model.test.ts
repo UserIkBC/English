@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { aiConfig } from "./config";
-import { aiError, isQuotaError, withFallback } from "./model";
+import { aiError, isBusyError, isQuotaError, NoAnswerInTime, withFallback } from "./model";
 
 const quota = Object.assign(new Error("Resource has been exhausted"), { statusCode: 429 });
 
@@ -35,7 +35,44 @@ describe("isQuotaError", () => {
   });
 });
 
+describe("isBusyError", () => {
+  it("recognises Google's high-demand answer, a 503, and our own no-answer timeout", () => {
+    const busy = Object.assign(new Error("This model is currently experiencing high demand. Spikes in demand are usually temporary."), { statusCode: 503 });
+    expect(isBusyError(busy)).toBe(true);
+    expect(isBusyError({ lastError: busy })).toBe(true);
+    expect(isBusyError(new Error("The model is overloaded. Please try again later."))).toBe(true);
+    expect(isBusyError(Object.assign(new Error("x"), { statusCode: 503 }))).toBe(true);
+    expect(isBusyError(new NoAnswerInTime())).toBe(true);
+    expect(isBusyError(new DOMException("timed out", "TimeoutError"))).toBe(true);
+    expect(isBusyError({ cause: new DOMException("timed out", "TimeoutError") })).toBe(true);
+    expect(isBusyError(new Error("bad"))).toBe(false);
+    expect(isBusyError(quota)).toBe(false);
+  });
+
+  it("a busy error has its own message", async () => {
+    const r = aiError("busy");
+    expect(r.status).toBe(503);
+    expect((await r.json()).error).toBe("Gemini is busy right now — try again in a minute.");
+  });
+});
+
 describe("withFallback", () => {
+  it("retries once with the fallback model when Google is busy", async () => {
+    const used: string[] = [];
+    const busy = Object.assign(new Error("high demand"), { statusCode: 503 });
+    const out = await withFallback(
+      async (id) => {
+        used.push(id);
+        if (used.length === 1) throw busy;
+        return "ok";
+      },
+      async () => true,
+      { model: "main", fallbackModel: "lite" },
+    );
+    expect(out).toBe("ok");
+    expect(used).toEqual(["main", "lite"]);
+  });
+
   it("retries once with the fallback model on a quota error", async () => {
     const used: string[] = [];
     const out = await withFallback(

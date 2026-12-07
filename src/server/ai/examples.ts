@@ -43,8 +43,10 @@ export async function makeExamples(args: {
   existing: string[];
   legal: boolean;
   onRetry?: () => Promise<boolean>;
+  /** Per call to Google; a call that takes longer counts as Google being busy. */
+  timeoutMs?: number;
 }): Promise<string[]> {
-  const { model, term, translation, definition, existing, legal, onRetry = async () => true } = args;
+  const { model, term, translation, definition, existing, legal, onRetry = async () => true, timeoutMs = 30_000 } = args;
   const prompt = [
     `Expression: ${term}`,
     `Spanish: ${translation}`,
@@ -54,7 +56,7 @@ export async function makeExamples(args: {
     .filter(Boolean)
     .join("\n");
   const run = async () => {
-    const { output } = await generateText({ model, maxRetries: 0, reasoning: "low", system: examplesSystem(legal), prompt, output: Output.object({ schema: examplesSchema }) });
+    const { output } = await generateText({ model, maxRetries: 0, reasoning: "low", abortSignal: AbortSignal.timeout(timeoutMs), system: examplesSystem(legal), prompt, output: Output.object({ schema: examplesSchema }) });
     return filterExamples(term, output.sentences);
   };
   const first = await run();
