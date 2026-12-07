@@ -110,6 +110,16 @@ describe("AssistantPanel", () => {
     expect(await screen.findByText("AI today: 3 / 50")).toBeInTheDocument();
   });
 
+  it("the assistant's reply is formatted, while the user's own message shows as typed", async () => {
+    mockFetch([() => sse(textReply("Usa **either** aquí."))]);
+    const user = userEvent.setup();
+    setup();
+    await openAndSend(user, "¿Y **esto**?");
+    const bold = await screen.findByText("either");
+    expect(bold.tagName).toBe("STRONG");
+    expect(screen.getByText("¿Y **esto**?")).toBeInTheDocument();
+  });
+
   it("sends the screen summary with each message", async () => {
     const chat = mockFetch([() => sse(textReply("Claro."))]);
     const user = userEvent.setup();

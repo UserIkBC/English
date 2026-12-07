@@ -9,6 +9,7 @@ import { useAiScreenReader, type ScreenNow } from "./AiScreenContext";
 import { AI_CHATS_CHANGED, getChats, saveChat, type AiChat } from "./chats";
 import { handleToolCall, type PendingAction } from "./clientTools";
 import { ConfirmCard } from "./ConfirmCard";
+import { Markdown } from "./Markdown";
 import { OPEN_ASSISTANT } from "./explain";
 import { QuizCard, type Quiz } from "./QuizCard";
 import { AI_TOOLS, CLIENT_FINISHING_TOOLS, type AiToolName } from "./tools";
@@ -180,7 +181,7 @@ function ChatView({ given, initial, autoSend, state }: { given?: string; initial
         {chat.messages.map((m) => (
           <div key={m.id} className={m.role === "user" ? styles.user : styles.bot}>
             {m.parts.map((p, i) => {
-              if (p.type === "text") return <p key={i}>{p.text}</p>;
+              if (p.type === "text") return m.role === "user" ? <p key={i}>{p.text}</p> : <Markdown key={i} text={p.text} />;
               if (!isToolUIPart(p)) return null;
               return (
                 <ToolView
