@@ -211,3 +211,21 @@
   margin-left: auto;
   color: var(--text-3);
 }
+
+.statement {
+  border: 1px solid var(--hair);
+  border-radius: var(--radius-row);
+  padding: var(--space-3) var(--space-4);
+  margin: var(--space-2) 0 var(--space-3);
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+}
+
+.views {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 var(--space-3);
+  display: grid;
+  gap: var(--space-2);
+  font-style: italic;
+}

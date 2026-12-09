@@ -1,10 +1,11 @@
 import "server-only";
 import { generateText, NoObjectGeneratedError, Output, type LanguageModel } from "ai";
-import { WRITING_PARTS, type WritingPrompt } from "@/content/schema/writing";
+import { ESSAY_RUBRIC, WRITING_PARTS, type WritingPrompt } from "@/content/schema/writing";
 import { cleanFeedback, countWords, writingFeedbackSchema, type WritingFeedback } from "@/writing/feedback";
 
 function taskText(p: WritingPrompt): string {
-  if (p.part === 2) return `Essay question: ${p.question}\n${p.instruction}`;
+  if (p.part === 2)
+    return [`Statement: ${p.statement}`, ESSAY_RUBRIC.task, `Views the candidate may consider: ${p.views.map((v) => `"${v}"`).join(" ")}`, ...ESSAY_RUBRIC.closing].join("\n");
   return [
     `Situation: ${p.situation}`,
     `Email received from ${p.inputEmail.from} (subject: ${p.inputEmail.subject}):`,
@@ -25,6 +26,11 @@ export function gradingSystem(p: WritingPrompt, words: number): string {
     "List the candidate's errors. Every quote must be copied exactly from the candidate's text; never invent or paraphrase text the candidate did not write.",
     "Write every comment, explanation, strength and tip in Spanish (Spain). Corrections stay in English.",
     "nextLevel: concrete steps to reach the next CEFR level.",
+    ...(p.part === 2
+      ? [
+          "As in the real exam: the candidate may agree, disagree or take a balanced view, but must give reasons. The three views are optional ideas; they need not all be used. Sentences copied from the task do not show the candidate's own range: say so if you find any. Bullet points are not appropriate in an essay.",
+        ]
+      : ["As in the real exam: the email must cover all three points, in a register suitable for the reader."]),
   ].join("\n");
 }
 

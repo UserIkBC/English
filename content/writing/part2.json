@@ -3,210 +3,330 @@
     "id": "w2-remote-work",
     "part": 2,
     "topic": "work",
-    "question": "Some people believe that working from home is better for both employees and companies. Others think that people work better when they are together in an office. Discuss both views and give your own opinion.",
-    "instruction": "Write an essay. Write at least 250 words."
+    "statement": "Working from home is better for both employees and companies than working in an office.",
+    "views": [
+      "Without a daily commute, people have more time and energy for their work and their families.",
+      "New employees learn far more by watching experienced colleagues in person.",
+      "When home becomes the office, it becomes very hard to stop working."
+    ]
   },
   {
     "id": "w2-university-free",
     "part": 2,
     "topic": "education",
-    "question": "Some people think that university education should be free for everyone. Others believe students should pay at least part of the cost. Discuss both views and give your own opinion.",
-    "instruction": "Write an essay. Write at least 250 words."
+    "statement": "University education should be free for every student.",
+    "views": [
+      "Talented young people should never miss out on a degree because of money.",
+      "Students who pay for their studies take them more seriously.",
+      "Public money would be better spent on schools and vocational training."
+    ]
   },
   {
     "id": "w2-smartphones-children",
     "part": 2,
     "topic": "technology",
-    "question": "More and more young children now have their own smartphone. What are the advantages and disadvantages of this trend?",
-    "instruction": "Write an essay. Write at least 250 words."
+    "statement": "Children under the age of twelve should not have their own smartphone.",
+    "views": [
+      "A phone allows parents to know that their children are safe.",
+      "Young children are not ready to deal with social media and online strangers.",
+      "Children without a phone can feel left out by their friends."
+    ]
   },
   {
     "id": "w2-flying-less",
     "part": 2,
     "topic": "environment",
-    "question": "Some people argue that individuals should fly less to protect the environment, while others say that governments and large companies should take responsibility. To what extent do you agree that individuals should change their behaviour?",
-    "instruction": "Write an essay. Write at least 250 words."
+    "statement": "Individuals have a duty to fly less in order to protect the environment.",
+    "views": [
+      "Small changes by millions of people add up to a big difference.",
+      "Airlines and governments should solve the problem, not ordinary travellers.",
+      "Travelling abroad helps people understand other cultures."
+    ]
   },
   {
     "id": "w2-sugar-tax",
     "part": 2,
     "topic": "health",
-    "question": "Some governments have introduced taxes on sugary drinks to improve public health. Is this an effective way to encourage people to live more healthily? Give reasons for your answer.",
-    "instruction": "Write an essay. Write at least 250 words."
+    "statement": "Taxing sugary drinks is the best way to make people live more healthily.",
+    "views": [
+      "When something unhealthy costs more, people buy less of it.",
+      "Adults should be free to decide what they eat and drink.",
+      "Teaching people about nutrition works better than punishing them with taxes."
+    ]
   },
   {
     "id": "w2-mass-tourism",
     "part": 2,
     "topic": "travel",
-    "question": "Many popular cities are now trying to limit the number of tourists who visit them. Do the benefits of tourism for a city outweigh the problems it causes?",
-    "instruction": "Write an essay. Write at least 250 words."
+    "statement": "Popular cities should strictly limit the number of tourists who visit them.",
+    "views": [
+      "Tourism creates jobs and keeps many local businesses alive.",
+      "In some city centres, local people can no longer afford to live.",
+      "Everyone should have the right to visit famous places."
+    ]
   },
   {
     "id": "w2-online-shopping",
     "part": 2,
     "topic": "consumer",
-    "question": "Online shopping has become so popular that many high-street shops are closing. What are the effects of this change on towns and their communities, and what could be done about it?",
-    "instruction": "Write an essay. Write at least 250 words."
+    "statement": "The growth of online shopping is destroying town centres.",
+    "views": [
+      "Online shopping saves time and offers more choice at lower prices.",
+      "Local shops give a town its character and bring people together.",
+      "Town centres need to offer experiences, not just shops."
+    ]
   },
   {
     "id": "w2-social-media-news",
     "part": 2,
     "topic": "media",
-    "question": "An increasing number of people get their news mainly from social media rather than from newspapers or television. Is this a positive or a negative development?",
-    "instruction": "Write an essay. Write at least 250 words."
+    "statement": "Getting news mainly from social media is a negative development.",
+    "views": [
+      "Social media lets people hear about events as they happen.",
+      "False stories spread faster online than the truth.",
+      "People only see news that matches what they already believe."
+    ]
   },
   {
     "id": "w2-four-day-week",
     "part": 2,
     "topic": "work",
-    "question": "Some companies are trying a four-day working week without reducing salaries. Do you think this should become the norm? Give reasons and examples to support your view.",
-    "instruction": "Write an essay. Write at least 250 words."
+    "statement": "A four-day working week with no loss of pay should become the norm.",
+    "views": [
+      "Rested employees are more productive and take fewer days off sick.",
+      "Many businesses, such as shops and hospitals, need staff every day.",
+      "People would have more time for family, hobbies and their community."
+    ]
   },
   {
     "id": "w2-exams-vs-coursework",
     "part": 2,
     "topic": "education",
-    "question": "Some people think that final exams are the fairest way to assess students. Others believe that continuous assessment through coursework and projects is better. Discuss both views and give your own opinion.",
-    "instruction": "Write an essay. Write at least 250 words."
+    "statement": "Final exams are the fairest way to assess students.",
+    "views": [
+      "In an exam, everyone answers the same questions under the same conditions.",
+      "A single bad day can ruin years of hard work.",
+      "Coursework is easier to copy or to get help with from others."
+    ]
   },
   {
     "id": "w2-artificial-intelligence-jobs",
     "part": 2,
     "topic": "technology",
-    "question": "Artificial intelligence is expected to replace many jobs that are done by people today. To what extent should we welcome this development?",
-    "instruction": "Write an essay. Write at least 250 words."
+    "statement": "We should welcome the fact that artificial intelligence will replace many jobs.",
+    "views": [
+      "Machines can take over boring and dangerous work.",
+      "Many people will lose their jobs faster than they can retrain.",
+      "New technologies have always created new kinds of work."
+    ]
   },
   {
     "id": "w2-car-free-centres",
     "part": 2,
     "topic": "city",
-    "question": "Several cities have banned private cars from their centres. What are the advantages and disadvantages of this policy for the people who live and work there?",
-    "instruction": "Write an essay. Write at least 250 words."
+    "statement": "Private cars should be banned from all city centres.",
+    "views": [
+      "Cleaner air and quieter streets improve everyone's quality of life.",
+      "Older and disabled people depend on cars to get around.",
+      "Shops in the centre may lose customers to out-of-town shopping centres."
+    ]
   },
   {
     "id": "w2-sport-at-school",
     "part": 2,
     "topic": "health",
-    "question": "Some people think that schools should give much more time to sport and physical activity, even if this means less time for academic subjects. Do you agree or disagree?",
-    "instruction": "Write an essay. Write at least 250 words."
+    "statement": "Schools should give more time to sport, even if it means less time for academic subjects.",
+    "views": [
+      "Regular exercise helps students concentrate in class.",
+      "Exam results decide young people's future, so academic subjects must come first.",
+      "Not every student enjoys sport, and some feel embarrassed doing it."
+    ]
   },
   {
     "id": "w2-volunteering-young-people",
     "part": 2,
     "topic": "community",
-    "question": "Some people believe that all young people should spend a period of time doing unpaid work for their local community. Discuss the advantages and disadvantages of this idea and give your own opinion.",
-    "instruction": "Write an essay. Write at least 250 words."
+    "statement": "All young people should spend some time doing unpaid work for their local community.",
+    "views": [
+      "Volunteering teaches skills that are useful in any job.",
+      "Work that is compulsory is no longer really voluntary.",
+      "Many young people already have to study and work to support themselves."
+    ]
   },
   {
     "id": "w2-living-abroad",
     "part": 2,
     "topic": "society",
-    "question": "More and more people choose to live and work in a country other than their own. Why is this happening, and is it a positive development for the individuals and countries involved?",
-    "instruction": "Write an essay. Write at least 250 words."
+    "statement": "Living and working abroad is a positive experience for everyone involved.",
+    "views": [
+      "Living in another country makes people more open-minded and independent.",
+      "Countries lose talented people when they move abroad.",
+      "Moving away from family and friends can be very lonely."
+    ]
   },
   {
     "id": "w2-cashless-society",
     "part": 2,
     "topic": "consumer",
-    "question": "In many countries, people now pay for almost everything by card or phone, and some shops no longer accept cash. Is a cashless society a positive development? Give reasons for your answer.",
-    "instruction": "Write an essay. Write at least 250 words."
+    "statement": "A society without cash would be a positive development.",
+    "views": [
+      "Paying by card or phone is faster and safer than carrying cash.",
+      "Older people and those without a bank account would be left behind.",
+      "Every digital payment leaves a record of what we buy and where."
+    ]
   },
   {
     "id": "w2-translation-apps-languages",
     "part": 2,
     "topic": "education",
-    "question": "Translation apps are becoming so accurate that some people think learning foreign languages will soon be unnecessary. To what extent do you agree?",
-    "instruction": "Write an essay. Write at least 250 words."
+    "statement": "Thanks to translation apps, learning foreign languages will soon be unnecessary.",
+    "views": [
+      "Apps already translate menus, signs and conversations instantly.",
+      "Learning a language is the best way to understand another culture.",
+      "Machines still make mistakes with humour, tone and meaning."
+    ]
   },
   {
     "id": "w2-housing-young-people",
     "part": 2,
     "topic": "society",
-    "question": "In many cities, young people can no longer afford to buy or even rent a home. What are the causes of this problem, and what can be done to solve it?",
-    "instruction": "Write an essay. Write at least 250 words."
+    "statement": "Governments are responsible for making sure young people can afford a home.",
+    "views": [
+      "Without affordable housing, young people cannot become independent.",
+      "Building more homes is the only real solution to high prices.",
+      "Young people today spend money on things their parents never had."
+    ]
   },
   {
     "id": "w2-free-public-transport",
     "part": 2,
     "topic": "city",
-    "question": "Some cities have made public transport completely free for residents. Do the advantages of this policy outweigh the disadvantages?",
-    "instruction": "Write an essay. Write at least 250 words."
+    "statement": "Public transport should be completely free for everyone who lives in a city.",
+    "views": [
+      "Free transport would take cars off the roads and reduce pollution.",
+      "Someone has to pay, so taxes would have to go up.",
+      "Better and more frequent services matter more than lower prices."
+    ]
   },
   {
     "id": "w2-celebrities-role-models",
     "part": 2,
     "topic": "media",
-    "question": "Famous people such as sports stars and influencers have a strong influence on young people. Should they be expected to act as role models? Discuss both views and give your own opinion.",
-    "instruction": "Write an essay. Write at least 250 words."
+    "statement": "Famous people have a responsibility to be good role models for young people.",
+    "views": [
+      "Young people copy the behaviour of the stars they admire.",
+      "Celebrities are paid for their talent, not to be perfect people.",
+      "Parents and teachers are the real role models in children's lives."
+    ]
   },
   {
     "id": "w2-fast-fashion",
     "part": 2,
     "topic": "environment",
-    "question": "Cheap clothing has made fashion affordable for almost everyone, but it is also said to harm the environment and workers. Should consumers stop buying fast fashion, or is the responsibility elsewhere?",
-    "instruction": "Write an essay. Write at least 250 words."
+    "statement": "Consumers should stop buying cheap, fast-fashion clothing.",
+    "views": [
+      "Cheap clothes allow people on low incomes to dress well.",
+      "The fashion industry is one of the world's biggest polluters.",
+      "Companies, not shoppers, should be made to change the way they produce clothes."
+    ]
   },
   {
     "id": "w2-space-exploration",
     "part": 2,
     "topic": "science",
-    "question": "Some people argue that the money spent on space exploration would be better used to solve problems on Earth. Others believe space research benefits everyone. Discuss both views and give your own opinion.",
-    "instruction": "Write an essay. Write at least 250 words."
+    "statement": "The money spent on space exploration would be better spent solving problems on Earth.",
+    "views": [
+      "Poverty and disease should come before trips to other planets.",
+      "Space research has given us inventions that we use every day.",
+      "Exploring space inspires young people to study science."
+    ]
   },
   {
     "id": "w2-older-workers",
     "part": 2,
     "topic": "work",
-    "question": "As people live longer, many governments are raising the age at which people can retire. Is this a fair and sensible solution? Give reasons and examples to support your view.",
-    "instruction": "Write an essay. Write at least 250 words."
+    "statement": "Raising the retirement age is a fair solution to people living longer.",
+    "views": [
+      "People are healthier for longer and many want to keep working.",
+      "Older workers take jobs that young people need.",
+      "People with physically demanding jobs cannot work into their late sixties."
+    ]
   },
   {
     "id": "w2-advertising-children",
     "part": 2,
     "topic": "consumer",
-    "question": "Advertising aimed at children is common on television, online and in video games. Should it be banned? Discuss the advantages and disadvantages of such a ban.",
-    "instruction": "Write an essay. Write at least 250 words."
+    "statement": "All advertising aimed at children should be banned.",
+    "views": [
+      "Children cannot tell the difference between an advert and real information.",
+      "Advertising pays for many free programmes, apps and games.",
+      "It is the parents' job, not the government's, to say no to their children."
+    ]
   },
   {
     "id": "w2-video-games",
     "part": 2,
     "topic": "leisure",
-    "question": "Video games are often criticised for being a waste of time, but some people claim they can develop useful skills. To what extent are video games beneficial for the people who play them?",
-    "instruction": "Write an essay. Write at least 250 words."
+    "statement": "Playing video games does more harm than good.",
+    "views": [
+      "Many games develop problem-solving and teamwork skills.",
+      "Hours in front of a screen replace exercise and real friendships.",
+      "Like books or films, games can be good or bad depending on the content."
+    ]
   },
   {
     "id": "w2-museums-free",
     "part": 2,
     "topic": "culture",
-    "question": "Some people believe that museums and art galleries should be free for everyone, while others think visitors should pay. Discuss both views and give your own opinion.",
-    "instruction": "Write an essay. Write at least 250 words."
+    "statement": "Museums and art galleries should be free for everyone.",
+    "views": [
+      "Culture should be available to all, not just to those who can pay.",
+      "Ticket money is needed to look after the collections.",
+      "Tourists, at least, should pay to visit a country's museums."
+    ]
   },
   {
     "id": "w2-surveillance-cameras",
     "part": 2,
     "topic": "technology",
-    "question": "The number of security cameras in public places is increasing rapidly. Some say they make cities safer; others say they are a threat to privacy. Which view do you agree with more?",
-    "instruction": "Write an essay. Write at least 250 words."
+    "statement": "The benefits of security cameras in public places outweigh the loss of privacy.",
+    "views": [
+      "Cameras help the police to solve crimes and find missing people.",
+      "Being watched all the time changes how people behave.",
+      "Recorded images could be misused by whoever controls them."
+    ]
   },
   {
     "id": "w2-competition-schools",
     "part": 2,
     "topic": "education",
-    "question": "Some people think that competition between students motivates them to do their best, while others believe cooperation is more valuable. Which approach should schools encourage, and why?",
-    "instruction": "Write an essay. Write at least 250 words."
+    "statement": "Schools should encourage competition between students rather than cooperation.",
+    "views": [
+      "Competition motivates students to work harder.",
+      "Most jobs require people to work well in a team.",
+      "Constant comparison with others can damage students' confidence."
+    ]
   },
   {
     "id": "w2-healthy-lifestyle-responsibility",
     "part": 2,
     "topic": "health",
-    "question": "Rates of obesity and related illnesses are rising in many countries. Is it mainly the responsibility of individuals or of governments to make sure people stay healthy?",
-    "instruction": "Write an essay. Write at least 250 words."
+    "statement": "Staying healthy is the responsibility of individuals, not governments.",
+    "views": [
+      "Everyone can choose what they eat and how much they exercise.",
+      "Unhealthy food is often the cheapest and easiest to find.",
+      "Illnesses caused by bad habits cost public health services a fortune."
+    ]
   },
   {
     "id": "w2-working-for-big-companies",
     "part": 2,
     "topic": "work",
-    "question": "Some graduates prefer to work for large international companies, while others choose small businesses or start their own. What are the advantages and disadvantages of each option?",
-    "instruction": "Write an essay. Write at least 250 words."
+    "statement": "Graduates are better off starting their careers in a large international company.",
+    "views": [
+      "Big companies offer better training, salaries and job security.",
+      "In a small business, young employees get real responsibility much sooner.",
+      "Starting your own business is the best way to learn."
+    ]
   }
 ]

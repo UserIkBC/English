@@ -20,8 +20,8 @@ vi.mock("./attempts", async (importOriginal) => {
 });
 
 const essays: WritingPrompt[] = [
-  { id: "w2-a", part: 2, topic: "work", question: "Question A about offices?", instruction: "Write an essay. Write at least 250 words." },
-  { id: "w2-b", part: 2, topic: "city", question: "Question B about cars?", instruction: "Write an essay. Write at least 250 words." },
+  { id: "w2-a", part: 2, topic: "work", statement: "Statement A about offices.", views: ["View one.", "View two.", "View three."] },
+  { id: "w2-b", part: 2, topic: "city", statement: "Statement B about cars.", views: ["View one.", "View two.", "View three."] },
 ];
 
 const feedback: WritingFeedback = {
@@ -76,7 +76,7 @@ describe("WritingSession", () => {
   it("shows the word count and a warning under the minimum but still allows feedback", async () => {
     mockFetch({ status: 200, body: feedback });
     render(<WritingSession part={2} prompts={essays} />);
-    await screen.findByText(/Question [AB]/);
+    await screen.findByText(/Statement [AB]/);
     fireEvent.change(textarea(), { target: { value: "It depends of the weather." } });
     expect(screen.getByText("5 words")).toBeInTheDocument();
     expect(screen.getByText("Under the recommended 250 words.")).toBeInTheDocument();
@@ -86,18 +86,18 @@ describe("WritingSession", () => {
   it("restores the draft after a remount", async () => {
     mockFetch({ status: 200, body: feedback });
     const first = render(<WritingSession part={2} prompts={essays} />);
-    const q = (await screen.findByText(/Question [AB]/)).textContent;
+    const q = (await screen.findByText(/Statement [AB]/)).textContent;
     fireEvent.change(textarea(), { target: { value: "My half-written essay." } });
     first.unmount();
     render(<WritingSession part={2} prompts={essays} />);
     expect(await screen.findByDisplayValue("My half-written essay.")).toBeInTheDocument();
-    expect(screen.getByText(/Question [AB]/).textContent).toBe(q);
+    expect(screen.getByText(/Statement [AB]/).textContent).toBe(q);
   });
 
   it("timer is off by default and counts down 40 minutes when switched on", async () => {
     mockFetch({ status: 200, body: feedback });
     render(<WritingSession part={2} prompts={essays} />);
-    await screen.findByText(/Question [AB]/);
+    await screen.findByText(/Statement [AB]/);
     expect(screen.queryByText("40:00")).toBeNull();
     vi.useFakeTimers();
     fireEvent.click(screen.getByLabelText("Timer (40 min)"));
@@ -110,7 +110,7 @@ describe("WritingSession", () => {
     const calls = mockFetch({ status: 200, body: feedback });
     const user = userEvent.setup();
     render(<WritingSession part={2} prompts={essays} />);
-    await screen.findByText(/Question [AB]/);
+    await screen.findByText(/Statement [AB]/);
     fireEvent.change(textarea(), { target: { value: "It depends of the weather." } });
     await user.click(screen.getByRole("button", { name: "Get feedback" }));
     expect(await screen.findByText("C1 · 184")).toBeInTheDocument();
@@ -125,7 +125,7 @@ describe("WritingSession", () => {
   it("the answer box stops at 4000 characters and shows the count near the limit", async () => {
     mockFetch({ status: 200, body: feedback });
     render(<WritingSession part={2} prompts={essays} />);
-    await screen.findByText(/Question [AB]/);
+    await screen.findByText(/Statement [AB]/);
     expect(textarea()).toHaveAttribute("maxLength", "4000");
     expect(screen.queryByText(/characters/)).toBeNull();
     fireEvent.change(textarea(), { target: { value: "a ".repeat(1800) } });
@@ -153,7 +153,7 @@ describe("WritingSession", () => {
     );
     const user = userEvent.setup();
     render(<WritingSession part={2} prompts={essays} />);
-    await screen.findByText(/Question [AB]/);
+    await screen.findByText(/Statement [AB]/);
     fireEvent.change(textarea(), { target: { value: "Some text." } });
     await user.click(screen.getByRole("button", { name: "Get feedback" }));
     await waitFor(() => expect(textarea()).toHaveAttribute("readonly"));
@@ -167,7 +167,7 @@ describe("WritingSession", () => {
     failSave.on = true;
     const user = userEvent.setup();
     render(<WritingSession part={2} prompts={essays} />);
-    await screen.findByText(/Question [AB]/);
+    await screen.findByText(/Statement [AB]/);
     fireEvent.change(textarea(), { target: { value: "Some text." } });
     await user.click(screen.getByRole("button", { name: "Get feedback" }));
     expect(await screen.findByText("Couldn't save your writing on this device. Your draft is still here — try again.")).toBeInTheDocument();
@@ -179,7 +179,7 @@ describe("WritingSession", () => {
     mockFetch({ status: 429, body: { error: "Daily AI limit reached — try again tomorrow.", kind: "limit" } });
     const user = userEvent.setup();
     render(<WritingSession part={2} prompts={essays} />);
-    await screen.findByText(/Question [AB]/);
+    await screen.findByText(/Statement [AB]/);
     fireEvent.change(textarea(), { target: { value: "Some text." } });
     await user.click(screen.getByRole("button", { name: "Get feedback" }));
     expect(await screen.findByText(/Daily AI limit reached — try again tomorrow\./)).toBeInTheDocument();
@@ -193,7 +193,7 @@ describe("WritingSession", () => {
     Object.defineProperty(navigator, "onLine", { value: false, configurable: true });
     const user = userEvent.setup();
     render(<WritingSession part={2} prompts={essays} />);
-    await screen.findByText(/Question [AB]/);
+    await screen.findByText(/Statement [AB]/);
     fireEvent.change(textarea(), { target: { value: "First try." } });
     await user.click(screen.getByRole("button", { name: "Get feedback" }));
     await screen.findByRole("alert");
@@ -207,7 +207,7 @@ describe("WritingSession", () => {
     Object.defineProperty(navigator, "onLine", { value: false, configurable: true });
     const user = userEvent.setup();
     render(<WritingSession part={2} prompts={essays} />);
-    await screen.findByText(/Question [AB]/);
+    await screen.findByText(/Statement [AB]/);
     fireEvent.change(textarea(), { target: { value: "Offline text." } });
     await user.click(screen.getByRole("button", { name: "Get feedback" }));
     expect(await screen.findByRole("alert")).toHaveTextContent(/^Offline\. Your writing is saved/);

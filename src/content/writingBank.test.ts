@@ -28,6 +28,22 @@ describe("writing bank", () => {
     }
   });
 
+  it("part 2 prompts follow the exam: one statement and exactly 3 different views", () => {
+    for (const p of all().filter((x) => x.part === 2)) {
+      if (p.part !== 2) continue;
+      expect(p.statement, p.id).toMatch(/^[A-Z].{20,160}.$/);
+      expect(p.views, p.id).toHaveLength(3);
+      expect(new Set(p.views).size, p.id).toBe(3);
+      for (const v of p.views) expect(v, p.id).toMatch(/^[A-Z].{15,120}[.!?]$/);
+    }
+  });
+
+  it("the schema rejects an essay with 2 views", () => {
+    const ok = all().find((p) => p.part === 2)!;
+    if (ok.part !== 2) throw new Error("no essay");
+    expect(writingPromptSchema.safeParse({ ...ok, views: ok.views.slice(0, 2) }).success).toBe(false);
+  });
+
   it("no prompt is about law", () => {
     const LEGAL = /\b(law|laws|legal|lawyers?|courts?|contracts?|judges?|litigation|statutes?)\b/i;
     for (const p of all()) expect(JSON.stringify(p), p.id).not.toMatch(LEGAL);

@@ -6,7 +6,7 @@ import type { WritingPrompt } from "@/content/schema/writing";
 import { gradeWriting } from "./gradeWriting";
 import { isBusyError } from "./model";
 
-const essay: WritingPrompt = { id: "w2-x", part: 2, topic: "work", question: "Is remote work better?", instruction: "Write an essay. Write at least 250 words." };
+const essay: WritingPrompt = { id: "w2-x", part: 2, topic: "work", statement: "Remote work is better.", views: ["Commuting wastes time.", "Juniors learn in person.", "Home becomes the office."] };
 const valid = JSON.stringify({
   overall: { scale: 182 },
   criteria: {
@@ -77,7 +77,10 @@ describe("gradeWriting", () => {
     expect(p).toContain("Part 2");
     expect(p).toContain("75%");
     expect(p).toContain("250");
-    expect(p).toContain("Is remote work better?");
+    expect(p).toContain("Statement: Remote work is better.");
+    expect(p).toContain("Juniors learn in person.");
+    expect(p).toMatch(/copied from the task/);
+    expect(p).toContain("Write at least 250 words.");
     expect(p).toMatch(/Spanish/);
     expect(p).toContain(`${text.trim().split(/\s+/).length} words`);
   });

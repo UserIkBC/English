@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { useAiScreen } from "@/ai/AiScreenContext";
 import { Button } from "@/components/ui/Button";
 import { AI_STATE_MESSAGE, useAiStatus } from "@/ai/useAiStatus";
-import { WRITING_PARTS, type WritingPart, type WritingPrompt } from "@/content/schema/writing";
+import { emailRecipient, ESSAY_RUBRIC, WRITING_PARTS, type WritingPart, type WritingPrompt } from "@/content/schema/writing";
 import { getWritings, saveWriting, setWritingResult } from "./attempts";
 import { countWords, type WritingFeedback } from "./feedback";
 import { FeedbackView } from "./FeedbackView";
@@ -61,29 +61,43 @@ export function PromptView({ prompt }: { prompt: WritingPrompt }) {
   if (prompt.part === 2) {
     return (
       <div className={styles.prompt}>
-        <p className={styles.question}>{prompt.question}</p>
-        <p className={styles.instruction}>{prompt.instruction}</p>
+        <p>{ESSAY_RUBRIC.intro}</p>
+        <p className={styles.statement}>{prompt.statement}</p>
+        <p>
+          Write an <strong>essay</strong> indicating to what extent you agree or disagree with the statement. Give reasons to support your answer.
+        </p>
+        <p>{ESSAY_RUBRIC.viewsIntro}</p>
+        <ul className={styles.views} aria-label="Views">
+          {prompt.views.map((v) => (
+            <li key={v}>‘{v}’</li>
+          ))}
+        </ul>
+        <p>{ESSAY_RUBRIC.closing[0]}</p>
+        <p>{ESSAY_RUBRIC.closing[1]}</p>
+        <p>
+          Write at least <strong>250</strong> words.
+        </p>
       </div>
     );
   }
   return (
     <div className={styles.prompt}>
       <p>{prompt.situation}</p>
+      <p>You have received this email from {prompt.inputEmail.from}.</p>
       <div className={styles.email}>
-        <p className={styles.emailHead}>
-          From: {prompt.inputEmail.from}
-          <br />
-          Subject: {prompt.inputEmail.subject}
-        </p>
         <p className={styles.emailBody}>{prompt.inputEmail.body}</p>
       </div>
-      <p>In your email:</p>
+      <p>
+        Write an <strong>email</strong> to {emailRecipient(prompt.instruction)}:
+      </p>
       <ul className={styles.list}>
         {prompt.points.map((p) => (
           <li key={p}>{p}</li>
         ))}
       </ul>
-      <p className={styles.instruction}>{prompt.instruction}</p>
+      <p>
+        Write at least <strong>50</strong> words.
+      </p>
     </div>
   );
 }
