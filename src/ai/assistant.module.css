@@ -350,3 +350,10 @@
   color: var(--accent-2);
   font-weight: 600;
 }
+
+/* "Sign in to use AI." and similar, between the messages and the box */
+.notice {
+  margin: 0 var(--space-4) var(--space-2);
+  color: var(--text-2);
+  font-size: 14px;
+}

@@ -223,7 +223,7 @@ function ChatView({
           {failure}
         </p>
       )}
-      {note && <p className={styles.muted}>{note}</p>}
+      {note && <p className={styles.notice}>{note}</p>}
       <form
         className={styles.form}
         onSubmit={(e) => {

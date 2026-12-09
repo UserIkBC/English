@@ -3,7 +3,7 @@ import { createUIMessageStreamResponse, toUIMessageStream } from "ai";
 import { AI_TOOLS } from "@/ai/tools";
 import { chatRequestSchema, firstWords, runChat } from "@/server/ai/chat";
 import { aiGuard, allowExtraCall } from "@/server/ai/guard";
-import { aiError, failureKind, isQuotaError, withFallback } from "@/server/ai/model";
+import { aiError, failureKind, failureMessage, withFallback } from "@/server/ai/model";
 
 // Up to 25 s for each model's first words, then the answer itself.
 export const maxDuration = 120;
@@ -26,7 +26,7 @@ export async function POST(req: Request) {
       stream: toUIMessageStream({
         stream,
         tools: AI_TOOLS,
-        onError: (e) => (console.error("ai/chat stream:", e instanceof Error ? e.message : e), isQuotaError(e) ? "Daily AI limit reached — try again tomorrow." : "Couldn't get an answer, try again."),
+        onError: (e) => (console.error("ai/chat stream:", e instanceof Error ? e.message : e), failureMessage(e)),
       }),
     });
   } catch (e) {

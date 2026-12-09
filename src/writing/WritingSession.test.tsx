@@ -10,6 +10,15 @@ import type { WritingFeedback } from "./feedback";
 import { pickPrompt, WritingSession } from "./WritingSession";
 import { WritingHistory } from "./WritingHome";
 
+const failSave = vi.hoisted(() => ({ on: false }));
+vi.mock("./attempts", async (importOriginal) => {
+  const real = await importOriginal<typeof import("./attempts")>();
+  return {
+    ...real,
+    saveWriting: (...args: Parameters<typeof real.saveWriting>) => (failSave.on ? Promise.reject(new Error("disk full")) : real.saveWriting(...args)),
+  };
+});
+
 const essays: WritingPrompt[] = [
   { id: "w2-a", part: 2, topic: "work", question: "Question A about offices?", instruction: "Write an essay. Write at least 250 words." },
   { id: "w2-b", part: 2, topic: "city", question: "Question B about cars?", instruction: "Write an essay. Write at least 250 words." },
@@ -46,6 +55,7 @@ beforeEach(() => {
   Object.defineProperty(navigator, "onLine", { value: true, configurable: true });
 });
 afterEach(async () => {
+  failSave.on = false;
   vi.unstubAllGlobals();
   vi.useRealTimers();
   localStorage.clear();
@@ -110,6 +120,59 @@ describe("WritingSession", () => {
     expect(saved.result?.overall.scale).toBe(184);
     expect(saved.words).toBe(5);
     expect(Object.keys(localStorage).filter((k) => k.startsWith("writing-draft:"))).toEqual([]);
+  });
+
+  it("the answer box stops at 4000 characters and shows the count near the limit", async () => {
+    mockFetch({ status: 200, body: feedback });
+    render(<WritingSession part={2} prompts={essays} />);
+    await screen.findByText(/Question [AB]/);
+    expect(textarea()).toHaveAttribute("maxLength", "4000");
+    expect(screen.queryByText(/characters/)).toBeNull();
+    fireEvent.change(textarea(), { target: { value: "a ".repeat(1800) } });
+    expect(screen.getByText("3600 / 4000 characters")).toBeInTheDocument();
+  });
+
+  it("an older draft over 4000 characters can't be sent and says why", async () => {
+    mockFetch({ status: 200, body: feedback });
+    localStorage.setItem("writing-current:2", "w2-a");
+    localStorage.setItem("writing-draft:2:w2-a", "word ".repeat(900));
+    render(<WritingSession part={2} prompts={essays} />);
+    expect(await screen.findByText("Too long: cut it to 4000 characters to get feedback.")).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "Get feedback" })).toBeDisabled();
+  });
+
+  it("the answer can't be changed while feedback is loading, so nothing typed is lost", async () => {
+    let answer!: (r: Response) => void;
+    vi.stubGlobal(
+      "fetch",
+      vi.fn((url: string) =>
+        url.includes("/api/ai/status")
+          ? Promise.resolve(Response.json({ signedIn: true, configured: true, used: 1, limit: 50 }))
+          : new Promise<Response>((r) => (answer = r)),
+      ),
+    );
+    const user = userEvent.setup();
+    render(<WritingSession part={2} prompts={essays} />);
+    await screen.findByText(/Question [AB]/);
+    fireEvent.change(textarea(), { target: { value: "Some text." } });
+    await user.click(screen.getByRole("button", { name: "Get feedback" }));
+    await waitFor(() => expect(textarea()).toHaveAttribute("readonly"));
+    await act(async () => answer(Response.json({ error: "Couldn't get feedback, try again." }, { status: 502 })));
+    await waitFor(() => expect(textarea()).not.toHaveAttribute("readonly"));
+    expect(textarea()).toHaveValue("Some text.");
+  });
+
+  it("if saving the attempt fails, the button comes back with a message and the text stays", async () => {
+    mockFetch({ status: 200, body: feedback });
+    failSave.on = true;
+    const user = userEvent.setup();
+    render(<WritingSession part={2} prompts={essays} />);
+    await screen.findByText(/Question [AB]/);
+    fireEvent.change(textarea(), { target: { value: "Some text." } });
+    await user.click(screen.getByRole("button", { name: "Get feedback" }));
+    expect(await screen.findByText("Couldn't save your writing on this device. Your draft is still here — try again.")).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "Get feedback" })).toBeEnabled();
+    expect(textarea()).toHaveValue("Some text.");
   });
 
   it("over the limit the attempt is saved without result and the exact message is shown", async () => {

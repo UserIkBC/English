@@ -9,12 +9,19 @@ import styles from "./assistant.module.css";
 export function ConfirmCard({ action, onDone }: { action: PendingAction; onDone: (output: { done: string } | { cancelled: true }) => void }) {
   const [keep, setKeep] = useState<Set<string>>(() => new Set(action.missing.map((m) => m.term)));
   const [busy, setBusy] = useState(false);
+  const [failed, setFailed] = useState(false);
   const empty = action.found.length === 0 && action.missing.length === 0;
 
   const confirm = async () => {
     setBusy(true);
-    const done = await confirmDeckAction({ ...action, missing: action.missing.filter((m) => keep.has(m.term)) });
-    onDone({ done });
+    setFailed(false);
+    try {
+      const done = await confirmDeckAction({ ...action, missing: action.missing.filter((m) => keep.has(m.term)) });
+      onDone({ done });
+    } catch {
+      setFailed(true);
+      setBusy(false);
+    }
   };
 
   return (
@@ -47,6 +54,11 @@ export function ConfirmCard({ action, onDone }: { action: PendingAction; onDone:
             </li>
           ))}
         </ul>
+      )}
+      {failed && (
+        <p className={styles.error} role="alert">
+          Couldn&apos;t change your deck, try again.
+        </p>
       )}
       <div className={styles.cardActions}>
         {!empty && (

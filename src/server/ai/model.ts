@@ -1,7 +1,7 @@
 import "server-only";
 import { aiConfig } from "./config";
 
-type Obj = { statusCode?: unknown; lastError?: unknown; cause?: unknown; message?: unknown };
+type Obj = { statusCode?: unknown; lastError?: unknown; cause?: unknown; message?: unknown; responseBody?: unknown };
 
 /** True for Google's "quota exhausted" answer, however the SDK wraps it. */
 export function isQuotaError(e: unknown, depth = 0): boolean {
@@ -10,6 +10,14 @@ export function isQuotaError(e: unknown, depth = 0): boolean {
   if (o.statusCode === 429) return true;
   if (typeof o.message === "string" && /RESOURCE_EXHAUSTED/i.test(o.message)) return true;
   return isQuotaError(o.lastError, depth + 1) || isQuotaError(o.cause, depth + 1);
+}
+
+/** True when Google's quota error is the daily one (its quota id says "PerDay"); otherwise it is a per-minute limit. */
+export function isDailyQuota(e: unknown, depth = 0): boolean {
+  if (!e || typeof e !== "object" || depth > 4) return false;
+  const o = e as Obj;
+  for (const t of [o.message, o.responseBody]) if (typeof t === "string" && /PerDay/i.test(t)) return true;
+  return isDailyQuota(o.lastError, depth + 1) || isDailyQuota(o.cause, depth + 1);
 }
 
 /** Thrown when the model gives no answer in time (it may not even have accepted the request). */
@@ -51,6 +59,7 @@ const ERRORS = {
   config: [503, "AI not configured."],
   limit: [429, "Daily AI limit reached — try again tomorrow."],
   "google-limit": [429, "Daily AI limit reached — try again tomorrow."],
+  "google-rate": [429, "Too many AI requests right now — wait a minute and try again."],
   busy: [503, "Gemini is busy right now — try again in a minute."],
   failed: [502, "Couldn't get feedback, try again."],
 } as const;
@@ -58,7 +67,14 @@ const ERRORS = {
 export type AiErrorKind = keyof typeof ERRORS;
 
 /** The message for a failed call to Google. */
-export const failureKind = (e: unknown): AiErrorKind => (isQuotaError(e) ? "google-limit" : isBusyError(e) ? "busy" : "failed");
+export const failureKind = (e: unknown): AiErrorKind =>
+  isQuotaError(e) ? (isDailyQuota(e) ? "google-limit" : "google-rate") : isBusyError(e) ? "busy" : "failed";
+
+/** The text for a chat answer that broke off. */
+export function failureMessage(e: unknown): string {
+  const kind = failureKind(e);
+  return kind === "failed" ? "Couldn't get an answer, try again." : ERRORS[kind][1];
+}
 
 export function aiError(kind: AiErrorKind): Response {
   const [status, error] = ERRORS[kind];

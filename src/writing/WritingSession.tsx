@@ -50,6 +50,11 @@ async function choosePrompt(part: WritingPart, prompts: WritingPrompt[], exclude
   return p;
 }
 
+/** The server grades and syncs at most this many characters. */
+export const MAX_WRITING_CHARS = 4000;
+/** From here the character count is shown. */
+const SHOW_CHARS_FROM = 3500;
+
 const clock = (s: number) => `${String(Math.floor(Math.max(0, s) / 60)).padStart(2, "0")}:${String(Math.max(0, s) % 60).padStart(2, "0")}`;
 
 export function PromptView({ prompt }: { prompt: WritingPrompt }) {
@@ -127,6 +132,7 @@ export function WritingSession({ part, prompts }: { part: WritingPart; prompts: 
   if (!prompt) return <p className={styles.muted}>Loading…</p>;
 
   const words = countWords(text);
+  const tooLong = text.length > MAX_WRITING_CHARS;
   const edit = (v: string) => {
     setText(v);
     startedAt.current ??= Date.now();
@@ -136,6 +142,15 @@ export function WritingSession({ part, prompts }: { part: WritingPart; prompts: 
   const submit = async () => {
     setBusy(true);
     setMessage(null);
+    try {
+      await grade();
+    } catch {
+      setMessage("Couldn't save your writing on this device. Your draft is still here — try again.");
+    } finally {
+      setBusy(false);
+    }
+  };
+  const grade = async () => {
     const at = Date.now();
     const uid = await saveWriting(
       { part, promptId: prompt.id, text, words, durationMs: startedAt.current ? at - startedAt.current : 0, result: null, at },
@@ -153,7 +168,6 @@ export function WritingSession({ part, prompts }: { part: WritingPart; prompts: 
     } else {
       setMessage(`${r.message} Your writing is saved — get feedback later from Exam › Writing.`);
     }
-    setBusy(false);
   };
 
   if (result) {
@@ -196,18 +210,33 @@ export function WritingSession({ part, prompts }: { part: WritingPart; prompts: 
       <label className={styles.answerLabel} htmlFor="writing-answer">
         Your answer
       </label>
-      <textarea id="writing-answer" className={styles.answer} value={text} onChange={(e) => edit(e.target.value)} rows={part === 1 ? 8 : 16} spellCheck={false} />
+      <textarea
+        id="writing-answer"
+        className={styles.answer}
+        value={text}
+        onChange={(e) => edit(e.target.value)}
+        rows={part === 1 ? 8 : 16}
+        spellCheck={false}
+        maxLength={MAX_WRITING_CHARS}
+        readOnly={busy}
+      />
       <p className={styles.count}>
         <span>{words} words</span>
         {words < info.minWords && <span className={styles.warn}>Under the recommended {info.minWords} words.</span>}
+        {text.length >= SHOW_CHARS_FROM && (
+          <span className={styles.chars}>
+            {text.length} / {MAX_WRITING_CHARS} characters
+          </span>
+        )}
       </p>
+      {tooLong && <p className={styles.message}>Too long: cut it to {MAX_WRITING_CHARS} characters to get feedback.</p>}
       {note && <p className={styles.muted}>{note}</p>}
       {message && (
         <p className={styles.message} role="alert">
           {message}
         </p>
       )}
-      <Button variant="primary" block disabled={busy || words === 0} onClick={() => void submit()}>
+      <Button variant="primary" block disabled={busy || words === 0 || tooLong} onClick={() => void submit()}>
         {busy ? "Getting feedback…" : "Get feedback"}
       </Button>
     </>

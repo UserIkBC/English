@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { aiConfig } from "./config";
-import { aiError, isBusyError, isQuotaError, NoAnswerInTime, withFallback } from "./model";
+import { aiError, failureKind, failureMessage, isBusyError, isQuotaError, NoAnswerInTime, withFallback } from "./model";
 
 const quota = Object.assign(new Error("Resource has been exhausted"), { statusCode: 429 });
 
@@ -32,6 +32,27 @@ describe("isQuotaError", () => {
     expect(isQuotaError(new Error("RESOURCE_EXHAUSTED: quota"))).toBe(true);
     expect(isQuotaError(new Error("boom"))).toBe(false);
     expect(isQuotaError(null)).toBe(false);
+  });
+});
+
+describe("failureKind", () => {
+  it("Google's daily quota and its per-minute limit get different messages", async () => {
+    const daily = Object.assign(new Error("You exceeded your current quota."), {
+      statusCode: 429,
+      responseBody: '{"error":{"details":[{"violations":[{"quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier"}]}]}}',
+    });
+    const minute = Object.assign(new Error("You exceeded your current quota."), {
+      statusCode: 429,
+      responseBody: '{"error":{"details":[{"violations":[{"quotaId":"GenerateRequestsPerMinutePerProjectPerModel-FreeTier"}]}]}}',
+    });
+    expect(failureKind(daily)).toBe("google-limit");
+    expect(failureKind({ lastError: daily })).toBe("google-limit");
+    expect(failureKind(minute)).toBe("google-rate");
+    expect(failureKind(quota)).toBe("google-rate");
+    expect((await aiError("google-rate").json()).error).toBe("Too many AI requests right now — wait a minute and try again.");
+    expect(failureMessage(minute)).toBe("Too many AI requests right now — wait a minute and try again.");
+    expect(failureMessage(daily)).toBe("Daily AI limit reached — try again tomorrow.");
+    expect(failureMessage(new Error("x"))).toBe("Couldn't get an answer, try again.");
   });
 });
 
