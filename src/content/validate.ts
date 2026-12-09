@@ -185,13 +185,13 @@ export function validateWriting(root = path.join(process.cwd(), "content")): Wri
 
 export type SpeakingReport = { count: Record<SpeakingPartId, number>; errors: string[]; duplicateIds: string[] };
 
-/** Validates content/speaking/*.json (each file an array of tasks of any part). */
+/** Validates content/speaking/*.json task files (each an array of tasks of any part; vocabulary.json is not a task file). */
 export function validateSpeaking(root = path.join(process.cwd(), "content")): SpeakingReport {
   const dir = path.join(root, "speaking");
   const count = Object.fromEntries(SPEAKING_PARTS.map((p) => [p.id, 0])) as Record<SpeakingPartId, number>;
   const report: SpeakingReport = { count, errors: [], duplicateIds: [] };
   const ids = new Set<string>();
-  for (const file of readdirSync(dir).filter((f) => f.endsWith(".json")).sort()) {
+  for (const file of readdirSync(dir).filter((f) => f.endsWith(".json") && f !== "vocabulary.json").sort()) {
     let raw: unknown;
     try {
       raw = JSON.parse(readFileSync(path.join(dir, file), "utf8"));

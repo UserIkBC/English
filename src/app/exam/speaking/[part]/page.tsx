@@ -2,7 +2,8 @@ import { AddToNotes } from "@/notes/AddToNotes";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { LargeTitle } from "@/components/ui/LargeTitle";
-import { getSpeakingItems } from "@/content/load";
+import { getSpeakingItems, getSpeakingVocab } from "@/content/load";
+import { SPEAKING_MODELS } from "@/content/schema/speakingModels";
 import { SPEAKING_PARTS } from "@/content/schema/speaking";
 import { SpeakingPart } from "@/speaking/SpeakingPart";
 
@@ -23,7 +24,12 @@ export default async function SpeakingPartPage({ params }: PageProps<"/exam/spea
       <div style={{ margin: "8px 0 16px" }}>
         <AddToNotes link={{ kind: "speaking", href: `/exam/speaking/${info.id}`, label: `Speaking · ${info.label}` }} />
       </div>
-      <SpeakingPart part={info} items={getSpeakingItems(info.id)} />
+      <SpeakingPart
+        part={info}
+        items={getSpeakingItems(info.id)}
+        vocab={Object.fromEntries([...new Set(getSpeakingItems(info.id).map((i) => i.topic))].map((t) => [t, getSpeakingVocab(t)]))}
+        model={SPEAKING_MODELS[info.id]}
+      />
     </main>
   );
 }

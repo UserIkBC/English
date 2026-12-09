@@ -1,0 +1,204 @@
+{
+  "you": [
+    { "term": "I'd describe myself as…", "meaning": "a natural way to start talking about your personality" },
+    { "term": "easy-going", "meaning": "relaxed and not easily upset" },
+    { "term": "a people person", "meaning": "someone who enjoys being with others" },
+    { "term": "I tend to…", "meaning": "I usually… (softens a statement)" },
+    { "term": "set in my ways", "meaning": "not keen on changing habits" },
+    { "term": "strike a balance", "meaning": "find a good mix between two things" },
+    { "term": "to be honest with you", "meaning": "introduces a frank answer" }
+  ],
+  "studies and work": [
+    { "term": "I'm in my final year of…", "meaning": "the last year of a degree or course" },
+    { "term": "a steep learning curve", "meaning": "a lot to learn in a short time" },
+    { "term": "hands-on experience", "meaning": "practical experience of doing something" },
+    { "term": "career prospects", "meaning": "chances of success in a job in the future" },
+    { "term": "juggle work and study", "meaning": "manage both at the same time" },
+    { "term": "rewarding", "meaning": "giving satisfaction, even if difficult" },
+    { "term": "climb the career ladder", "meaning": "get promoted over time" }
+  ],
+  "home and hometown": [
+    { "term": "a close-knit community", "meaning": "a group of people who know and help each other" },
+    { "term": "the outskirts", "meaning": "the outer parts of a town or city" },
+    { "term": "it's changed beyond recognition", "meaning": "it is completely different now" },
+    { "term": "bustling", "meaning": "busy and full of activity" },
+    { "term": "a sense of belonging", "meaning": "feeling that you are part of a place" },
+    { "term": "up-and-coming", "meaning": "becoming popular or successful" },
+    { "term": "off the beaten track", "meaning": "far from the places most tourists visit" }
+  ],
+  "free time": [
+    { "term": "unwind", "meaning": "relax after work or stress" },
+    { "term": "I've recently taken up…", "meaning": "I've started a new hobby" },
+    { "term": "recharge my batteries", "meaning": "rest and recover energy" },
+    { "term": "I'm hooked on…", "meaning": "I like it so much I can't stop" },
+    { "term": "make the most of", "meaning": "use something as well as possible" },
+    { "term": "a creature of habit", "meaning": "someone who likes doing the same things" },
+    { "term": "it takes my mind off…", "meaning": "it stops me thinking about problems" }
+  ],
+  "daily life": [
+    { "term": "my daily routine", "meaning": "the things I do every day in the same order" },
+    { "term": "I'm an early riser", "meaning": "I get up early" },
+    { "term": "squeeze in", "meaning": "find time for something in a busy day" },
+    { "term": "run errands", "meaning": "do small jobs such as shopping or going to the post office" },
+    { "term": "on a typical weekday", "meaning": "on a normal working day" },
+    { "term": "a hectic schedule", "meaning": "a very busy timetable" },
+    { "term": "wind down", "meaning": "relax gradually at the end of the day" }
+  ],
+  "food": [
+    { "term": "a balanced diet", "meaning": "a healthy mix of different foods" },
+    { "term": "home-cooked", "meaning": "made at home, not bought ready-made" },
+    { "term": "I have a sweet tooth", "meaning": "I like sweet food a lot" },
+    { "term": "processed food", "meaning": "food changed by industrial methods, often less healthy" },
+    { "term": "eat out", "meaning": "eat in a restaurant" },
+    { "term": "a staple", "meaning": "a basic food eaten regularly" },
+    { "term": "an acquired taste", "meaning": "something you only like after trying it several times" }
+  ],
+  "travel": [
+    { "term": "broaden your horizons", "meaning": "learn about new things and ideas" },
+    { "term": "get away from it all", "meaning": "have a break from your normal life" },
+    { "term": "a once-in-a-lifetime experience", "meaning": "something very special that may not happen again" },
+    { "term": "culture shock", "meaning": "the confusion of being in a very different culture" },
+    { "term": "overtourism", "meaning": "too many tourists visiting one place" },
+    { "term": "travel on a shoestring", "meaning": "travel with very little money" },
+    { "term": "a carbon footprint", "meaning": "the amount of CO₂ caused by an activity" },
+    { "term": "itinerary", "meaning": "a detailed plan of a journey" }
+  ],
+  "people": [
+    { "term": "we hit it off", "meaning": "we liked each other immediately" },
+    { "term": "look up to", "meaning": "admire and respect someone" },
+    { "term": "a role model", "meaning": "someone whose behaviour others copy" },
+    { "term": "we see eye to eye", "meaning": "we agree" },
+    { "term": "down-to-earth", "meaning": "practical and unpretentious" },
+    { "term": "lose touch with", "meaning": "stop being in contact with someone" },
+    { "term": "they've had a big influence on me", "meaning": "they've changed the way I think or act" }
+  ],
+  "plans": [
+    { "term": "I'm hoping to…", "meaning": "a polite way to talk about future plans" },
+    { "term": "in the long run", "meaning": "over a long period of time" },
+    { "term": "I'm toying with the idea of…", "meaning": "I'm considering it, but not sure yet" },
+    { "term": "a stepping stone", "meaning": "something that helps you reach a bigger goal" },
+    { "term": "keep my options open", "meaning": "not decide too early" },
+    { "term": "all being well", "meaning": "if nothing goes wrong" },
+    { "term": "set my sights on", "meaning": "decide to achieve something" }
+  ],
+  "technology": [
+    { "term": "screen time", "meaning": "time spent looking at screens" },
+    { "term": "a double-edged sword", "meaning": "something with both advantages and disadvantages" },
+    { "term": "tech-savvy", "meaning": "good at using technology" },
+    { "term": "data privacy", "meaning": "keeping personal information safe" },
+    { "term": "become obsolete", "meaning": "no longer be useful because something better exists" },
+    { "term": "the digital divide", "meaning": "the gap between people with and without access to technology" },
+    { "term": "it has transformed the way we…", "meaning": "it has changed something completely" },
+    { "term": "addictive by design", "meaning": "made deliberately to keep people using it" }
+  ],
+  "work": [
+    { "term": "work-life balance", "meaning": "a healthy division of time between work and private life" },
+    { "term": "job satisfaction", "meaning": "the pleasure you get from your job" },
+    { "term": "flexible working", "meaning": "choosing when or where you work" },
+    { "term": "burnout", "meaning": "exhaustion caused by too much work or stress" },
+    { "term": "boost productivity", "meaning": "increase how much people produce" },
+    { "term": "a team player", "meaning": "someone who works well with others" },
+    { "term": "career progression", "meaning": "moving to better positions over time" },
+    { "term": "job security", "meaning": "the likelihood of keeping your job" }
+  ],
+  "education": [
+    { "term": "learn by heart", "meaning": "memorise" },
+    { "term": "critical thinking", "meaning": "the ability to analyse and judge information" },
+    { "term": "a well-rounded education", "meaning": "learning a wide variety of subjects and skills" },
+    { "term": "lifelong learning", "meaning": "continuing to learn throughout your life" },
+    { "term": "tuition fees", "meaning": "money paid for teaching at a university or college" },
+    { "term": "exam-oriented", "meaning": "focused mainly on passing exams" },
+    { "term": "bridge the gap between", "meaning": "reduce the difference between two things" },
+    { "term": "drop out", "meaning": "leave a course before finishing it" }
+  ],
+  "environment": [
+    { "term": "sustainable", "meaning": "able to continue without harming the environment" },
+    { "term": "renewable energy", "meaning": "energy from sources such as the sun and wind" },
+    { "term": "cut down on", "meaning": "reduce the amount of something" },
+    { "term": "single-use plastics", "meaning": "plastic items used only once" },
+    { "term": "the burden shouldn't fall on individuals alone", "meaning": "responsibility should be shared" },
+    { "term": "go green", "meaning": "adopt more environmentally friendly habits" },
+    { "term": "a drop in the ocean", "meaning": "too small to make a real difference" }
+  ],
+  "health": [
+    { "term": "a sedentary lifestyle", "meaning": "a way of life with little physical activity" },
+    { "term": "prevention is better than cure", "meaning": "it's better to stop a problem than fix it" },
+    { "term": "mental well-being", "meaning": "a healthy state of mind" },
+    { "term": "keep fit", "meaning": "stay in good physical condition" },
+    { "term": "cut back on", "meaning": "reduce something such as sugar or alcohol" },
+    { "term": "under a lot of pressure", "meaning": "feeling stressed by demands" },
+    { "term": "public health campaigns", "meaning": "government actions to encourage healthy habits" }
+  ],
+  "city": [
+    { "term": "urban sprawl", "meaning": "the uncontrolled spread of a city into the countryside" },
+    { "term": "congestion", "meaning": "too much traffic" },
+    { "term": "pedestrianised", "meaning": "closed to cars so only people can walk there" },
+    { "term": "green spaces", "meaning": "parks and gardens in a city" },
+    { "term": "the cost of living", "meaning": "how much money you need for basic things" },
+    { "term": "public transport links", "meaning": "connections by bus, train or metro" },
+    { "term": "a vibrant atmosphere", "meaning": "a lively and exciting feeling" }
+  ],
+  "community": [
+    { "term": "give something back", "meaning": "help the community that helped you" },
+    { "term": "a sense of community", "meaning": "the feeling that people are connected" },
+    { "term": "volunteer", "meaning": "work without being paid to help others" },
+    { "term": "grassroots", "meaning": "organised by ordinary people, not leaders" },
+    { "term": "bring people together", "meaning": "help people meet and cooperate" },
+    { "term": "local initiatives", "meaning": "projects started by people in an area" },
+    { "term": "make a difference", "meaning": "have a positive effect" }
+  ],
+  "media": [
+    { "term": "fake news", "meaning": "false information presented as news" },
+    { "term": "go viral", "meaning": "spread very quickly online" },
+    { "term": "a reliable source", "meaning": "a source of information you can trust" },
+    { "term": "an echo chamber", "meaning": "a space where people only hear opinions like their own" },
+    { "term": "clickbait", "meaning": "headlines designed to make people click" },
+    { "term": "in the public eye", "meaning": "famous and watched by the public" },
+    { "term": "take something with a pinch of salt", "meaning": "not believe it completely" }
+  ],
+  "culture": [
+    { "term": "cultural heritage", "meaning": "traditions and buildings passed down through history" },
+    { "term": "accessible to everyone", "meaning": "easy for all people to use or enjoy" },
+    { "term": "broaden the mind", "meaning": "make people more open to new ideas" },
+    { "term": "a thought-provoking exhibition", "meaning": "one that makes you think" },
+    { "term": "highbrow", "meaning": "intellectual, sometimes seen as elitist" },
+    { "term": "preserve traditions", "meaning": "keep old customs alive" },
+    { "term": "public funding", "meaning": "money from the government" }
+  ],
+  "consumer": [
+    { "term": "value for money", "meaning": "good quality for the price" },
+    { "term": "impulse buying", "meaning": "buying things without planning" },
+    { "term": "a throwaway culture", "meaning": "a society that replaces things instead of repairing them" },
+    { "term": "shop around", "meaning": "compare prices in different places" },
+    { "term": "consumer rights", "meaning": "the protection buyers have when shopping" },
+    { "term": "it's a false economy", "meaning": "it seems cheaper but costs more in the end" },
+    { "term": "ethically sourced", "meaning": "produced without harming people or the environment" }
+  ],
+  "society": [
+    { "term": "an ageing population", "meaning": "a population with a growing share of older people" },
+    { "term": "the generation gap", "meaning": "differences between young and old people" },
+    { "term": "social mobility", "meaning": "the ability to move to a higher social position" },
+    { "term": "inequality", "meaning": "unfair differences between groups" },
+    { "term": "a pressing issue", "meaning": "a problem that needs urgent attention" },
+    { "term": "on the rise", "meaning": "increasing" },
+    { "term": "there's no easy answer", "meaning": "the problem is complex" }
+  ],
+  "leisure": [
+    { "term": "a pastime", "meaning": "an activity done for pleasure" },
+    { "term": "a guilty pleasure", "meaning": "something you enjoy but feel slightly embarrassed about" },
+    { "term": "while away the hours", "meaning": "spend time in a relaxed way" },
+    { "term": "escapism", "meaning": "activities that help you forget daily problems" },
+    { "term": "socialise", "meaning": "spend time with other people for fun" },
+    { "term": "screen-free", "meaning": "without phones, TV or computers" },
+    { "term": "it's not everyone's cup of tea", "meaning": "not everyone likes it" }
+  ],
+  "sport": [
+    { "term": "team spirit", "meaning": "the feeling of loyalty in a team" },
+    { "term": "competitive", "meaning": "wanting very much to win" },
+    { "term": "get into shape", "meaning": "become physically fit" },
+    { "term": "a sense of achievement", "meaning": "satisfaction after succeeding" },
+    { "term": "grassroots sport", "meaning": "sport played by ordinary people locally" },
+    { "term": "push yourself", "meaning": "make yourself work very hard" },
+    { "term": "a spectator sport", "meaning": "a sport that people enjoy watching" }
+  ]
+}

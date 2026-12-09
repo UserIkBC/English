@@ -91,3 +91,38 @@ describe("exam practice for the chosen task", () => {
     vi.unstubAllGlobals();
   });
 });
+
+describe("speaking support on the page", () => {
+  const vocab = { work: [{ term: "burnout", meaning: "exhaustion from work" }] };
+  const model = { task: "Example task", outline: ["Step one", "Step two", "Step three"], answer: "A model answer." };
+
+  it("shows the model answer for the part", () => {
+    render(
+      <AiScreenProvider>
+        <SpeakingPart part={SPEAKING_PARTS[1]} items={getSpeakingItems("presentation")} vocab={vocab} model={model} />
+      </AiScreenProvider>,
+    );
+    const region = screen.getByRole("region", { name: "Model answer" });
+    expect(within(region).getByText("Step two")).toBeInTheDocument();
+    expect(within(region).getByText("A model answer.")).toBeInTheDocument();
+  });
+
+  it("the chosen task shows expressions for its topic and can ask the assistant for ideas", async () => {
+    const items = getSpeakingItems("presentation").filter((i) => i.topic === "work").slice(0, 1);
+    const opened: string[] = [];
+    const listener = (e: Event) => opened.push(String((e as CustomEvent).detail?.message ?? ""));
+    window.addEventListener("english:open-assistant", listener);
+    const user = userEvent.setup();
+    render(
+      <AiScreenProvider>
+        <SpeakingPart part={SPEAKING_PARTS[1]} items={items} vocab={vocab} model={model} />
+      </AiScreenProvider>,
+    );
+    await user.click(screen.getByRole("button", { name: "Pick one for me" }));
+    const task = screen.getByRole("region", { name: "Your task" });
+    expect(within(task).getByText("burnout")).toBeInTheDocument();
+    await user.click(within(task).getByRole("button", { name: "Ideas and a model answer" }));
+    expect(opened.at(-1)).toMatch(/model answer/i);
+    window.removeEventListener("english:open-assistant", listener);
+  });
+});

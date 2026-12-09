@@ -4,6 +4,8 @@ import { useEffect, useState } from "react";
 import { useAiScreen } from "@/ai/AiScreenContext";
 import { Button } from "@/components/ui/Button";
 import type { SpeakingItem, SpeakingPartInfo } from "@/content/schema/speaking";
+import type { SpeakingModel } from "@/content/schema/speakingModels";
+import { openAssistant } from "@/ai/explain";
 import styles from "./speaking.module.css";
 
 /** One task as it would appear in the exam (for the summary part, the key points you would hear). */
@@ -167,7 +169,69 @@ function ExamPractice({ item }: { item: SpeakingItem }) {
 }
 
 /** One Speaking part: what happens, tips, useful phrases, a random task and every task to prepare. */
-export function SpeakingPart({ part, items }: { part: SpeakingPartInfo; items: SpeakingItem[] }) {
+type Vocab = Record<string, { term: string; meaning: string }[]>;
+
+/** Topic expressions and a button that asks the assistant for ideas and a model answer for this task. */
+function TaskSupport({ item, part, vocab }: { item: SpeakingItem; part: SpeakingPartInfo; vocab: Vocab }) {
+  const words = vocab[item.topic] ?? [];
+  return (
+    <div className={styles.support}>
+      {words.length > 0 && (
+        <>
+          <h3 className={styles.h3}>Useful expressions: {item.topic}</h3>
+          <ul className={styles.vocab}>
+            {words.map((w) => (
+              <li key={w.term}>
+                <strong>{w.term}</strong> <span className={styles.muted}>— {w.meaning}</span>
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+      <Button
+        onClick={() =>
+          openAssistant(
+            `Linguaskill Speaking, ${part.label}. Task: ${taskText(item)} Give me 4–5 ideas I could use, a short plan, and a C1-level model answer of the right length for this part.`,
+          )
+        }
+      >
+        Ideas and a model answer
+      </Button>
+    </div>
+  );
+}
+
+/** A worked example for the part: the task, how the answer is built and the answer itself. */
+function ModelAnswer({ model }: { model: SpeakingModel }) {
+  return (
+    <section className={styles.card} aria-label="Model answer">
+      <h2 className={styles.h2}>Model answer (C1)</h2>
+      <p className={styles.muted}>{model.task}</p>
+      <h3 className={styles.h3}>How it&apos;s built</h3>
+      <ol className={styles.tips}>
+        {model.outline.map((s) => (
+          <li key={s}>{s}</li>
+        ))}
+      </ol>
+      <details>
+        <summary>Show the answer</summary>
+        <p className={styles.modelText}>{model.answer}</p>
+      </details>
+    </section>
+  );
+}
+
+export function SpeakingPart({
+  part,
+  items,
+  vocab = {},
+  model,
+}: {
+  part: SpeakingPartInfo;
+  items: SpeakingItem[];
+  vocab?: Vocab;
+  model?: SpeakingModel;
+}) {
   const [picked, setPicked] = useState<SpeakingItem | null>(null);
   useAiScreen(
     [
@@ -215,6 +279,8 @@ export function SpeakingPart({ part, items }: { part: SpeakingPartInfo; items: S
         </section>
       </div>
 
+      {model && <ModelAnswer model={model} />}
+
       <div className={styles.pickRow}>
         <Button variant="primary" onClick={pick}>
           Pick one for me
@@ -224,6 +290,7 @@ export function SpeakingPart({ part, items }: { part: SpeakingPartInfo; items: S
       {picked && (
         <section className={styles.picked} aria-label="Your task">
           <ExamPractice key={picked.id} item={picked} />
+          <TaskSupport item={picked} part={part} vocab={vocab} />
         </section>
       )}
 

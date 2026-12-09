@@ -51,3 +51,32 @@ describe("speaking bank", () => {
     expect(speakingItemSchema.safeParse({ ...sum, keyPoints: ["a", "b", "c"] }).success).toBe(false);
   });
 });
+
+describe("speaking support", () => {
+  it("every topic used by a task has at least 6 useful expressions with a meaning", async () => {
+    const { getSpeakingVocab } = await import("./load");
+    const { SPEAKING_PARTS } = await import("./schema/speaking");
+    const topics = new Set(SPEAKING_PARTS.flatMap((p) => getSpeakingItems(p.id).map((i) => i.topic)));
+    for (const t of topics) {
+      const v = getSpeakingVocab(t);
+      expect(v.length, t).toBeGreaterThanOrEqual(6);
+      for (const e of v) {
+        expect(e.term.length).toBeGreaterThan(2);
+        expect(e.meaning.length).toBeGreaterThan(5);
+      }
+    }
+  });
+
+  it("every part has a model answer with an outline and a text of a realistic length", async () => {
+    const { SPEAKING_PARTS } = await import("./schema/speaking");
+    const { SPEAKING_MODELS } = await import("./schema/speakingModels");
+    for (const p of SPEAKING_PARTS) {
+      const model = SPEAKING_MODELS[p.id];
+      expect(model.task.length, p.id).toBeGreaterThan(10);
+      expect(model.outline.length, p.id).toBeGreaterThanOrEqual(3);
+      const words = model.answer.split(/\s+/).length;
+      expect(words, p.id).toBeGreaterThanOrEqual(p.id === "warmup" ? 25 : 90);
+      expect(words, p.id).toBeLessThanOrEqual(260);
+    }
+  });
+});

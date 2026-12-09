@@ -106,3 +106,12 @@ const SPEAKING: SpeakingItem[] = z
 export function getSpeakingItems(part: SpeakingPartId): SpeakingItem[] {
   return SPEAKING.filter((i) => i.part === part);
 }
+
+import speakingVocab from "../../content/speaking/vocabulary.json";
+
+const SPEAKING_VOCAB = z.record(z.string(), z.array(z.object({ term: z.string().min(1), meaning: z.string().min(1) }))).parse(speakingVocab);
+
+/** Useful C1/C2 expressions for a Speaking topic (empty if the topic has none). */
+export function getSpeakingVocab(topic: string): { term: string; meaning: string }[] {
+  return SPEAKING_VOCAB[topic] ?? [];
+}
