@@ -16,6 +16,7 @@ export const USAGE_SQL = {
     where ai_usage.count < $3
     returning count`,
   read: `select count from ai_usage where user_id = $1 and day = $2`,
+  refund: `update ai_usage set count = greatest(count - $3, 0) where user_id = $1 and day = $2`,
 } as const;
 
 /** Counts one AI call if the user still has room today. */
@@ -29,4 +30,9 @@ export async function consumeAi(q: Query, userId: string, now: number, limit: nu
 export async function usedToday(q: Query, userId: string, now: number): Promise<number> {
   const r = await q(USAGE_SQL.read, [userId, madridDay(now)]);
   return r.rows.length ? Number(r.rows[0].count) : 0;
+}
+
+/** Gives back calls that produced nothing (the request failed), so they don't count towards today's limit. */
+export async function refundAi(q: Query, userId: string, now: number, calls: number): Promise<void> {
+  if (calls > 0) await q(USAGE_SQL.refund, [userId, madridDay(now), calls]);
 }

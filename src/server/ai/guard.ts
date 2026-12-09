@@ -4,7 +4,7 @@ import { auth } from "@/server/auth";
 import { pool } from "@/server/db";
 import { aiConfig } from "./config";
 import { aiError } from "./model";
-import { consumeAi, type Query } from "./usage";
+import { consumeAi, refundAi, type Query } from "./usage";
 
 export type AiGuard = { ok: true; userId: string } | { ok: false; response: Response };
 
@@ -24,4 +24,28 @@ export async function aiGuard(): Promise<AiGuard> {
 /** Counts one more call (a retry or the fallback model) for this user. */
 export async function allowExtraCall(userId: string): Promise<boolean> {
   return (await consumeAi(dbQuery, userId, Date.now(), aiConfig().dailyLimit)).ok;
+}
+
+/**
+ * Tracks the calls one request has counted (the guard's, plus retries and the fallback):
+ * `extra` asks for one more, `refund` gives them all back when the request fails.
+ */
+export function requestCalls(userId: string) {
+  let counted = 1;
+  return {
+    extra: async () => {
+      const ok = await allowExtraCall(userId);
+      if (ok) counted++;
+      return ok;
+    },
+    refund: async () => {
+      const n = counted;
+      counted = 0;
+      try {
+        await refundAi(dbQuery, userId, Date.now(), n);
+      } catch (e) {
+        console.error("ai refund:", e instanceof Error ? e.message : e);
+      }
+    },
+  };
 }

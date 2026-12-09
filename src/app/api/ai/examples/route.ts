@@ -2,7 +2,7 @@ import { google } from "@ai-sdk/google";
 import { z } from "zod";
 import { getVocabEntry } from "@/content/vocabData";
 import { makeExamples } from "@/server/ai/examples";
-import { aiGuard, allowExtraCall } from "@/server/ai/guard";
+import { aiGuard, requestCalls } from "@/server/ai/guard";
 import { aiError, failureKind, withFallback } from "@/server/ai/model";
 
 const body = z.object({ itemId: z.string().min(1).max(120) });
@@ -17,7 +17,8 @@ export async function POST(req: Request) {
   const entry = getVocabEntry(parsed.data.itemId);
   if (!entry) return Response.json({ error: "Unknown word" }, { status: 400 });
 
-  const extra = () => allowExtraCall(guard.userId);
+  const calls = requestCalls(guard.userId);
+  const extra = calls.extra;
   try {
     const sentences = await withFallback(
       (modelId) =>
@@ -32,10 +33,14 @@ export async function POST(req: Request) {
         }),
       extra,
     );
-    if (!sentences.length) return aiError("failed");
+    if (!sentences.length) {
+      await calls.refund();
+      return aiError("failed");
+    }
     return Response.json({ sentences });
   } catch (e) {
     console.error("ai/examples:", e instanceof Error ? e.message : e);
+    await calls.refund();
     return aiError(failureKind(e));
   }
 }

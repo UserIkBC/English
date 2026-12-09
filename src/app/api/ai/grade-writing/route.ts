@@ -2,7 +2,7 @@ import { google } from "@ai-sdk/google";
 import { z } from "zod";
 import { getWritingPrompt } from "@/content/load";
 import { gradeWriting } from "@/server/ai/gradeWriting";
-import { aiGuard, allowExtraCall } from "@/server/ai/guard";
+import { aiGuard, requestCalls } from "@/server/ai/guard";
 import { aiError, failureKind, withFallback } from "@/server/ai/model";
 
 const body = z.object({ promptId: z.string().min(1).max(80), text: z.string().trim().min(1).max(4000) });
@@ -17,7 +17,8 @@ export async function POST(req: Request) {
   const prompt = getWritingPrompt(parsed.data.promptId);
   if (!prompt) return Response.json({ error: "Unknown prompt" }, { status: 400 });
 
-  const extra = () => allowExtraCall(guard.userId);
+  const calls = requestCalls(guard.userId);
+  const extra = calls.extra;
   try {
     const feedback = await withFallback(
       (modelId) => gradeWriting({ model: google(modelId), prompt, text: parsed.data.text, onRetry: extra }),
@@ -26,6 +27,7 @@ export async function POST(req: Request) {
     return Response.json(feedback);
   } catch (e) {
     console.error("ai/grade-writing:", e instanceof Error ? e.message : e);
+    await calls.refund();
     return aiError(failureKind(e));
   }
 }

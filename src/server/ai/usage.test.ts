@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { consumeAi, madridDay, usedToday, USAGE_SQL, type Query } from "./usage";
+import { consumeAi, madridDay, refundAi, usedToday, USAGE_SQL, type Query } from "./usage";
 
 /** In-memory ai_usage table that understands the two statements usage.ts runs. */
 function fakeQuery(): Query {
@@ -13,6 +13,10 @@ function fakeQuery(): Query {
       if (n >= limit) return { rows: [] };
       rows.set(key, n + 1);
       return { rows: [{ count: n + 1 }] };
+    }
+    if (sql === USAGE_SQL.refund) {
+      rows.set(key, Math.max(0, (rows.get(key) ?? 0) - (params[2] as number)));
+      return { rows: [] };
     }
     if (sql === USAGE_SQL.read) return { rows: rows.has(key) ? [{ count: rows.get(key) }] : [] };
     throw new Error(`unexpected sql: ${sql}`);
@@ -47,5 +51,18 @@ describe("consumeAi", () => {
     expect((await consumeAi(q, "b", NOW, 1)).ok).toBe(true);
     expect(await usedToday(q, "a", NOW)).toBe(1);
     expect(await usedToday(q, "c", NOW)).toBe(0);
+  });
+});
+
+describe("refundAi", () => {
+  it("gives back the calls of a request that failed, never below zero", async () => {
+    const q = fakeQuery();
+    await consumeAi(q, "u", NOW, 50);
+    await consumeAi(q, "u", NOW, 50);
+    await consumeAi(q, "u", NOW, 50);
+    await refundAi(q, "u", NOW, 2);
+    expect(await usedToday(q, "u", NOW)).toBe(1);
+    await refundAi(q, "u", NOW, 5);
+    expect(await usedToday(q, "u", NOW)).toBe(0);
   });
 });

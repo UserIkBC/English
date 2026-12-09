@@ -2,7 +2,7 @@ import { google } from "@ai-sdk/google";
 import { createUIMessageStreamResponse, toUIMessageStream } from "ai";
 import { AI_TOOLS } from "@/ai/tools";
 import { chatRequestSchema, firstWords, runChat } from "@/server/ai/chat";
-import { aiGuard, allowExtraCall } from "@/server/ai/guard";
+import { aiGuard, requestCalls } from "@/server/ai/guard";
 import { aiError, failureKind, failureMessage, withFallback } from "@/server/ai/model";
 
 // Up to 25 s for each model's first words, then the answer itself.
@@ -17,10 +17,11 @@ export async function POST(req: Request) {
   if (!parsed.success) return Response.json({ error: "Invalid data" }, { status: 400 });
   const { messages, screen } = parsed.data;
 
+  const calls = requestCalls(guard.userId);
   try {
     const stream = await withFallback(
       (modelId) => firstWords(async (abortSignal) => (await runChat({ model: google(modelId), messages, screen, abortSignal })).stream),
-      () => allowExtraCall(guard.userId),
+      calls.extra,
     );
     return createUIMessageStreamResponse({
       stream: toUIMessageStream({
@@ -31,6 +32,7 @@ export async function POST(req: Request) {
     });
   } catch (e) {
     console.error("ai/chat:", e instanceof Error ? e.message : e);
+    await calls.refund();
     return aiError(failureKind(e));
   }
 }
