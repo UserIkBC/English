@@ -33,7 +33,7 @@ export function ExamCard() {
   if (mock) {
     const pct = Math.max(0, Math.min(100, ((mock.score - 140) / 70) * 100));
     return (
-      <Link href="/exam" className={`${styles.card} ${styles.examCard}`}>
+      <Link href="/exam/progress" className={`${styles.card} ${styles.examCard}`}>
         <p className={styles.kicker} style={{ color: "var(--accent-3)" }}>
           Linguaskill · last {mock.kind === "listening" ? "Listening" : "Reading"} mock exam
         </p>

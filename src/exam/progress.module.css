@@ -1,0 +1,152 @@
+.card {
+  background: var(--surface);
+  border: 0.5px solid var(--hair);
+  border-radius: var(--radius-card);
+  padding: var(--space-4);
+  margin-bottom: var(--space-4);
+}
+
+.overall {
+  border-color: var(--accent-3-soft);
+}
+
+.kicker {
+  margin: 0 0 var(--space-1);
+  font-size: 11px;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  color: var(--accent-3);
+  font-weight: 600;
+}
+
+.big {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 34px;
+  line-height: 1.2;
+}
+
+.cefr {
+  font-size: 18px;
+  color: var(--text-2);
+}
+
+.up {
+  font-size: 15px;
+  color: var(--accent);
+}
+
+.down {
+  font-size: 15px;
+  color: var(--accent-2);
+}
+
+.small {
+  margin: var(--space-2) 0 0;
+  font-size: 13px;
+  color: var(--text-2);
+}
+
+.muted {
+  color: var(--text-2);
+}
+
+.skills {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.skills .card {
+  margin: 0;
+}
+
+.history {
+  list-style: none;
+  margin: var(--space-3) 0 0;
+  padding: 0;
+  display: grid;
+  gap: 6px;
+}
+
+.history li {
+  display: grid;
+  grid-template-columns: 52px 1fr 36px;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: 13px;
+}
+
+.date {
+  color: var(--text-2);
+}
+
+.bar {
+  display: block;
+  height: 6px;
+  background: var(--track);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.bar span {
+  display: block;
+  height: 100%;
+  background: var(--accent-3);
+  border-radius: 3px;
+}
+
+.score {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.weak {
+  list-style: none;
+  margin: var(--space-2) 0 0;
+  padding: 0;
+}
+
+.weak li {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-2) 0;
+  border-bottom: 0.5px solid var(--hair);
+}
+
+.weak a,
+.small a,
+.table a {
+  color: var(--accent);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--surface);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  font-size: 14px;
+  margin-bottom: var(--space-5);
+}
+
+.table th,
+.table td {
+  text-align: left;
+  padding: var(--space-2) var(--space-3);
+  border-bottom: 0.5px solid var(--hair);
+}
+
+.table th {
+  font-size: 12px;
+  color: var(--text-2);
+  font-weight: 600;
+}
+
+.table td:nth-child(n + 3),
+.table th:nth-child(n + 3) {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
