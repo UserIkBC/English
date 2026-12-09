@@ -59,6 +59,7 @@
     "type": "r-multi-match",
     "level": "C1",
     "source": "bank",
+    "theme": "legal",
     "texts": [
       {
         "label": "A",
@@ -414,6 +415,7 @@
     "type": "r-multi-match",
     "level": "B2",
     "source": "bank",
+    "theme": "legal",
     "texts": [
       {
         "label": "A",
@@ -535,6 +537,7 @@
     "type": "r-multi-match",
     "level": "C1",
     "source": "bank",
+    "theme": "legal",
     "texts": [
       {
         "label": "A",
@@ -655,6 +658,7 @@
     "type": "r-multi-match",
     "level": "C1",
     "source": "bank",
+    "theme": "legal",
     "texts": [
       {
         "label": "A",
@@ -836,6 +840,7 @@
     "type": "r-multi-match",
     "level": "C2",
     "source": "bank",
+    "theme": "legal",
     "texts": [
       {
         "label": "A",
@@ -1016,6 +1021,7 @@
     "type": "r-multi-match",
     "level": "C2",
     "source": "bank",
+    "theme": "legal",
     "texts": [
       {
         "label": "A",
@@ -1081,6 +1087,7 @@
     "type": "r-multi-match",
     "level": "C2",
     "source": "bank",
+    "theme": "legal",
     "texts": [
       {
         "label": "A",
@@ -1133,6 +1140,186 @@
         "text": "Who highlights a dramatic saving of time?",
         "answer": 0,
         "explanation": "Weeks of document review are now done in an afternoon."
+      }
+    ]
+  },
+  {
+    "id": "r-multi-match-0020",
+    "type": "r-multi-match",
+    "level": "C1",
+    "source": "bank",
+    "texts": [
+      {
+        "label": "A",
+        "title": "Slow travel",
+        "body": "For years I collected countries the way some people collect stamps: a long weekend here, a city break there, always rushing to the next airport. Last summer I spent a month in a single Portuguese village instead. I learnt the baker's name, the bus timetable and enough of the language to argue about football. I saw far less than on any previous trip, and I remember far more. The cost, surprisingly, was lower too, because I rented a flat by the month instead of paying for hotels night by night."
+      },
+      {
+        "label": "B",
+        "title": "Travelling with children",
+        "body": "People warned us that travelling with a two-year-old would be exhausting, and they were right. What nobody mentioned was how differently strangers would treat us. In every country we visited, a small child opened doors that would have stayed shut to two adults on their own. Old women in markets gave us fruit, waiters played games under the table, and we were invited into more homes in three weeks than in ten years of travelling before. We came back tired, but with friendships we still keep up."
+      },
+      {
+        "label": "C",
+        "title": "Travelling alone",
+        "body": "My first solo trip was born of necessity: my friend cancelled two days before we were due to leave, and I'd already paid. I nearly stayed at home. I'm glad I didn't, though the first evening, eating alone in a crowded restaurant, I felt painfully self-conscious. By the end of the week I'd discovered that being alone made me braver. I spoke to people I'd never have approached in a group, and I changed my plans whenever I felt like it, which I now realise I'd never really done before."
+      },
+      {
+        "label": "D",
+        "title": "Working holidays",
+        "body": "At twenty-two I couldn't afford to travel, so I found a scheme that offered food and a bed in exchange for four hours' work a day on farms. I picked grapes in France and built fences in New Zealand. Some of the work was dull and some of the hosts were difficult, but it taught me practical skills that no university course would have. More importantly, it showed me that I could cope with almost anything for a few weeks, a lesson that has been surprisingly useful in my working life since."
+      }
+    ],
+    "prompts": [
+      {
+        "text": "Which writer describes an unplanned beginning to a journey?",
+        "answer": 2,
+        "explanation": "Text C: the friend cancelled 'two days before we were due to leave', so the trip happened 'of necessity'."
+      },
+      {
+        "text": "Which writer says that the trip cost less than expected?",
+        "answer": 0,
+        "explanation": "Text A: 'The cost, surprisingly, was lower too.'"
+      },
+      {
+        "text": "Which writer mentions the kindness of local people towards the family?",
+        "answer": 1,
+        "explanation": "Text B: strangers gave them fruit, played games and invited them into their homes."
+      },
+      {
+        "text": "Which writer explains how the experience helped them in their career?",
+        "answer": 3,
+        "explanation": "Text D: coping with anything was 'surprisingly useful in my working life since'."
+      },
+      {
+        "text": "Which writer admits feeling uncomfortable at first?",
+        "answer": 2,
+        "explanation": "Text C: 'I felt painfully self-conscious' on the first evening."
+      },
+      {
+        "text": "Which writer contrasts the amount they saw with how much they recall?",
+        "answer": 0,
+        "explanation": "Text A: 'I saw far less than on any previous trip, and I remember far more.'"
+      }
+    ]
+  },
+  {
+    "id": "r-multi-match-0021",
+    "type": "r-multi-match",
+    "level": "C2",
+    "source": "bank",
+    "texts": [
+      {
+        "label": "A",
+        "title": "On boredom",
+        "body": "We have engineered boredom almost entirely out of modern life. Every queue, every bus journey, every pause between tasks can now be filled with a glance at a screen. It is worth asking what we have lost. Boredom is uncomfortable precisely because it forces the mind back on its own resources, and it is in those empty moments that many people report their best ideas arriving, unbidden. A culture that cannot tolerate five minutes of nothing may find it has quietly traded originality for distraction."
+      },
+      {
+        "label": "B",
+        "title": "On expertise",
+        "body": "It has become fashionable to disparage experts, as though specialist knowledge were merely another opinion. Yet the same people who claim to distrust experts will happily board an aeroplane flown by someone with ten thousand hours of training. The real difficulty is not expertise itself but the habit of some experts of speaking confidently beyond their field. An economist's views on vaccines carry no special weight, and the public is right to notice when authority is borrowed rather than earned."
+      },
+      {
+        "label": "C",
+        "title": "On nostalgia",
+        "body": "Every generation believes that something precious was lost just before it came of age. Nostalgia is less a memory of the past than a commentary on the present: we idealise what we once had in order to express unease about what we now have. That does not make it worthless. Properly examined, a longing for the past can reveal what we genuinely value, as long as we resist the temptation to treat it as a reliable account of how things actually were."
+      },
+      {
+        "label": "D",
+        "title": "On kindness",
+        "body": "Kindness is frequently mistaken for weakness, particularly in competitive workplaces, where it is assumed that the nice will finish last. The evidence suggests otherwise. Teams in which members feel able to admit mistakes without fear of ridicule tend to solve problems faster, because errors are reported early rather than concealed. Kindness, in this sense, is not softness but a practical condition for honest communication, and organisations that neglect it pay a price they rarely measure."
+      }
+    ],
+    "prompts": [
+      {
+        "text": "Which writer argues that a common belief about a quality is contradicted by research?",
+        "answer": 3,
+        "explanation": "Text D: kindness is 'mistaken for weakness', but 'the evidence suggests otherwise'."
+      },
+      {
+        "text": "Which writer points out an inconsistency in people's attitudes?",
+        "answer": 1,
+        "explanation": "Text B: people who distrust experts still trust a highly trained pilot."
+      },
+      {
+        "text": "Which writer suggests that a feeling tells us more about now than about the past?",
+        "answer": 2,
+        "explanation": "Text C: nostalgia is 'less a memory of the past than a commentary on the present'."
+      },
+      {
+        "text": "Which writer warns that convenience may have reduced creativity?",
+        "answer": 0,
+        "explanation": "Text A: we may have 'traded originality for distraction' by filling every pause with screens."
+      },
+      {
+        "text": "Which writer accepts that a criticism is justified in certain cases?",
+        "answer": 1,
+        "explanation": "Text B: the public is 'right to notice when authority is borrowed rather than earned'."
+      },
+      {
+        "text": "Which writer describes a benefit that organisations often fail to calculate?",
+        "answer": 3,
+        "explanation": "Text D: organisations that neglect kindness 'pay a price they rarely measure'."
+      }
+    ]
+  },
+  {
+    "id": "r-multi-match-0022",
+    "type": "r-multi-match",
+    "level": "C2",
+    "source": "bank",
+    "texts": [
+      {
+        "label": "A",
+        "title": "The city planner",
+        "body": "When I started out, we designed streets for cars and assumed people would fit in around them. Thirty years later, I spend most of my time undoing that work. Widening pavements and planting trees is the easy part; persuading shop owners that pedestrians spend more than drivers is far harder, even though every study we have conducted shows exactly that. What I've learnt is that data rarely wins an argument on its own. You need a trial that people can see and touch."
+      },
+      {
+        "label": "B",
+        "title": "The architect",
+        "body": "The buildings I'm proudest of are not the ones that won prizes. They are the ordinary ones that people still use happily twenty years on: a school whose corridors are wide enough for children to linger in, a housing block where neighbours actually meet on the stairs. Good design is often invisible. If nobody comments on a building, it may simply mean it works, which is something prize committees tend to overlook."
+      },
+      {
+        "label": "C",
+        "title": "The engineer",
+        "body": "Bridges teach humility. Every calculation I make is checked by someone else, and then by someone else again, because the consequences of a small mistake are not small. Younger engineers sometimes find this frustrating; they want to see their ideas built quickly. I tell them that caution is not the enemy of innovation. The most original structures I've worked on were possible precisely because every unusual idea had been tested more thoroughly than a conventional one would have been."
+      },
+      {
+        "label": "D",
+        "title": "The landscape designer",
+        "body": "Gardens are unusual among designed spaces because they are never finished. A building is at its best on the day it opens; a garden may not reach its best for fifty years, long after the designer has gone. That requires a particular kind of patience, and a willingness to let go of control. The plants will do what they want, and the visitors will walk where they please, whatever paths you lay out for them."
+      }
+    ],
+    "prompts": [
+      {
+        "text": "Which writer says that success is sometimes shown by an absence of attention?",
+        "answer": 1,
+        "explanation": "Text B: 'If nobody comments on a building, it may simply mean it works.'"
+      },
+      {
+        "text": "Which writer explains that evidence alone is not enough to change people's minds?",
+        "answer": 0,
+        "explanation": "Text A: 'data rarely wins an argument on its own. You need a trial that people can see and touch.'"
+      },
+      {
+        "text": "Which writer argues that careful checking makes new ideas possible?",
+        "answer": 2,
+        "explanation": "Text C: 'caution is not the enemy of innovation'; unusual ideas were possible because they were tested thoroughly."
+      },
+      {
+        "text": "Which writer accepts that the final result is partly outside their control?",
+        "answer": 3,
+        "explanation": "Text D: 'The plants will do what they want, and the visitors will walk where they please.'"
+      },
+      {
+        "text": "Which writer describes reversing their earlier professional work?",
+        "answer": 0,
+        "explanation": "Text A: 'I spend most of my time undoing that work.'"
+      },
+      {
+        "text": "Which writer mentions a difference in attitude between generations in their profession?",
+        "answer": 2,
+        "explanation": "Text C: 'Younger engineers sometimes find this frustrating.'"
       }
     ]
   }

@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { READING_TYPES } from "./schema/reading";
 import { validateBank } from "./validate";
-import { getReadingItems } from "./load";
+import { getReadingItems, getLegalPractice } from "./load";
 
 describe("banco de Reading", () => {
   const report = validateBank("reading");
@@ -43,6 +43,7 @@ describe("banco de Reading", () => {
     const items = getReadingItems("r-mc-5");
     expect(items.length).toBeGreaterThanOrEqual(3);
     expect(items.every((i) => i.type === "r-mc-5")).toBe(true);
-    expect(getReadingItems().length).toBe(report.files.reduce((n, f) => n + f.count, 0));
+    const legal = getLegalPractice().filter((i) => i.type.startsWith("r-")).length;
+    expect(getReadingItems().length + legal).toBe(report.files.reduce((n, f) => n + f.count, 0));
   });
 });

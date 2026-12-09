@@ -309,6 +309,7 @@
     "type": "l-match-2",
     "level": "C1",
     "source": "bank",
+    "theme": "legal",
     "context": "You will hear three lawyers talking about negotiating a commercial contract.",
     "clips": [
       {
@@ -614,6 +615,7 @@
     "type": "l-match-2",
     "level": "C2",
     "source": "bank",
+    "theme": "legal",
     "context": "You will hear three people talking about a dispute that ended up in arbitration.",
     "clips": [
       {
@@ -759,6 +761,235 @@
       "Speaker 1, confession: their best scenes are the ones that were not in the plan.",
       "Speaker 2, confession: revising is agony and they put it off for months.",
       "Speaker 3, confession: they start three novels for every one they finish. They read their drafts aloud, so the last option does not fit."
+    ]
+  },
+  {
+    "id": "l-match-2-0011",
+    "type": "l-match-2",
+    "level": "C1",
+    "source": "bank",
+    "context": "You will hear three people talking about a time they lived with flatmates.",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 1",
+            "voice": "bf_emma",
+            "text": "I shared a flat with four others in my second year at university. I'd been looking forward to the freedom after living at home, and that part was great. What I hadn't expected was the cleaning, or rather the lack of it. Nobody wanted to make a rota because it felt like being someone's mum, so the kitchen just got worse and worse. In the end I learnt to say what I thought instead of quietly doing everyone's washing-up, which I've found useful ever since."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 2",
+            "voice": "am_michael",
+            "text": "When I moved to London for my first job, I couldn't afford to live alone, so I answered an advert and moved in with three strangers. I chose it because it was cheap, frankly. The problem was the walls: they were so thin I could hear every phone call. But living with people from completely different backgrounds taught me to get on with almost anyone, and that's helped me at work enormously."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 3",
+            "voice": "bf_isabella",
+            "text": "My best friend and I decided to share a flat after university because we thought it would be fun. It was, for about a month. Then we discovered we had completely different ideas about guests: she liked people round every night, and I needed peace and quiet after work. We're still friends, just. The main thing I learnt is that being friends with someone and living with them are two very different things."
+          }
+        ]
+      }
+    ],
+    "tasks": [
+      {
+        "question": "Why did each speaker decide to share a flat?",
+        "options": [
+          "to save money",
+          "to be with a friend",
+          "to be independent from their family",
+          "to practise a language",
+          "because their employer arranged it"
+        ],
+        "answers": [
+          2,
+          0,
+          1
+        ]
+      },
+      {
+        "question": "What problem did each speaker have?",
+        "options": [
+          "disagreements about visitors",
+          "noise from the other flatmates",
+          "an unfair share of housework",
+          "a difficult landlord",
+          "a long journey to work"
+        ],
+        "answers": [
+          2,
+          1,
+          0
+        ]
+      }
+    ],
+    "explanations": [
+      "Speaker 1 was looking forward to 'the freedom after living at home'.",
+      "Speaker 2 'couldn't afford to live alone' and chose it 'because it was cheap'.",
+      "Speaker 3 and her best friend 'thought it would be fun' to live together.",
+      "Speaker 1 ended up 'quietly doing everyone's washing-up'.",
+      "Speaker 2: the walls were 'so thin I could hear every phone call'.",
+      "Speaker 3: 'she liked people round every night'."
+    ]
+  },
+  {
+    "id": "l-match-2-0012",
+    "type": "l-match-2",
+    "level": "C1",
+    "reserved": true,
+    "source": "bank",
+    "context": "You will hear three people talking about taking up a new sport in their thirties.",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 1",
+            "voice": "bm_george",
+            "text": "I took up rowing at thirty-five after my doctor told me my blood pressure was too high. I'll be honest: the early mornings nearly finished me off. You have to be on the river by six, and for the first few months I dreaded the alarm clock. What keeps me going now is the crew. If you don't turn up, eight people can't go out, so you turn up."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 2",
+            "voice": "af_heart",
+            "text": "A colleague dragged me along to a climbing wall for her birthday, and I was hooked from the first evening. The hardest thing was my own fear. I'd freeze halfway up the wall even though I knew perfectly well the rope would hold me. What I love about it is the problem-solving: every route is a puzzle you have to work out with your body."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 3",
+            "voice": "bm_fable",
+            "text": "I started open-water swimming because I'd read about how good cold water is for your mood, and I'd had a rough year. The first time, the cold was so shocking I couldn't breathe properly. You do get used to it. Now it's the sense of calm that brings me back. Twenty minutes in a freezing lake and the rest of the day doesn't seem to matter."
+          }
+        ]
+      }
+    ],
+    "tasks": [
+      {
+        "question": "Why did each speaker start the sport?",
+        "options": [
+          "on medical advice",
+          "to meet new people",
+          "because of a friend's invitation",
+          "to improve their mental health",
+          "to prepare for a competition"
+        ],
+        "answers": [
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "question": "What does each speaker enjoy most now?",
+        "options": [
+          "the feeling of peace",
+          "the competition",
+          "being part of a team",
+          "the mental challenge",
+          "being outdoors in nature"
+        ],
+        "answers": [
+          2,
+          3,
+          0
+        ]
+      }
+    ],
+    "explanations": [
+      "Speaker 1 started after 'my doctor told me my blood pressure was too high'.",
+      "Speaker 2: 'A colleague dragged me along... for her birthday.'",
+      "Speaker 3 read that cold water is good for your mood after 'a rough year'.",
+      "Speaker 1: 'What keeps me going now is the crew.'",
+      "Speaker 2: 'every route is a puzzle you have to work out'.",
+      "Speaker 3: 'it's the sense of calm that brings me back'."
+    ]
+  },
+  {
+    "id": "l-match-2-0013",
+    "type": "l-match-2",
+    "level": "C2",
+    "source": "bank",
+    "context": "You will hear three people talking about a film or series that changed their mind about something.",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 1",
+            "voice": "af_nicole",
+            "text": "I'd always been rather dismissive of documentaries about food production. I assumed they'd be preachy, and I only watched one about the dairy industry because it had just won a major award. It was so careful with its facts, and so willing to let the farmers speak for themselves, that I couldn't dismiss it. I haven't given up cheese, but I've changed where I buy it. What struck me most was how little I'd actually known about something I consume every day."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 2",
+            "voice": "bm_fable",
+            "text": "I watched a drama series about a family coping with dementia, mainly because a friend had written one of the episodes. I went in out of loyalty and came out with a completely different view of care homes. I'd thought of them as a kind of failure, putting someone away. The series showed how they can give families their relationship back. It was the acting that convinced me: nothing felt staged."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 3",
+            "voice": "af_sarah",
+            "text": "My students kept recommending a science-fiction film, and I finally watched it to understand what they were talking about. I'd always considered the genre childish. This one was essentially a philosophical argument about memory and identity, dressed up with spaceships. I came away thinking I'd been snobbish, and I've since been working my way through the classics of the genre."
+          }
+        ]
+      }
+    ],
+    "tasks": [
+      {
+        "question": "Why did each speaker watch the film or series?",
+        "options": [
+          "out of loyalty to someone involved",
+          "because a critic recommended it",
+          "to understand what others were discussing",
+          "because it won an award",
+          "to research a topic for work"
+        ],
+        "answers": [
+          3,
+          0,
+          2
+        ]
+      },
+      {
+        "question": "What impressed each speaker most?",
+        "options": [
+          "the realistic performances",
+          "the ideas behind the story",
+          "the accuracy of the information",
+          "the special effects",
+          "the music"
+        ],
+        "answers": [
+          2,
+          0,
+          1
+        ]
+      }
+    ],
+    "explanations": [
+      "Speaker 1 watched it 'because it had just won a major award'.",
+      "Speaker 2 'went in out of loyalty' because a friend wrote an episode.",
+      "Speaker 3 watched it 'to understand what they were talking about'.",
+      "Speaker 1: it was 'so careful with its facts'.",
+      "Speaker 2: 'It was the acting that convinced me: nothing felt staged.'",
+      "Speaker 3: 'a philosophical argument about memory and identity'."
     ]
   }
 ]

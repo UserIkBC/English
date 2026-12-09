@@ -69,6 +69,8 @@ export const common = {
   level: z.enum(LEVELS),
   reserved: z.boolean().optional(),
   source: z.literal("bank"),
+  /** Legal-themed texts are kept out of exam practice and shown in Legal English instead. */
+  theme: z.literal("legal").optional(),
 };
 
 export const str = z.string().min(1);

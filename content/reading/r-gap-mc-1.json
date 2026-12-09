@@ -300,5 +300,36 @@
     ],
     "answer": 2,
     "explanation": "“Negotiations break down” means they fail or collapse. “Break out” is used for wars or fires."
+  },
+  {
+    "id": "r-gap-mc-1-0021",
+    "type": "r-gap-mc-1",
+    "level": "C2",
+    "source": "bank",
+    "sentence": "Although the plan looked promising on paper, it soon became clear that it would not {{1}} out in practice.",
+    "options": [
+      "work",
+      "turn",
+      "carry",
+      "bring"
+    ],
+    "answer": 0,
+    "explanation": "'Work out' means to be successful or have a good result. 'Turn out' would need a complement ('turn out well'); 'carry out' and 'bring out' need an object."
+  },
+  {
+    "id": "r-gap-mc-1-0022",
+    "type": "r-gap-mc-1",
+    "level": "C2",
+    "reserved": true,
+    "source": "bank",
+    "sentence": "The company has come in for heavy {{1}} over its decision to close the factory without warning.",
+    "options": [
+      "criticism",
+      "blame",
+      "fault",
+      "complaint"
+    ],
+    "answer": 0,
+    "explanation": "'Come in for criticism' is a fixed expression meaning to be criticised. 'Blame' collocates with 'take' or 'get the blame for', not 'come in for heavy'; 'fault' and 'complaint' don't fit the pattern."
   }
 ]

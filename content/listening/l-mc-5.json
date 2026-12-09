@@ -420,6 +420,7 @@
     "type": "l-mc-5",
     "level": "C1",
     "source": "bank",
+    "theme": "legal",
     "context": "You will hear an interview with a senior partner at an international law firm about the legal profession.",
     "clips": [
       {
@@ -841,6 +842,7 @@
     "type": "l-mc-5",
     "level": "C2",
     "source": "bank",
+    "theme": "legal",
     "context": "You will hear a discussion between a judge and a legal academic about plain language in contracts.",
     "clips": [
       {
@@ -1063,6 +1065,367 @@
         ],
         "answer": 0,
         "explanation": "Archives reflect who had the power to sign, not who actually did the work."
+      }
+    ]
+  },
+  {
+    "id": "l-mc-5-0011",
+    "type": "l-mc-5",
+    "level": "C1",
+    "source": "bank",
+    "context": "You hear an interview with a woman who runs a repair café, where volunteers fix broken items for free.",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Interviewer",
+            "voice": "bm_george",
+            "text": "Marion, how did the repair café start?"
+          },
+          {
+            "speaker": "Marion",
+            "voice": "bf_emma",
+            "text": "Almost by accident. My neighbour's toaster broke, and she was about to throw it away. My husband opened it up, found a loose wire, and ten minutes later it was working. She was so delighted that she told half the street, and within a month we had people knocking on the door with lamps and radios. At that point we thought we'd better find a proper space."
+          },
+          {
+            "speaker": "Interviewer",
+            "voice": "bm_george",
+            "text": "And now you meet in the library?"
+          },
+          {
+            "speaker": "Marion",
+            "voice": "bf_emma",
+            "text": "Yes, on the first Saturday of every month. The library was keen because it brings in people who wouldn't normally set foot in the place, and a surprising number of them leave with a library card."
+          },
+          {
+            "speaker": "Interviewer",
+            "voice": "bm_george",
+            "text": "What gets brought in most?"
+          },
+          {
+            "speaker": "Marion",
+            "voice": "bf_emma",
+            "text": "You'd expect electronics, and there are plenty, but clothes are actually the biggest category. People have lost the skill of sewing on a button or fixing a zip. Our volunteers don't just do the job, though. The rule is that the owner sits with them and watches, so next time they can do it themselves."
+          },
+          {
+            "speaker": "Interviewer",
+            "voice": "bm_george",
+            "text": "Are there things you can't fix?"
+          },
+          {
+            "speaker": "Marion",
+            "voice": "bf_emma",
+            "text": "Plenty. Some products are designed so that you can't even open them without breaking them, and spare parts can be impossible to find. That's the part that frustrates me most, much more than the occasional repair that simply defeats us."
+          },
+          {
+            "speaker": "Interviewer",
+            "voice": "bm_george",
+            "text": "What's next?"
+          },
+          {
+            "speaker": "Marion",
+            "voice": "bf_emma",
+            "text": "We're training teenagers from the local school as volunteers. Partly because many of our regulars are retired and won't be around forever, but mostly because the young people are brilliant with phones and laptops, which is exactly where we're weakest."
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "How did the repair café begin?",
+        "options": [
+          "A neighbour asked Marion to organise it.",
+          "Word spread after one successful repair.",
+          "Marion's husband wanted a new hobby."
+        ],
+        "answer": 1,
+        "explanation": "The neighbour 'told half the street' after her toaster was fixed, and people started coming."
+      },
+      {
+        "prompt": "Why was the library happy to host the café?",
+        "options": [
+          "It attracts new people to the library.",
+          "It needed money from the events.",
+          "It had a lot of unused space."
+        ],
+        "answer": 0,
+        "explanation": "'It brings in people who wouldn't normally set foot in the place.'"
+      },
+      {
+        "prompt": "What is unusual about the way the volunteers work?",
+        "options": [
+          "They only repair clothes.",
+          "They charge for difficult repairs.",
+          "Owners watch so that they can learn."
+        ],
+        "answer": 2,
+        "explanation": "'The owner sits with them and watches, so next time they can do it themselves.'"
+      },
+      {
+        "prompt": "What frustrates Marion most?",
+        "options": [
+          "repairs that the volunteers fail to complete",
+          "products that are made difficult to repair",
+          "people who throw things away"
+        ],
+        "answer": 1,
+        "explanation": "Products designed so you can't open them, and missing spare parts: 'much more than the occasional repair that simply defeats us'."
+      },
+      {
+        "prompt": "What is the main reason for training teenagers?",
+        "options": [
+          "Older volunteers are leaving.",
+          "The school asked the café for help.",
+          "They have skills the café lacks."
+        ],
+        "answer": 2,
+        "explanation": "She gives two reasons, but the main one is that teenagers are good with phones and laptops, which is exactly where the volunteers are weakest."
+      }
+    ]
+  },
+  {
+    "id": "l-mc-5-0012",
+    "type": "l-mc-5",
+    "level": "C1",
+    "reserved": true,
+    "source": "bank",
+    "context": "You hear a talk by a man who changed careers from banking to teaching.",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Speaker",
+            "voice": "am_michael",
+            "text": "People always assume I left banking because I hated it. I didn't. I was good at it and the money was excellent. What happened was more gradual: I'd started volunteering as a maths tutor on Saturday mornings, and I noticed that I was looking forward to those two hours more than to my entire working week. That was the moment I knew something had to change. Training was harder than I'd imagined. I'd thought that knowing the subject inside out would be enough, but explaining fractions to a class of thirty thirteen-year-olds on a wet Friday afternoon requires a completely different set of skills. My first term, I came close to giving up. What kept me going was a colleague who let me watch her lessons. She never told me what I was doing wrong; she just let me see how she did it, and I worked it out for myself. Financially, of course, it's been an adjustment. We sold the big house and moved somewhere smaller, and I'd be lying if I said I never miss the holidays we used to have. But the strange thing is that my family seems happier. My children say I talk more at dinner. If I have one piece of advice for anyone thinking of doing what I did, it's this: try it out first, in whatever small way you can, before you hand in your notice. Romance is a poor reason to change careers."
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why did the speaker leave banking?",
+        "options": [
+          "He was unhappy with his salary.",
+          "He enjoyed his tutoring more than his job.",
+          "He was no longer good at his work."
+        ],
+        "answer": 1,
+        "explanation": "He looked forward to two hours of tutoring 'more than to my entire working week'. He was good at banking and the money was excellent."
+      },
+      {
+        "prompt": "What did he find difficult about training to be a teacher?",
+        "options": [
+          "learning the subject he was going to teach",
+          "managing his time",
+          "knowing how to explain things to a class"
+        ],
+        "answer": 2,
+        "explanation": "Knowing the subject wasn't enough; explaining to thirty teenagers 'requires a completely different set of skills'."
+      },
+      {
+        "prompt": "How did his colleague help him?",
+        "options": [
+          "by allowing him to observe her teaching",
+          "by giving him detailed feedback",
+          "by taking some of his classes"
+        ],
+        "answer": 0,
+        "explanation": "'She just let me see how she did it.' She 'never told me what I was doing wrong'."
+      },
+      {
+        "prompt": "What does he say about the change for his family?",
+        "options": [
+          "His children were against it at first.",
+          "It has improved family life.",
+          "They miss the big house most."
+        ],
+        "answer": 1,
+        "explanation": "'My family seems happier. My children say I talk more at dinner.' He misses the holidays, not the house."
+      },
+      {
+        "prompt": "What advice does he give?",
+        "options": [
+          "Test the new career before leaving your job.",
+          "Save money before you change careers.",
+          "Follow your dreams without hesitation."
+        ],
+        "answer": 0,
+        "explanation": "'Try it out first, in whatever small way you can, before you hand in your notice.' He says romance is 'a poor reason'."
+      }
+    ]
+  },
+  {
+    "id": "l-mc-5-0013",
+    "type": "l-mc-5",
+    "level": "C2",
+    "source": "bank",
+    "context": "You hear part of a radio discussion about the four-day working week between a presenter and an economist.",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Presenter",
+            "voice": "bf_isabella",
+            "text": "The trials of a four-day week have produced some striking headlines. Are they as good as they sound?"
+          },
+          {
+            "speaker": "Economist",
+            "voice": "bm_fable",
+            "text": "The headlines are accurate as far as they go. Most companies that took part kept the shorter week afterwards, and staff reported less stress. But we should be careful. The firms volunteered for the trial, which means they were precisely the kind of firms that expected it to work. That's not a criticism of the research; it simply limits what we can conclude."
+          },
+          {
+            "speaker": "Presenter",
+            "voice": "bf_isabella",
+            "text": "So it might not work everywhere?"
+          },
+          {
+            "speaker": "Economist",
+            "voice": "bm_fable",
+            "text": "In some sectors it's relatively straightforward. If your output is a report or a piece of software, you can often cut meetings and distractions and produce the same amount. But a hospital ward or a bus route needs people physically present for a set number of hours. There, a four-day week means hiring more staff, and someone has to pay for that."
+          },
+          {
+            "speaker": "Presenter",
+            "voice": "bf_isabella",
+            "text": "Some argue the productivity gains pay for themselves."
+          },
+          {
+            "speaker": "Economist",
+            "voice": "bm_fable",
+            "text": "Sometimes they do. What interests me more is what happens over time. In the first six months, everyone is on their best behaviour because they know they're being watched. The real test is whether those gains last once the novelty has worn off, and we simply don't have enough long-term data yet."
+          },
+          {
+            "speaker": "Presenter",
+            "voice": "bf_isabella",
+            "text": "Would you introduce it if you ran a company?"
+          },
+          {
+            "speaker": "Economist",
+            "voice": "bm_fable",
+            "text": "I'd try it, but I'd measure everything, and I'd make it clear from the start that it was an experiment that could be reversed. The worst outcome is a policy nobody dares to question."
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What concern does the economist raise about the trials?",
+        "options": [
+          "The companies involved were not typical.",
+          "The results were reported inaccurately.",
+          "Staff were not honest about their stress."
+        ],
+        "answer": 0,
+        "explanation": "The firms volunteered, so they 'expected it to work', which limits the conclusions. He says the headlines are accurate."
+      },
+      {
+        "prompt": "According to the economist, a four-day week is harder to introduce where",
+        "options": [
+          "employees produce written work.",
+          "staff must be present for fixed hours.",
+          "meetings take up a lot of time."
+        ],
+        "answer": 1,
+        "explanation": "A hospital ward or bus route needs people 'physically present for a set number of hours'."
+      },
+      {
+        "prompt": "What does he say about the first months of a trial?",
+        "options": [
+          "Productivity usually falls at first.",
+          "Workers may perform unusually well.",
+          "Companies often give up too early."
+        ],
+        "answer": 1,
+        "explanation": "'Everyone is on their best behaviour because they know they're being watched.'"
+      },
+      {
+        "prompt": "What does he think is missing?",
+        "options": [
+          "evidence from a long period of time",
+          "support from employees",
+          "agreement among economists"
+        ],
+        "answer": 0,
+        "explanation": "'We simply don't have enough long-term data yet.'"
+      },
+      {
+        "prompt": "If he ran a company, the economist would",
+        "options": [
+          "introduce a four-day week permanently.",
+          "wait for more research before acting.",
+          "test it with the option of going back."
+        ],
+        "answer": 2,
+        "explanation": "He would try it, measure everything and make clear it 'could be reversed'."
+      }
+    ]
+  },
+  {
+    "id": "l-mc-5-0014",
+    "type": "l-mc-5",
+    "level": "C2",
+    "source": "bank",
+    "context": "You hear a novelist talking about how she writes.",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Novelist",
+            "voice": "af_sarah",
+            "text": "I'm often asked whether I plan my novels in detail before I start, and the honest answer is that I've tried both ways and neither works perfectly. With my first book I had a forty-page outline, chapter by chapter, and by the halfway point the characters had wandered so far from it that the outline was useless. So with the second I planned nothing, and I ended up with three hundred pages of lovely scenes that didn't add up to a story. These days I know two things before I begin: where the book ends, and what my main character wants and can't have. Everything in between I discover as I go. People imagine writing is mostly inspiration. In my experience it's mostly rewriting. The first draft is me telling myself the story; the second and third are me working out how to tell it to someone else. I don't show anyone a word until that third draft. Early on, other people's opinions are dangerous, not because they're wrong, but because they can be right too soon, before I've found out what the book is really about. The one habit I'd recommend to any writer is reading your work aloud. Your eyes will forgive a clumsy sentence; your ears won't."
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What happened when she wrote her first novel?",
+        "options": [
+          "She stopped writing halfway through.",
+          "Her detailed plan stopped being useful.",
+          "Her characters were too similar."
+        ],
+        "answer": 1,
+        "explanation": "The characters 'wandered so far from it that the outline was useless'."
+      },
+      {
+        "prompt": "What does she decide before starting a novel now?",
+        "options": [
+          "the ending and the main character's central desire",
+          "the title and the number of chapters",
+          "every scene in the first half"
+        ],
+        "answer": 0,
+        "explanation": "She knows 'where the book ends, and what my main character wants and can't have'."
+      },
+      {
+        "prompt": "How does she describe writing?",
+        "options": [
+          "It depends mainly on inspiration.",
+          "It is largely a process of revising.",
+          "It becomes easier with each book."
+        ],
+        "answer": 1,
+        "explanation": "'It's mostly rewriting.'"
+      },
+      {
+        "prompt": "Why does she avoid other people's opinions on early drafts?",
+        "options": [
+          "They are usually wrong.",
+          "They might influence her too early.",
+          "They take up too much time."
+        ],
+        "answer": 1,
+        "explanation": "They can be 'right too soon, before I've found out what the book is really about'. She says it's 'not because they're wrong'."
+      },
+      {
+        "prompt": "Why does she recommend reading your work aloud?",
+        "options": [
+          "It helps you to notice badly written sentences.",
+          "It prepares you for public readings.",
+          "It makes writing more enjoyable."
+        ],
+        "answer": 0,
+        "explanation": "'Your eyes will forgive a clumsy sentence; your ears won't.'"
       }
     ]
   }

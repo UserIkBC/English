@@ -243,6 +243,7 @@
     "type": "l-sentence",
     "level": "C1",
     "source": "bank",
+    "theme": "legal",
     "context": "You will hear a lawyer giving a talk to students about mergers and acquisitions.",
     "clips": [
       {
@@ -422,8 +423,9 @@
     "id": "l-sentence-0008",
     "type": "l-sentence",
     "level": "C1",
-    "source": "bank",
     "reserved": true,
+    "source": "bank",
+    "theme": "legal",
     "context": "You will hear a talk about arbitration in international business disputes.",
     "clips": [
       {
@@ -581,6 +583,224 @@
           "leaver"
         ],
         "explanation": "“Leaver” clauses (what happens to a departing founder's shares) are the most often forgotten."
+      }
+    ]
+  },
+  {
+    "id": "l-sentence-0011",
+    "type": "l-sentence",
+    "level": "C1",
+    "source": "bank",
+    "context": "You will hear a museum curator talking about a new exhibition.",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Curator",
+            "voice": "bf_emma",
+            "text": "Thank you all for coming to this preview. The exhibition you're about to see brings together more than two hundred objects connected with the history of the city's river. Many of them have never been on public display before, because until last year they were sitting in storage boxes in the museum basement. The idea for the exhibition actually came from a schoolteacher, who wrote to us asking whether we had anything her pupils could use for a project on the river. We realised we had far more than we'd thought. The highlight, for most visitors, will be a wooden boat that is around eight hundred years old. It was discovered by builders in 2019 when they were digging the foundations for a car park. Conserving it took almost three years, and it can only be shown in a room kept at a constant temperature, so please don't be alarmed that the boat room feels rather cool. In the final room you'll find a large map of the river where visitors can add their own memories on small cards. We're hoping to collect enough of these to publish a book next spring. The exhibition is free, but because of the number of visitors we're expecting, entry at weekends is by timed ticket, which you can book on our website."
+          }
+        ]
+      }
+    ],
+    "text": "Until last year, many of the objects were kept in the museum's {{1}}. The idea for the exhibition came from a {{2}}. The wooden boat was found while a {{3}} was being built. The boat room is kept at a constant {{4}}. At weekends visitors need a {{5}} to enter.",
+    "gaps": [
+      {
+        "accepted": [
+          "basement",
+          "storage boxes"
+        ],
+        "explanation": "'Sitting in storage boxes in the museum basement.'"
+      },
+      {
+        "accepted": [
+          "schoolteacher",
+          "school teacher",
+          "teacher"
+        ],
+        "explanation": "'The idea... came from a schoolteacher.'"
+      },
+      {
+        "accepted": [
+          "car park"
+        ],
+        "explanation": "Builders were 'digging the foundations for a car park'."
+      },
+      {
+        "accepted": [
+          "temperature"
+        ],
+        "explanation": "'A room kept at a constant temperature.'"
+      },
+      {
+        "accepted": [
+          "timed ticket",
+          "ticket"
+        ],
+        "explanation": "'Entry at weekends is by timed ticket.'"
+      }
+    ]
+  },
+  {
+    "id": "l-sentence-0012",
+    "type": "l-sentence",
+    "level": "C1",
+    "source": "bank",
+    "context": "You will hear a woman talking about a cycling trip she organised for charity.",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Woman",
+            "voice": "af_heart",
+            "text": "Last summer, a group of twelve of us cycled from the north of Scotland to the south coast of England to raise money for a children's hospital. It took us sixteen days, which was two days longer than planned, mainly because of a storm in the Lake District that kept us indoors for a whole weekend. People always ask about the hills, but honestly the hardest part was the boredom of the long flat sections in the middle of the country. We kept ourselves going by playing word games over the radios in our helmets. Each of us had to raise at least a thousand pounds, and together we managed just over twenty-two thousand, which has paid for a new play area on the children's ward. The thing I'm proudest of, though, is that three people in the group had never cycled more than ten miles before we started training in January. If I did it again, I'd organise a support van to carry our luggage. We carried everything on our bikes, and the extra weight made every day harder than it needed to be."
+          }
+        ]
+      }
+    ],
+    "text": "The trip took two days longer because of a {{1}}. The speaker found the {{2}} the most difficult part. The money raised paid for a new {{3}} on a hospital ward. Some members of the group started training in {{4}}. Next time she would organise a {{5}} for the luggage.",
+    "gaps": [
+      {
+        "accepted": [
+          "storm"
+        ],
+        "explanation": "'A storm in the Lake District that kept us indoors for a whole weekend.'"
+      },
+      {
+        "accepted": [
+          "boredom",
+          "flat sections",
+          "long flat sections"
+        ],
+        "explanation": "'The hardest part was the boredom of the long flat sections.' The hills are what people ask about."
+      },
+      {
+        "accepted": [
+          "play area"
+        ],
+        "explanation": "'Paid for a new play area on the children's ward.'"
+      },
+      {
+        "accepted": [
+          "January"
+        ],
+        "explanation": "'Before we started training in January.'"
+      },
+      {
+        "accepted": [
+          "support van",
+          "van"
+        ],
+        "explanation": "'I'd organise a support van to carry our luggage.'"
+      }
+    ]
+  },
+  {
+    "id": "l-sentence-0013",
+    "type": "l-sentence",
+    "level": "C2",
+    "reserved": true,
+    "source": "bank",
+    "context": "You will hear a researcher talking about a study on sleep and memory.",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Researcher",
+            "voice": "bm_fable",
+            "text": "Our study followed two hundred university students over a full academic year. We weren't trying to tell them how much to sleep; we simply asked them to wear a small device on their wrist that recorded their sleep patterns. What we were interested in was how sleep related to their exam results. The finding that surprised us most was not about the total number of hours. Students who slept the same amount every night, even if it wasn't very much, did noticeably better than those whose sleep varied a lot from one night to the next. Regularity, in other words, mattered more than quantity. We also looked at the habit of staying up all night before an exam. About a third of the students admitted doing this at least once, and on average their marks in those exams were lower, not higher. Our explanation is that the brain consolidates new information during deep sleep, so missing it means losing some of what you've just learned. If students take one thing from our research, I'd like it to be this: a consistent bedtime is one of the cheapest study aids there is."
+          }
+        ]
+      }
+    ],
+    "text": "The students wore a device on their {{1}} to record their sleep. The most surprising finding was that {{2}} mattered more than the number of hours. Around {{3}} of the students had stayed up all night before an exam. The brain stores new information during {{4}}. The researcher describes a consistent bedtime as a cheap {{5}}.",
+    "gaps": [
+      {
+        "accepted": [
+          "wrist"
+        ],
+        "explanation": "'A small device on their wrist.'"
+      },
+      {
+        "accepted": [
+          "regularity"
+        ],
+        "explanation": "'Regularity, in other words, mattered more than quantity.'"
+      },
+      {
+        "accepted": [
+          "a third",
+          "one third"
+        ],
+        "explanation": "'About a third of the students admitted doing this.'"
+      },
+      {
+        "accepted": [
+          "deep sleep"
+        ],
+        "explanation": "'The brain consolidates new information during deep sleep.'"
+      },
+      {
+        "accepted": [
+          "study aid",
+          "study aids"
+        ],
+        "explanation": "'One of the cheapest study aids there is.'"
+      }
+    ]
+  },
+  {
+    "id": "l-sentence-0014",
+    "type": "l-sentence",
+    "level": "C2",
+    "source": "bank",
+    "context": "You will hear an architect talking about designing a new public library.",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Architect",
+            "voice": "bf_isabella",
+            "text": "When we won the competition to design the new library, the brief we were given was surprisingly short. The council wanted a building that would still be relevant in fifty years, when nobody can predict what a library will be for. So instead of designing rooms with a single purpose, we created large open floors with very few fixed walls, which can be rearranged as needs change. The most controversial decision was the roof. We covered it in plants, partly to keep the building cool in summer, but also to create a garden where people can read outdoors. Some councillors thought it was an unnecessary luxury, but it has become the most popular part of the building. We also listened very carefully to the people who'd actually use the library. Parents told us the old library had nowhere to leave pushchairs, which sounds trivial until you're the one carrying a baby and a bag of books up the stairs. And teenagers asked for something we hadn't expected at all: quiet. Most of them share bedrooms at home, and the library is the only place they can concentrate. So there's now a silent study floor at the top of the building, and it's full every evening."
+          }
+        ]
+      }
+    ],
+    "text": "The council wanted the building to remain relevant for {{1}}. The floors have very few {{2}} so they can be rearranged. The plants on the roof help to keep the building {{3}}. Parents complained that the old library had nowhere for {{4}}. Teenagers asked for a place where it is {{5}}.",
+    "gaps": [
+      {
+        "accepted": [
+          "fifty years",
+          "50 years"
+        ],
+        "explanation": "'Still be relevant in fifty years.'"
+      },
+      {
+        "accepted": [
+          "fixed walls",
+          "walls"
+        ],
+        "explanation": "'Large open floors with very few fixed walls.'"
+      },
+      {
+        "accepted": [
+          "cool"
+        ],
+        "explanation": "'Partly to keep the building cool in summer.'"
+      },
+      {
+        "accepted": [
+          "pushchairs",
+          "pushchair"
+        ],
+        "explanation": "'Nowhere to leave pushchairs.'"
+      },
+      {
+        "accepted": [
+          "quiet",
+          "silent"
+        ],
+        "explanation": "Teenagers asked for 'quiet', so there is now a silent study floor."
       }
     ]
   }

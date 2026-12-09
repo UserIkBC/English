@@ -64,6 +64,7 @@
     "type": "r-missing-para",
     "level": "C1",
     "source": "bank",
+    "theme": "legal",
     "title": "My first deal",
     "text": "Nothing in law school prepared me for my first acquisition. I had studied contract law, company law and competition law, and I had passed every exam. But on my first morning in the corporate department, the partner handed me a data room password and told me to start the due diligence report by Friday.\n\n{{1}}\n\nThe target was a family-owned manufacturer with around two hundred employees. On paper it was a straightforward deal: the buyer, a private equity fund, wanted the business and the family wanted to retire.\n\n{{2}}\n\nIt was on the Wednesday night, at about eleven o'clock, that I found it. Buried in a supply agreement with the company's largest customer was a change of control clause allowing the customer to terminate if the business was sold.\n\n{{3}}\n\nThe partner was calmer than I expected. She read the clause twice, made a phone call and then told me that this was exactly the kind of thing due diligence was for.\n\n{{4}}\n\nIn the end, the customer agreed to waive its right in exchange for a modest price reduction on its next order. The deal closed six weeks later, and the family held a small party at the factory.\n\n{{5}}\n\nI have worked on dozens of transactions since then, many of them far larger. But I still read every change of control clause twice, and I still think of that Wednesday night.",
     "options": [
@@ -275,6 +276,7 @@
     "type": "r-missing-para",
     "level": "C1",
     "source": "bank",
+    "theme": "legal",
     "title": "Inside a dawn raid",
     "text": "I was two years qualified when I attended my first dawn raid. The call came from a client's general counsel at seven in the morning: competition authority officials were in reception, with a warrant to search the premises for evidence of a suspected price-fixing arrangement.\n\n{{1}}\n\nBy the time I arrived, the officials had already begun. My first task was to read the warrant carefully, because its scope determines what they are entitled to examine. Anything outside it, they cannot take – but they are not obliged to point that out.\n\n{{2}}\n\nThe hardest part was managing the employees. People were understandably frightened, and some wanted to be helpful to the point of volunteering opinions about colleagues. Others, more worryingly, wanted to delete emails.\n\n{{3}}\n\nPrivilege was another constant concern. Communications with external lawyers are generally protected, but the boundaries are not always clear, particularly where in-house lawyers have been copied in on commercial discussions.\n\n{{4}}\n\nThe officials left shortly after nine in the evening, taking with them copies of several thousand documents. The investigation itself would last more than two years.\n\n{{5}}",
     "options": [
@@ -396,6 +398,7 @@
     "type": "r-missing-para",
     "level": "C2",
     "source": "bank",
+    "theme": "legal",
     "title": "The partner who never wrote anything down",
     "text": "The senior partner who trained me had a reputation, within the firm and beyond it, for never committing anything to paper that he did not absolutely have to. Junior lawyers found this maddening. Clients, it seemed, found it reassuring.\n\n{{1}}\n\nIt was some months before I understood the method behind it. He was not being secretive for its own sake; he simply held that every document is, sooner or later, read by someone for whom it was not intended.\n\n{{2}}\n\nHe was, nonetheless, an exacting reviewer of other people's drafting. A memo that he returned to you would come back covered in small, precise pencil marks, almost all of them deletions.\n\n{{3}}\n\nI did not always agree with him. There were occasions when his reluctance to write things down left clients unclear about what exactly had been advised, and once or twice that ambiguity caused real difficulty.\n\n{{4}}\n\nHe retired the year I became a partner myself. At his leaving drinks, someone asked him what single piece of advice he would give to the next generation.\n\n{{5}}",
     "options": [
@@ -516,6 +519,7 @@
     "type": "r-missing-para",
     "level": "C2",
     "source": "bank",
+    "theme": "legal",
     "title": "Saying sorry",
     "text": "For a long time, lawyers advised their clients never to apologise. An apology, the reasoning went, was an admission of fault, and an admission of fault would be seized upon by the other side in any subsequent litigation.\n\n{{1}}\n\nThe consequences of this caution were not always what the lawyers intended. Research into medical negligence claims, in particular, has repeatedly found that many patients sue not primarily for money but because they want an explanation and an acknowledgement that something went wrong.\n\n{{2}}\n\nRecognising this, a number of jurisdictions have introduced so-called apology laws, which provide that an apology cannot be used as evidence of liability. In England and Wales, the Compensation Act 2006 states simply that an apology ‘shall not of itself amount to an admission of negligence or breach of statutory duty’.\n\n{{3}}\n\nSceptics argue that such provisions risk cheapening the apology itself. If saying sorry carries no legal consequences, they ask, what is it worth? An apology offered under the protection of statute may sound hollow to the person receiving it.\n\n{{4}}\n\nThere is, moreover, a distinction to be drawn between expressing sympathy and accepting responsibility. ‘I am sorry this happened to you’ is not the same as ‘I am sorry I did this to you’, and claimants are often acutely aware of the difference.\n\n{{5}}",
     "options": [
@@ -569,6 +573,67 @@
       "“Defenders of Mercator reply” answers the critics in the previous paragraph.",
       "“Names, too” adds another form of power, like what is left out in the previous paragraph.",
       "“Therefore” draws the conclusion: ask every map who made it and why."
+    ]
+  },
+  {
+    "id": "r-missing-para-0020",
+    "type": "r-missing-para",
+    "level": "C1",
+    "source": "bank",
+    "title": "Learning to draw at forty",
+    "text": "I had always told people I couldn't draw. It was one of those facts about myself that I never questioned, like being bad at maths or hating olives. Then, on my fortieth birthday, my sister gave me a beginners' drawing course, and I felt obliged to go.\n\n{{1}}\n\nThe teacher, a retired illustrator with endless patience, began by asking us to draw a chair. Not a picture of a chair, she said, but the chair in front of us. The difference, she explained, was everything.\n\n{{2}}\n\nOnce I understood this, something shifted. For the first few weeks my drawings were still clumsy, but they were clumsy in a new way: they were attempts to record what was actually there.\n\n{{3}}\n\nBy the end of the course I had produced nothing I would hang on a wall. That wasn't the point. What I had gained was a kind of attention I hadn't known I was capable of.\n\n{{4}}\n\nI still draw most evenings, usually for no more than twenty minutes. My work has improved, though slowly.\n\n{{5}}",
+    "options": [
+      "Most of us, it turns out, draw what we think things look like rather than what we see. We draw the idea of a chair, with four equal legs and a square seat, when the real chair in front of us, seen from an angle, looks nothing like that.",
+      "The first evening confirmed all my fears. Everyone else seemed to know what they were doing, and my attempts at a simple bowl of fruit looked like something a child might produce.",
+      "I began to notice things everywhere: the shape of shadows under a parked car, the way light catches the edge of a glass. Walking to work became a different experience.",
+      "My teacher would occasionally hold up one of my drawings to the class, not because it was good, but because it showed a mistake that everyone was making.",
+      "The real change, though, is not in the drawings. It is in my willingness to be bad at something in public, which, at forty, I had almost forgotten how to do.",
+      "Drawing courses for adults have become increasingly popular in recent years, with many evening classes now fully booked months in advance."
+    ],
+    "answers": [
+      1,
+      0,
+      3,
+      2,
+      4
+    ],
+    "explanations": [
+      "After she 'felt obliged to go', the next paragraph describes 'the first evening'.",
+      "The teacher said the difference between a picture of a chair and the real chair 'was everything'; this paragraph explains that difference.",
+      "Her drawings were 'attempts to record what was actually there'; the teacher used her mistakes to teach the class.",
+      "'A kind of attention I hadn't known I was capable of' is developed by noticing shadows and light everywhere.",
+      "After 'my work has improved, though slowly', the final paragraph says 'the real change, though, is not in the drawings'. The paragraph about popular courses doesn't fit anywhere."
+    ]
+  },
+  {
+    "id": "r-missing-para-0021",
+    "type": "r-missing-para",
+    "level": "C2",
+    "reserved": true,
+    "source": "bank",
+    "title": "The science of queuing",
+    "text": "Few experiences are as universally disliked as waiting in a queue, yet the frustration we feel bears surprisingly little relation to the time we actually spend waiting. Researchers who study queues have found that our perception of the wait matters far more than its length.\n\n{{1}}\n\nThis explains a famous story about an airport in Texas. Passengers complained constantly about waiting for their luggage, even after the airport hired more staff and cut the average wait to eight minutes.\n\n{{2}}\n\nThe complaints almost disappeared. Nobody was getting their bags any sooner; they were simply spending the time walking instead of standing still.\n\n{{3}}\n\nFairness matters just as much. A single line feeding several counters is, on average, no faster than separate lines for each counter, but customers strongly prefer it.\n\n{{4}}\n\nUncertainty is the final ingredient. A wait whose length is unknown feels longer than one whose length is announced, which is why many theme parks and call centres now display estimated waiting times.\n\n{{5}}",
+    "options": [
+      "Unoccupied time, for instance, feels longer than occupied time. This is why lifts often have mirrors beside them and why waiting rooms provide magazines: anything that gives us something to do shortens the wait in our minds.",
+      "The solution was not to make the luggage arrive faster but to move the arrival gates further from the baggage hall, so that passengers took six minutes to walk there and waited only two at the carousel.",
+      "Interestingly, these estimates are often deliberately pessimistic. Being served sooner than promised produces a small sense of pleasure, while waiting longer than promised produces a large sense of injustice.",
+      "In separate lines, everyone suspects the queue next to them is moving faster, and the person who joined after them but is served first becomes a source of genuine anger.",
+      "The lesson for managers is that reducing the wait is often expensive, while changing how it is experienced can be remarkably cheap.",
+      "Most supermarkets have now replaced queues entirely with self-service checkouts, which has eliminated waiting altogether."
+    ],
+    "answers": [
+      0,
+      1,
+      4,
+      3,
+      2
+    ],
+    "explanations": [
+      "'Our perception of the wait matters' is developed with the first example: unoccupied time feels longer.",
+      "After the complaints continued despite more staff, the airport found 'the solution': moving the gates.",
+      "The airport story leads to a general lesson: changing how the wait is experienced is cheaper than reducing it.",
+      "Customers prefer a single line; this paragraph explains why separate lines feel unfair.",
+      "Displayed waiting times are followed by the point that the estimates are 'deliberately pessimistic'. The claim about supermarkets eliminating waiting is not supported by the text."
     ]
   }
 ]

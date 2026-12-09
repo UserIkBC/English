@@ -205,6 +205,7 @@
     "type": "l-mc-2",
     "level": "C1",
     "source": "bank",
+    "theme": "legal",
     "context": "You hear two lawyers discussing a draft contract.",
     "clips": [
       {
@@ -354,8 +355,9 @@
     "id": "l-mc-2-0008",
     "type": "l-mc-2",
     "level": "C1",
-    "source": "bank",
     "reserved": true,
+    "source": "bank",
+    "theme": "legal",
     "context": "You hear a general counsel talking about how she chooses law firms.",
     "clips": [
       {
@@ -473,6 +475,232 @@
         ],
         "answer": 1,
         "explanation": "It makes young people wait for inspiration instead of looking for collaborators."
+      }
+    ]
+  },
+  {
+    "id": "l-mc-2-0011",
+    "type": "l-mc-2",
+    "level": "C1",
+    "source": "bank",
+    "context": "You hear two friends talking about a cookery course one of them did.",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Woman",
+            "voice": "bf_emma",
+            "text": "So, was the cookery weekend worth it in the end? It wasn't exactly cheap."
+          },
+          {
+            "speaker": "Man",
+            "voice": "am_michael",
+            "text": "Honestly, I went in thinking I'd learn a load of impressive recipes, and we didn't really do that. What we did instead was spend hours on basic knife skills and how to taste and adjust a sauce as you go. At first I was a bit frustrated, to be honest."
+          },
+          {
+            "speaker": "Woman",
+            "voice": "bf_emma",
+            "text": "And now?"
+          },
+          {
+            "speaker": "Man",
+            "voice": "am_michael",
+            "text": "Now I realise that's what was actually missing. I've been cooking every night since, and I don't even look at recipes most of the time. Mind you, I'd have liked a bit more time with the chef. There were twenty of us and only one of him, so you had to queue to ask anything."
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "How did the man feel about the course at the beginning?",
+        "options": [
+          "disappointed that it focused on basic skills",
+          "nervous because the other students were more experienced",
+          "surprised by how many recipes they covered"
+        ],
+        "answer": 0,
+        "explanation": "He expected 'impressive recipes' but they spent hours on basics, and he was 'a bit frustrated'."
+      },
+      {
+        "prompt": "What criticism does he make of the course?",
+        "options": [
+          "It was too expensive.",
+          "There were too many students for one teacher.",
+          "The sessions were too long."
+        ],
+        "answer": 1,
+        "explanation": "'There were twenty of us and only one of him, so you had to queue to ask anything.' The woman mentions the price, not him."
+      }
+    ]
+  },
+  {
+    "id": "l-mc-2-0012",
+    "type": "l-mc-2",
+    "level": "C1",
+    "source": "bank",
+    "context": "You hear a woman talking to a colleague about working from a different office.",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Man",
+            "voice": "bm_george",
+            "text": "How are you finding the new office? It must be strange after ten years in the old building."
+          },
+          {
+            "speaker": "Woman",
+            "voice": "af_nicole",
+            "text": "It's taken some getting used to. I thought the open-plan layout would drive me mad, but actually it's been the opposite. I'm hearing about problems before they turn into emergencies, which is half my job really."
+          },
+          {
+            "speaker": "Man",
+            "voice": "bm_george",
+            "text": "And the commute?"
+          },
+          {
+            "speaker": "Woman",
+            "voice": "af_nicole",
+            "text": "That's the real downside. It's forty minutes longer each way, and the trains are packed. I've asked if I can work from home on Fridays, which would make a big difference. I'm still waiting to hear back."
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What does the woman say about the open-plan office?",
+        "options": [
+          "It has helped her to do her job better.",
+          "It is too noisy for her to concentrate.",
+          "It was what she had always wanted."
+        ],
+        "answer": 0,
+        "explanation": "She hears about problems early, 'which is half my job really'. She expected it to drive her mad, so it wasn't what she wanted."
+      },
+      {
+        "prompt": "What has she done about her journey to work?",
+        "options": [
+          "She has started taking a different train.",
+          "She has requested to work from home one day a week.",
+          "She has complained to her manager about the trains."
+        ],
+        "answer": 1,
+        "explanation": "She has asked to work from home on Fridays and is waiting for an answer."
+      }
+    ]
+  },
+  {
+    "id": "l-mc-2-0013",
+    "type": "l-mc-2",
+    "level": "C2",
+    "reserved": true,
+    "source": "bank",
+    "context": "You hear two people discussing a documentary they watched.",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Woman",
+            "voice": "bf_isabella",
+            "text": "Did you watch that documentary about the fishing village last night?"
+          },
+          {
+            "speaker": "Man",
+            "voice": "bm_fable",
+            "text": "I did. Beautifully shot, but I came away feeling slightly manipulated, if I'm honest. Every scene seemed designed to make you feel sorry for the fishermen, and the people from the government department were barely allowed to finish a sentence."
+          },
+          {
+            "speaker": "Woman",
+            "voice": "bf_isabella",
+            "text": "I think that's a bit unfair. The film was never claiming to be neutral; it was telling the village's story. And the officials did get their say in the last twenty minutes."
+          },
+          {
+            "speaker": "Man",
+            "voice": "bm_fable",
+            "text": "Ten minutes, more like. Still, I'll grant you it got me reading about the issue afterwards, which I suppose is what a good documentary should do."
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What is the man's main criticism of the documentary?",
+        "options": [
+          "It was one-sided.",
+          "The filming was of poor quality.",
+          "It was too long."
+        ],
+        "answer": 0,
+        "explanation": "He felt 'manipulated': it made you feel sorry for the fishermen and the officials 'were barely allowed to finish a sentence'. He says it was 'beautifully shot'."
+      },
+      {
+        "prompt": "What does the man finally admit about the documentary?",
+        "options": [
+          "The officials were given enough time.",
+          "It made him want to find out more about the issue.",
+          "It was right not to be neutral."
+        ],
+        "answer": 1,
+        "explanation": "'I'll grant you it got me reading about the issue afterwards.' He still thinks the officials got only ten minutes, and it is the woman who says the film didn't claim to be neutral."
+      }
+    ]
+  },
+  {
+    "id": "l-mc-2-0014",
+    "type": "l-mc-2",
+    "level": "C2",
+    "source": "bank",
+    "context": "You hear a man and a woman talking about learning a musical instrument as an adult.",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Man",
+            "voice": "am_fenrir",
+            "text": "I've finally started piano lessons. Forty-five years old and practising scales like a ten-year-old."
+          },
+          {
+            "speaker": "Woman",
+            "voice": "af_heart",
+            "text": "Good for you! Is it as hard as everyone says, starting late?"
+          },
+          {
+            "speaker": "Man",
+            "voice": "am_fenrir",
+            "text": "Physically, no, my fingers are coping fine. What I hadn't bargained for is how impatient I am with myself. As a kid you just accept you're rubbish at something new. Now I've spent twenty years being reasonably competent at my job, and being a beginner again is oddly humbling."
+          },
+          {
+            "speaker": "Woman",
+            "voice": "af_heart",
+            "text": "Maybe that's the best part of it, though: being reminded what it feels like to learn."
+          },
+          {
+            "speaker": "Man",
+            "voice": "am_fenrir",
+            "text": "That's more or less what my teacher says. I'm not quite there yet."
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What has the man found most difficult about learning the piano?",
+        "options": [
+          "coping with his own lack of progress",
+          "finding time to practise",
+          "using his fingers in the right way"
+        ],
+        "answer": 0,
+        "explanation": "He 'hadn't bargained for how impatient I am with myself'. He says his fingers are coping fine."
+      },
+      {
+        "prompt": "How does the man respond to the woman's suggestion?",
+        "options": [
+          "He agrees with it completely.",
+          "He accepts it in principle but doesn't feel it yet.",
+          "He thinks it is unrealistic."
+        ],
+        "answer": 1,
+        "explanation": "His teacher says the same, but 'I'm not quite there yet': he accepts the idea without feeling it yet."
       }
     ]
   }

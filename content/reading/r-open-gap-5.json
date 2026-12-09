@@ -404,6 +404,7 @@
     "type": "r-open-gap-5",
     "level": "C1",
     "source": "bank",
+    "theme": "legal",
     "title": "Letters of intent",
     "text": "In commercial negotiations, parties often sign a letter of intent long before the final contract is agreed. The document records the main terms of the deal, but it is usually stated to be 'subject {{1}} contract', meaning that neither side is bound to proceed. Problems arise, however, when the parties begin performing the work {{2}} having signed anything more formal. If a dispute later breaks out, the courts may have to decide whether a binding contract came into existence and, if {{3}}, on what terms. Some provisions, such as confidentiality and exclusivity, are commonly made legally binding even though the rest of the letter is {{4}}. Lawyers therefore advise clients to be absolutely clear about which parts are intended to have legal effect, {{5}} as to avoid costly litigation.",
     "gaps": [
@@ -490,6 +491,7 @@
     "type": "r-open-gap-5",
     "level": "C1",
     "source": "bank",
+    "theme": "legal",
     "title": "Expert witnesses",
     "text": "In complex commercial disputes, judges frequently rely on expert witnesses to explain technical matters that lie beyond their own knowledge. An expert's duty is owed to the court rather {{1}} to the party paying the fees, and this principle is taken very seriously. An expert who appears to be acting as an advocate for one side is likely to find {{2}} evidence given little weight. In practice, of course, it can be difficult to remain entirely objective {{3}} working closely with one party's legal team for months. To reduce this risk, courts sometimes order the experts on {{4}} sides to meet before trial and produce a joint statement identifying the points on {{5}} they agree and disagree.",
     "gaps": [
@@ -759,6 +761,7 @@
     "type": "r-open-gap-5",
     "level": "C2",
     "source": "bank",
+    "theme": "legal",
     "title": "Precedent",
     "text": "The doctrine of precedent requires judges to follow the decisions of higher courts in cases {{1}} similar facts. Its virtues are obvious: it promotes consistency and allows people to predict, with some confidence, how the law {{2}} be applied to them. Its drawbacks are less often discussed. A rule that made sense a century ago may no longer reflect the values of society, and yet lower courts remain bound by it {{3}} and until a higher court decides otherwise. Senior judges, for their part, have been understandably reluctant to overrule long-established authorities, {{4}} as to avoid undermining the very certainty the system is designed to provide. The result is a body of law that evolves, but {{5}} slowly.",
     "gaps": [
@@ -880,6 +883,93 @@
           "well"
         ],
         "explanation": "“As well as” means in addition to."
+      }
+    ]
+  },
+  {
+    "id": "r-open-gap-5-0021",
+    "type": "r-open-gap-5",
+    "level": "C1",
+    "source": "bank",
+    "title": "Learning a language as an adult",
+    "text": "It is often said that children learn languages more easily than adults, but the truth is more complicated. Adults actually make faster progress at first, {{1}} they can use their knowledge of grammar and their ability to study systematically. Where children have the advantage is in pronunciation: those {{2}} start young are much more likely to sound like native speakers. However, an accent is not a barrier to communication, and many adults who began learning in their thirties or forties speak with great fluency. What matters most, research suggests, is not age {{3}} the amount of contact a learner has with the language. Someone who reads, listens and speaks every day will make far more progress {{4}} someone who attends a weekly class and does nothing in between. In short, it is never too late, as {{5}} as you are willing to practise regularly.",
+    "gaps": [
+      {
+        "accepted": [
+          "because",
+          "since",
+          "as"
+        ],
+        "explanation": "A reason is given: they make faster progress 'because' they can use their knowledge of grammar."
+      },
+      {
+        "accepted": [
+          "who",
+          "that"
+        ],
+        "explanation": "Relative pronoun for people: 'those who start young'."
+      },
+      {
+        "accepted": [
+          "but"
+        ],
+        "explanation": "'Not X but Y' contrasts two things."
+      },
+      {
+        "accepted": [
+          "than"
+        ],
+        "explanation": "Comparative: 'far more progress than someone who...'."
+      },
+      {
+        "accepted": [
+          "long"
+        ],
+        "explanation": "'As long as' means 'provided that'."
+      }
+    ]
+  },
+  {
+    "id": "r-open-gap-5-0022",
+    "type": "r-open-gap-5",
+    "level": "C2",
+    "reserved": true,
+    "source": "bank",
+    "title": "The myth of multitasking",
+    "text": "Many people take pride in their ability to multitask, answering emails during meetings or following the news while cooking dinner. {{1}} they are actually doing, however, is switching rapidly between tasks, and each switch carries a cost. Psychologists have shown that the brain needs a moment to refocus every time it changes activity, and these moments add up. {{2}} is more, people who multitask regularly tend to be worse at ignoring distractions than those who do not, which suggests the habit may weaken the very skill it appears to demonstrate. Only {{3}} one of the tasks is completely automatic, such as walking, can two activities genuinely be carried out at the same time. Even then, performance on the more demanding task usually suffers. {{4}} this evidence, it is perhaps surprising that so many job advertisements still list multitasking as a desirable quality. It might be wiser to look for people who are good at doing one thing at a time, and doing it {{5}}.",
+    "gaps": [
+      {
+        "accepted": [
+          "what"
+        ],
+        "explanation": "'What they are actually doing is...' (a cleft sentence for emphasis)."
+      },
+      {
+        "accepted": [
+          "what"
+        ],
+        "explanation": "'What is more' adds a further point."
+      },
+      {
+        "accepted": [
+          "when",
+          "if"
+        ],
+        "explanation": "'Only when/if...' is followed by inversion: 'can two activities...'."
+      },
+      {
+        "accepted": [
+          "given"
+        ],
+        "explanation": "'Given this evidence' means 'considering this evidence'."
+      },
+      {
+        "accepted": [
+          "well",
+          "properly",
+          "thoroughly"
+        ],
+        "explanation": "'Doing it well' completes the idea of doing one thing at a time properly."
       }
     ]
   }

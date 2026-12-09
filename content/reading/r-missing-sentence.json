@@ -293,6 +293,7 @@
     "type": "r-missing-sentence",
     "level": "C1",
     "source": "bank",
+    "theme": "legal",
     "title": "Non-compete clauses",
     "text": "Non-compete clauses, which prevent employees from working for a rival for a period after leaving, have long been a feature of senior employment contracts. {{1}} In many jurisdictions, however, courts treat them with considerable suspicion. {{2}} A clause is therefore likely to be enforced only if it protects a legitimate business interest and goes no further than reasonably necessary. {{3}} A twelve-month restriction covering the whole of Europe, for example, may be struck down where a six-month restriction limited to one city would have survived. {{4}} For this reason, careful drafters tend to tailor each clause to the individual role rather than relying on a standard form. {{5}}",
     "options": [
@@ -422,6 +423,7 @@
     "type": "r-missing-sentence",
     "level": "C2",
     "source": "bank",
+    "theme": "legal",
     "title": "Good faith in contracts",
     "text": "Civil law systems have long recognised a general duty of good faith in the performance of contracts. {{1}} English law, by contrast, has traditionally refused to imply any such general principle. {{2}} The concern is that a vague duty of good faith would give judges too much latitude to rewrite bargains that sophisticated parties have freely struck. {{3}} That is not to say English law is indifferent to unfair dealing. {{4}} Recent decisions have also shown a greater willingness to imply a duty of good faith into so-called relational contracts, such as long-term joint ventures. {{5}}",
     "options": [
@@ -550,6 +552,7 @@
     "type": "r-missing-sentence",
     "level": "C2",
     "source": "bank",
+    "theme": "legal",
     "title": "The right to be forgotten",
     "text": "In 2014, the Court of Justice of the European Union ruled that individuals could ask search engines to remove links to information about them that was ‘inadequate, irrelevant or no longer relevant’. {{1}} Within months, the company concerned had received tens of thousands of requests. {{2}} A businessman might want old reports of a failed venture removed; a woman might wish to escape the online shadow of a crime committed against her years before. {{3}} Critics, particularly in the United States, saw the ruling as a threat to freedom of expression and a form of private censorship. {{4}} Nor is the information itself deleted: it remains on the original website and can still be found by other means. {{5}} What it reflects, perhaps, is a growing recognition that in a world where nothing is ever forgotten, the passage of time no longer does the work it once did.",
     "options": [
@@ -607,6 +610,70 @@
       "It explains the experiment: boredom leads to daydreaming, as the next sentence develops.",
       "“This” means letting the mind wander; modern life prevents it, and examples follow (phones).",
       "“In doing so” means by filling every moment with notifications."
+    ]
+  },
+  {
+    "id": "r-missing-sentence-0020",
+    "type": "r-missing-sentence",
+    "level": "C1",
+    "source": "bank",
+    "title": "Why we forget names",
+    "text": "Almost everyone has had the embarrassing experience of forgetting someone's name seconds after being introduced. {{1}} In fact, the problem usually lies not in remembering but in the fact that the name was never properly stored in the first place. When we meet someone new, our attention is divided between many things: what the person looks like, what we are going to say, and whether we are making a good impression. {{2}} Names are also unusually difficult to remember because they are arbitrary. {{3}} Knowing that someone is called Baker tells you nothing about them, unless, of course, they happen to bake bread. One simple technique is to repeat the name aloud as soon as you hear it. {{4}} Another is to connect the name with a vivid image or with someone else you know who has the same name. {{5}} Most people who try these methods find that their memory for names improves within a few weeks.",
+    "options": [
+      "Saying 'Nice to meet you, Sarah' gives the brain a second chance to record it.",
+      "This explains why teachers usually learn pupils' names in the first week.",
+      "The stranger the image, the more likely it is to stay in the memory.",
+      "Unlike a person's job or home town, a name doesn't connect with anything else we know about them.",
+      "People with very good memories are often natural performers.",
+      "The name itself often gets lost among all this information.",
+      "Many people find it easier to remember faces than names.",
+      "It is tempting to conclude that our memory is failing."
+    ],
+    "answers": [
+      7,
+      5,
+      3,
+      0,
+      2
+    ],
+    "explanations": [
+      "'It is tempting to conclude that our memory is failing' is corrected by 'In fact, the problem usually lies not in remembering...'.",
+      "After the list of things competing for attention, 'all this information' refers back to them.",
+      "'Arbitrary' is explained: a name doesn't connect with anything else we know.",
+      "'Repeat the name aloud' is followed by an example: 'Nice to meet you, Sarah'.",
+      "A 'vivid image' is followed by 'the stranger the image, the more likely it is to stay'."
+    ]
+  },
+  {
+    "id": "r-missing-sentence-0021",
+    "type": "r-missing-sentence",
+    "level": "C2",
+    "source": "bank",
+    "title": "The return of the night train",
+    "text": "A decade ago, the overnight sleeper train seemed destined to become a historical curiosity. Budget airlines could carry passengers across a continent in two hours for the price of a meal, and one operator after another withdrew its night services. {{1}} Today, new routes are opening across Europe, and many are fully booked weeks in advance. The most obvious explanation is environmental. {{2}} Yet climate concerns alone cannot account for the revival. {{3}} Sleeper trains depart from city centres in the evening and arrive in another city centre the following morning, saving travellers both a night in a hotel and the long journeys to and from distant airports. For business travellers in particular, the arithmetic can be surprisingly favourable. {{4}} Operators have also learnt from their predecessors' mistakes, replacing cramped, shared compartments with private cabins that appeal to a wider range of passengers. Challenges remain. {{5}} Until those problems are solved, the night train is likely to remain a pleasant alternative rather than a genuine rival to the plane.",
+    "options": [
+      "A journey by rail produces a fraction of the carbon emissions of the same trip by air.",
+      "The trend now appears to have reversed.",
+      "Tickets are still often more expensive than flights, and booking across several national rail systems can be extremely complicated.",
+      "Convenience plays at least as large a part.",
+      "Airlines have responded by lowering their prices even further.",
+      "Arriving rested at nine in the morning, they lose no working time at all.",
+      "Many passengers find it difficult to sleep on a moving train.",
+      "Some of the oldest routes date back to the nineteenth century."
+    ],
+    "answers": [
+      1,
+      0,
+      3,
+      5,
+      2
+    ],
+    "explanations": [
+      "After services were withdrawn, 'the trend now appears to have reversed' introduces 'Today, new routes are opening'.",
+      "'The most obvious explanation is environmental' is followed by the fact about carbon emissions.",
+      "'Climate concerns alone cannot account for the revival' leads to a second reason: convenience, then described in detail.",
+      "The 'arithmetic' for business travellers: arriving rested loses no working time.",
+      "'Challenges remain' is followed by the problems (price and booking), referred to as 'those problems'."
     ]
   }
 ]

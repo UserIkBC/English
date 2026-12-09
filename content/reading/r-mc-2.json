@@ -339,6 +339,7 @@
     "type": "r-mc-2",
     "level": "C1",
     "source": "bank",
+    "theme": "legal",
     "title": "Board minutes extract",
     "text": "The Chair reported that the proposed acquisition of Linfield Ltd had been discussed at length with the company's advisers. While the strategic rationale remained sound, the due diligence had identified a pending tax dispute whose outcome could not be predicted with confidence. After discussion, the Board resolved to proceed with the transaction, provided that the purchase agreement included a specific indemnity covering any liability arising from the dispute. The Finance Director was asked to report back on the likely cost of the indemnity before the next meeting.",
     "questions": [
@@ -400,6 +401,7 @@
     "type": "r-mc-2",
     "level": "C2",
     "source": "bank",
+    "theme": "legal",
     "title": "On plain English",
     "text": "The campaign for plain English in legal documents has won most of the arguments and lost a surprising number of the battles. Few lawyers would now defend 'hereinafter' or 'the party of the first part', yet contracts have, if anything, grown longer. The explanation lies less in professional vanity than in risk. Every additional clause is, in effect, a record of some past dispute, and no individual lawyer wants to be the one who omitted the sentence that would have won the case. Plain language is a virtue that the system rewards in theory and penalises in practice.",
     "questions": [
@@ -520,6 +522,7 @@
     "type": "r-mc-2",
     "level": "C2",
     "source": "bank",
+    "theme": "legal",
     "title": "Plain language in law",
     "text": "Lawyers have long been accused of writing in a style designed to exclude the uninitiated, and the charge is not entirely unfair. Yet the defence of traditional legal drafting is not merely self-serving. Many phrases that strike the lay reader as archaic have acquired precise meanings through decades of judicial interpretation; replace them with everyday equivalents and one may inadvertently reopen questions that the courts settled long ago. The plain-language movement, at its best, recognises this. Its target is not technical vocabulary as such, but the needless complexity that surrounds it.",
     "questions": [
@@ -602,6 +605,66 @@
         ],
         "answer": 2,
         "explanation": "“A false economy” is a saving that ends up costing more: replacing their services would be far more expensive."
+      }
+    ]
+  },
+  {
+    "id": "r-mc-2-0021",
+    "type": "r-mc-2",
+    "level": "C1",
+    "source": "bank",
+    "title": "Review: a new café",
+    "text": "The Corner Table has been open for only three weeks, but word has clearly got around: by ten on a Saturday morning every seat was taken. The breakfast menu is short and sensibly priced, and the eggs I ordered were cooked exactly as I'd asked. The coffee, which the owners clearly take seriously, was the best I've had in the area. The only real disappointment was the service. Our waiter was friendly, but it took twenty minutes for our order to be taken and another ten to get the bill, and staff seemed overwhelmed rather than unwilling. With one more person in the kitchen and one more on the floor, this could easily become the best café in town.",
+    "questions": [
+      {
+        "prompt": "What does the reviewer say about the food and drink?",
+        "options": [
+          "They are good value but rather ordinary.",
+          "The coffee is particularly impressive.",
+          "The menu needs more choice."
+        ],
+        "answer": 1,
+        "explanation": "The coffee was 'the best I've had in the area'. The menu is 'short and sensibly priced', which is not criticised."
+      },
+      {
+        "prompt": "What does the reviewer suggest about the slow service?",
+        "options": [
+          "It is caused by a lack of staff.",
+          "The waiters were unfriendly.",
+          "It is typical of new cafés."
+        ],
+        "answer": 0,
+        "explanation": "Staff 'seemed overwhelmed rather than unwilling', and one more person in the kitchen and on the floor would fix it."
+      }
+    ]
+  },
+  {
+    "id": "r-mc-2-0022",
+    "type": "r-mc-2",
+    "level": "C2",
+    "source": "bank",
+    "title": "Letter: the new cycle lanes",
+    "text": "Your editorial last week described the new cycle lanes on Bridge Street as 'an expensive failure', citing the small number of cyclists counted in their first month. This seems to me a premature verdict. Nobody builds a bridge and then judges its usefulness by counting the people who swim across the river beforehand. Cyclists who had been put off by heavy traffic will not change their habits overnight; many will not even know the lanes exist until they notice them on a weekend walk. If, after a year, the numbers have not grown, your criticism will deserve a hearing. Until then, I would suggest that the council be given the benefit of the doubt it rarely receives from your pages.",
+    "questions": [
+      {
+        "prompt": "What point does the writer make with the example of the bridge?",
+        "options": [
+          "It is unfair to judge new infrastructure by previous use.",
+          "Cycle lanes are as important as bridges.",
+          "The council should have built a bridge instead."
+        ],
+        "answer": 0,
+        "explanation": "You don't judge a bridge by counting those who swam across before it existed: new infrastructure needs time to change habits."
+      },
+      {
+        "prompt": "What does the final sentence suggest about the newspaper?",
+        "options": [
+          "It has always supported the council.",
+          "It is usually critical of the council.",
+          "It has misreported the cost of the lanes."
+        ],
+        "answer": 1,
+        "explanation": "'The benefit of the doubt it rarely receives from your pages' implies the paper is usually critical."
       }
     ]
   }

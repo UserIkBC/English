@@ -15,8 +15,9 @@ const ALL: ReadingItem[] = z
   .array(readingItemSchema)
   .parse([...shortMc, ...gapMc1, ...gapMc5, ...openGap5, ...mc5, ...mc2, ...missingPara, ...missingSentence, ...multiMatch]);
 
+/** Exam Reading items (legal-themed texts are left out: they belong to Legal English). */
 export function getReadingItems(type?: ReadingType): ReadingItem[] {
-  return type ? ALL.filter((i) => i.type === type) : ALL;
+  return ALL.filter((i) => i.theme !== "legal" && (!type || i.type === type));
 }
 
 import { listeningItemSchema, type ListeningItem, type ListeningType } from "./schema/listening";
@@ -36,7 +37,12 @@ const LISTENING: ListeningItem[] = z
 
 /** Ejercicios de Listening con la URL de su audio (o null si aún no se ha generado). */
 export function getListeningItems(type?: ListeningType): ListeningItem[] {
-  return type ? LISTENING.filter((i) => i.type === type) : LISTENING;
+  return LISTENING.filter((i) => i.theme !== "legal" && (!type || i.type === type));
+}
+
+/** Legal-themed Reading and Listening items, in exam format, for the Legal English section. */
+export function getLegalPractice(type?: ReadingType | ListeningType): (ReadingItem | ListeningItem)[] {
+  return [...ALL, ...LISTENING].filter((i) => i.theme === "legal" && (!type || i.type === type));
 }
 
 import { readingMinutes, storySchema, type Story } from "./schema/story";

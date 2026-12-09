@@ -510,6 +510,7 @@
     "type": "r-gap-mc-5",
     "level": "C1",
     "source": "bank",
+    "theme": "legal",
     "title": "The due diligence process",
     "text": "Before acquiring a company, a buyer will almost always carry out due diligence – a detailed investigation designed to bring to {{1}} any risks that might affect the value of the deal. Lawyers review contracts, litigation and regulatory compliance, while accountants scrutinise the target's financial statements. Issues that {{2}} up at this stage do not necessarily kill a transaction; more often, they are reflected in a reduced price or dealt with through specific {{3}} in the purchase agreement. Sellers, for their part, increasingly commission their own vendor due diligence, hoping to {{4}} potential problems before buyers find them. Either way, a thorough process helps to {{5}} the risk of unpleasant surprises after completion.",
     "gaps": [
@@ -811,6 +812,7 @@
     "type": "r-gap-mc-5",
     "level": "C2",
     "source": "bank",
+    "theme": "legal",
     "title": "Boilerplate",
     "text": "Lawyers are often criticised for drafting contracts that run to dozens of pages, much of it standard wording known as boilerplate. To the uninitiated, these clauses can seem little more than legal {{1}}. Yet many exist for good reason, having been refined over decades in response to disputes that {{2}} the courts. A well-drafted entire agreement clause, for example, can prevent a party from relying on informal assurances that were never {{3}} into the written contract. The danger lies not in boilerplate itself but in its {{4}} use: clauses copied from one deal to the next without considering whether they {{5}} the commercial reality of the transaction at hand.",
     "gaps": [
@@ -1051,6 +1053,7 @@
     "type": "r-gap-mc-5",
     "level": "C2",
     "source": "bank",
+    "theme": "legal",
     "title": "Expert witnesses",
     "text": "In complex trials, juries often have to {{1}} sense of highly technical evidence: DNA statistics, accounting irregularities, the behaviour of fire. Expert witnesses are there to help, but their role is a {{2}} one. Their duty is to the court, not to the party that pays them, yet it would be naïve to assume that this distinction always {{3}} true in practice. History offers several sobering examples of experts whose confident testimony later proved to be {{4}} flawed. Since then, courts have tightened the rules, requiring experts to set out the limits of their knowledge and to {{5}} any matter on which opinions might reasonably differ.",
     "gaps": [
@@ -1163,6 +1166,126 @@
         ],
         "answer": 3,
         "explanation": "“Make friends with somebody” is the fixed expression."
+      }
+    ]
+  },
+  {
+    "id": "r-gap-mc-5-0021",
+    "type": "r-gap-mc-5",
+    "level": "C1",
+    "source": "bank",
+    "title": "The power of a walk",
+    "text": "Many of history's great thinkers were enthusiastic walkers, and modern research suggests they may have been {{1}} to something. Studies have found that people produce more creative ideas while walking than while sitting, and that the effect {{2}} for some time after they sit down again. Interestingly, it doesn't seem to matter whether the walk takes {{3}} outdoors or on a treadmill facing a blank wall. Researchers believe that walking at a comfortable pace occupies the body just enough to stop the mind from focusing too narrowly, allowing thoughts to {{4}} more freely. So the next time you are stuck on a problem, it may be worth {{5}} your desk for twenty minutes.",
+    "gaps": [
+      {
+        "options": [
+          "onto",
+          "into",
+          "up",
+          "over"
+        ],
+        "answer": 0,
+        "explanation": "'Be onto something' means to have discovered something important or true."
+      },
+      {
+        "options": [
+          "remains",
+          "lasts",
+          "stays",
+          "keeps"
+        ],
+        "answer": 1,
+        "explanation": "'Last' means continue for a period of time. 'Remain' and 'stay' would need a complement; 'keeps' needs an -ing form."
+      },
+      {
+        "options": [
+          "part",
+          "place",
+          "time",
+          "turn"
+        ],
+        "answer": 1,
+        "explanation": "'Take place' means happen."
+      },
+      {
+        "options": [
+          "wander",
+          "travel",
+          "move",
+          "walk"
+        ],
+        "answer": 0,
+        "explanation": "Thoughts 'wander' when they move freely from one idea to another."
+      },
+      {
+        "options": [
+          "abandoning",
+          "leaving",
+          "quitting",
+          "departing"
+        ],
+        "answer": 1,
+        "explanation": "'Leave your desk' is the natural collocation. 'Abandon' and 'quit' are too strong, and 'depart' needs 'from'."
+      }
+    ]
+  },
+  {
+    "id": "r-gap-mc-5-0022",
+    "type": "r-gap-mc-5",
+    "level": "C2",
+    "source": "bank",
+    "title": "In praise of handwriting",
+    "text": "Handwriting, we are often told, is a skill on the {{1}} of extinction, and schools in several countries have reduced the time devoted to it. Yet a growing body of research suggests that its decline may come at a cost. Students who take notes by hand tend to remember lectures better than those who type, {{2}} because they write more slowly. Unable to record every word, they are forced to summarise, and the act of summarising requires them to process what they hear. Typists, by {{3}}, often transcribe lectures almost word for word without really thinking about the content. None of this means that keyboards should be {{4}} from the classroom; they have obvious advantages for drafting and editing. But it does suggest that the pen deserves rather more respect than it is currently {{5}}.",
+    "gaps": [
+      {
+        "options": [
+          "edge",
+          "verge",
+          "border",
+          "point"
+        ],
+        "answer": 1,
+        "explanation": "'On the verge of extinction' is the fixed expression. 'On the point of' is followed by an -ing form ('on the point of disappearing')."
+      },
+      {
+        "options": [
+          "paradoxically",
+          "consequently",
+          "accordingly",
+          "subsequently"
+        ],
+        "answer": 0,
+        "explanation": "'Paradoxically' fits because writing slowly helping memory seems contradictory."
+      },
+      {
+        "options": [
+          "comparison",
+          "difference",
+          "contrast",
+          "opposition"
+        ],
+        "answer": 2,
+        "explanation": "'By contrast' is the fixed linker. 'In comparison' would need 'in', not 'by'."
+      },
+      {
+        "options": [
+          "banished",
+          "expelled",
+          "deported",
+          "dismissed"
+        ],
+        "answer": 0,
+        "explanation": "'Banished from' means completely removed from a place. 'Expelled' is used for people, 'deported' for people sent out of a country."
+      },
+      {
+        "options": [
+          "afforded",
+          "allowed",
+          "awarded",
+          "admitted"
+        ],
+        "answer": 0,
+        "explanation": "'Afforded respect' (given respect) is a formal collocation. 'Awarded' is used for prizes."
       }
     ]
   }

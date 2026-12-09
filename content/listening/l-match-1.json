@@ -321,6 +321,7 @@
     "type": "l-match-1",
     "level": "C1",
     "source": "bank",
+    "theme": "legal",
     "context": "You will hear five lawyers talking about the most valuable lesson they learned early in their careers.",
     "question": "What lesson does each speaker describe?",
     "clips": [
@@ -638,6 +639,7 @@
     "type": "l-match-1",
     "level": "C2",
     "source": "bank",
+    "theme": "legal",
     "context": "You will hear five in-house lawyers talking about their relationship with external law firms.",
     "question": "What criticism does each speaker make of external law firms?",
     "clips": [
@@ -789,6 +791,244 @@
       "This speaker does not know whether they regret it: some days they miss it and some days they do not.",
       "This speaker now thinks it was more stubbornness than principle.",
       "This speaker came back early, but learnt a lot about themselves."
+    ]
+  },
+  {
+    "id": "l-match-1-0011",
+    "type": "l-match-1",
+    "level": "C1",
+    "source": "bank",
+    "context": "You will hear five people talking about why they moved from a city to the countryside.",
+    "question": "What was each speaker's main reason for moving?",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 1",
+            "voice": "bf_emma",
+            "text": "Everyone assumes it was about the house, and yes, we've got twice the space for half the price. But honestly, I'd have stayed in a tiny flat if it weren't for the air. My son's asthma was getting worse every winter in the city, and since we moved he's hardly needed his inhaler at all."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 2",
+            "voice": "bm_george",
+            "text": "My company let everyone work remotely after the pandemic, and at first I stayed put out of habit. Then I realised I was paying city rent to sit in a spare room all day. Why not sit in a spare room with a view of the hills? That really was the whole calculation."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 3",
+            "voice": "af_nicole",
+            "text": "I grew up in this village and swore I'd never come back. Then my mum had a fall, and someone needed to be nearby. I thought I'd stay six months. That was four years ago. She's fine now, but I've rather fallen in love with the place again."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 4",
+            "voice": "am_michael",
+            "text": "I'd always wanted to grow my own food, not just a few herbs on a balcony, but properly. You can't do that in a third-floor flat. Now I've got a vegetable garden, a few chickens and a lot of new respect for farmers. It's far harder than the books make it look."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 5",
+            "voice": "bf_isabella",
+            "text": "The city was exciting in my twenties, but by forty I'd had enough of the noise and the crowds. I wasn't sleeping. Sirens, neighbours, traffic at three in the morning. Here the loudest thing at night is an owl, and I sleep like a baby."
+          }
+        ]
+      }
+    ],
+    "options": [
+      "to look after a family member",
+      "to have a quieter life",
+      "for a child's health",
+      "to be closer to friends",
+      "to be able to produce their own food",
+      "because they could work from anywhere",
+      "to start a new business",
+      "to save money on a house"
+    ],
+    "answers": [
+      2,
+      5,
+      0,
+      4,
+      1
+    ],
+    "explanations": [
+      "The house was cheaper, but 'I'd have stayed in a tiny flat if it weren't for the air': her son's asthma.",
+      "Remote work meant he was paying city rent 'to sit in a spare room all day'.",
+      "'My mum had a fall, and someone needed to be nearby.'",
+      "'I'd always wanted to grow my own food... properly.'",
+      "'I'd had enough of the noise and the crowds. I wasn't sleeping.'"
+    ]
+  },
+  {
+    "id": "l-match-1-0012",
+    "type": "l-match-1",
+    "level": "C1",
+    "reserved": true,
+    "source": "bank",
+    "context": "You will hear five people talking about a course they took online.",
+    "question": "What did each speaker find most useful about the course?",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 1",
+            "voice": "am_puck",
+            "text": "The videos were fine, if a bit long. What made the difference for me was the forum. Whenever I got stuck, someone on the other side of the world had usually had the same problem the week before and posted the answer."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 2",
+            "voice": "bf_emma",
+            "text": "I signed up for the certificate, if I'm honest, because I needed something on my CV. But the part I actually got most out of was the weekly assignment, because you had to apply everything to a real situation from your own job. That's when it stuck."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 3",
+            "voice": "bm_fable",
+            "text": "I work shifts, so a course with fixed class times would have been impossible. Being able to watch the lessons at two in the morning after a late shift was the whole point. Without that, I simply wouldn't have done it."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 4",
+            "voice": "af_bella",
+            "text": "There was a tutor who marked every piece of work and wrote really detailed comments. Not just 'good' or 'needs work', but exactly what to change and why. I've kept all of them. That's worth more than any certificate."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 5",
+            "voice": "bm_george",
+            "text": "Every lesson ended with a short quiz, and you couldn't move on until you'd got eighty per cent. It was annoying at the time, but it meant I never pretended to understand something I didn't."
+          }
+        ]
+      }
+    ],
+    "options": [
+      "the flexible timetable",
+      "the help from other students",
+      "the low price",
+      "the regular tests",
+      "the personal feedback",
+      "the chance to meet people in person",
+      "the practical tasks",
+      "the qualification at the end"
+    ],
+    "answers": [
+      1,
+      6,
+      0,
+      4,
+      3
+    ],
+    "explanations": [
+      "'What made the difference for me was the forum': other students had posted answers.",
+      "He signed up for the certificate, but got most from the assignment applied 'to a real situation'.",
+      "Watching lessons 'at two in the morning after a late shift was the whole point'.",
+      "The tutor's 'really detailed comments' are 'worth more than any certificate'.",
+      "The quiz at the end of every lesson meant 'I never pretended to understand something I didn't'."
+    ]
+  },
+  {
+    "id": "l-match-1-0013",
+    "type": "l-match-1",
+    "level": "C2",
+    "source": "bank",
+    "context": "You will hear five people talking about a decision they regret.",
+    "question": "What does each speaker regret?",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 1",
+            "voice": "bm_fable",
+            "text": "I was offered a place on a year-long exchange in Japan and turned it down because my girlfriend at the time didn't want me to go. We split up three months later. I'm not bitter, exactly, but I do wonder who I'd be now if I'd gone."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 2",
+            "voice": "af_sarah",
+            "text": "My grandmother spoke Portuguese, and she was always offering to teach me. I was a teenager and couldn't see the point. Now she's gone, and with her the only person in the family who could have passed it on. I'm learning it from an app, which is not quite the same."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 3",
+            "voice": "bm_george",
+            "text": "I lent a friend a large sum of money without writing anything down, because it felt insulting to ask for a signature. He never paid it back, and the friendship didn't survive either. It wasn't really the money I minded losing."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 4",
+            "voice": "bf_isabella",
+            "text": "I stayed in a job I disliked for eleven years because it was secure. Every year I told myself I'd look for something else once things settled down. They never do settle down, of course. I finally left at fifty and wish I'd done it at forty."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 5",
+            "voice": "am_fenrir",
+            "text": "I sold my flat at the bottom of the market because I panicked about the news. Six months later prices had gone back up and I couldn't afford to buy anything similar. It taught me never to make big decisions in a hurry."
+          }
+        ]
+      }
+    ],
+    "options": [
+      "not making the most of a relative's knowledge",
+      "acting too quickly out of fear",
+      "giving up an opportunity for someone else",
+      "choosing the wrong subject to study",
+      "spending too little time with family",
+      "trusting someone too easily",
+      "waiting too long to make a change",
+      "moving away from home too young"
+    ],
+    "answers": [
+      2,
+      0,
+      5,
+      6,
+      1
+    ],
+    "explanations": [
+      "He turned down the exchange 'because my girlfriend at the time didn't want me to go'.",
+      "His grandmother offered to teach him Portuguese, and he 'couldn't see the point'.",
+      "He lent money 'without writing anything down' and the friend never paid it back.",
+      "Eleven years in a job she disliked: 'wish I'd done it at forty'.",
+      "'I sold my flat... because I panicked': 'never to make big decisions in a hurry'."
     ]
   }
 ]

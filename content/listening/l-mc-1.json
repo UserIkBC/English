@@ -239,6 +239,7 @@
     "type": "l-mc-1",
     "level": "C2",
     "source": "bank",
+    "theme": "legal",
     "context": "You hear a partner at a law firm talking to a trainee.",
     "clips": [
       {
@@ -285,5 +286,125 @@
     ],
     "answer": 1,
     "explanation": "The character does not share her life, but does share her fears: the writer “slips into” the character through emotions. The character is neither completely invented nor based on her family."
+  },
+  {
+    "id": "l-mc-1-0011",
+    "type": "l-mc-1",
+    "level": "C1",
+    "source": "bank",
+    "context": "You hear a woman leaving a voicemail message for a colleague.",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Woman",
+            "voice": "bf_isabella",
+            "text": "Hi Tom, it's Rachel. Just a quick one about tomorrow's presentation. I know we agreed you'd open with the sales figures, but having looked at them again last night, I'm not convinced they make the strongest start. They're fine, but they're not exactly dramatic. What if we led with the customer stories instead and saved the numbers for the middle section, where they'd back up what we've just said? I'm not going to change anything until I've heard from you, though, so give me a ring when you get a chance."
+          }
+        ]
+      }
+    ],
+    "question": "Why is the woman calling?",
+    "options": [
+      "to suggest changing the order of the presentation",
+      "to ask her colleague to update the sales figures",
+      "to tell her colleague she has already changed the slides"
+    ],
+    "answer": 0,
+    "explanation": "She proposes 'leading with the customer stories' and moving the numbers to the middle. The figures are 'fine', so they don't need updating, and she says she won't change anything until he calls."
+  },
+  {
+    "id": "l-mc-1-0012",
+    "type": "l-mc-1",
+    "level": "C1",
+    "reserved": true,
+    "source": "bank",
+    "context": "You hear a man talking about a book he has just read.",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Man",
+            "voice": "bm_george",
+            "text": "Everyone told me it was a page-turner, and I suppose in a sense it is. The plot moves quickly, there's a twist in almost every chapter, and I did stay up far too late finishing it. But when I closed it, I realised I couldn't remember a single thing about the main character. She was just someone things happened to. For me, a novel has to leave you with people you feel you've actually met, and this one simply didn't."
+          }
+        ]
+      }
+    ],
+    "question": "What is the man's opinion of the book?",
+    "options": [
+      "The plot was too slow to keep his attention.",
+      "The characters were not developed enough.",
+      "It was more serious than he had expected."
+    ],
+    "answer": 1,
+    "explanation": "He can't remember anything about the main character: 'She was just someone things happened to.' He says the plot moves quickly, so the first option is wrong."
+  },
+  {
+    "id": "l-mc-1-0013",
+    "type": "l-mc-1",
+    "level": "C2",
+    "source": "bank",
+    "context": "You hear a scientist talking on a radio programme.",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Scientist",
+            "voice": "af_sarah",
+            "text": "People often assume that when a study fails to find an effect, it's been a waste of money. I'd argue almost the opposite. A carefully designed study that shows a popular treatment does nothing is enormously valuable: it stops doctors prescribing it and patients paying for it. The trouble is that journals have traditionally been far keener to publish exciting positive results, so a lot of those useful negative findings simply never see the light of day."
+          }
+        ]
+      }
+    ],
+    "question": "What point is the scientist making?",
+    "options": [
+      "Studies with negative results are too expensive to carry out.",
+      "Doctors ignore research that does not support their views.",
+      "Research that finds no effect deserves more attention."
+    ],
+    "answer": 2,
+    "explanation": "She says negative findings are 'enormously valuable' but are often not published. She doesn't say they are expensive or that doctors ignore research."
+  },
+  {
+    "id": "l-mc-1-0014",
+    "type": "l-mc-1",
+    "level": "C2",
+    "source": "bank",
+    "context": "You hear two colleagues talking about a new manager.",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Woman",
+            "voice": "af_bella",
+            "text": "So what do you make of Daniel, then? He's been here a month now."
+          },
+          {
+            "speaker": "Man",
+            "voice": "bm_fable",
+            "text": "Well, he's certainly not short of ideas. Every meeting there's some new initiative. My worry is that none of them ever quite gets finished before the next one comes along, and the team's starting to lose track of what actually matters."
+          },
+          {
+            "speaker": "Woman",
+            "voice": "af_bella",
+            "text": "That's a bit harsh after four weeks, isn't it?"
+          },
+          {
+            "speaker": "Man",
+            "voice": "bm_fable",
+            "text": "Maybe. I'm just saying what I see."
+          }
+        ]
+      }
+    ],
+    "question": "What does the man think about the new manager?",
+    "options": [
+      "He lacks creativity.",
+      "He does not see things through.",
+      "He is unfriendly towards the team."
+    ],
+    "answer": 1,
+    "explanation": "He says 'none of them ever quite gets finished before the next one comes along'. He is 'not short of ideas', so he isn't uncreative."
   }
 ]

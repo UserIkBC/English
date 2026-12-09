@@ -134,6 +134,7 @@
     "type": "r-mc-5",
     "level": "C2",
     "source": "bank",
+    "theme": "legal",
     "title": "The translator's dilemma",
     "text": "Every translator knows the moment. A sentence that seemed straightforward on first reading turns out, on closer inspection, to contain a word for which the target language has no exact equivalent. It may be a term of endearment, a legal concept or simply a shade of feeling that one culture has troubled to name and another has not. The translator must then choose between fidelity to the letter and fidelity to the spirit, knowing that whichever path is taken, something will be lost.\n\nIt is tempting to regard this as a purely technical problem, to be solved with a sufficiently large dictionary or, these days, a sufficiently powerful machine. But the difficulty runs deeper. Languages do not merely label the same reality in different ways; they carve it up differently. A word that covers a wide territory in one language may correspond to three or four narrower terms in another, each with its own connotations. To translate is therefore not to replace one set of labels with another but to redraw a map.\n\nThis is nowhere more apparent than in legal translation, where the stakes are unusually high. A contract drafted under one legal system and translated for use in another must not only be accurate but must produce the same legal effect. Yet concepts such as 'consideration' in English contract law have no direct counterpart in civil-law jurisdictions, and a literal rendering may be not merely unhelpful but actively misleading. The legal translator, more than most, must understand both systems well enough to know when equivalence is possible and when it is an illusion.\n\nMachine translation has made extraordinary progress in recent years, and for many everyday purposes it is now perfectly adequate. Its weakness lies precisely where human judgement is most needed: in recognising that a sentence is ambiguous, that a term is loaded, or that a perfectly fluent rendering conceals a subtle shift in meaning. Fluency, in this sense, can be more dangerous than clumsiness, because it gives the reader no reason to suspect that anything is amiss.\n\nNone of this is an argument against technology. The best translators already use machines to handle the routine work, freeing themselves to concentrate on the passages that require thought. The danger lies elsewhere: in the assumption, increasingly common among those who commission translations, that the routine work is all there is.",
     "questions": [
@@ -459,6 +460,7 @@
     "type": "r-mc-5",
     "level": "B2",
     "source": "bank",
+    "theme": "legal",
     "title": "Starting out as a trainee lawyer",
     "text": "Nothing quite prepares you for the first week of a training contract. You arrive with a law degree, a postgraduate qualification and a head full of case law, and then discover that what you are mostly needed for is making sure the right documents are in the right folders. On my second day, I spent six hours checking that the page numbers in a bundle matched the index. I remember wondering whether this was really what I had studied for.\n\nLooking back, I was wrong to see those tasks as beneath me. Checking documents line by line taught me more about how a transaction actually fits together than any lecture had. I learned which clauses tend to cause trouble, how different documents refer to each other, and – crucially – how easily a small error can create a large problem. The partner I worked for liked to say that the junior who spots a mistake in a definition is worth more than the one who can quote three famous cases.\n\nThe hardest adjustment was not the work itself but the culture. At university, if you didn't understand something, you asked. At the firm, I initially felt that asking questions would make me look slow, so I would spend hours trying to work things out on my own. It was only when my supervisor gently pointed out that a two-minute question could have saved me an afternoon that I began to change.\n\nI also had to learn to manage my time across several matters at once. A senior associate would ask me to do something 'when you have a moment', and I would treat it as low priority – only to discover that 'when you have a moment' meant 'by the end of today'. I soon learned to ask for a specific deadline every time.\n\nTwo years on, I still check page numbers occasionally. But I no longer resent it. I now understand that in law, the details are not separate from the real work; very often, they are the real work.",
     "questions": [
@@ -590,6 +592,7 @@
     "type": "r-mc-5",
     "level": "C1",
     "source": "bank",
+    "theme": "legal",
     "title": "The art of the deal memo",
     "text": "Every lawyer who has worked on a transaction knows the moment: the commercial terms have been agreed over dinner, the clients are shaking hands, and someone turns to you and says, 'Right, can you just write that up?' The resulting document – variously called a term sheet, heads of terms or deal memo – is often treated as an administrative afterthought. In my experience, it is one of the most consequential pieces of drafting in the entire deal.\n\nThe reason is simple. Once the heads of terms are signed, they acquire a gravitational pull. Although they are usually expressed to be non-binding, both sides will treat any attempt to depart from them as a renegotiation, and renegotiation carries a cost in goodwill. A point that was left vague at this stage – the mechanism for adjusting the price, say, or the scope of the seller's restrictive covenants – will almost certainly be resolved later in favour of whichever party has more leverage at that moment. And leverage tends to shift towards the buyer as the deal progresses and the seller becomes emotionally and financially committed to completion.\n\nFor a seller's lawyer, then, the temptation to keep the heads of terms short and friendly should be resisted. That does not mean turning them into a draft contract; overloading the document risks souring the atmosphere just when trust is most fragile. The skill lies in identifying the handful of issues that are likely to become contentious and pinning them down while the parties' enthusiasm is at its height.\n\nBuyers' lawyers, by contrast, may have reason to prefer a degree of vagueness. A loosely worded price adjustment gives their client room to argue later, once due diligence has revealed weaknesses in the target. Whether that strategy is wise is another matter. A seller who feels ambushed late in the process may simply walk away, and a deal that collapses at the eleventh hour is a poor outcome for everyone – including the lawyers.",
     "questions": [
@@ -1101,6 +1104,7 @@
     "type": "r-mc-5",
     "level": "C2",
     "source": "bank",
+    "theme": "legal",
     "title": "The trouble with eyewitnesses",
     "text": "Few forms of evidence carry as much weight with a jury as a confident eyewitness. To point across a courtroom at the defendant and declare, ‘That’s the man’, is a piece of theatre that no forensic report can easily match. It is also, as decades of research have shown, one of the least reliable forms of evidence there is.\n\nMemory, psychologists now agree, does not work like a video recording. Each time we recall an event, we reconstruct it, and in doing so we are liable to incorporate details we have acquired since: something read in a newspaper, a leading question from a police officer, a face glimpsed in a book of photographs. The witness is not lying. They genuinely remember the altered version, and their confidence in it may actually grow with each retelling.\n\nThe consequences have been grave. Of the wrongful convictions overturned in the United States through DNA evidence, mistaken eyewitness identification played a part in roughly seven out of ten. In many of these cases, the witnesses were not merely sincere but adamant, and juries understandably found them persuasive.\n\nReform has been slow, but it has come. Many police forces now conduct identity parades according to procedures designed to minimise contamination: the officer running the parade does not know which person is the suspect, and witnesses are told that the culprit may not be present at all. Their initial level of confidence is recorded immediately, before any feedback can inflate it.\n\nSome scholars would go further, arguing that juries should routinely be warned about the fallibility of memory. Others caution against overcorrection: eyewitness evidence, for all its flaws, is often the only evidence available, and to treat it as worthless would be to let many guilty people go free. The challenge, as so often in law, is not to choose between trust and suspicion but to calibrate the one against the other.",
     "questions": [
@@ -1213,6 +1217,137 @@
         ],
         "answer": 1,
         "explanation": "It has given a name to a vague unease and made it possible to debate it."
+      }
+    ]
+  },
+  {
+    "id": "r-mc-5-0020",
+    "type": "r-mc-5",
+    "level": "C1",
+    "source": "bank",
+    "title": "Why we keep our promises to ourselves less than our promises to others",
+    "text": "Every January, millions of people make resolutions that will be abandoned by February. The usual explanation is weak willpower, but research into habit formation suggests a more interesting story. Most failed resolutions, it turns out, are not defeated by a lack of determination so much as by vagueness. 'Get fit' or 'read more' provide no clear signal about what to do on a wet Tuesday evening, and in the absence of a clear signal, the default behaviour wins.\n\nPsychologists distinguish between goals and what they call implementation intentions: specific plans that link a situation to an action. 'When I get home from work on Mondays and Thursdays, I will put on my running shoes before I sit down' sounds almost absurdly detailed, yet studies repeatedly find that people who make plans of this kind are two or three times more likely to follow through. The plan does the deciding in advance, so that no decision is required in the moment, when tiredness makes us poor judges of our own interests.\n\nAnother factor is the audience. We are, it seems, far more reliable when someone else is counting on us. A runner who has agreed to meet a friend at seven will turn up in the rain; the same runner, alone, will look at the weather and roll over. Some people exploit this deliberately by joining groups or making public commitments. Others find the pressure counterproductive: telling everyone about a goal can produce a pleasant feeling of progress that reduces the motivation to actually pursue it.\n\nNone of this means that willpower is irrelevant. But it does suggest that willpower is best used not in the moment of temptation but earlier, in designing circumstances where temptation is less likely to arise. The person who never buys biscuits does not need to resist them at midnight. As one researcher puts it, the most disciplined people are not those who are best at resisting temptation, but those who arrange their lives so that they rarely have to.",
+    "questions": [
+      {
+        "prompt": "According to the first paragraph, many resolutions fail because",
+        "options": [
+          "people do not really want to change.",
+          "the goals are not specific enough.",
+          "people set too many goals at once.",
+          "the weather discourages activity."
+        ],
+        "answer": 1,
+        "explanation": "They are defeated 'not by a lack of determination so much as by vagueness'."
+      },
+      {
+        "prompt": "What is the main advantage of an implementation intention?",
+        "options": [
+          "It makes the goal more ambitious.",
+          "It removes the need to decide at a difficult moment.",
+          "It helps people forget about their tiredness.",
+          "It allows people to change their plans easily."
+        ],
+        "answer": 1,
+        "explanation": "'The plan does the deciding in advance, so that no decision is required in the moment.'"
+      },
+      {
+        "prompt": "The example of the runner shows that people",
+        "options": [
+          "dislike exercising in bad weather.",
+          "prefer exercising in groups.",
+          "are more reliable when they have an obligation to someone else.",
+          "often break promises to friends."
+        ],
+        "answer": 2,
+        "explanation": "'We are far more reliable when someone else is counting on us.'"
+      },
+      {
+        "prompt": "What does the writer say about announcing a goal publicly?",
+        "options": [
+          "It always increases motivation.",
+          "It can make people feel they have already achieved something.",
+          "It is the most effective strategy for most people.",
+          "It puts unfair pressure on friends."
+        ],
+        "answer": 1,
+        "explanation": "It 'can produce a pleasant feeling of progress that reduces the motivation to actually pursue it'."
+      },
+      {
+        "prompt": "What is the writer's main conclusion about willpower?",
+        "options": [
+          "It is less important than most people think.",
+          "It cannot be improved with practice.",
+          "It should be used to plan situations in advance.",
+          "It is strongest late at night."
+        ],
+        "answer": 2,
+        "explanation": "Willpower is 'best used... earlier, in designing circumstances where temptation is less likely to arise'."
+      }
+    ]
+  },
+  {
+    "id": "r-mc-5-0021",
+    "type": "r-mc-5",
+    "level": "C2",
+    "reserved": true,
+    "source": "bank",
+    "title": "The quiet revolution in museums",
+    "text": "For most of their history, museums were built on a simple premise: the institution knew, and the visitor learned. Objects were displayed behind glass with a label written by a curator, and the visitor's role was to look, read and absorb. That model has been eroding for some time, and the change has been more profound than the arrival of touchscreens and audio guides might suggest.\n\nThe most visible shift is towards participation. Visitors are now invited to record their own memories, vote on which objects should be displayed, or contribute to exhibitions about their own communities. Critics dismiss this as gimmickry, a concession to an age that cannot bear to be told anything without being asked for its opinion. There is something in the charge. A wall of sticky notes is not, in itself, a contribution to knowledge, and some participatory projects amount to little more than decoration.\n\nYet the deeper change concerns authority rather than activity. Many museums hold collections assembled in circumstances that are now uncomfortable to examine, and communities whose histories are displayed have increasingly asked to be consulted about how they are represented. In some cases this has led to objects being returned; in many more, it has led to labels being rewritten, sometimes with two or three voices offering different interpretations of the same item. The museum no longer pretends to speak with a single, neutral voice, because it has come to recognise that it never truly did.\n\nThis honesty carries risks. A museum that presents competing interpretations may leave visitors unsure what to think, and some institutions have retreated into a timid relativism, unwilling to state even well-established facts in case they cause offence. The best have avoided this trap by distinguishing clearly between what is known and what is contested. They are confident about evidence and modest about meaning.\n\nWhether the old model ever served visitors as well as its defenders claim is doubtful. Studies of museum behaviour have long shown that most visitors read only a fraction of the labels and spend a few seconds in front of each object. The participatory museum may be noisier and less authoritative, but if it persuades people to stop and think, it may be doing its job better than the hushed galleries of the past.",
+    "questions": [
+      {
+        "prompt": "In the first paragraph, the writer suggests that changes in museums",
+        "options": [
+          "have mainly been technological.",
+          "go deeper than new equipment.",
+          "have been resisted by curators.",
+          "began with the introduction of labels."
+        ],
+        "answer": 1,
+        "explanation": "The change 'has been more profound than the arrival of touchscreens and audio guides might suggest'."
+      },
+      {
+        "prompt": "How does the writer respond to critics of participatory projects?",
+        "options": [
+          "by rejecting their arguments completely",
+          "by admitting that their criticism is partly valid",
+          "by arguing that visitors prefer them",
+          "by showing that they add to knowledge"
+        ],
+        "answer": 1,
+        "explanation": "'There is something in the charge': some projects are 'little more than decoration'."
+      },
+      {
+        "prompt": "What does the writer mean by saying the museum 'never truly did' speak with a single, neutral voice?",
+        "options": [
+          "Curators have always disagreed with each other.",
+          "Its displays always reflected a particular point of view.",
+          "Visitors have never trusted museum labels.",
+          "Museums used to have several curators for each object."
+        ],
+        "answer": 1,
+        "explanation": "The museum has recognised that its supposedly neutral voice was never really neutral."
+      },
+      {
+        "prompt": "According to the writer, the best museums",
+        "options": [
+          "avoid stating facts that might offend.",
+          "present all interpretations as equally valid.",
+          "are clear about facts but open about interpretation.",
+          "have returned most of their collections."
+        ],
+        "answer": 2,
+        "explanation": "'They are confident about evidence and modest about meaning.'"
+      },
+      {
+        "prompt": "What point does the writer make in the final paragraph?",
+        "options": [
+          "Traditional museums were more effective than modern ones.",
+          "Visitors have always read labels carefully.",
+          "The traditional model may not have worked as well as people think.",
+          "Quiet galleries encourage deeper thinking."
+        ],
+        "answer": 2,
+        "explanation": "'Whether the old model ever served visitors as well as its defenders claim is doubtful': most visitors read only a fraction of the labels."
       }
     ]
   }

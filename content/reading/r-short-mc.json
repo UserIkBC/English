@@ -145,6 +145,7 @@
     "type": "r-short-mc",
     "level": "C1",
     "source": "bank",
+    "theme": "legal",
     "text": "Hi Laura,\nI've gone through the supplier's revised terms. On the whole they've met us halfway, but the limitation of liability clause is still drafted far too broadly for my liking. I'd be inclined to hold off on signing until they've narrowed it – unless commercial are under real pressure to close this week.\nBen",
     "options": [
       "Ben thinks the revised terms are now acceptable in full.",
@@ -244,6 +245,7 @@
     "type": "r-short-mc",
     "level": "C2",
     "source": "bank",
+    "theme": "legal",
     "text": "Nothing in this Agreement shall operate to exclude or limit either party’s liability for death or personal injury caused by negligence, or for fraud or fraudulent misrepresentation.",
     "options": [
       "Liability for certain serious matters cannot be restricted by this agreement.",
@@ -280,5 +282,33 @@
     ],
     "answer": 0,
     "explanation": "“Kick things off” means start the meeting; “go through the figures” means review the numbers. “Moved forward” means brought earlier, not postponed, and the invitation has already been updated."
+  },
+  {
+    "id": "r-short-mc-0021",
+    "type": "r-short-mc",
+    "level": "C1",
+    "source": "bank",
+    "text": "GYM MEMBERS\nFrom Monday 3rd, the pool will close at 8 p.m. on weekdays instead of 10 p.m. while the heating system is replaced. All other facilities keep their usual hours. Members who mainly use the pool may freeze their membership free of charge for the duration of the work.",
+    "options": [
+      "The whole gym will close early on weekdays during the work.",
+      "Pool users can stop paying for their membership while the work is being done.",
+      "The heating will be off in all areas of the gym."
+    ],
+    "answer": 1,
+    "explanation": "Members who mainly use the pool 'may freeze their membership free of charge'. Only the pool closes early; other facilities keep their usual hours."
+  },
+  {
+    "id": "r-short-mc-0022",
+    "type": "r-short-mc",
+    "level": "C2",
+    "source": "bank",
+    "text": "Hi all,\nRe the team dinner: I've booked for twelve, which assumes everyone who said 'probably' actually turns up. If that changes, please tell me by Thursday, as anything after that and we're paying for empty chairs. Vegetarians, I've told them, so no need to do anything.\nMaya",
+    "options": [
+      "Maya has asked vegetarians to contact the restaurant.",
+      "People who are unsure should confirm their place by Thursday.",
+      "Late cancellations may cost the group money."
+    ],
+    "answer": 2,
+    "explanation": "'Anything after that and we're paying for empty chairs': cancelling after Thursday means paying for unused places. Maya has already told the restaurant about vegetarians, and she asks people to tell her only if their plans change."
   }
 ]
