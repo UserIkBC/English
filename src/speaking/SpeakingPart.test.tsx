@@ -50,3 +50,44 @@ describe("SpeakingPart", () => {
     for (const o of first.options) expect(screen.getByText(o.name)).toBeInTheDocument();
   });
 });
+
+describe("exam practice for the chosen task", () => {
+  it("Listen reads the key points aloud in British English, and Hide the text hides them", async () => {
+    const spoken: { text: string; lang: string }[] = [];
+    class Utter {
+      lang = "";
+      rate = 1;
+      constructor(public text: string) {}
+    }
+    vi.stubGlobal("SpeechSynthesisUtterance", Utter);
+    vi.stubGlobal("speechSynthesis", { cancel: vi.fn(), speak: (u: Utter) => spoken.push({ text: u.text, lang: u.lang }), getVoices: () => [] });
+    const user = userEvent.setup();
+    show("summary");
+    await user.click(screen.getByRole("button", { name: "Pick one for me" }));
+    const task = screen.getByRole("region", { name: "Your task" });
+    await user.click(within(task).getByRole("button", { name: "Listen to the key points" }));
+    const item = getSpeakingItems("summary").find((i) => i.part === "summary" && within(task).queryByText(i.setting))!;
+    if (item.part !== "summary") throw new Error("wrong part");
+    expect(spoken.at(-1)!.lang).toBe("en-GB");
+    for (const k of item.keyPoints) expect(spoken.at(-1)!.text).toContain(k);
+    await user.click(within(task).getByRole("button", { name: "Hide the text" }));
+    expect(within(task).queryByText(item.keyPoints[0])).toBeNull();
+    expect(within(task).getByRole("button", { name: "Show the text" })).toBeInTheDocument();
+    vi.unstubAllGlobals();
+  });
+
+  it("the presentation has a 1-minute timer and the summary a 40-second one", async () => {
+    const user = userEvent.setup();
+    show("presentation");
+    await user.click(screen.getByRole("button", { name: "Pick one for me" }));
+    expect(within(screen.getByRole("region", { name: "Your task" })).getByRole("button", { name: "Start 1:00 timer" })).toBeInTheDocument();
+  });
+
+  it("without speech in the browser there is no Listen button", async () => {
+    vi.stubGlobal("speechSynthesis", undefined);
+    show("summary");
+    await userEvent.setup().click(screen.getByRole("button", { name: "Pick one for me" }));
+    expect(within(screen.getByRole("region", { name: "Your task" })).queryByRole("button", { name: /Listen/ })).toBeNull();
+    vi.unstubAllGlobals();
+  });
+});

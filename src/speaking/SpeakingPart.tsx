@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useAiScreen } from "@/ai/AiScreenContext";
 import { Button } from "@/components/ui/Button";
 import type { SpeakingItem, SpeakingPartInfo } from "@/content/schema/speaking";
@@ -83,6 +83,89 @@ function taskText(item: SpeakingItem): string {
   }
 }
 
+/** Official speaking times, where Cambridge publishes them. */
+const SECONDS: Partial<Record<SpeakingItem["part"], number>> = { presentation: 60, summary: 40 };
+
+/** What the exam would say aloud, as [button label, text]. */
+function spokenParts(item: SpeakingItem): [string, string][] {
+  switch (item.part) {
+    case "warmup":
+      return [["Listen to the question", item.question]];
+    case "presentation":
+      return [["Listen to the task", `${item.title} Talk about: ${item.points.join(". ")}.`]];
+    case "summary":
+      return [
+        ["Listen to the key points", `${item.setting} ${item.keyPoints.join(" ")}`],
+        ["Listen to the questions", item.questions.join(" ")],
+      ];
+    case "recommendation":
+      return [["Listen to the message", item.message]];
+    case "argument":
+      return [["Listen to the statement", item.statement]];
+  }
+}
+
+function speak(text: string) {
+  const synth = globalThis.speechSynthesis;
+  if (!synth) return;
+  synth.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = "en-GB";
+  u.rate = 0.95;
+  const voice = synth.getVoices?.().find((v) => v.lang === "en-GB");
+  if (voice) u.voice = voice;
+  synth.speak(u);
+}
+
+const mmss = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
+
+/** The chosen task with exam-like practice: hear it, hide the text, and time yourself. */
+function ExamPractice({ item }: { item: SpeakingItem }) {
+  const [hidden, setHidden] = useState(false);
+  const [left, setLeft] = useState<number | null>(null);
+  // Only rendered after a click, so reading the browser here is safe.
+  const [canSpeak] = useState(() => Boolean(globalThis.speechSynthesis));
+  const seconds = SECONDS[item.part];
+  useEffect(() => () => globalThis.speechSynthesis?.cancel(), []);
+  useEffect(() => {
+    if (left === null || left <= 0) return;
+    const t = setTimeout(() => setLeft(left - 1), 1000);
+    return () => clearTimeout(t);
+  }, [left]);
+
+  return (
+    <>
+      <div className={styles.practice}>
+        {canSpeak &&
+          spokenParts(item).map(([label, text]) => (
+            <Button key={label} variant="secondary" onClick={() => speak(text)}>
+              {label}
+            </Button>
+          ))}
+        <Button variant="secondary" onClick={() => setHidden(!hidden)}>
+          {hidden ? "Show the text" : "Hide the text"}
+        </Button>
+        {seconds &&
+          (left === null ? (
+            <Button variant="secondary" onClick={() => setLeft(seconds)}>
+              {`Start ${mmss(seconds)} timer`}
+            </Button>
+          ) : (
+            <>
+              <span className={styles.clock} role="timer" aria-live="off">
+                {left > 0 ? mmss(left) : "Time's up"}
+              </span>
+              <Button variant="secondary" onClick={() => setLeft(null)}>
+                Reset
+              </Button>
+            </>
+          ))}
+      </div>
+      {hidden ? <p className={styles.muted}>Text hidden: listen and answer as you would in the exam.</p> : <SpeakingTask item={item} />}
+    </>
+  );
+}
+
 /** One Speaking part: what happens, tips, useful phrases, a random task and every task to prepare. */
 export function SpeakingPart({ part, items }: { part: SpeakingPartInfo; items: SpeakingItem[] }) {
   const [picked, setPicked] = useState<SpeakingItem | null>(null);
@@ -140,7 +223,7 @@ export function SpeakingPart({ part, items }: { part: SpeakingPartInfo; items: S
       </div>
       {picked && (
         <section className={styles.picked} aria-label="Your task">
-          <SpeakingTask item={picked} />
+          <ExamPractice key={picked.id} item={picked} />
         </section>
       )}
 
