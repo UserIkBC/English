@@ -1,3 +1,4 @@
+import { AddToNotes } from "@/notes/AddToNotes";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { LargeTitle } from "@/components/ui/LargeTitle";
@@ -19,6 +20,9 @@ export default async function SpeakingPartPage({ params }: PageProps<"/exam/spea
         ‹ Speaking
       </Link>
       <LargeTitle eyebrow="Speaking" title={info.label} />
+      <div style={{ margin: "8px 0 16px" }}>
+        <AddToNotes link={{ kind: "speaking", href: `/exam/speaking/${info.id}`, label: `Speaking · ${info.label}` }} />
+      </div>
       <SpeakingPart part={info} items={getSpeakingItems(info.id)} />
     </main>
   );

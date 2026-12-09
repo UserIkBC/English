@@ -1,3 +1,4 @@
+import { AddToNotes } from "@/notes/AddToNotes";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { LargeTitle } from "@/components/ui/LargeTitle";
@@ -20,6 +21,9 @@ export default async function WritingPartPage({ params }: PageProps<"/exam/writi
         ‹ Writing
       </Link>
       <LargeTitle eyebrow="Writing" title={info.label} subtitle={`Write at least ${info.minWords} words.`} />
+      <div style={{ margin: "8px 0 16px" }}>
+        <AddToNotes link={{ kind: "writing", href: `/exam/writing/${n}`, label: `Writing · ${info.label}` }} />
+      </div>
       <WritingSession part={n} prompts={getWritingPrompts(n)} />
     </main>
   );

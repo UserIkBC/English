@@ -1,3 +1,4 @@
+import { AddToNotes } from "@/notes/AddToNotes";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { LargeTitle } from "@/components/ui/LargeTitle";
@@ -23,6 +24,9 @@ export default async function ReadingTypePage({ params }: PageProps<"/exam/readi
       </Link>
       <LargeTitle eyebrow="Reading" title={info.name} />
       <TypeInfo description={info.description} tip={info.tip} />
+      <div style={{ margin: "8px 0 16px" }}>
+        <AddToNotes link={{ kind: "exercise", href: `/exam/reading/${info.id}`, label: `Reading · ${info.name}` }} />
+      </div>
       <PracticeSession type={parsed.data} items={getReadingItems(parsed.data)} />
     </main>
   );

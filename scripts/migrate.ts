@@ -139,6 +139,18 @@ async function main() {
     create index if not exists ai_chat_seq_idx on ai_chat (user_id, seq);
   `);
   console.log("Cursor de sincronización (sync_seq) listo");
+  await pool.query(`
+    create table if not exists note (
+      user_id text not null references "user"(id) on delete cascade,
+      id text not null,
+      data jsonb not null,
+      updated_at bigint not null,
+      seq bigint not null default nextval('sync_seq'),
+      primary key (user_id, id)
+    );
+    create index if not exists note_seq_idx on note (user_id, seq);
+  `);
+  console.log("Tabla note lista");
   await pool.end();
 }
 

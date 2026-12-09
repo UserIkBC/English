@@ -14,8 +14,8 @@ import styles from "./vocab.module.css";
 const EMPTY = { term: "", translation: "", definition: "", category: "general-c1" as VocabCategory, example: "", notes: "" };
 
 /** Form for the user's own words. Saved words go straight into the deck. */
-export function CustomWordForm({ onSaved }: { onSaved?: () => void }) {
-  const [f, setF] = useState(EMPTY);
+export function CustomWordForm({ onSaved, initial }: { onSaved?: () => void; initial?: Partial<typeof EMPTY> }) {
+  const [f, setF] = useState({ ...EMPTY, ...initial });
   const [message, setMessage] = useState<string | null>(null);
   const bankId = f.term.trim() ? bankIdForTerm(f.term) : undefined;
   const canSave = f.term.trim() !== "" && f.translation.trim() !== "";

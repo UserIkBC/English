@@ -127,3 +127,23 @@ export const chatRowSchema = z
   })
   .refine((c) => JSON.stringify(c.messages).length <= 400_000, { message: "chat too large" });
 export const syncChatsBodySchema = z.object({ chats: z.array(chatRowSchema).max(100), since: ms });
+
+export const NOTE_LIMITS = { title: 200, body: 20_000, tag: 30, tags: 10 } as const;
+
+export const noteRowSchema = z.object({
+  id: z.string().min(3).max(64),
+  title: z.string().max(NOTE_LIMITS.title),
+  body: z.string().max(NOTE_LIMITS.body),
+  tags: z.array(z.string().min(1).max(NOTE_LIMITS.tag)).max(NOTE_LIMITS.tags),
+  link: z
+    .object({
+      kind: z.enum(["word", "story", "exercise", "writing", "speaking"]),
+      href: z.string().regex(/^\/[A-Za-z0-9/_:%.-]{0,199}$/),
+      label: z.string().max(200),
+    })
+    .nullable(),
+  createdAt: ms,
+  updatedAt: ms,
+  deletedAt: ms.nullable(),
+});
+export const syncNotesBodySchema = z.object({ notes: z.array(noteRowSchema).max(100), since: ms });
