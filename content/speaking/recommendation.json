@@ -1,0 +1,317 @@
+[
+  {
+    "id": "s3-gym",
+    "part": "recommendation",
+    "topic": "leisure",
+    "from": "Sara, a friend",
+    "message": "Hi! I want to start going to a gym. I can only go early in the morning, I'd love some classes as I get bored on my own, and I can't spend more than 40 a month. Which one should I choose?",
+    "options": [
+      {
+        "name": "FitZone",
+        "details": "Open 6 a.m.–11 p.m. · No classes · 25 a month"
+      },
+      {
+        "name": "Active Club",
+        "details": "Open 7 a.m.–10 p.m. · Lots of group classes · 38 a month"
+      },
+      {
+        "name": "Premium Health",
+        "details": "Open 6 a.m.–midnight · Classes and pool · 65 a month"
+      }
+    ]
+  },
+  {
+    "id": "s3-weekend-trip",
+    "part": "recommendation",
+    "topic": "travel",
+    "from": "Marc, a colleague",
+    "message": "My partner and I want a weekend away next month. We don't want to spend hours travelling, we love good food, and we'd like to walk a lot rather than drive. Any recommendation?",
+    "options": [
+      {
+        "name": "Mountain cabin",
+        "details": "3 hours by car · Beautiful hiking · Nearest restaurant 10 km away"
+      },
+      {
+        "name": "Coastal town",
+        "details": "1 hour by train · Famous seafood restaurants · Compact old town"
+      },
+      {
+        "name": "Capital city break",
+        "details": "1 hour by plane plus airport time · Great restaurants · Big distances, metro needed"
+      }
+    ]
+  },
+  {
+    "id": "s3-english-course",
+    "part": "recommendation",
+    "topic": "education",
+    "from": "Lucía, a friend",
+    "message": "I need to improve my English for work. I work full-time, so I need something flexible. I want to speak, not just do grammar, and I'd like a certificate at the end.",
+    "options": [
+      {
+        "name": "Evening classes",
+        "details": "Twice a week at 7 p.m. · Lots of speaking · Certificate"
+      },
+      {
+        "name": "Online app",
+        "details": "Study any time · Mostly grammar and vocabulary · No certificate"
+      },
+      {
+        "name": "Online tutor",
+        "details": "Book lessons when you want · One-to-one conversation · Certificate on request"
+      }
+    ]
+  },
+  {
+    "id": "s3-conference-hotel",
+    "part": "recommendation",
+    "topic": "work",
+    "from": "Paul, your manager",
+    "message": "Can you help me choose a hotel for next month's conference? It must be close to the venue, it needs a quiet place where I can work in the evenings, and the company limit is 120 a night.",
+    "options": [
+      {
+        "name": "Hotel Central",
+        "details": "5 minutes' walk from the venue · Lively bar, no work area · 110 a night"
+      },
+      {
+        "name": "Business Inn",
+        "details": "10 minutes' walk · Business lounge open until midnight · 115 a night"
+      },
+      {
+        "name": "Grand Palace",
+        "details": "Next to the venue · Quiet library and desks in rooms · 180 a night"
+      }
+    ]
+  },
+  {
+    "id": "s3-laptop",
+    "part": "recommendation",
+    "topic": "technology",
+    "from": "Daniel, your cousin",
+    "message": "I'm starting university and need a laptop. I'll carry it every day, I mostly write essays and watch videos, and my budget is about 700.",
+    "options": [
+      {
+        "name": "Laptop A",
+        "details": "1 kg · 12-hour battery · 650"
+      },
+      {
+        "name": "Laptop B",
+        "details": "2.5 kg · Powerful gaming graphics · 1,100"
+      },
+      {
+        "name": "Laptop C",
+        "details": "1.8 kg · 5-hour battery · 450"
+      }
+    ]
+  },
+  {
+    "id": "s3-birthday-present",
+    "part": "recommendation",
+    "topic": "leisure",
+    "from": "Emma, a friend",
+    "message": "It's my dad's 60th birthday soon. He loves cooking and spending time outdoors, but he says he has too many things already. I'd like to spend around 80. Ideas?",
+    "options": [
+      {
+        "name": "Cookery class for two",
+        "details": "A day learning to cook with a chef · 85"
+      },
+      {
+        "name": "Expensive kitchen knife set",
+        "details": "Professional knives · 90"
+      },
+      {
+        "name": "Gardening book collection",
+        "details": "Five books · 45"
+      }
+    ]
+  },
+  {
+    "id": "s3-flat",
+    "part": "recommendation",
+    "topic": "city",
+    "from": "Hugo, a colleague",
+    "message": "I'm moving to the city for work. I need to be able to get to the office without a car, I work from home two days a week so I need space for a desk, and I'd like a quiet area.",
+    "options": [
+      {
+        "name": "Studio in the centre",
+        "details": "10 minutes' walk to work · Very small · Above a busy bar"
+      },
+      {
+        "name": "Two-bedroom flat in the suburbs",
+        "details": "35 minutes by train · Spare room · Quiet residential street"
+      },
+      {
+        "name": "House in a village",
+        "details": "Only reachable by car · Large garden · Very quiet"
+      }
+    ]
+  },
+  {
+    "id": "s3-sport-for-back",
+    "part": "recommendation",
+    "topic": "health",
+    "from": "Clara, a friend",
+    "message": "My doctor says I need to do some exercise for my back. Nothing too intense, and I'd prefer something I can do near home. I'm also a bit shy about group classes.",
+    "options": [
+      {
+        "name": "Swimming",
+        "details": "Pool five minutes from home · Gentle on the back · Swim on your own"
+      },
+      {
+        "name": "Running club",
+        "details": "Meets in the park · Intense training · Large group"
+      },
+      {
+        "name": "Pilates studio",
+        "details": "Across town · Good for the back · Small group classes"
+      }
+    ]
+  },
+  {
+    "id": "s3-online-course",
+    "part": "recommendation",
+    "topic": "education",
+    "from": "Javier, a colleague",
+    "message": "I want to learn some data analysis to help with my job. I have about three hours a week, I learn better with deadlines, and the company will pay up to 300.",
+    "options": [
+      {
+        "name": "Self-paced video course",
+        "details": "Watch whenever you want · No deadlines · 50"
+      },
+      {
+        "name": "Structured online course",
+        "details": "Weekly tasks and a tutor · 4 hours a week · 280"
+      },
+      {
+        "name": "Intensive bootcamp",
+        "details": "Full-time for two weeks · 1,500"
+      }
+    ]
+  },
+  {
+    "id": "s3-phone-plan",
+    "part": "recommendation",
+    "topic": "consumer",
+    "from": "Ana, your sister",
+    "message": "My phone deal is ending. I use a lot of data because I watch videos on the train, I hardly ever make calls, and I don't want to be tied to anything for long.",
+    "options": [
+      {
+        "name": "Plan 1",
+        "details": "Unlimited calls · 5 GB data · 12-month commitment"
+      },
+      {
+        "name": "Plan 2",
+        "details": "Few calls · 100 GB data · Cancel any month"
+      },
+      {
+        "name": "Plan 3",
+        "details": "Unlimited everything · 24-month commitment · Most expensive"
+      }
+    ]
+  },
+  {
+    "id": "s3-team-lunch",
+    "part": "recommendation",
+    "topic": "work",
+    "from": "Irene, a colleague",
+    "message": "I'm organising lunch for the team of twelve next Friday. Two people are vegetarian, we only have an hour and a half, and it needs to be easy to reach from the office.",
+    "options": [
+      {
+        "name": "Steak house",
+        "details": "Excellent meat, no vegetarian dishes · 5 minutes away"
+      },
+      {
+        "name": "Mediterranean restaurant",
+        "details": "Wide menu with vegetarian options · Quick group menu · 10 minutes' walk"
+      },
+      {
+        "name": "Rooftop restaurant",
+        "details": "Great views and varied menu · Slow service · 30 minutes by taxi"
+      }
+    ]
+  },
+  {
+    "id": "s3-volunteering",
+    "part": "recommendation",
+    "topic": "community",
+    "from": "Leo, a friend",
+    "message": "I'd like to do some volunteering. I'm free on Saturday mornings only, I'd love to work with people rather than in an office, and I don't have any special training.",
+    "options": [
+      {
+        "name": "Food bank",
+        "details": "Saturday mornings · Helping families collect food · No experience needed"
+      },
+      {
+        "name": "Hospital support",
+        "details": "Weekday afternoons · Needs a first-aid course"
+      },
+      {
+        "name": "Charity office",
+        "details": "Flexible hours · Data entry and admin"
+      }
+    ]
+  },
+  {
+    "id": "s3-summer-holiday",
+    "part": "recommendation",
+    "topic": "travel",
+    "from": "Nora, a colleague",
+    "message": "We're planning a family holiday with two young kids. We want somewhere with things for children to do, not too hot, and we'd rather not fly because the kids get anxious.",
+    "options": [
+      {
+        "name": "Beach resort abroad",
+        "details": "4-hour flight · 35°C in summer · Kids' club"
+      },
+      {
+        "name": "Lake district at home",
+        "details": "3 hours by train · 24°C · Boats, parks and farms"
+      },
+      {
+        "name": "Desert tour",
+        "details": "Long flight · Very hot · Adventure activities for adults"
+      }
+    ]
+  },
+  {
+    "id": "s3-streaming",
+    "part": "recommendation",
+    "topic": "media",
+    "from": "Raúl, a friend",
+    "message": "I want to sign up to one streaming service. I mostly watch documentaries and football, and I want to share it with my brother who lives in another city.",
+    "options": [
+      {
+        "name": "Service A",
+        "details": "Big film and series catalogue · Only one screen at a time"
+      },
+      {
+        "name": "Service B",
+        "details": "Documentaries and live sport · Two screens in different places"
+      },
+      {
+        "name": "Service C",
+        "details": "Children's content · Cheapest option"
+      }
+    ]
+  },
+  {
+    "id": "s3-commuting",
+    "part": "recommendation",
+    "topic": "environment",
+    "from": "Marta, a colleague",
+    "message": "I want to stop driving to work, which is 8 km away. I'd like to keep fit, I need to arrive looking presentable, and some days I carry my laptop.",
+    "options": [
+      {
+        "name": "Electric bike",
+        "details": "Fast, little effort, secure bike park at the office · Showers available"
+      },
+      {
+        "name": "Bus",
+        "details": "Stop near home and office · 50 minutes because of traffic"
+      },
+      {
+        "name": "Walking",
+        "details": "Free and healthy · About 1 hour 40 minutes each way"
+      }
+    ]
+  }
+]

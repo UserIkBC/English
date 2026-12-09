@@ -40,8 +40,8 @@ export const AI_TOOLS = {
   }),
   openExamTask: tool({
     description:
-      "Open an exam practice task. Reading and listening: type is a task type id (e.g. 'r-gap-mc-1', 'l-mc-1'). Writing: type is '1' (email) or '2' (essay). Without type, the skill's menu opens.",
-    inputSchema: z.object({ skill: z.enum(["reading", "listening", "writing"]), type: z.string().max(40).optional() }),
+      "Open an exam practice task. Reading and listening: type is a task type id (e.g. 'r-gap-mc-1', 'l-mc-1'). Writing: type is '1' (email) or '2' (essay). Speaking: type is a part id ('warmup', 'presentation', 'summary', 'recommendation', 'argument'). Without type, the skill's menu opens.",
+    inputSchema: z.object({ skill: z.enum(["reading", "listening", "writing", "speaking"]), type: z.string().max(40).optional() }),
   }),
   getMyProgress: tool({
     description: "Get a summary of the user's progress (deck, reviews due, recent exam and writing scores) to give advice.",

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "s4-remote-work-future",
+    "part": "argument",
+    "topic": "work",
+    "statement": "In the future, most people will work from home."
+  },
+  {
+    "id": "s4-four-day-week",
+    "part": "argument",
+    "topic": "work",
+    "statement": "A four-day working week would benefit both employees and employers."
+  },
+  {
+    "id": "s4-salary-transparency",
+    "part": "argument",
+    "topic": "work",
+    "statement": "Everyone's salary should be public within a company."
+  },
+  {
+    "id": "s4-job-for-life",
+    "part": "argument",
+    "topic": "work",
+    "statement": "It is better to stay in one company for a long time than to change jobs often."
+  },
+  {
+    "id": "s4-university-necessary",
+    "part": "argument",
+    "topic": "education",
+    "statement": "A university degree is no longer necessary to have a successful career."
+  },
+  {
+    "id": "s4-homework-ban",
+    "part": "argument",
+    "topic": "education",
+    "statement": "Schools should stop giving homework."
+  },
+  {
+    "id": "s4-online-degrees",
+    "part": "argument",
+    "topic": "education",
+    "statement": "Online degrees are just as valuable as traditional ones."
+  },
+  {
+    "id": "s4-languages-compulsory",
+    "part": "argument",
+    "topic": "education",
+    "statement": "Learning a second foreign language should be compulsory at school."
+  },
+  {
+    "id": "s4-phones-schools",
+    "part": "argument",
+    "topic": "technology",
+    "statement": "Mobile phones should be banned in schools."
+  },
+  {
+    "id": "s4-ai-teachers",
+    "part": "argument",
+    "topic": "technology",
+    "statement": "Artificial intelligence will eventually replace teachers."
+  },
+  {
+    "id": "s4-social-media-age",
+    "part": "argument",
+    "topic": "technology",
+    "statement": "Children under 16 should not be allowed to use social media."
+  },
+  {
+    "id": "s4-cashless",
+    "part": "argument",
+    "topic": "technology",
+    "statement": "We should get rid of cash completely."
+  },
+  {
+    "id": "s4-ban-short-flights",
+    "part": "argument",
+    "topic": "environment",
+    "statement": "Short flights should be banned where there is a train alternative."
+  },
+  {
+    "id": "s4-meat-tax",
+    "part": "argument",
+    "topic": "environment",
+    "statement": "Meat should be taxed to protect the environment."
+  },
+  {
+    "id": "s4-individual-action",
+    "part": "argument",
+    "topic": "environment",
+    "statement": "Individual actions make little difference to climate change."
+  },
+  {
+    "id": "s4-car-free-centres",
+    "part": "argument",
+    "topic": "city",
+    "statement": "City centres should be completely closed to private cars."
+  },
+  {
+    "id": "s4-free-transport",
+    "part": "argument",
+    "topic": "city",
+    "statement": "Public transport should be free for everyone."
+  },
+  {
+    "id": "s4-sugar-tax",
+    "part": "argument",
+    "topic": "health",
+    "statement": "Governments should tax unhealthy food and drinks."
+  },
+  {
+    "id": "s4-sport-compulsory",
+    "part": "argument",
+    "topic": "health",
+    "statement": "Everyone should be required to do some physical exercise every week."
+  },
+  {
+    "id": "s4-tourist-limits",
+    "part": "argument",
+    "topic": "travel",
+    "statement": "Popular cities should limit the number of tourists who can visit."
+  },
+  {
+    "id": "s4-travel-broadens-mind",
+    "part": "argument",
+    "topic": "travel",
+    "statement": "Travelling is the best way to learn about the world."
+  },
+  {
+    "id": "s4-news-social-media",
+    "part": "argument",
+    "topic": "media",
+    "statement": "Social media is a reliable source of news."
+  },
+  {
+    "id": "s4-influencers-role-models",
+    "part": "argument",
+    "topic": "media",
+    "statement": "Influencers have a more positive than negative effect on young people."
+  },
+  {
+    "id": "s4-museums-free",
+    "part": "argument",
+    "topic": "culture",
+    "statement": "Museums and galleries should be free to enter."
+  },
+  {
+    "id": "s4-books-vs-screens",
+    "part": "argument",
+    "topic": "culture",
+    "statement": "Reading books is more valuable than watching films or series."
+  },
+  {
+    "id": "s4-advertising-children",
+    "part": "argument",
+    "topic": "consumer",
+    "statement": "Advertising aimed at children should be banned."
+  },
+  {
+    "id": "s4-online-shopping",
+    "part": "argument",
+    "topic": "consumer",
+    "statement": "Online shopping is destroying town centres."
+  },
+  {
+    "id": "s4-voting-age",
+    "part": "argument",
+    "topic": "society",
+    "statement": "The voting age should be lowered to 16."
+  },
+  {
+    "id": "s4-community-service",
+    "part": "argument",
+    "topic": "society",
+    "statement": "All young people should do a year of community service."
+  },
+  {
+    "id": "s4-athletes-salaries",
+    "part": "argument",
+    "topic": "sport",
+    "statement": "Top athletes are paid far too much."
+  }
+]

@@ -1,0 +1,128 @@
+.card {
+  background: var(--surface);
+  border-radius: var(--radius-card);
+  padding: var(--space-4);
+  margin-bottom: var(--space-4);
+  line-height: 1.5;
+}
+.card p {
+  margin: 0 0 var(--space-2);
+}
+.card p:last-child {
+  margin-bottom: 0;
+}
+.h2 {
+  margin: 0 0 var(--space-2);
+  font-size: 15px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-2);
+}
+.timing {
+  color: var(--accent);
+  font-size: 15px;
+}
+.columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+}
+@media (max-width: 720px) {
+  .columns {
+    grid-template-columns: 1fr;
+  }
+}
+.columns .card {
+  margin-bottom: var(--space-4);
+}
+.tips,
+.phrases {
+  margin: 0;
+  padding-left: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+.phrases li {
+  font-style: italic;
+}
+.pickRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+  margin: var(--space-2) 0 var(--space-4);
+}
+.muted {
+  color: var(--text-2);
+  font-size: 14px;
+}
+.picked {
+  border: 1.5px solid var(--accent);
+  border-radius: var(--radius-card);
+  background: var(--surface);
+  padding: var(--space-4);
+  margin-bottom: var(--space-5);
+  line-height: 1.5;
+}
+.question {
+  font-family: var(--font-serif);
+  font-size: 19px;
+  margin: 0 0 var(--space-2);
+}
+.label {
+  color: var(--text-2);
+  font-size: 14px;
+  margin: var(--space-2) 0 var(--space-1);
+}
+.points {
+  margin: 0;
+  padding-left: var(--space-5);
+}
+.message {
+  border-left: 3px solid var(--accent-soft);
+  padding-left: var(--space-3);
+  margin: 0;
+}
+.options {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+.options li {
+  display: flex;
+  flex-direction: column;
+}
+.options span {
+  color: var(--text-2);
+  font-size: 15px;
+}
+.listTitle {
+  font-size: 17px;
+  margin: var(--space-5) 0 var(--space-3);
+}
+.all {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+.item {
+  background: var(--surface);
+  border-radius: var(--radius-card);
+  padding: var(--space-4);
+  line-height: 1.5;
+}
+.topic {
+  display: inline-block;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-3);
+  margin-bottom: var(--space-1);
+}

@@ -1,0 +1,257 @@
+[
+  {
+    "id": "s2-office-move",
+    "part": "summary",
+    "topic": "work",
+    "setting": "A team meeting about moving to a new office.",
+    "keyPoints": [
+      "The move will happen in March, over a weekend.",
+      "The new office is open-plan, so there will be no fixed desks.",
+      "Staff can work from home during the first week.",
+      "Everyone must pack their own things by the end of February."
+    ],
+    "questions": [
+      "Would you prefer an open-plan office or your own desk? Why?",
+      "How can a company make an office move less stressful for staff?",
+      "Do you think offices will still be important in the future?"
+    ]
+  },
+  {
+    "id": "s2-flexible-hours",
+    "part": "summary",
+    "topic": "work",
+    "setting": "A meeting about a trial of flexible working hours.",
+    "keyPoints": [
+      "Staff can start any time between 7 and 10 a.m.",
+      "Everyone must be available for meetings from 10 to 3.",
+      "The trial will last three months.",
+      "Managers will check whether productivity changes."
+    ],
+    "questions": [
+      "Would flexible hours suit you? Why or why not?",
+      "What problems could flexible working cause for a team?",
+      "Should all companies offer flexible hours?"
+    ]
+  },
+  {
+    "id": "s2-customer-complaints",
+    "part": "summary",
+    "topic": "work",
+    "setting": "A meeting about an increase in customer complaints.",
+    "keyPoints": [
+      "Complaints have risen by 20% since the new website was launched.",
+      "Most complaints are about slow delivery.",
+      "A new courier company will be tested next month.",
+      "Customer service staff will receive extra training."
+    ],
+    "questions": [
+      "What makes good customer service, in your opinion?",
+      "Have you ever complained about a product or service? What happened?",
+      "Do companies take complaints seriously enough?"
+    ]
+  },
+  {
+    "id": "s2-team-building",
+    "part": "summary",
+    "topic": "work",
+    "setting": "A meeting about this year's team-building day.",
+    "keyPoints": [
+      "Last year's activity was too physical for some people.",
+      "This year there will be a choice of three activities.",
+      "The day will finish earlier, at four o'clock.",
+      "Partners and families are not invited this time."
+    ],
+    "questions": [
+      "Do you think team-building days are useful?",
+      "What kind of activity would you choose, and why?",
+      "How else can colleagues get to know each other?"
+    ]
+  },
+  {
+    "id": "s2-new-software",
+    "part": "summary",
+    "topic": "work",
+    "setting": "A meeting about introducing new project management software.",
+    "keyPoints": [
+      "The software will replace email for project updates.",
+      "Training sessions start next week and are compulsory.",
+      "There will be a two-week period when both systems run together.",
+      "Feedback can be sent to the IT team through a survey."
+    ],
+    "questions": [
+      "How do you feel about learning new software at work?",
+      "Is email still the best way to communicate at work?",
+      "What helps people accept changes in the workplace?"
+    ]
+  },
+  {
+    "id": "s2-group-project",
+    "part": "summary",
+    "topic": "education",
+    "setting": "A tutorial about the end-of-term group project.",
+    "keyPoints": [
+      "Groups will have four students, chosen by the tutor.",
+      "Each student must keep a record of their contribution.",
+      "The final presentation will last fifteen minutes.",
+      "Half of the mark depends on the written report."
+    ],
+    "questions": [
+      "Do you prefer working on projects in groups or alone?",
+      "How should marks be shared when some students do more work?",
+      "What skills do group projects develop?"
+    ]
+  },
+  {
+    "id": "s2-library-changes",
+    "part": "summary",
+    "topic": "education",
+    "setting": "A meeting about changes to the university library.",
+    "keyPoints": [
+      "The library will now be open 24 hours during exam periods.",
+      "Some silent study areas will become group study rooms.",
+      "Students will need their card to enter after 10 p.m.",
+      "Printing will become cheaper from next month."
+    ],
+    "questions": [
+      "Where do you study best, and why?",
+      "Are libraries still necessary now that so much is online?",
+      "Should universities provide study spaces at any time of day?"
+    ]
+  },
+  {
+    "id": "s2-exchange-programme",
+    "part": "summary",
+    "topic": "education",
+    "setting": "An information session about an exchange programme abroad.",
+    "keyPoints": [
+      "Applications close at the end of the month.",
+      "Students need a B2 level in the language of the country.",
+      "Accommodation is guaranteed only for the first semester.",
+      "Grants are available, but they don't cover all costs."
+    ],
+    "questions": [
+      "Would you like to study abroad? Why or why not?",
+      "What are the biggest challenges of living in another country?",
+      "Should exchange programmes be available to all students, whatever their income?"
+    ]
+  },
+  {
+    "id": "s2-online-classes",
+    "part": "summary",
+    "topic": "education",
+    "setting": "A tutorial about moving some classes online.",
+    "keyPoints": [
+      "Lectures will be recorded and available online.",
+      "Seminars will still take place in person.",
+      "Attendance at seminars will be checked.",
+      "Students can book online office hours with tutors."
+    ],
+    "questions": [
+      "Do you learn better online or in person?",
+      "What are the risks of recording all lectures?",
+      "How will universities change in the next twenty years?"
+    ]
+  },
+  {
+    "id": "s2-reduce-plastic",
+    "part": "summary",
+    "topic": "environment",
+    "setting": "A meeting about reducing plastic in the workplace.",
+    "keyPoints": [
+      "Plastic cups will be removed from the kitchen next week.",
+      "Every employee will receive a reusable bottle.",
+      "Recycling bins will be placed on every floor.",
+      "A green team will check progress every month."
+    ],
+    "questions": [
+      "What do you do to reduce plastic in your daily life?",
+      "Should companies be forced to reduce their waste?",
+      "Are individual actions enough to protect the environment?"
+    ]
+  },
+  {
+    "id": "s2-charity-event",
+    "part": "summary",
+    "topic": "community",
+    "setting": "A meeting to plan a charity fun run.",
+    "keyPoints": [
+      "The run will take place in the city park in June.",
+      "Participants pay a small fee to enter.",
+      "Local businesses will be asked to sponsor the event.",
+      "More volunteers are needed for the registration desk."
+    ],
+    "questions": [
+      "Have you ever taken part in a charity event?",
+      "Why do people give money to charity?",
+      "Should companies support local charities? Why?"
+    ]
+  },
+  {
+    "id": "s2-wellbeing-programme",
+    "part": "summary",
+    "topic": "health",
+    "setting": "A meeting about a new staff wellbeing programme.",
+    "keyPoints": [
+      "Free yoga classes will be offered twice a week.",
+      "Staff can talk to a counsellor confidentially.",
+      "Managers will be trained to recognise stress.",
+      "Meetings will not be scheduled after 5 p.m."
+    ],
+    "questions": [
+      "Is it the company's responsibility to look after staff wellbeing?",
+      "What causes most stress at work or in studies?",
+      "How do you relax after a busy day?"
+    ]
+  },
+  {
+    "id": "s2-business-trip-policy",
+    "part": "summary",
+    "topic": "travel",
+    "setting": "A meeting about new rules for business travel.",
+    "keyPoints": [
+      "Train must be used instead of planes for trips under four hours.",
+      "Video calls should replace trips where possible.",
+      "Hotel bookings must be made through the new travel agency.",
+      "Staff can claim back the cost of meals up to a limit."
+    ],
+    "questions": [
+      "Are business trips still necessary in the age of video calls?",
+      "Would you prefer to travel by train or by plane? Why?",
+      "What are the advantages of meeting people face to face?"
+    ]
+  },
+  {
+    "id": "s2-ai-tools-policy",
+    "part": "summary",
+    "topic": "technology",
+    "setting": "A meeting about using AI tools at work.",
+    "keyPoints": [
+      "Staff may use approved AI tools for drafts and research.",
+      "Confidential information must never be entered into them.",
+      "All AI-generated content must be checked by a person.",
+      "A short course on using AI responsibly will be available."
+    ],
+    "questions": [
+      "How do you use AI tools, if at all?",
+      "What tasks should never be given to AI?",
+      "Will AI make jobs easier or more insecure?"
+    ]
+  },
+  {
+    "id": "s2-neighbourhood-parking",
+    "part": "summary",
+    "topic": "city",
+    "setting": "A residents' meeting about parking problems in the area.",
+    "keyPoints": [
+      "The council plans to introduce parking permits for residents.",
+      "Permits will cost 50 euros a year.",
+      "Visitors will be able to park for a maximum of two hours.",
+      "A new bus route will connect the area to the centre."
+    ],
+    "questions": [
+      "Is parking a problem where you live?",
+      "Should cities make it harder to use cars in the centre?",
+      "What would make you use public transport more?"
+    ]
+  }
+]

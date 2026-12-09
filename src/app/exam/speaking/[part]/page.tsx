@@ -1,0 +1,25 @@
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { LargeTitle } from "@/components/ui/LargeTitle";
+import { getSpeakingItems } from "@/content/load";
+import { SPEAKING_PARTS } from "@/content/schema/speaking";
+import { SpeakingPart } from "@/speaking/SpeakingPart";
+
+export function generateStaticParams() {
+  return SPEAKING_PARTS.map((p) => ({ part: p.id }));
+}
+
+export default async function SpeakingPartPage({ params }: PageProps<"/exam/speaking/[part]">) {
+  const { part } = await params;
+  const info = SPEAKING_PARTS.find((p) => p.id === part);
+  if (!info) notFound();
+  return (
+    <main className="page">
+      <Link href="/exam/speaking" style={{ color: "var(--accent)", fontSize: 15, display: "inline-block", minHeight: 44, lineHeight: "44px" }}>
+        ‹ Speaking
+      </Link>
+      <LargeTitle eyebrow="Speaking" title={info.label} />
+      <SpeakingPart part={info} items={getSpeakingItems(info.id)} />
+    </main>
+  );
+}

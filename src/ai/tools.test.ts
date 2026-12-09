@@ -11,7 +11,8 @@ describe("AI tools", () => {
     expect(schema("addToDeck").safeParse({ terms: [] }).success).toBe(false);
     expect(schema("removeFromDeck").safeParse({ terms: Array.from({ length: 21 }, (_, i) => `w${i}`) }).success).toBe(false);
     expect(schema("openExamTask").safeParse({ skill: "writing", type: "1" }).success).toBe(true);
-    expect(schema("openExamTask").safeParse({ skill: "speaking" }).success).toBe(false);
+    expect(schema("openExamTask").safeParse({ skill: "grammar" }).success).toBe(false);
+    expect(schema("openExamTask").safeParse({ skill: "speaking", type: "argument" }).success).toBe(true);
     expect(schema("showQuiz").safeParse({ title: "Q", questions: [{ prompt: "p", options: ["a"], answer: "a", explanation: "e" }] }).success).toBe(false);
     expect(schema("startPractice").safeParse({ filters: { categories: ["idiom"], count: 20 } }).success).toBe(true);
   });

@@ -13,11 +13,11 @@ const all = (): WritingPrompt[] =>
     .map((x) => writingPromptSchema.parse(x));
 
 describe("writing bank", () => {
-  it("has 15 prompts per part with unique ids", () => {
+  it("has 30 prompts per part with unique ids", () => {
     const r = validateWriting();
     expect(r.errors).toEqual([]);
     expect(r.duplicateIds).toEqual([]);
-    expect(r.count).toEqual({ 1: 15, 2: 15 });
+    expect(r.count).toEqual({ 1: 30, 2: 30 });
   });
 
   it("part 1 prompts have an input email and exactly 3 points", () => {
@@ -33,8 +33,8 @@ describe("writing bank", () => {
     for (const p of all()) expect(JSON.stringify(p), p.id).not.toMatch(LEGAL);
   });
 
-  it("covers at least 6 different topics per part", () => {
-    for (const part of [1, 2] as const) expect(new Set(all().filter((p) => p.part === part).map((p) => p.topic)).size).toBeGreaterThanOrEqual(6);
+  it("covers at least 10 different topics per part", () => {
+    for (const part of [1, 2] as const) expect(new Set(all().filter((p) => p.part === part).map((p) => p.topic)).size).toBeGreaterThanOrEqual(10);
   });
 
   it("parts follow the current Linguaskill General format", () => {
@@ -45,8 +45,8 @@ describe("writing bank", () => {
   });
 
   it("loads prompts by part and by id", () => {
-    expect(getWritingPrompts(1)).toHaveLength(15);
-    expect(getWritingPrompts()).toHaveLength(30);
+    expect(getWritingPrompts(1)).toHaveLength(30);
+    expect(getWritingPrompts()).toHaveLength(60);
     const first = getWritingPrompts(2)[0];
     expect(getWritingPrompt(first.id)).toEqual(first);
     expect(getWritingPrompt("w9-nope")).toBeUndefined();

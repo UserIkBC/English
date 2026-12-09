@@ -9,6 +9,7 @@ import { practiceHref, sanitizeFilters, type PracticeFilters } from "@/vocab/pra
 import { getWritings } from "@/writing/attempts";
 import { progressSummary } from "./progressSummary";
 import { AI_TOOLS, MAX_DECK_TERMS, type AiToolName } from "./tools";
+import { SPEAKING_PARTS } from "@/content/schema/speaking";
 
 export type PendingAction = {
   kind: "add" | "remove";
@@ -102,6 +103,10 @@ export function examPath(input: unknown): string | null {
   if (skill === "writing") {
     if (type == null || type === "") return "/exam/writing";
     return type === "1" || type === "2" ? `/exam/writing/${type}` : null;
+  }
+  if (skill === "speaking") {
+    if (type == null || type === "") return "/exam/speaking";
+    return typeof type === "string" && SPEAKING_PARTS.some((p) => p.id === type) ? `/exam/speaking/${type}` : null;
   }
   if (skill !== "reading" && skill !== "listening") return null;
   if (type == null || type === "") return "/exam";

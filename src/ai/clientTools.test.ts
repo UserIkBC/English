@@ -70,7 +70,7 @@ describe("navigation tools", () => {
     const d = deps();
     const refused = { output: { error: "I couldn't do that" } };
     expect(await handleToolCall({ toolName: "startPractice", input: { filters: { categories: ["nonsense"] } } }, d)).toEqual(refused);
-    expect(await handleToolCall({ toolName: "openExamTask", input: { skill: "speaking" } }, d)).toEqual(refused);
+    expect(await handleToolCall({ toolName: "openExamTask", input: { skill: "grammar" } }, d)).toEqual(refused);
     expect(await handleToolCall({ toolName: "openExamTask", input: { skill: "reading", type: "x" } }, d)).toEqual(refused);
     expect(await handleToolCall({ toolName: "deleteEverything", input: {} }, d)).toEqual(refused);
     expect(d.navigate).not.toHaveBeenCalled();
@@ -92,6 +92,9 @@ describe("navigation tools", () => {
     expect(examPath({ skill: "writing" })).toBe("/exam/writing");
     expect(examPath({ skill: "reading" })).toBe("/exam");
     expect(examPath({ skill: "writing", type: "3" })).toBeNull();
+    expect(examPath({ skill: "speaking" })).toBe("/exam/speaking");
+    expect(examPath({ skill: "speaking", type: "argument" })).toBe("/exam/speaking/argument");
+    expect(examPath({ skill: "speaking", type: "interview" })).toBeNull();
     expect(examPath({ skill: "listening", type: "r-gap-mc-1" })).toBeNull();
   });
 });

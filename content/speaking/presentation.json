@@ -1,0 +1,332 @@
+[
+  {
+    "id": "s1-a-job-you-would-like-to",
+    "part": "presentation",
+    "topic": "work",
+    "title": "A job you would like to do in the future",
+    "points": [
+      "what the job involves",
+      "why it appeals to you",
+      "what you need to do to get it"
+    ]
+  },
+  {
+    "id": "s1-working-from-home",
+    "part": "presentation",
+    "topic": "work",
+    "title": "Working from home",
+    "points": [
+      "how common it is in your country",
+      "the main benefits",
+      "the main drawbacks"
+    ]
+  },
+  {
+    "id": "s1-a-skill-that-is-important-in",
+    "part": "presentation",
+    "topic": "work",
+    "title": "A skill that is important in today's workplace",
+    "points": [
+      "what the skill is",
+      "why it matters",
+      "how people can develop it"
+    ]
+  },
+  {
+    "id": "s1-a-subject-you-enjoyed-at-school",
+    "part": "presentation",
+    "topic": "education",
+    "title": "A subject you enjoyed at school",
+    "points": [
+      "what the subject was",
+      "why you enjoyed it",
+      "how it has been useful to you"
+    ]
+  },
+  {
+    "id": "s1-learning-online",
+    "part": "presentation",
+    "topic": "education",
+    "title": "Learning online",
+    "points": [
+      "how you have used online learning",
+      "what works well",
+      "what could be improved"
+    ]
+  },
+  {
+    "id": "s1-a-good-teacher",
+    "part": "presentation",
+    "topic": "education",
+    "title": "A good teacher",
+    "points": [
+      "the qualities a good teacher needs",
+      "a teacher you remember",
+      "how teachers can motivate students"
+    ]
+  },
+  {
+    "id": "s1-a-piece-of-technology-you-couldnt",
+    "part": "presentation",
+    "topic": "technology",
+    "title": "A piece of technology you couldn't live without",
+    "points": [
+      "what it is",
+      "how you use it",
+      "how your life would be different without it"
+    ]
+  },
+  {
+    "id": "s1-artificial-intelligence-in-everyday-life",
+    "part": "presentation",
+    "topic": "technology",
+    "title": "Artificial intelligence in everyday life",
+    "points": [
+      "where people use it now",
+      "how it helps",
+      "what worries some people about it"
+    ]
+  },
+  {
+    "id": "s1-social-media",
+    "part": "presentation",
+    "topic": "technology",
+    "title": "Social media",
+    "points": [
+      "which platforms you use",
+      "how it affects relationships",
+      "whether it is a positive influence overall"
+    ]
+  },
+  {
+    "id": "s1-protecting-the-environment-in-your-daily",
+    "part": "presentation",
+    "topic": "environment",
+    "title": "Protecting the environment in your daily life",
+    "points": [
+      "what you already do",
+      "what is difficult to change",
+      "what more people could do"
+    ]
+  },
+  {
+    "id": "s1-climate-change-and-your-country",
+    "part": "presentation",
+    "topic": "environment",
+    "title": "Climate change and your country",
+    "points": [
+      "the effects you have noticed",
+      "what the authorities are doing",
+      "what else could be done"
+    ]
+  },
+  {
+    "id": "s1-staying-healthy",
+    "part": "presentation",
+    "topic": "health",
+    "title": "Staying healthy",
+    "points": [
+      "your own habits",
+      "what makes it difficult for many people",
+      "advice you would give"
+    ]
+  },
+  {
+    "id": "s1-stress-in-modern-life",
+    "part": "presentation",
+    "topic": "health",
+    "title": "Stress in modern life",
+    "points": [
+      "the main causes",
+      "how it affects people",
+      "ways to deal with it"
+    ]
+  },
+  {
+    "id": "s1-sport-and-exercise",
+    "part": "presentation",
+    "topic": "health",
+    "title": "Sport and exercise",
+    "points": [
+      "a sport you do or follow",
+      "the benefits of regular exercise",
+      "how to encourage people to be more active"
+    ]
+  },
+  {
+    "id": "s1-a-memorable-journey",
+    "part": "presentation",
+    "topic": "travel",
+    "title": "A memorable journey",
+    "points": [
+      "where you went",
+      "what happened",
+      "why you remember it"
+    ]
+  },
+  {
+    "id": "s1-tourism-in-your-area",
+    "part": "presentation",
+    "topic": "travel",
+    "title": "Tourism in your area",
+    "points": [
+      "what attracts visitors",
+      "the benefits for local people",
+      "the problems it causes"
+    ]
+  },
+  {
+    "id": "s1-travelling-abroad",
+    "part": "presentation",
+    "topic": "travel",
+    "title": "Travelling abroad",
+    "points": [
+      "a country you would like to visit",
+      "what you would do there",
+      "what you would need to prepare"
+    ]
+  },
+  {
+    "id": "s1-public-transport-where-you-live",
+    "part": "presentation",
+    "topic": "city",
+    "title": "Public transport where you live",
+    "points": [
+      "how good it is",
+      "how often you use it",
+      "how it could be improved"
+    ]
+  },
+  {
+    "id": "s1-life-in-a-big-city",
+    "part": "presentation",
+    "topic": "city",
+    "title": "Life in a big city",
+    "points": [
+      "the advantages",
+      "the disadvantages",
+      "whether you would like to live in one long-term"
+    ]
+  },
+  {
+    "id": "s1-volunteering",
+    "part": "presentation",
+    "topic": "community",
+    "title": "Volunteering",
+    "points": [
+      "types of voluntary work",
+      "why people do it",
+      "whether you have done or would do it"
+    ]
+  },
+  {
+    "id": "s1-neighbours-and-community-life",
+    "part": "presentation",
+    "topic": "community",
+    "title": "Neighbours and community life",
+    "points": [
+      "how well you know your neighbours",
+      "how communities have changed",
+      "how to bring people together"
+    ]
+  },
+  {
+    "id": "s1-how-you-keep-up-with-the",
+    "part": "presentation",
+    "topic": "media",
+    "title": "How you keep up with the news",
+    "points": [
+      "the sources you use",
+      "why you trust them",
+      "how news has changed in recent years"
+    ]
+  },
+  {
+    "id": "s1-a-film-or-series-you-recommend",
+    "part": "presentation",
+    "topic": "media",
+    "title": "A film or series you recommend",
+    "points": [
+      "what it is about",
+      "why you liked it",
+      "who would enjoy it"
+    ]
+  },
+  {
+    "id": "s1-a-tradition-or-festival-in-your",
+    "part": "presentation",
+    "topic": "culture",
+    "title": "A tradition or festival in your country",
+    "points": [
+      "what happens",
+      "what it means to people",
+      "how it has changed over time"
+    ]
+  },
+  {
+    "id": "s1-reading",
+    "part": "presentation",
+    "topic": "culture",
+    "title": "Reading",
+    "points": [
+      "what you like to read",
+      "the benefits of reading",
+      "why fewer young people read books"
+    ]
+  },
+  {
+    "id": "s1-shopping-habits",
+    "part": "presentation",
+    "topic": "consumer",
+    "title": "Shopping habits",
+    "points": [
+      "whether you prefer shopping online or in shops",
+      "how you decide what to buy",
+      "how shopping has changed"
+    ]
+  },
+  {
+    "id": "s1-money-and-young-people",
+    "part": "presentation",
+    "topic": "consumer",
+    "title": "Money and young people",
+    "points": [
+      "how young people manage money",
+      "the main difficulties",
+      "what schools could teach about money"
+    ]
+  },
+  {
+    "id": "s1-a-person-who-has-influenced-you",
+    "part": "presentation",
+    "topic": "people",
+    "title": "A person who has influenced you",
+    "points": [
+      "who the person is",
+      "how they influenced you",
+      "what you have learned from them"
+    ]
+  },
+  {
+    "id": "s1-friendship",
+    "part": "presentation",
+    "topic": "people",
+    "title": "Friendship",
+    "points": [
+      "what makes a good friend",
+      "how you keep in touch with friends",
+      "how friendships change as we get older"
+    ]
+  },
+  {
+    "id": "s1-learning-languages",
+    "part": "presentation",
+    "topic": "society",
+    "title": "Learning languages",
+    "points": [
+      "why people learn foreign languages",
+      "the best ways to learn",
+      "your own experience with English"
+    ]
+  }
+]

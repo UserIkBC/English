@@ -103,5 +103,110 @@
     "topic": "society",
     "question": "More and more people choose to live and work in a country other than their own. Why is this happening, and is it a positive development for the individuals and countries involved?",
     "instruction": "Write an essay. Write at least 250 words."
+  },
+  {
+    "id": "w2-cashless-society",
+    "part": 2,
+    "topic": "consumer",
+    "question": "In many countries, people now pay for almost everything by card or phone, and some shops no longer accept cash. Is a cashless society a positive development? Give reasons for your answer.",
+    "instruction": "Write an essay. Write at least 250 words."
+  },
+  {
+    "id": "w2-translation-apps-languages",
+    "part": 2,
+    "topic": "education",
+    "question": "Translation apps are becoming so accurate that some people think learning foreign languages will soon be unnecessary. To what extent do you agree?",
+    "instruction": "Write an essay. Write at least 250 words."
+  },
+  {
+    "id": "w2-housing-young-people",
+    "part": 2,
+    "topic": "society",
+    "question": "In many cities, young people can no longer afford to buy or even rent a home. What are the causes of this problem, and what can be done to solve it?",
+    "instruction": "Write an essay. Write at least 250 words."
+  },
+  {
+    "id": "w2-free-public-transport",
+    "part": 2,
+    "topic": "city",
+    "question": "Some cities have made public transport completely free for residents. Do the advantages of this policy outweigh the disadvantages?",
+    "instruction": "Write an essay. Write at least 250 words."
+  },
+  {
+    "id": "w2-celebrities-role-models",
+    "part": 2,
+    "topic": "media",
+    "question": "Famous people such as sports stars and influencers have a strong influence on young people. Should they be expected to act as role models? Discuss both views and give your own opinion.",
+    "instruction": "Write an essay. Write at least 250 words."
+  },
+  {
+    "id": "w2-fast-fashion",
+    "part": 2,
+    "topic": "environment",
+    "question": "Cheap clothing has made fashion affordable for almost everyone, but it is also said to harm the environment and workers. Should consumers stop buying fast fashion, or is the responsibility elsewhere?",
+    "instruction": "Write an essay. Write at least 250 words."
+  },
+  {
+    "id": "w2-space-exploration",
+    "part": 2,
+    "topic": "science",
+    "question": "Some people argue that the money spent on space exploration would be better used to solve problems on Earth. Others believe space research benefits everyone. Discuss both views and give your own opinion.",
+    "instruction": "Write an essay. Write at least 250 words."
+  },
+  {
+    "id": "w2-older-workers",
+    "part": 2,
+    "topic": "work",
+    "question": "As people live longer, many governments are raising the age at which people can retire. Is this a fair and sensible solution? Give reasons and examples to support your view.",
+    "instruction": "Write an essay. Write at least 250 words."
+  },
+  {
+    "id": "w2-advertising-children",
+    "part": 2,
+    "topic": "consumer",
+    "question": "Advertising aimed at children is common on television, online and in video games. Should it be banned? Discuss the advantages and disadvantages of such a ban.",
+    "instruction": "Write an essay. Write at least 250 words."
+  },
+  {
+    "id": "w2-video-games",
+    "part": 2,
+    "topic": "leisure",
+    "question": "Video games are often criticised for being a waste of time, but some people claim they can develop useful skills. To what extent are video games beneficial for the people who play them?",
+    "instruction": "Write an essay. Write at least 250 words."
+  },
+  {
+    "id": "w2-museums-free",
+    "part": 2,
+    "topic": "culture",
+    "question": "Some people believe that museums and art galleries should be free for everyone, while others think visitors should pay. Discuss both views and give your own opinion.",
+    "instruction": "Write an essay. Write at least 250 words."
+  },
+  {
+    "id": "w2-surveillance-cameras",
+    "part": 2,
+    "topic": "technology",
+    "question": "The number of security cameras in public places is increasing rapidly. Some say they make cities safer; others say they are a threat to privacy. Which view do you agree with more?",
+    "instruction": "Write an essay. Write at least 250 words."
+  },
+  {
+    "id": "w2-competition-schools",
+    "part": 2,
+    "topic": "education",
+    "question": "Some people think that competition between students motivates them to do their best, while others believe cooperation is more valuable. Which approach should schools encourage, and why?",
+    "instruction": "Write an essay. Write at least 250 words."
+  },
+  {
+    "id": "w2-healthy-lifestyle-responsibility",
+    "part": 2,
+    "topic": "health",
+    "question": "Rates of obesity and related illnesses are rising in many countries. Is it mainly the responsibility of individuals or of governments to make sure people stay healthy?",
+    "instruction": "Write an essay. Write at least 250 words."
+  },
+  {
+    "id": "w2-working-for-big-companies",
+    "part": 2,
+    "topic": "work",
+    "question": "Some graduates prefer to work for large international companies, while others choose small businesses or start their own. What are the advantages and disadvantages of each option?",
+    "instruction": "Write an essay. Write at least 250 words."
   }
 ]

@@ -1,4 +1,4 @@
-import { validateBank, validateStories, validateVocab, validateWriting } from "../src/content/validate";
+import { validateBank, validateSpeaking, validateStories, validateVocab, validateWriting } from "../src/content/validate";
 
 let failed = false;
 for (const section of ["reading", "listening"] as const) {
@@ -35,6 +35,13 @@ console.log(`\nWRITING\nPart 1: ${wr.count[1]}  Part 2: ${wr.count[2]}`);
 const writingProblems = [...wr.errors, ...wr.duplicateIds.map((d) => `duplicate id: ${d}`)];
 if (writingProblems.length) {
   console.error("\nProblems:\n" + writingProblems.join("\n"));
+  failed = true;
+}
+const sp = validateSpeaking();
+console.log(`\nSPEAKING\n${fmt(sp.count)}`);
+const speakingProblems = [...sp.errors, ...sp.duplicateIds.map((d) => `duplicate id: ${d}`)];
+if (speakingProblems.length) {
+  console.error("\nProblems:\n" + speakingProblems.join("\n"));
   failed = true;
 }
 if (failed) process.exit(1);

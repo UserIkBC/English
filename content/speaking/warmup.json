@@ -1,0 +1,242 @@
+[
+  {
+    "id": "s0-can-you-tell-me-a-little",
+    "part": "warmup",
+    "topic": "you",
+    "question": "Can you tell me a little about yourself?"
+  },
+  {
+    "id": "s0-how-would-your-friends-describe-you",
+    "part": "warmup",
+    "topic": "you",
+    "question": "How would your friends describe you?"
+  },
+  {
+    "id": "s0-what-is-something-you-are-proud",
+    "part": "warmup",
+    "topic": "you",
+    "question": "What is something you are proud of?"
+  },
+  {
+    "id": "s0-what-do-you-find-most-difficult",
+    "part": "warmup",
+    "topic": "you",
+    "question": "What do you find most difficult about learning English?"
+  },
+  {
+    "id": "s0-do-you-work-or-are-you",
+    "part": "warmup",
+    "topic": "studies and work",
+    "question": "Do you work or are you a student?"
+  },
+  {
+    "id": "s0-what-are-you-studying-and-why",
+    "part": "warmup",
+    "topic": "studies and work",
+    "question": "What are you studying, and why did you choose it?"
+  },
+  {
+    "id": "s0-what-do-you-enjoy-most-about",
+    "part": "warmup",
+    "topic": "studies and work",
+    "question": "What do you enjoy most about your studies or your job?"
+  },
+  {
+    "id": "s0-what-would-be-your-ideal-job",
+    "part": "warmup",
+    "topic": "studies and work",
+    "question": "What would be your ideal job, and why?"
+  },
+  {
+    "id": "s0-do-you-prefer-working-alone-or",
+    "part": "warmup",
+    "topic": "studies and work",
+    "question": "Do you prefer working alone or in a team?"
+  },
+  {
+    "id": "s0-how-do-you-usually-prepare-for",
+    "part": "warmup",
+    "topic": "studies and work",
+    "question": "How do you usually prepare for an important exam?"
+  },
+  {
+    "id": "s0-where-are-you-from",
+    "part": "warmup",
+    "topic": "home and hometown",
+    "question": "Where are you from?"
+  },
+  {
+    "id": "s0-what-do-you-like-most-about",
+    "part": "warmup",
+    "topic": "home and hometown",
+    "question": "What do you like most about the place where you live?"
+  },
+  {
+    "id": "s0-what-would-you-change-about-your",
+    "part": "warmup",
+    "topic": "home and hometown",
+    "question": "What would you change about your town or city?"
+  },
+  {
+    "id": "s0-would-you-recommend-your-city-to",
+    "part": "warmup",
+    "topic": "home and hometown",
+    "question": "Would you recommend your city to a tourist? Why?"
+  },
+  {
+    "id": "s0-do-you-live-in-a-house",
+    "part": "warmup",
+    "topic": "home and hometown",
+    "question": "Do you live in a house or a flat? Describe it briefly."
+  },
+  {
+    "id": "s0-would-you-prefer-to-live-in",
+    "part": "warmup",
+    "topic": "home and hometown",
+    "question": "Would you prefer to live in the city or in the countryside?"
+  },
+  {
+    "id": "s0-what-do-you-like-doing-in",
+    "part": "warmup",
+    "topic": "free time",
+    "question": "What do you like doing in your free time?"
+  },
+  {
+    "id": "s0-do-you-play-any-sports-or",
+    "part": "warmup",
+    "topic": "free time",
+    "question": "Do you play any sports or do any exercise?"
+  },
+  {
+    "id": "s0-what-kind-of-music-do-you",
+    "part": "warmup",
+    "topic": "free time",
+    "question": "What kind of music do you listen to?"
+  },
+  {
+    "id": "s0-have-you-read-a-good-book",
+    "part": "warmup",
+    "topic": "free time",
+    "question": "Have you read a good book or seen a good series recently?"
+  },
+  {
+    "id": "s0-do-you-prefer-spending-your-free",
+    "part": "warmup",
+    "topic": "free time",
+    "question": "Do you prefer spending your free time with others or on your own?"
+  },
+  {
+    "id": "s0-is-there-a-hobby-you-would",
+    "part": "warmup",
+    "topic": "free time",
+    "question": "Is there a hobby you would like to take up in the future?"
+  },
+  {
+    "id": "s0-what-does-a-typical-day-look",
+    "part": "warmup",
+    "topic": "daily life",
+    "question": "What does a typical day look like for you?"
+  },
+  {
+    "id": "s0-are-you-a-morning-person-or",
+    "part": "warmup",
+    "topic": "daily life",
+    "question": "Are you a morning person or an evening person?"
+  },
+  {
+    "id": "s0-how-do-you-usually-get-to",
+    "part": "warmup",
+    "topic": "daily life",
+    "question": "How do you usually get to work or to your place of study?"
+  },
+  {
+    "id": "s0-how-much-time-do-you-spend",
+    "part": "warmup",
+    "topic": "daily life",
+    "question": "How much time do you spend on your phone every day?"
+  },
+  {
+    "id": "s0-what-do-you-usually-do-at",
+    "part": "warmup",
+    "topic": "daily life",
+    "question": "What do you usually do at the weekend?"
+  },
+  {
+    "id": "s0-what-is-your-favourite-dish-and",
+    "part": "warmup",
+    "topic": "food",
+    "question": "What is your favourite dish, and can you describe it?"
+  },
+  {
+    "id": "s0-do-you-enjoy-cooking-why-or",
+    "part": "warmup",
+    "topic": "food",
+    "question": "Do you enjoy cooking? Why or why not?"
+  },
+  {
+    "id": "s0-do-you-prefer-eating-at-home",
+    "part": "warmup",
+    "topic": "food",
+    "question": "Do you prefer eating at home or eating out?"
+  },
+  {
+    "id": "s0-what-is-the-best-place-you",
+    "part": "warmup",
+    "topic": "travel",
+    "question": "What is the best place you have ever visited?"
+  },
+  {
+    "id": "s0-where-would-you-like-to-travel",
+    "part": "warmup",
+    "topic": "travel",
+    "question": "Where would you like to travel next, and why?"
+  },
+  {
+    "id": "s0-do-you-prefer-travelling-alone-or",
+    "part": "warmup",
+    "topic": "travel",
+    "question": "Do you prefer travelling alone or with other people?"
+  },
+  {
+    "id": "s0-who-is-the-most-important-person",
+    "part": "warmup",
+    "topic": "people",
+    "question": "Who is the most important person in your life?"
+  },
+  {
+    "id": "s0-tell-me-about-a-teacher-who",
+    "part": "warmup",
+    "topic": "people",
+    "question": "Tell me about a teacher who has influenced you."
+  },
+  {
+    "id": "s0-do-you-spend-a-lot-of",
+    "part": "warmup",
+    "topic": "people",
+    "question": "Do you spend a lot of time with your family?"
+  },
+  {
+    "id": "s0-what-are-your-plans-for-the",
+    "part": "warmup",
+    "topic": "plans",
+    "question": "What are your plans for the next few years?"
+  },
+  {
+    "id": "s0-why-do-you-need-an-english",
+    "part": "warmup",
+    "topic": "plans",
+    "question": "Why do you need an English qualification?"
+  },
+  {
+    "id": "s0-where-do-you-see-yourself-in",
+    "part": "warmup",
+    "topic": "plans",
+    "question": "Where do you see yourself in ten years' time?"
+  },
+  {
+    "id": "s0-how-has-technology-changed-the-way",
+    "part": "warmup",
+    "topic": "technology",
+    "question": "How has technology changed the way you study or work?"
+  }
+]

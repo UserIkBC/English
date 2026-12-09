@@ -84,3 +84,19 @@ export function getWritingPrompts(part?: WritingPart): WritingPrompt[] {
 export function getWritingPrompt(id: string): WritingPrompt | undefined {
   return WRITING.find((p) => p.id === id);
 }
+
+import { speakingItemSchema, type SpeakingItem, type SpeakingPartId } from "./schema/speaking";
+import speakingWarmup from "../../content/speaking/warmup.json";
+import speakingPresentation from "../../content/speaking/presentation.json";
+import speakingSummary from "../../content/speaking/summary.json";
+import speakingRecommendation from "../../content/speaking/recommendation.json";
+import speakingArgument from "../../content/speaking/argument.json";
+
+const SPEAKING: SpeakingItem[] = z
+  .array(speakingItemSchema)
+  .parse([...speakingWarmup, ...speakingPresentation, ...speakingSummary, ...speakingRecommendation, ...speakingArgument]);
+
+/** Speaking tasks of one part, in bank order. */
+export function getSpeakingItems(part: SpeakingPartId): SpeakingItem[] {
+  return SPEAKING.filter((i) => i.part === part);
+}

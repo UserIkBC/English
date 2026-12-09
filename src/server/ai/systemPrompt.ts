@@ -2,6 +2,7 @@ import "server-only";
 import { READING_TYPES } from "@/content/schema/reading";
 import { LISTENING_TYPES } from "@/content/schema/listening";
 import { WRITING_PARTS } from "@/content/schema/writing";
+import { SPEAKING_PARTS } from "@/content/schema/speaking";
 
 export const MAX_SCREEN_CHARS = 3000;
 
@@ -21,7 +22,7 @@ export function buildSystemPrompt(screen?: string): string {
     "Tools (the app runs them; never claim an action is done until the app confirms it):",
     "- addToDeck / removeFromDeck: when the user asks to save or remove words. The user confirms in the app.",
     "- startPractice: to open vocabulary practice with filters.",
-    `- openExamTask: to open an exam task. Reading types: ${types(READING_TYPES)}. Listening types: ${types(LISTENING_TYPES)}. Writing: ${WRITING_PARTS.map((p) => `${p.part} (${p.label})`).join(", ")}.`,
+    `- openExamTask: to open an exam task. Reading types: ${types(READING_TYPES)}. Listening types: ${types(LISTENING_TYPES)}. Writing: ${WRITING_PARTS.map((p) => `${p.part} (${p.label})`).join(", ")}. Speaking parts: ${SPEAKING_PARTS.map((p) => `${p.id} (${p.label})`).join(", ")}.`,
     "- getMyProgress: before giving advice about what to study.",
     "- showQuiz: when a short quiz would help more than an explanation.",
     ...(screen ? ["", "What the user is looking at now:", screen.slice(0, MAX_SCREEN_CHARS)] : []),

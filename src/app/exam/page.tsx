@@ -1,7 +1,8 @@
 import { LargeTitle, SectionLabel } from "@/components/ui/LargeTitle";
 import { GroupedList } from "@/components/ui/GroupedList";
 import { READING_TYPES, type ReadingType } from "@/content/schema/reading";
-import { getListeningItems, getReadingItems } from "@/content/load";
+import { getListeningItems, getReadingItems, getSpeakingItems } from "@/content/load";
+import { SPEAKING_PARTS } from "@/content/schema/speaking";
 import { LISTENING_TYPES } from "@/content/schema/listening";
 import { ReadingTypeList } from "@/exam/ReadingTypeList";
 import { MockRow } from "@/exam/MockRow";
@@ -33,6 +34,12 @@ export default function ExamPage() {
           <GroupedList.Row key={p.part} href={`/exam/writing/${p.part}`} icon="notebook" label={p.label} sub={`At least ${p.minWords} words · AI feedback`} />
         ))}
         <GroupedList.Row href="/exam/writing" label="Your writings" sub="History and feedback" />
+      </GroupedList>
+      <SectionLabel>Speaking</SectionLabel>
+      <GroupedList>
+        {SPEAKING_PARTS.map((p) => (
+          <GroupedList.Row key={p.id} href={`/exam/speaking/${p.id}`} icon="mic" label={p.label} sub={`${getSpeakingItems(p.id).length} tasks to prepare`} />
+        ))}
       </GroupedList>
     </main>
   );
