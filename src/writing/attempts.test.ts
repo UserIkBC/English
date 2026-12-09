@@ -125,7 +125,9 @@ describe("writing attempts", () => {
     ).toBe(true);
   });
 
-  it("is stored in Dexie v6", async () => {
-    expect((await getDb())!.verno).toBe(6);
+  it("is stored in Dexie (v7 since notes were added)", async () => {
+    const db = (await getDb())!;
+    expect(db.verno).toBe(7);
+    expect(db.tables.map((t) => t.name)).toContain("writingAttempts");
   });
 });
