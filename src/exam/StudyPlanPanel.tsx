@@ -1,5 +1,8 @@
 "use client";
 
+import { getGrammarLessons } from "@/content/grammar";
+import { GRAMMAR_SCORES_KEY } from "@/grammar/GrammarPractice";
+import { collectErrors, ERROR_STREAKS_KEY, practiceQueue } from "./myErrors";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { SYNCED } from "@/account/AccountSync";
@@ -11,7 +14,7 @@ import { getWritings, WRITING_CHANGED } from "@/writing/attempts";
 import { getSpeakings, SPEAKING_CHANGED } from "@/speaking/attempts";
 import { pendingMistakes } from "./mistakes";
 import { examProgress } from "./progress";
-import { EXAM_DATE_KEY, isIsoDate, studyPlan, type StudyPlan } from "./studyPlan";
+import { EXAM_DATE_KEY, isIsoDate, studyPlan, type StudyPlan, type StudyTools } from "./studyPlan";
 import styles from "./studyPlan.module.css";
 
 const DAY_FMT = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Madrid", year: "numeric", month: "2-digit", day: "2-digit" });
@@ -32,9 +35,22 @@ type Loaded = { plan: StudyPlan; date: string | null; today: string };
 
 async function loadPlan(): Promise<Loaded> {
   const today = todayIso();
-  const [stored, attempts, mocks, writings, speakings, due] = await Promise.all([getPref<unknown>(EXAM_DATE_KEY), getAttempts(), getMocks(), getWritings(), getSpeakings(), countDue(Date.now())]);
+  const [stored, attempts, mocks, writings, speakings, due, streaks, grammarScores] = await Promise.all([
+    getPref<unknown>(EXAM_DATE_KEY),
+    getAttempts(),
+    getMocks(),
+    getWritings(),
+    getSpeakings(),
+    countDue(Date.now()),
+    getPref<Record<string, number>>(ERROR_STREAKS_KEY),
+    getPref<Record<string, number>>(GRAMMAR_SCORES_KEY),
+  ]);
+  const study: StudyTools = {
+    errorsToFix: practiceQueue(collectErrors(writings, speakings), streaks ?? {}).length,
+    grammar: getGrammarLessons().map((l) => ({ id: l.id, title: l.title, best: grammarScores?.[l.id] ?? null })),
+  };
   const date = isIsoDate(stored) ? stored : null;
-  const plan = studyPlan({ examDate: date, today, progress: examProgress(attempts, mocks, writings, speakings), mistakes: pendingMistakes(attempts).length, due });
+  const plan = studyPlan({ examDate: date, today, progress: examProgress(attempts, mocks, writings, speakings), mistakes: pendingMistakes(attempts).length, due, study });
   return { plan, date, today };
 }
 

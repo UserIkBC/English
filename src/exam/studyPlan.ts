@@ -10,6 +10,11 @@ export type PlanTask = { id: string; label: string; detail: string; href: string
 export type PlanPhase = "no-date" | "build" | "practice" | "final" | "eve" | "exam-day" | "past";
 export type StudyPlan = { phase: PlanPhase; daysLeft: number | null; headline: string; tasks: PlanTask[] };
 
+/** What the study tools add to the plan: mistakes from marked work and grammar lessons with your best score. */
+export type StudyTools = { errorsToFix: number; grammar: { id: string; title: string; best: number | null }[] };
+/** A grammar lesson counts as mastered from this best score. */
+export const GRAMMAR_MASTERED = 80;
+
 const DAY = 86_400_000;
 const toDay = (iso: string) => Math.floor(Date.UTC(+iso.slice(0, 4), +iso.slice(5, 7) - 1, +iso.slice(8, 10)) / DAY);
 
@@ -43,8 +48,9 @@ export function studyPlan(input: {
   progress: ExamProgress;
   mistakes: number;
   due: number;
+  study?: StudyTools;
 }): StudyPlan {
-  const { examDate, today, progress, mistakes, due } = input;
+  const { examDate, today, progress, mistakes, due, study } = input;
   const daysLeft = examDate ? daysBetween(today, examDate) : null;
   const phase: PlanPhase =
     daysLeft === null ? "no-date" : daysLeft < 0 ? "past" : daysLeft === 0 ? "exam-day" : daysLeft === 1 ? "eve" : daysLeft <= 7 ? "final" : daysLeft <= 28 ? "practice" : "build";
@@ -69,6 +75,10 @@ export function studyPlan(input: {
   if (w) tasks.push(w);
   if (mistakes > 0) {
     tasks.push({ id: "mistakes", label: `Fix your mistakes (${mistakes})`, detail: "Exercises you got wrong, until you get them right twice in a row", href: "/exam/review", minutes: 15 });
+  }
+
+  if (study && study.errorsToFix > 0) {
+    tasks.push({ id: "errors", label: `Fix your frequent mistakes (${Math.min(study.errorsToFix, 10)})`, detail: "Mistakes from your marked writings and recordings, with your own sentences", href: "/exam/errors", minutes: 10 });
   }
 
   const focusPool = progress.weakest.length ? progress.weakest : progress.untried;
@@ -99,6 +109,15 @@ export function studyPlan(input: {
     { id: "type", label: `${other.skill} · ${other.name}`, detail: "Keep every task type fresh", href: other.href, minutes: 20 },
   ];
   tasks.push(rotation[day % rotation.length]);
+
+  // A short skill builder, rotating: the next grammar lesson not mastered, pronunciation, useful phrases.
+  const lesson = study?.grammar.find((g) => g.best === null || g.best < GRAMMAR_MASTERED);
+  const builders: PlanTask[] = [
+    ...(lesson ? [{ id: "grammar", label: `Grammar · ${lesson.title}`, detail: "Read the lesson and do the exercises", href: `/grammar/${lesson.id}`, minutes: 15 }] : []),
+    { id: "pronunciation", label: "Pronunciation · one sound", detail: "Listen, repeat and fix the sounds the AI points out", href: "/exam/pronunciation", minutes: 10 },
+    { id: "phrases", label: "Useful exam phrases", detail: "Learn a few phrases for the email, the essay or Speaking", href: "/exam/phrases", minutes: 10 },
+  ];
+  if (study) tasks.push(builders[day % builders.length]);
   if (tasks.reduce((n, t) => n + t.minutes, 0) < 45) {
     const extra = rotation[(day + 1) % rotation.length];
     if (!tasks.some((t) => t.href === extra.href)) tasks.push(extra);

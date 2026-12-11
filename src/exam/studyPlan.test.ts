@@ -73,3 +73,34 @@ describe("studyPlan", () => {
     }
   });
 });
+
+describe("studyPlan with the study tools", () => {
+  const study = {
+    errorsToFix: 4,
+    grammar: [
+      { id: "g-a", title: "Lesson A", best: 90 },
+      { id: "g-b", title: "Lesson B", best: null },
+    ],
+  };
+  const days = ["2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"];
+
+  it("adds your frequent mistakes after the exercise mistakes", () => {
+    const p = studyPlan({ ...base, examDate: "2027-03-01", today: "2026-12-11", mistakes: 2, study });
+    const hrefs = p.tasks.map((t) => t.href);
+    expect(hrefs.indexOf("/exam/errors")).toBe(hrefs.indexOf("/exam/review") + 1);
+    expect(p.tasks.find((t) => t.href === "/exam/errors")!.label).toContain("4");
+  });
+
+  it("rotates a short skill builder: the next grammar lesson not mastered, pronunciation and phrases", () => {
+    const hrefs = new Set(days.flatMap((today) => studyPlan({ ...base, examDate: "2027-03-01", today, study }).tasks.map((t) => t.href)));
+    expect(hrefs).toContain("/grammar/g-b");
+    expect(hrefs).not.toContain("/grammar/g-a");
+    expect(hrefs).toContain("/exam/pronunciation");
+    expect(hrefs).toContain("/exam/phrases");
+  });
+
+  it("the day before the exam keeps it light: no new grammar or pronunciation", () => {
+    const p = studyPlan({ ...base, examDate: "2026-12-12", today: "2026-12-11", study });
+    expect(p.tasks.some((t) => t.href.startsWith("/grammar") || t.href === "/exam/pronunciation")).toBe(false);
+  });
+});
