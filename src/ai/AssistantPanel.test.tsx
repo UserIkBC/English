@@ -7,7 +7,8 @@ import { resetDb } from "@/progress/db";
 import { getDeck } from "@/vocab/deck";
 import { AiScreenProvider, useAiScreen } from "./AiScreenContext";
 import { AssistantPanel, forServer } from "./AssistantPanel";
-import { getChats } from "./chats";
+import { getChats, saveChat } from "./chats";
+import { getPref } from "@/vocab/prefs";
 import { openAssistant } from "./explain";
 
 const push = vi.fn();
@@ -99,6 +100,7 @@ describe("AssistantPanel", () => {
     await user.click(screen.getByRole("button", { name: "Open assistant" }));
     const panel = screen.getByRole("complementary", { name: "Assistant" });
     expect(within(panel).getByRole("button", { name: "New chat" })).toBeInTheDocument();
+    await user.click(within(panel).getByRole("button", { name: "History" }));
     expect(within(panel).getByRole("navigation", { name: "Conversations" })).toBeInTheDocument();
   });
 
@@ -240,6 +242,7 @@ describe("AssistantPanel", () => {
     await user.click(screen.getByRole("button", { name: "Send" }));
     await screen.findByText("Segunda respuesta.");
     await waitFor(async () => expect((await getChats()).map((c) => c.title)).toEqual(["Second question", "First question"]));
+    await user.click(screen.getByRole("button", { name: "History" }));
     const list = screen.getByRole("navigation", { name: "Conversations" });
     await waitFor(() => expect(within(list).getAllByRole("button").map((b) => b.textContent)).toEqual(["Second question", "First question"]));
   });
@@ -250,14 +253,17 @@ describe("AssistantPanel", () => {
     setup();
     await openAndSend(user, "First question");
     await screen.findByText("Primera respuesta.");
+    await user.click(screen.getByRole("button", { name: "History" }));
     const list = screen.getByRole("navigation", { name: "Conversations" });
     await within(list).findByRole("button", { name: "First question" });
     await user.click(screen.getByRole("button", { name: "Delete chat" }));
     expect(screen.getByText("Delete this chat?")).toBeInTheDocument();
     await user.click(screen.getByRole("button", { name: "Delete" }));
-    await waitFor(() => expect(within(list).queryByRole("button", { name: "First question" })).toBeNull());
+    await waitFor(async () => expect(await getChats()).toEqual([]));
     expect(screen.queryByText("Primera respuesta.")).toBeNull();
-    expect(await getChats()).toEqual([]);
+    await user.click(screen.getByRole("button", { name: "History" }));
+    expect(within(screen.getByRole("navigation", { name: "Conversations" })).queryByRole("button", { name: "First question" })).toBeNull();
+    await user.click(screen.getByRole("button", { name: "History" }));
     // The deleted chat is not saved again by the next message: a new chat is.
     await user.type(screen.getByLabelText("Message"), "Second question");
     await user.click(screen.getByRole("button", { name: "Send" }));
@@ -306,5 +312,52 @@ describe("AssistantPanel", () => {
     expect(screen.getByRole("complementary", { name: "Assistant" })).toBeInTheDocument();
     expect(await screen.findByText("Porque…")).toBeInTheDocument();
     expect(chat[0].messages.at(-1)!.parts[0].text).toBe("Explícame este fallo");
+  });
+});
+
+describe("a bigger panel and an organised history", () => {
+  const say = (text: string) => [{ id: "u", role: "user", parts: [{ type: "text", text }] }];
+  const DAY = 24 * 60 * 60 * 1000;
+
+  it("Expand widens the panel, shows the history beside the chat, and is remembered in the account", async () => {
+    mockFetch([() => sse(textReply("Hola"))]);
+    const user = userEvent.setup();
+    const { unmount } = setup();
+    await user.click(screen.getByRole("button", { name: "Open assistant" }));
+    const panel = screen.getByRole("complementary", { name: "Assistant" });
+    expect(panel).toHaveAttribute("data-size", "normal");
+    await user.click(within(panel).getByRole("button", { name: "Expand assistant" }));
+    expect(panel).toHaveAttribute("data-size", "wide");
+    expect(within(panel).getByRole("navigation", { name: "Conversations" })).toBeVisible();
+    expect(within(panel).queryByRole("button", { name: "History" })).toBeNull();
+    await waitFor(async () => expect(await getPref("assistantWide")).toBe(true));
+    unmount();
+    setup();
+    await user.click(screen.getByRole("button", { name: "Open assistant" }));
+    const again = screen.getByRole("complementary", { name: "Assistant" });
+    await waitFor(() => expect(again).toHaveAttribute("data-size", "wide"));
+    await user.click(within(again).getByRole("button", { name: "Shrink assistant" }));
+    expect(again).toHaveAttribute("data-size", "normal");
+  });
+
+  it("the history is grouped by date and can be searched; picking a chat opens it and closes the list", async () => {
+    mockFetch([() => sse(textReply("Hola"))]);
+    await saveChat({ id: "a", title: "Inversion after never", messages: say("Never have I seen…") });
+    await saveChat({ id: "b", title: "Phrasal verbs", messages: say("¿Qué significa put off?") }, Date.now() - 30 * DAY);
+    const user = userEvent.setup();
+    setup();
+    await user.click(screen.getByRole("button", { name: "Open assistant" }));
+    await user.click(screen.getByRole("button", { name: "History" }));
+    const list = screen.getByRole("navigation", { name: "Conversations" });
+    await within(list).findByRole("button", { name: "Phrasal verbs" });
+    expect(within(list).getAllByRole("heading").map((h) => h.textContent)).toEqual(["Today", "Earlier"]);
+    await user.type(within(list).getByRole("searchbox", { name: "Search chats" }), "significa");
+    expect(within(list).queryByRole("button", { name: "Inversion after never" })).toBeNull();
+    await user.click(within(list).getByRole("button", { name: "Phrasal verbs" }));
+    expect(screen.getByText("¿Qué significa put off?")).toBeInTheDocument();
+    expect(screen.queryByRole("navigation", { name: "Conversations" })).toBeNull();
+    await user.click(screen.getByRole("button", { name: "History" }));
+    await user.type(screen.getByRole("searchbox", { name: "Search chats" }), "zzz");
+    expect(screen.getByText("No chats match.")).toBeInTheDocument();
   });
 });

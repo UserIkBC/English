@@ -62,3 +62,26 @@ export async function syncChats(send: SendRowsFn<AiChat>): Promise<{ ok: boolean
 }
 
 export const sendChatsToServer = rowSender<AiChat>("/api/sync/ai-chats", "chats");
+
+const GROUPS = ["Today", "Yesterday", "Last 7 days", "Earlier"] as const;
+const DAY = 24 * 60 * 60 * 1000;
+
+/** Chats grouped by how long ago they were last used (local days), newest first; empty groups are left out. */
+export function groupChats(chats: AiChat[], now = Date.now()): { label: (typeof GROUPS)[number]; chats: AiChat[] }[] {
+  const midnight = new Date(now).setHours(0, 0, 0, 0);
+  const groupOf = (t: number) => (t >= midnight ? 0 : t >= midnight - DAY ? 1 : t >= midnight - 7 * DAY ? 2 : 3);
+  const sorted = [...chats].sort((a, b) => b.updatedAt - a.updatedAt);
+  return GROUPS.map((label, i) => ({ label, chats: sorted.filter((c) => groupOf(c.updatedAt) === i) })).filter((g) => g.chats.length);
+}
+
+const fold = (s: string) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+
+/** Whether a chat's title or any text in it contains the search (case and accents ignored). */
+export function matchesChat(chat: AiChat, query: string): boolean {
+  const q = fold(query.trim());
+  if (!q) return true;
+  const texts = (chat.messages as { parts?: { type?: string; text?: unknown }[] }[]).flatMap((m) =>
+    (m.parts ?? []).filter((p) => p.type === "text" && typeof p.text === "string").map((p) => p.text as string),
+  );
+  return [chat.title, ...texts].some((t) => fold(t).includes(q));
+}

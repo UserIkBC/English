@@ -45,6 +45,12 @@
   .fab[aria-expanded="true"] {
     right: calc(380px + var(--space-4));
   }
+  .panel[data-size="wide"] {
+    width: min(1040px, calc(100vw - 96px));
+  }
+  .fab[data-wide="true"][aria-expanded="true"] {
+    right: calc(min(1040px, calc(100vw - 96px)) + var(--space-4));
+  }
 }
 
 .head {
@@ -86,31 +92,84 @@
   cursor: pointer;
 }
 
-.chats {
+/* Contenido: historial (al lado en grande, en lugar del chat en normal) y chat. */
+.body {
+  flex: 1;
+  min-height: 0;
   display: flex;
-  gap: var(--space-2);
-  overflow-x: auto;
-  padding: var(--space-2) var(--space-4);
-  border-bottom: 0.5px solid var(--hair);
 }
-.chats:empty {
+.main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.main[hidden] {
   display: none;
+}
+.history {
+  flex: 1;
+  overflow-y: auto;
+  padding: var(--space-3) var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+.panel[data-size="wide"] .history {
+  flex: none;
+  width: 260px;
+  border-right: 0.5px solid var(--hair);
+}
+.search {
+  width: 100%;
+  padding: var(--space-2) var(--space-3);
+  border-radius: 10px;
+  border: 0.5px solid var(--hair);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: 14px;
+}
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.groupTitle {
+  margin: 0 0 var(--space-1);
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-3);
+}
+.size {
+  background: none;
+  border: 0;
+  min-width: var(--tap);
+  min-height: var(--tap);
+  font-size: 18px;
+  color: var(--text-2);
+  cursor: pointer;
 }
 .chat,
 .chatOn {
-  flex: none;
-  max-width: 180px;
+  width: 100%;
+  text-align: left;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-  padding: var(--space-1) var(--space-3);
-  border-radius: 999px;
-  border: 0.5px solid var(--hair);
-  background: var(--surface);
+  padding: var(--space-2) var(--space-3);
+  border-radius: 8px;
+  border: 0;
+  background: none;
   color: var(--text-2);
   font: inherit;
-  font-size: 13px;
+  font-size: 14px;
   cursor: pointer;
+}
+.chat:hover {
+  background: var(--surface);
 }
 .chatOn {
   background: var(--accent-soft);

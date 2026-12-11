@@ -6,7 +6,8 @@ import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { newUid } from "@/progress/db";
 import { useAiScreenReader, type ScreenNow } from "./AiScreenContext";
-import { AI_CHATS_CHANGED, deleteChat, getChats, saveChat, type AiChat } from "./chats";
+import { getPref, setPref } from "@/vocab/prefs";
+import { AI_CHATS_CHANGED, deleteChat, getChats, groupChats, matchesChat, saveChat, type AiChat } from "./chats";
 import { handleToolCall, type PendingAction } from "./clientTools";
 import { ConfirmCard } from "./ConfirmCard";
 import { Markdown } from "./Markdown";
@@ -19,6 +20,8 @@ import styles from "./assistant.module.css";
 const MAX_HISTORY = 20;
 const MAX_SCREEN = 3000;
 const MAX_TEXT = 2000;
+/** Synced preference: whether the assistant opens wide. */
+export const ASSISTANT_WIDE_KEY = "assistantWide";
 const FAILED = "Couldn't get an answer, try again.";
 
 type ToolPart = Extract<UIMessage["parts"][number], { toolCallId: string }>;
@@ -253,6 +256,36 @@ function ChatView({
   );
 }
 
+/** The saved conversations, grouped by date, with a search box. */
+function History({ chats, currentId, onPick }: { chats: AiChat[]; currentId?: string; onPick: (c: AiChat) => void }) {
+  const [query, setQuery] = useState("");
+  const groups = groupChats(chats.filter((c) => matchesChat(c, query)));
+  return (
+    <nav className={styles.history} aria-label="Conversations">
+      <input type="search" className={styles.search} aria-label="Search chats" placeholder="Search chats" value={query} onChange={(e) => setQuery(e.target.value)} />
+      {chats.length === 0 && <p className={styles.muted}>Your conversations will appear here.</p>}
+      {chats.length > 0 && groups.length === 0 && <p className={styles.muted}>No chats match.</p>}
+      {groups.map((g) => (
+        <section key={g.label} className={styles.group}>
+          <h3 className={styles.groupTitle}>{g.label}</h3>
+          {g.chats.map((c) => (
+            <button
+              key={c.id}
+              type="button"
+              className={c.id === currentId ? styles.chatOn : styles.chat}
+              aria-current={c.id === currentId ? "true" : undefined}
+              title={c.title}
+              onClick={() => onPick(c)}
+            >
+              {c.title}
+            </button>
+          ))}
+        </section>
+      ))}
+    </nav>
+  );
+}
+
 function ChatIcon() {
   return (
     <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -274,8 +307,16 @@ export function AssistantPanel() {
   const [chats, setChats] = useState<AiChat[]>([]);
   /** The open chat; a new one has no id until its view creates it. `n` makes each New chat a fresh view. */
   const [current, setCurrent] = useState<{ id?: string; n: number; messages: UIMessage[]; autoSend?: string }>({ n: 0, messages: [] });
+  const [wide, setWideState] = useState(false);
+  const setWide = (v: boolean) => {
+    setWideState(v);
+    void setPref(ASSISTANT_WIDE_KEY, v).catch(() => {});
+  };
+  /** In the normal size the history replaces the chat until a conversation is picked. */
+  const [historyOpen, setHistoryOpen] = useState(false);
   const fresh = (autoSend?: string) => {
     setConfirming(false);
+    setHistoryOpen(false);
     setCurrent((c) => ({ n: c.n + 1, messages: [], autoSend }));
   };
   const [confirming, setConfirming] = useState(false);
@@ -284,6 +325,16 @@ export function AssistantPanel() {
     if (current.id) await deleteChat(current.id).catch(() => {});
     fresh();
   };
+
+  useEffect(() => {
+    let alive = true;
+    void getPref<boolean>(ASSISTANT_WIDE_KEY)
+      .then((v) => alive && v !== undefined && setWideState(v === true))
+      .catch(() => {});
+    return () => {
+      alive = false;
+    };
+  }, []);
 
   useEffect(() => {
     let alive = true;
@@ -312,11 +363,11 @@ export function AssistantPanel() {
 
   return (
     <>
-      <button type="button" className={styles.fab} aria-label={open ? "Close assistant" : "Open assistant"} aria-expanded={open} onClick={() => setOpen(!open)}>
+      <button type="button" className={styles.fab} data-wide={wide ? "true" : undefined} aria-label={open ? "Close assistant" : "Open assistant"} aria-expanded={open} onClick={() => setOpen(!open)}>
         <ChatIcon />
       </button>
       {mounted && (
-        <aside className={styles.panel} aria-label="Assistant" hidden={!open}>
+        <aside className={styles.panel} aria-label="Assistant" data-size={wide ? "wide" : "normal"} hidden={!open}>
           <header className={styles.head}>
             <div>
               <h2 className={styles.title}>Assistant</h2>
@@ -326,6 +377,11 @@ export function AssistantPanel() {
                 </p>
               )}
             </div>
+            {!wide && (
+              <button type="button" className={styles.link} aria-expanded={historyOpen} onClick={() => setHistoryOpen(!historyOpen)}>
+                History
+              </button>
+            )}
             <button type="button" className={styles.link} onClick={() => fresh()}>
               New chat
             </button>
@@ -334,6 +390,9 @@ export function AssistantPanel() {
                 Delete chat
               </button>
             )}
+            <button type="button" className={styles.size} aria-label={wide ? "Shrink assistant" : "Expand assistant"} aria-pressed={wide} title={wide ? "Shrink" : "Expand"} onClick={() => setWide(!wide)}>
+              {wide ? "⇥" : "⇤"}
+            </button>
             <button type="button" className={styles.close} aria-label="Close" onClick={() => setOpen(false)}>
               ×
             </button>
@@ -349,30 +408,29 @@ export function AssistantPanel() {
               </button>
             </div>
           )}
-          <nav className={styles.chats} aria-label="Conversations">
-            {chats.map((c) => (
-              <button
-                key={c.id}
-                type="button"
-                className={c.id === current.id ? styles.chatOn : styles.chat}
-                aria-current={c.id === current.id ? "true" : undefined}
-                onClick={() => {
+          <div className={styles.body}>
+            {(wide || historyOpen) && (
+              <History
+                chats={chats}
+                currentId={current.id}
+                onPick={(c) => {
                   setConfirming(false);
+                  setHistoryOpen(false);
                   setCurrent((x) => ({ id: c.id, n: x.n + 1, messages: c.messages as UIMessage[] }));
                 }}
-              >
-                {c.title}
-              </button>
-            ))}
-          </nav>
-          <ChatView
-            key={current.n}
-            given={current.id}
-            initial={current.messages}
-            autoSend={current.autoSend}
-            state={ai.state}
-            onId={(id) => setCurrent((c) => (c.id === id ? c : { ...c, id }))}
-          />
+              />
+            )}
+            <div className={styles.main} hidden={!wide && historyOpen}>
+              <ChatView
+                key={current.n}
+                given={current.id}
+                initial={current.messages}
+                autoSend={current.autoSend}
+                state={ai.state}
+                onId={(id) => setCurrent((c) => (c.id === id ? c : { ...c, id }))}
+              />
+            </div>
+          </div>
         </aside>
       )}
     </>
