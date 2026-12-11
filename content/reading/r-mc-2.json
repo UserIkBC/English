@@ -667,5 +667,37 @@
         "explanation": "'The benefit of the doubt it rarely receives from your pages' implies the paper is usually critical."
       }
     ]
+  },
+  {
+    "id": "r-mc-2-0023",
+    "type": "r-mc-2",
+    "level": "C2",
+    "title": "Second thoughts on expertise",
+    "text": "We are frequently told that we live in an age that has lost faith in experts. The evidence for this is rather thinner than the claim's popularity would suggest. Surveys show that trust in doctors, scientists and engineers remains high in most countries; what has declined is trust in economists, pollsters and, above all, politicians who invoke expertise to justify their decisions. In other words, the public seems perfectly capable of distinguishing between expertise that has a track record of reliable prediction and expertise that does not. That is not a crisis of trust so much as a sensible adjustment to it. The real danger lies elsewhere: in the temptation of experts, stung by criticism, to retreat into jargon and to treat any challenge as evidence of ignorance. Expertise that cannot explain itself to a lay audience will, in the long run, deserve the scepticism it receives.",
+    "questions": [
+      {
+        "prompt": "What does the writer suggest about the public's attitude to experts?",
+        "options": [
+          "It shows a general and worrying decline in trust.",
+          "It reflects a reasonable judgement about different kinds of expertise.",
+          "It has been shaped mainly by politicians' criticism of experts.",
+          "It varies greatly from one country to another."
+        ],
+        "answer": 1,
+        "explanation": "People distinguish between expertise with 'a track record of reliable prediction' and expertise without one: 'a sensible adjustment'."
+      },
+      {
+        "prompt": "What does the writer see as the greater risk?",
+        "options": [
+          "experts becoming defensive and hard to understand",
+          "politicians ignoring expert advice",
+          "the public relying too heavily on experts",
+          "a lack of reliable data in some fields"
+        ],
+        "answer": 0,
+        "explanation": "'The real danger' is experts retreating into jargon and treating challenges as ignorance."
+      }
+    ],
+    "source": "bank"
   }
 ]

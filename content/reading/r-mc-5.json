@@ -1350,5 +1350,70 @@
         "explanation": "'Whether the old model ever served visitors as well as its defenders claim is doubtful': most visitors read only a fraction of the labels."
       }
     ]
+  },
+  {
+    "id": "r-mc-5-0022",
+    "type": "r-mc-5",
+    "level": "C2",
+    "title": "The return of repair",
+    "text": "For most of the twentieth century, repairing things was simply what people did. Shoes were resoled, radios were sent back to the shop, and most households had someone who could darn a sock or fix a dripping tap. The collapse of this culture is usually blamed on cheap manufacturing: once a new kettle cost less than an hour of a technician's time, repair stopped making economic sense. That explanation is accurate as far as it goes, but it leaves out a more deliberate factor. Many products are now designed in ways that make repair difficult or impossible – components glued rather than screwed together, batteries sealed in, spare parts available only to authorised dealers, if at all.\n\nIn recent years, however, a counter-movement has gathered pace. Volunteer-run 'repair cafés', where people bring broken items to be fixed by enthusiasts, have spread across Europe and beyond. Their organisers are candid that the cafés make little difference to the overall volume of waste. Their value, they argue, is cultural: they restore a sense that objects can be understood and maintained, rather than merely consumed and discarded.\n\nLegislators have begun to take notice. Several jurisdictions have introduced 'right to repair' laws requiring manufacturers to make spare parts and repair manuals available for a number of years after a product is sold. Manufacturers initially resisted, citing safety and the protection of trade secrets, though critics noted that the same companies had few qualms about selling their own, considerably more expensive, repair services.\n\nWhether such laws will change consumer behaviour is another matter. Repair still requires time and some confidence, and a generation raised on replacement may not easily acquire either. Yet there are signs that attitudes are shifting, particularly among younger buyers, for whom the durability of a product is increasingly part of its appeal.",
+    "questions": [
+      {
+        "prompt": "According to the writer, the usual explanation for the decline of repair",
+        "options": [
+          "is mistaken about the role of cheap manufacturing.",
+          "is correct but incomplete.",
+          "exaggerates the cost of technicians' time.",
+          "applies only to electrical goods."
+        ],
+        "answer": 1,
+        "explanation": "'Accurate as far as it goes, but it leaves out a more deliberate factor' – design that makes repair difficult."
+      },
+      {
+        "prompt": "What do the organisers of repair cafés say about them?",
+        "options": [
+          "They have significantly reduced household waste.",
+          "They are mainly a way of saving money.",
+          "Their main contribution is to change attitudes.",
+          "They are struggling to find enough volunteers."
+        ],
+        "answer": 2,
+        "explanation": "They admit the effect on waste is small; 'their value… is cultural'."
+      },
+      {
+        "prompt": "What point do critics make about manufacturers' objections?",
+        "options": [
+          "They were inconsistent with the companies' own practices.",
+          "They were based on genuine safety concerns.",
+          "They were eventually accepted by legislators.",
+          "They were supported by consumer groups."
+        ],
+        "answer": 0,
+        "explanation": "The same companies happily sold their own, more expensive repair services – so the safety and secrecy arguments look self-serving."
+      },
+      {
+        "prompt": "What does the writer suggest might limit the effect of right-to-repair laws?",
+        "options": [
+          "the high cost of spare parts",
+          "a lack of skills and willingness among consumers",
+          "manufacturers finding ways round the rules",
+          "the short period for which the laws apply"
+        ],
+        "answer": 1,
+        "explanation": "Repair 'requires time and some confidence', which a generation raised on replacement may lack."
+      },
+      {
+        "prompt": "What is the writer's overall attitude to the future of repair?",
+        "options": [
+          "dismissive",
+          "cautiously hopeful",
+          "openly enthusiastic",
+          "deeply pessimistic"
+        ],
+        "answer": 1,
+        "explanation": "The writer doubts laws alone will change behaviour, but sees 'signs that attitudes are shifting'."
+      }
+    ],
+    "source": "bank"
   }
 ]

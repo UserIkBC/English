@@ -1322,5 +1322,75 @@
         "explanation": "Text C: 'Younger engineers sometimes find this frustrating.'"
       }
     ]
+  },
+  {
+    "id": "r-multi-match-0023",
+    "type": "r-multi-match",
+    "level": "C2",
+    "texts": [
+      {
+        "label": "A",
+        "title": "The four-day week",
+        "body": "Trials of a four-day working week have produced striking headlines: productivity maintained, staff happier, sickness down. Yet the firms that volunteer for such trials are hardly typical. They tend to be small, office-based and already well run – precisely the organisations most likely to succeed. Before we draw conclusions for the economy as a whole, we need evidence from hospitals, factories and call centres, where an hour not worked is an hour of service lost."
+      },
+      {
+        "label": "B",
+        "title": "Working from anywhere",
+        "body": "The shift to remote work has been described as a revolution, and for some professions it is. But it has also created a new divide. Those whose jobs can be done from a laptop have gained flexibility, often along with a cheaper life away from city centres; those who must be physically present – nurses, cleaners, delivery drivers – have gained nothing at all, and sometimes face higher costs as services adjust to the needs of the better-off."
+      },
+      {
+        "label": "C",
+        "title": "The always-on employee",
+        "body": "Several countries have introduced a 'right to disconnect', allowing employees to ignore work messages outside working hours. Critics call such laws unenforceable, and in a narrow sense they are right: no inspector can monitor every inbox. But the laws were never meant to be policed message by message. Their purpose is to shift expectations, so that a manager who sends an email at midnight is seen as the problem, not the employee who leaves it unanswered."
+      },
+      {
+        "label": "D",
+        "title": "Meetings",
+        "body": "Every few years, a company announces that it has abolished internal meetings and that productivity has soared. Such stories should be read with caution. Meetings exist because coordination is necessary; abolish them, and coordination tends to reappear in less visible forms – long email chains, instant messages, informal huddles that exclude those not in the room. The more honest goal is not fewer meetings but better ones, with a clear purpose and the smallest possible attendance."
+      }
+    ],
+    "prompts": [
+      {
+        "text": "The writer warns that successful results may come from an unrepresentative sample.",
+        "answer": 0,
+        "explanation": "A: firms that volunteer are 'hardly typical' – already well run and most likely to succeed."
+      },
+      {
+        "text": "The writer argues that a change has benefited one group while leaving another behind.",
+        "answer": 1,
+        "explanation": "B: remote work created 'a new divide' between laptop workers and those who must be present."
+      },
+      {
+        "text": "The writer accepts part of a criticism but says it misunderstands the aim.",
+        "answer": 2,
+        "explanation": "C: critics are 'right' in a narrow sense, but the laws were meant 'to shift expectations'."
+      },
+      {
+        "text": "The writer suggests that removing something may simply move the problem elsewhere.",
+        "answer": 3,
+        "explanation": "D: coordination 'tends to reappear in less visible forms'."
+      },
+      {
+        "text": "The writer mentions jobs in which time off has a direct cost to the public.",
+        "answer": 0,
+        "explanation": "A: in hospitals and call centres, 'an hour not worked is an hour of service lost'."
+      },
+      {
+        "text": "The writer proposes a more realistic objective.",
+        "answer": 3,
+        "explanation": "D: 'The more honest goal is not fewer meetings but better ones.'"
+      },
+      {
+        "text": "The writer mentions an unexpected financial disadvantage for some workers.",
+        "answer": 1,
+        "explanation": "B: those who must be present 'sometimes face higher costs as services adjust'."
+      },
+      {
+        "text": "The writer describes a change in who is regarded as being at fault.",
+        "answer": 2,
+        "explanation": "C: the manager who emails at midnight 'is seen as the problem, not the employee'."
+      }
+    ],
+    "source": "bank"
   }
 ]

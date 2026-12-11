@@ -803,5 +803,171 @@
         "explanation": "Teenagers asked for 'quiet', so there is now a silent study floor."
       }
     ]
+  },
+  {
+    "id": "l-sentence-0015",
+    "type": "l-sentence",
+    "level": "C1",
+    "context": "You will hear a guide talking to visitors at a nature reserve.",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Guide",
+            "voice": "bf_emma",
+            "text": "Welcome to Marsh End. Before we set off, a few practical points. The main trail is about four kilometres and takes most people an hour and a half, though you'll want longer if you stop at the hides. The wooden boardwalk can be slippery after rain, so please keep to the left, where there's a handrail. We're particularly lucky this month because the otters have been seen most mornings near the old mill, usually before nine. Please don't feed any of the animals; even bread can make the ducks ill. And if you'd like a souvenir, everything in the shop is made by local volunteers, and the money goes straight back into protecting the reserve."
+          }
+        ]
+      }
+    ],
+    "text": "The main trail takes most visitors about an hour and {{1}}.\nOn the boardwalk, visitors should stay on the left because of the {{2}}.\nOtters have recently been seen near the {{3}}.\nVisitors should not give the ducks {{4}}.\nItems in the shop are made by local {{5}}.",
+    "gaps": [
+      {
+        "accepted": [
+          "a half",
+          "half"
+        ],
+        "explanation": "'An hour and a half'."
+      },
+      {
+        "accepted": [
+          "handrail",
+          "hand rail",
+          "a handrail"
+        ],
+        "explanation": "'Keep to the left, where there's a handrail.'"
+      },
+      {
+        "accepted": [
+          "old mill",
+          "mill",
+          "the old mill"
+        ],
+        "explanation": "'Near the old mill, usually before nine.'"
+      },
+      {
+        "accepted": [
+          "bread"
+        ],
+        "explanation": "'Even bread can make the ducks ill.'"
+      },
+      {
+        "accepted": [
+          "volunteers"
+        ],
+        "explanation": "'Made by local volunteers'."
+      }
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "l-sentence-0016",
+    "type": "l-sentence",
+    "level": "C2",
+    "context": "You will hear an urban planner talking about how cities can cope with heatwaves.",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Planner",
+            "voice": "am_michael",
+            "text": "When people think about heat in cities, they think about air conditioning. But air conditioning, for all its benefits indoors, actually makes the street hotter, because it pumps heat outside. The more effective measures are less glamorous. Trees are the obvious one: a mature tree can lower the temperature beneath it by several degrees, but it takes twenty years to mature, so decisions made now pay off for the next generation. Then there are surfaces. Dark asphalt absorbs heat all day and releases it at night, which is why cities stay warm long after sunset. Some cities are experimenting with reflective coatings on roads and roofs. And finally, there's the social side. In the deadliest heatwaves, most victims are elderly people living alone, so the single most effective measure may simply be a list of vulnerable residents and someone to phone them."
+          }
+        ]
+      }
+    ],
+    "text": "Air conditioning makes streets hotter because it releases {{1}} outside.\nThe benefits of planting trees mainly reach the next {{2}}.\nCities stay warm after sunset because dark surfaces release heat at {{3}}.\nSome cities are testing {{4}} coatings on roads and roofs.\nMost heatwave victims are elderly people who live {{5}}.",
+    "gaps": [
+      {
+        "accepted": [
+          "heat"
+        ],
+        "explanation": "'It pumps heat outside.'"
+      },
+      {
+        "accepted": [
+          "generation"
+        ],
+        "explanation": "Trees take twenty years to mature, so decisions 'pay off for the next generation'."
+      },
+      {
+        "accepted": [
+          "night"
+        ],
+        "explanation": "Asphalt 'releases it at night'."
+      },
+      {
+        "accepted": [
+          "reflective"
+        ],
+        "explanation": "'Reflective coatings on roads and roofs'."
+      },
+      {
+        "accepted": [
+          "alone",
+          "on their own",
+          "by themselves"
+        ],
+        "explanation": "'Elderly people living alone'."
+      }
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "l-sentence-0017",
+    "type": "l-sentence",
+    "level": "C2",
+    "context": "You will hear a historian giving a talk about the history of the postal service.",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Historian",
+            "voice": "bm_fable",
+            "text": "It's easy to forget how radical the penny post was when it was introduced in Britain in 1840. Before then, postage was charged by distance and by the number of sheets, and, crucially, it was usually paid by the person receiving the letter, not the sender. People developed ingenious ways to avoid paying: a sender might mark the outside of a letter with a code, and the recipient would read the code, learn the message, and simply refuse delivery. The reformer Rowland Hill argued that a single cheap rate, paid in advance, would increase the volume of letters so much that the service would pay for itself. Critics thought he was naive. In the short term, revenue did fall. But within a few decades, letter writing had been transformed from a privilege of the wealthy into an everyday habit of ordinary families."
+          }
+        ]
+      }
+    ],
+    "text": "Before 1840, postage depended on distance and the number of {{1}}.\nUsually the cost was paid by the {{2}}.\nSome people used a {{3}} on the outside of letters to avoid paying.\nHill believed a single cheap rate would increase the {{4}} of letters.\nAt first, the reform led to a fall in {{5}}.",
+    "gaps": [
+      {
+        "accepted": [
+          "sheets",
+          "pages"
+        ],
+        "explanation": "'Charged by distance and by the number of sheets'."
+      },
+      {
+        "accepted": [
+          "recipient",
+          "receiver",
+          "person receiving"
+        ],
+        "explanation": "'Paid by the person receiving the letter, not the sender.'"
+      },
+      {
+        "accepted": [
+          "code",
+          "secret code"
+        ],
+        "explanation": "'Mark the outside of a letter with a code'."
+      },
+      {
+        "accepted": [
+          "volume",
+          "number"
+        ],
+        "explanation": "'Increase the volume of letters'."
+      },
+      {
+        "accepted": [
+          "revenue",
+          "income"
+        ],
+        "explanation": "'In the short term, revenue did fall.'"
+      }
+    ],
+    "source": "bank"
   }
 ]

@@ -1428,5 +1428,215 @@
         "explanation": "'Your eyes will forgive a clumsy sentence; your ears won't.'"
       }
     ]
+  },
+  {
+    "id": "l-mc-5-0015",
+    "type": "l-mc-5",
+    "level": "C1",
+    "context": "You will hear an interview with a chef who runs a restaurant with almost no waste.",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Host",
+            "voice": "bm_george",
+            "text": "My guest today runs a restaurant that claims to throw almost nothing away. Lucy, how did that start?"
+          },
+          {
+            "speaker": "Lucy",
+            "voice": "af_heart",
+            "text": "Out of embarrassment, really. In my previous job I used to take the bins out at night, and the amount of perfectly good food going into them was shocking. When I opened my own place, I promised myself it would be different."
+          },
+          {
+            "speaker": "Host",
+            "voice": "bm_george",
+            "text": "How does it work in practice?"
+          },
+          {
+            "speaker": "Lucy",
+            "voice": "af_heart",
+            "text": "The menu is very short and it changes daily, depending on what's left. If we have too many carrots, carrots appear in three dishes. Peelings go into stock, stale bread becomes breadcrumbs or dessert. Customers sometimes complain that their favourite dish has disappeared, which I understand, but flexibility is the whole model."
+          },
+          {
+            "speaker": "Host",
+            "voice": "bm_george",
+            "text": "Is it more expensive to run?"
+          },
+          {
+            "speaker": "Lucy",
+            "voice": "af_heart",
+            "text": "In staff time, yes, everything takes longer to prepare. But we spend far less on ingredients, so overall it roughly balances out. Where we really save is on waste collection; our bill is a fraction of what it used to be."
+          },
+          {
+            "speaker": "Host",
+            "voice": "bm_george",
+            "text": "Could the big chains do this?"
+          },
+          {
+            "speaker": "Lucy",
+            "voice": "af_heart",
+            "text": "Not in the same way. Their customers expect the same burger in every branch. But they could donate surplus food far more than they do. The obstacles there are mostly about legal worries, not logistics."
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What made Lucy want to run a zero-waste restaurant?",
+        "options": [
+          "what she saw in a previous job",
+          "a campaign she read about",
+          "complaints from her customers"
+        ],
+        "answer": 0,
+        "explanation": "She took out the bins at her previous job and was shocked by the waste."
+      },
+      {
+        "prompt": "How does the restaurant avoid waste?",
+        "options": [
+          "It buys only from local farms.",
+          "It changes the menu according to what is left.",
+          "It serves smaller portions than other places."
+        ],
+        "answer": 1,
+        "explanation": "The menu changes daily 'depending on what's left'."
+      },
+      {
+        "prompt": "How do some customers react?",
+        "options": [
+          "They dislike the prices.",
+          "They miss dishes they liked.",
+          "They find the portions too small."
+        ],
+        "answer": 1,
+        "explanation": "'Customers sometimes complain that their favourite dish has disappeared.'"
+      },
+      {
+        "prompt": "What does Lucy say about costs?",
+        "options": [
+          "Savings and extra costs roughly cancel out.",
+          "The restaurant is much cheaper to run.",
+          "Staff costs make it unprofitable."
+        ],
+        "answer": 0,
+        "explanation": "Staff time costs more, ingredients cost less, 'so overall it roughly balances out'."
+      },
+      {
+        "prompt": "What prevents large chains from donating more food?",
+        "options": [
+          "the cost of transport",
+          "a lack of suitable charities",
+          "concerns about legal responsibility"
+        ],
+        "answer": 2,
+        "explanation": "'The obstacles there are mostly about legal worries, not logistics.'"
+      }
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "l-mc-5-0016",
+    "type": "l-mc-5",
+    "level": "C2",
+    "context": "You will hear a discussion between a sleep scientist and a journalist about sleep and productivity.",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Host",
+            "voice": "bm_fable",
+            "text": "With me are sleep scientist Dr Omar Reid and journalist Kate Moss, who has written about so-called sleep-optimisation culture. Omar, are we sleeping less than we used to?"
+          },
+          {
+            "speaker": "Omar",
+            "voice": "am_michael",
+            "text": "Less than the headlines suggest, actually. Historical data are patchy, and some of the dramatic claims about a collapse in sleep over the last century don't survive scrutiny. What has clearly changed is how irregular our sleep is: later weekends, screens in bed, shift work."
+          },
+          {
+            "speaker": "Host",
+            "voice": "bm_fable",
+            "text": "Kate, you've been critical of the sleep-tracking industry."
+          },
+          {
+            "speaker": "Kate",
+            "voice": "bf_emma",
+            "text": "I have, because I think it's turned a basic need into a performance. I interviewed people who lie awake worrying about their sleep score, which is about as counterproductive as it gets."
+          },
+          {
+            "speaker": "Omar",
+            "voice": "am_michael",
+            "text": "To be fair, trackers aren't useless. For spotting patterns over months, they can be quite revealing. The problem is reading too much into a single night, which the devices actively encourage with their daily scores."
+          },
+          {
+            "speaker": "Host",
+            "voice": "bm_fable",
+            "text": "What about employers? Some now offer nap rooms."
+          },
+          {
+            "speaker": "Kate",
+            "voice": "bf_emma",
+            "text": "Which sounds generous, but I'd be wary. A nap room in an office where people routinely work until ten at night is treating the symptom. I'd rather see firms stop sending emails at midnight."
+          },
+          {
+            "speaker": "Omar",
+            "voice": "am_michael",
+            "text": "I'd add that a short nap does genuinely help alertness. But Kate's right that it can't compensate for a culture of chronic overwork."
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What does Omar say about claims that people sleep much less than in the past?",
+        "options": [
+          "They are not well supported by evidence.",
+          "They underestimate the real decline.",
+          "They ignore the effect of shift work."
+        ],
+        "answer": 0,
+        "explanation": "Historical data are patchy and 'some of the dramatic claims… don't survive scrutiny'."
+      },
+      {
+        "prompt": "What is Kate's main criticism of sleep trackers?",
+        "options": [
+          "They are often inaccurate.",
+          "They can make people anxious about sleep.",
+          "They collect too much personal data."
+        ],
+        "answer": 1,
+        "explanation": "People 'lie awake worrying about their sleep score'."
+      },
+      {
+        "prompt": "How does Omar respond to Kate's criticism?",
+        "options": [
+          "He rejects it completely.",
+          "He agrees that trackers should be banned.",
+          "He accepts part of it but defends long-term use."
+        ],
+        "answer": 2,
+        "explanation": "Trackers are useful 'for spotting patterns over months'; the problem is single-night scores."
+      },
+      {
+        "prompt": "What is Kate's view of nap rooms at work?",
+        "options": [
+          "They hide a deeper problem.",
+          "They should be compulsory.",
+          "They are too expensive for most firms."
+        ],
+        "answer": 0,
+        "explanation": "A nap room where people work until ten at night 'is treating the symptom'."
+      },
+      {
+        "prompt": "On what do Omar and Kate finally agree?",
+        "options": [
+          "Naps have no real benefit.",
+          "Naps cannot make up for overwork.",
+          "Employers should pay for trackers."
+        ],
+        "answer": 1,
+        "explanation": "Omar says a nap helps, 'but Kate's right that it can't compensate for a culture of chronic overwork'."
+      }
+    ],
+    "source": "bank"
   }
 ]

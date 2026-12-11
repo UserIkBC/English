@@ -1030,5 +1030,163 @@
       "Eleven years in a job she disliked: 'wish I'd done it at forty'.",
       "'I sold my flat... because I panicked': 'never to make big decisions in a hurry'."
     ]
+  },
+  {
+    "id": "l-match-1-0014",
+    "type": "l-match-1",
+    "level": "C2",
+    "context": "You will hear five people talking about a time they changed career.",
+    "question": "What was the main reason each speaker changed career?",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 1",
+            "voice": "bf_isabella",
+            "text": "On paper, everything was fine: good salary, nice colleagues. But I'd been passed over for promotion twice in favour of people I'd trained, and I eventually had to admit that the firm simply didn't see me as management material. I wasn't going to wait another five years to prove them right."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 2",
+            "voice": "am_puck",
+            "text": "My father had a heart attack at fifty-four, and I spent a lot of time in hospital corridors that year. Watching the nurses, I realised that for all my success in marketing I'd never done anything that mattered to anyone in that way. I retrained at forty-one."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 3",
+            "voice": "bm_george",
+            "text": "Honestly? The commute. Two and a half hours a day, every day, for eleven years. I worked out that I'd spent nearly a year of my life on trains. When a local company offered me a job at a lower salary but ten minutes from home, I didn't hesitate."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 4",
+            "voice": "af_nicole",
+            "text": "Journalism was my dream, but the industry was shrinking around me. Every year there were redundancies, and every year the survivors did more work for the same pay. I moved into communications before I was pushed. Plenty of friends who stayed weren't so lucky."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 5",
+            "voice": "am_fenrir",
+            "text": "I'd always painted as a hobby. Then a friend who runs a gallery put three of my pieces in a group show, and they sold on the first night. I didn't quit my job immediately, I'm not reckless, but that was the moment I started to take it seriously."
+          }
+        ]
+      }
+    ],
+    "options": [
+      "a family health crisis",
+      "an unexpected sign of success",
+      "a lack of recognition at work",
+      "the time spent travelling",
+      "a desire to earn more money",
+      "the decline of an industry",
+      "pressure from a partner",
+      "a course they took for fun"
+    ],
+    "answers": [
+      2,
+      0,
+      3,
+      5,
+      1
+    ],
+    "explanations": [
+      "Speaker 1: passed over for promotion twice; the firm 'didn't see me as management material'.",
+      "Speaker 2: her father's heart attack made her see her work didn't matter to anyone in that way.",
+      "Speaker 3: two and a half hours of commuting a day.",
+      "Speaker 4: journalism was shrinking, with redundancies every year.",
+      "Speaker 5: three paintings sold on the first night of a show."
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "l-match-1-0015",
+    "type": "l-match-1",
+    "level": "C1",
+    "context": "You will hear five people talking about learning to cook.",
+    "question": "What does each speaker say helped them most?",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 1",
+            "voice": "af_sarah",
+            "text": "I'd tried following recipes from books, and they always went wrong. What finally worked was standing next to my grandmother on Sundays and copying what she did. She never measured anything, which drove me mad at first, but I learnt to judge by look and smell."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 2",
+            "voice": "bm_george",
+            "text": "For me it was a very cheap evening class at the local college. Nothing fancy, but the teacher made us cook the same five basic dishes again and again until we could do them without thinking."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 3",
+            "voice": "af_bella",
+            "text": "I moved into a shared flat at university where nobody else could cook either. We set up a rota, so each of us had to make dinner for six people once a week. When you've got five hungry flatmates waiting, you learn fast."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 4",
+            "voice": "am_michael",
+            "text": "Online videos, honestly. Being able to pause and rewind while someone shows you exactly how thick the sauce should be is far more useful than any written instruction."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 5",
+            "voice": "bf_emma",
+            "text": "I became a vegetarian and suddenly couldn't rely on ready meals any more. Necessity, really. I had to learn to make interesting meals from vegetables, or I'd have been eating pasta every night."
+          }
+        ]
+      }
+    ],
+    "options": [
+      "watching a relative",
+      "repeating a few dishes",
+      "cooking for other people regularly",
+      "having to change the way they ate",
+      "working in a restaurant",
+      "visual instructions they could control",
+      "reading about the science of food",
+      "entering a competition"
+    ],
+    "answers": [
+      0,
+      1,
+      2,
+      5,
+      3
+    ],
+    "explanations": [
+      "Speaker 1: copying her grandmother on Sundays.",
+      "Speaker 2: cooking the same five dishes again and again.",
+      "Speaker 3: a rota to cook for six flatmates once a week.",
+      "Speaker 4: videos he could pause and rewind.",
+      "Speaker 5: becoming vegetarian meant she had to learn."
+    ],
+    "source": "bank"
   }
 ]

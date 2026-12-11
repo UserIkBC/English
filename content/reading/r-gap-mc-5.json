@@ -1288,5 +1288,65 @@
         "explanation": "'Afforded respect' (given respect) is a formal collocation. 'Awarded' is used for prizes."
       }
     ]
+  },
+  {
+    "id": "r-gap-mc-5-0023",
+    "type": "r-gap-mc-5",
+    "level": "C2",
+    "title": "The value of boredom",
+    "text": "Boredom has had a poor press. It is generally regarded as something to be {{1}} at all costs, and the modern world offers endless means of doing so. Yet a growing body of research suggests that boredom may serve a purpose. When the mind is deprived of stimulation, it begins to {{2}}, and in doing so it frequently makes connections that focused attention would {{3}}. In one study, participants who had first completed a deliberately tedious task went on to produce more creative ideas than those who had not. None of this is to {{4}} the misery of chronic boredom, which is linked to poor health. But the occasional empty hour, far from being wasted, may be precisely what a {{5}} mind needs.",
+    "gaps": [
+      {
+        "options": [
+          "avoided",
+          "prevented",
+          "escaped",
+          "averted"
+        ],
+        "answer": 0,
+        "explanation": "'Avoid something at all costs' is the fixed phrase. 'Escape' would need 'from' in this sense; 'prevent' and 'avert' refer to stopping something from happening."
+      },
+      {
+        "options": [
+          "wander",
+          "stray",
+          "drift off",
+          "roam"
+        ],
+        "answer": 0,
+        "explanation": "'The mind wanders' is the usual collocation. 'Drift off' suggests falling asleep; 'stray' and 'roam' aren't used with 'mind' in this way."
+      },
+      {
+        "options": [
+          "overlook",
+          "neglect",
+          "ignore",
+          "omit"
+        ],
+        "answer": 0,
+        "explanation": "'Overlook' means to fail to notice – exactly what focused attention does with unexpected connections. 'Neglect' and 'omit' imply duty; 'ignore' implies deliberately not paying attention."
+      },
+      {
+        "options": [
+          "downplay",
+          "underrate",
+          "belittle",
+          "undermine"
+        ],
+        "answer": 0,
+        "explanation": "'Downplay' = to make something seem less serious than it is, which fits 'the misery of chronic boredom'. 'Underrate' concerns ability or value; 'belittle' targets people or achievements; 'undermine' means weaken."
+      },
+      {
+        "options": [
+          "restless",
+          "reckless",
+          "relentless",
+          "resilient"
+        ],
+        "answer": 0,
+        "explanation": "A 'restless mind' is one that cannot settle – the kind that benefits from an empty hour. The others don't fit the meaning."
+      }
+    ],
+    "source": "bank"
   }
 ]

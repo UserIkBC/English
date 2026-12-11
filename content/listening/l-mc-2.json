@@ -703,5 +703,170 @@
         "explanation": "His teacher says the same, but 'I'm not quite there yet': he accepts the idea without feeling it yet."
       }
     ]
+  },
+  {
+    "id": "l-mc-2-0015",
+    "type": "l-mc-2",
+    "level": "C1",
+    "context": "You hear two friends discussing a decision to move to the countryside.",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Woman",
+            "voice": "af_sarah",
+            "text": "So, six months in. Any regrets about leaving the city?"
+          },
+          {
+            "speaker": "Man",
+            "voice": "bm_fable",
+            "text": "Fewer than I expected. I thought I'd miss the restaurants and the cinemas, but honestly I hardly went to them anyway. What I hadn't anticipated was how much driving there'd be. Everything, the shops, the station, the doctor, is a car journey."
+          },
+          {
+            "speaker": "Woman",
+            "voice": "af_sarah",
+            "text": "And work? You're still going into the office?"
+          },
+          {
+            "speaker": "Man",
+            "voice": "bm_fable",
+            "text": "Twice a week. The train's long, but I've started treating it as reading time, so I actually look forward to it. The real test will be winter, when it's dark by five and the lanes are icy. Ask me again in February."
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What has surprised the man about living in the countryside?",
+        "options": [
+          "how much he misses city entertainment",
+          "how dependent he is on a car",
+          "how often he has to go to the office"
+        ],
+        "answer": 1,
+        "explanation": "He 'hadn't anticipated' how much driving there would be; he hardly used city entertainment anyway."
+      },
+      {
+        "prompt": "How does he feel about his future there?",
+        "options": [
+          "confident that he made the right choice",
+          "worried that he will have to sell the house",
+          "reluctant to judge until he has experienced winter"
+        ],
+        "answer": 2,
+        "explanation": "'The real test will be winter… Ask me again in February.'"
+      }
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "l-mc-2-0016",
+    "type": "l-mc-2",
+    "level": "C2",
+    "context": "You hear part of a radio discussion about artificial intelligence in hiring.",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Presenter",
+            "voice": "bm_george",
+            "text": "Supporters say algorithms remove human bias from recruitment. Is that fair?"
+          },
+          {
+            "speaker": "Researcher",
+            "voice": "bf_emma",
+            "text": "It's half true, which is what makes it persuasive. A system won't be swayed by someone's accent or by whether they went to the same university as the interviewer. But it learns from historical hiring decisions, and if those decisions were skewed, the system faithfully reproduces the skew, only now it's harder to see and much harder to challenge."
+          },
+          {
+            "speaker": "Presenter",
+            "voice": "bm_george",
+            "text": "So should companies avoid these tools?"
+          },
+          {
+            "speaker": "Researcher",
+            "voice": "bf_emma",
+            "text": "I wouldn't go that far. What I'd insist on is that they're audited independently and regularly, and that candidates are told when an algorithm has screened them out. At the moment, most people rejected by software have no idea it ever happened."
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What does the researcher say about the claim that algorithms remove bias?",
+        "options": [
+          "It hides a problem while appearing convincing.",
+          "It is supported by most recent research.",
+          "It ignores the cost of the technology."
+        ],
+        "answer": 0,
+        "explanation": "It is 'half true, which is what makes it persuasive', and the bias becomes 'harder to see'."
+      },
+      {
+        "prompt": "What does she recommend?",
+        "options": [
+          "banning automated screening",
+          "greater transparency and outside checks",
+          "training interviewers more carefully"
+        ],
+        "answer": 1,
+        "explanation": "Independent, regular audits and telling candidates when an algorithm screened them out. She 'wouldn't go that far' as avoiding the tools."
+      }
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "l-mc-2-0017",
+    "type": "l-mc-2",
+    "level": "C2",
+    "context": "You hear two colleagues talking about a failed project.",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Anna",
+            "voice": "bf_isabella",
+            "text": "I keep going over it. The technology worked. The client liked the prototype. So where did it go wrong?"
+          },
+          {
+            "speaker": "Tom",
+            "voice": "am_fenrir",
+            "text": "If you want my honest view, we never agreed internally on what success looked like. Sales thought it was a product to sell, engineering thought it was a research exercise, and nobody forced the issue. So every decision got relitigated."
+          },
+          {
+            "speaker": "Anna",
+            "voice": "bf_isabella",
+            "text": "That's a bit harsh on the team, surely."
+          },
+          {
+            "speaker": "Tom",
+            "voice": "am_fenrir",
+            "text": "It's not a criticism of anyone's work. Everyone was doing a good job of the project they thought they were on. It's a leadership problem, and I include myself in that. Next time I'd rather have an uncomfortable argument in week one than a polite drift for six months."
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "According to Tom, why did the project fail?",
+        "options": [
+          "The technology was not ready.",
+          "The client changed their requirements.",
+          "The team had different ideas about its purpose."
+        ],
+        "answer": 2,
+        "explanation": "Sales and engineering saw the project differently and 'we never agreed internally on what success looked like'."
+      },
+      {
+        "prompt": "What does Tom say he would do differently?",
+        "options": [
+          "deal with disagreements early on",
+          "replace some members of the team",
+          "involve the client more closely"
+        ],
+        "answer": 0,
+        "explanation": "He would prefer 'an uncomfortable argument in week one' to 'a polite drift for six months'."
+      }
+    ],
+    "source": "bank"
   }
 ]

@@ -331,5 +331,50 @@
     ],
     "answer": 0,
     "explanation": "'Come in for criticism' is a fixed expression meaning to be criticised. 'Blame' collocates with 'take' or 'get the blame for', not 'come in for heavy'; 'fault' and 'complaint' don't fit the pattern."
+  },
+  {
+    "id": "r-gap-mc-1-0023",
+    "type": "r-gap-mc-1",
+    "level": "C2",
+    "sentence": "The minister's remarks, though ostensibly conciliatory, did little to {{1}} the concerns of those who had opposed the scheme from the outset.",
+    "options": [
+      "allay",
+      "relieve",
+      "soothe",
+      "ease up"
+    ],
+    "answer": 0,
+    "explanation": "The fixed collocation is 'allay concerns / fears'. 'Relieve' goes with pain or pressure; 'soothe' with feelings or pain; 'ease up' is intransitive.",
+    "source": "bank"
+  },
+  {
+    "id": "r-gap-mc-1-0024",
+    "type": "r-gap-mc-1",
+    "level": "C2",
+    "sentence": "Critics have been quick to {{1}} on the inconsistencies in the report, some of which are admittedly difficult to explain.",
+    "options": [
+      "seize",
+      "grab",
+      "catch",
+      "jump"
+    ],
+    "answer": 0,
+    "explanation": "'Seize on' means to take eager advantage of something such as a mistake. 'Jump on' is possible informally but means criticising someone; 'seize on' is the natural choice with inconsistencies.",
+    "source": "bank"
+  },
+  {
+    "id": "r-gap-mc-1-0025",
+    "type": "r-gap-mc-1",
+    "level": "C1",
+    "sentence": "Despite repeated warnings, the company failed to {{1}} the necessary safety measures in time.",
+    "options": [
+      "implement",
+      "realise",
+      "perform",
+      "effect"
+    ],
+    "answer": 0,
+    "explanation": "'Implement measures' is the standard collocation. 'Realise' means to achieve an aim; 'perform' goes with tasks; 'effect' goes with 'change'.",
+    "source": "bank"
   }
 ]

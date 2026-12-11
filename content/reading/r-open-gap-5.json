@@ -972,5 +972,50 @@
         "explanation": "'Doing it well' completes the idea of doing one thing at a time properly."
       }
     ]
+  },
+  {
+    "id": "r-open-gap-5-0023",
+    "type": "r-open-gap-5",
+    "level": "C2",
+    "title": "The myth of multitasking",
+    "text": "Many of us take pride in our ability to do several things at once. The research, however, tells a rather different story. What we call multitasking is, {{1}} most cases, rapid switching between tasks, and each switch carries a cost. {{2}} the cost of a single switch is tiny, it adds up over a working day. Nor are self-described multitaskers any better at it; if {{3}}, they tend to perform worse on tests of attention. Not {{4}} does switching slow us down, but it also increases the number of errors we make. The lesson, unwelcome {{5}} it may be, is that doing one thing at a time is usually faster in the end.",
+    "gaps": [
+      {
+        "accepted": [
+          "in"
+        ],
+        "explanation": "'In most cases' is a fixed phrase."
+      },
+      {
+        "accepted": [
+          "although",
+          "though",
+          "while",
+          "whilst",
+          "even though"
+        ],
+        "explanation": "A concessive linker: the cost is tiny, but it adds up."
+      },
+      {
+        "accepted": [
+          "anything"
+        ],
+        "explanation": "'If anything' = in fact, if there is any difference, it is the opposite."
+      },
+      {
+        "accepted": [
+          "only"
+        ],
+        "explanation": "Inversion with 'Not only does… but it also…'."
+      },
+      {
+        "accepted": [
+          "as",
+          "though"
+        ],
+        "explanation": "'Adjective + as/though + subject + verb' is a concessive structure: 'unwelcome as it may be' = although it may be unwelcome."
+      }
+    ],
+    "source": "bank"
   }
 ]

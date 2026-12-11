@@ -675,5 +675,37 @@
       "The 'arithmetic' for business travellers: arriving rested loses no working time.",
       "'Challenges remain' is followed by the problems (price and booking), referred to as 'those problems'."
     ]
+  },
+  {
+    "id": "r-missing-sentence-0022",
+    "type": "r-missing-sentence",
+    "level": "C2",
+    "title": "Why we procrastinate",
+    "text": "Procrastination is often treated as a problem of time management. {{1}} Researchers who study it increasingly describe it as a problem of mood. We put off tasks not because we are lazy or disorganised, but because the task provokes an unpleasant feeling: boredom, anxiety, self-doubt. {{2}} The relief, of course, is temporary, and the task returns, now accompanied by guilt.\n\nThis explains why the usual advice so often fails. {{3}} A detailed schedule does nothing to change how the first step makes us feel. More promising approaches target the emotion directly. {{4}} Another is to make the first step so small that it provokes almost no resistance at all: opening the document, writing a single sentence.\n\nSelf-compassion also appears to help, which may seem surprising. {{5}} Yet studies suggest that students who forgave themselves for procrastinating before one exam procrastinated less before the next.",
+    "options": [
+      "Putting it off brings immediate relief from that feeling.",
+      "If that were true, a better diary would solve it.",
+      "Planners and to-do lists assume the obstacle is practical.",
+      "One is to name the feeling and remind ourselves that it will pass.",
+      "One might expect that being kind to oneself would only encourage further delay.",
+      "Most people procrastinate on tasks they find genuinely enjoyable.",
+      "Deadlines, after all, are the most effective cure.",
+      "This is why people rarely feel guilty about delaying."
+    ],
+    "answers": [
+      1,
+      0,
+      2,
+      3,
+      4
+    ],
+    "explanations": [
+      "If procrastination were about time management, 'a better diary would solve it' – leading to 'Researchers… describe it as a problem of mood'.",
+      "The unpleasant feeling → putting it off brings relief → 'The relief, of course, is temporary'.",
+      "'The usual advice' = planners and to-do lists, which assume a practical obstacle; the next sentence says a schedule doesn't change feelings.",
+      "'One is…' is followed by 'Another is…'.",
+      "'Which may seem surprising' → one might expect self-kindness to encourage delay → 'Yet studies suggest…'."
+    ],
+    "source": "bank"
   }
 ]

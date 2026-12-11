@@ -310,5 +310,47 @@
     ],
     "answer": 2,
     "explanation": "'Anything after that and we're paying for empty chairs': cancelling after Thursday means paying for unused places. Maya has already told the restaurant about vegetarians, and she asks people to tell her only if their plans change."
+  },
+  {
+    "id": "r-short-mc-0023",
+    "type": "r-short-mc",
+    "level": "C2",
+    "text": "NOTICE TO RESIDENTS\nFollowing consultation, the council has decided not to proceed with the proposed closure of Elm Street library. Opening hours will, however, be reduced from January, and the service will increasingly rely on volunteers. Residents wishing to help are invited to contact the library directly.",
+    "options": [
+      "The library will close in January unless enough volunteers come forward.",
+      "The library will stay open, but with a reduced and partly volunteer-run service.",
+      "The council has postponed its decision about the library until January."
+    ],
+    "answer": 1,
+    "explanation": "The council will 'not proceed with the proposed closure', but hours will be reduced and it will 'rely on volunteers'. Closure is not conditional, and no decision is postponed.",
+    "source": "bank"
+  },
+  {
+    "id": "r-short-mc-0024",
+    "type": "r-short-mc",
+    "level": "C2",
+    "text": "Hi Sam,\nThanks for the draft. The argument's there, but it's buried – I only really grasped what you were proposing on page four. Could you lead with the recommendation and move the background to an appendix? Otherwise, it's in good shape.\nMaria",
+    "options": [
+      "Maria thinks the report needs a clearer structure rather than new content.",
+      "Maria disagrees with the recommendation Sam makes.",
+      "Maria wants Sam to shorten the background section considerably."
+    ],
+    "answer": 0,
+    "explanation": "The argument is good but 'buried'; she asks him to put the recommendation first and move the background – a change of order, not content. She doesn't reject the recommendation or ask for cuts.",
+    "source": "bank"
+  },
+  {
+    "id": "r-short-mc-0025",
+    "type": "r-short-mc",
+    "level": "C1",
+    "text": "COURSE UPDATE\nThe Thursday evening photography workshop is now fully booked. Anyone who has registered but can no longer attend is asked to let us know as soon as possible so that we can offer the place to someone on the waiting list.",
+    "options": [
+      "People on the waiting list should contact the organisers to confirm their place.",
+      "Registered participants who cannot attend should cancel to free up their place.",
+      "The workshop will be repeated for those on the waiting list."
+    ],
+    "answer": 1,
+    "explanation": "Those who 'can no longer attend' should tell the organisers so the place goes to someone on the waiting list.",
+    "source": "bank"
   }
 ]

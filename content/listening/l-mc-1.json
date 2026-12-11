@@ -406,5 +406,83 @@
     ],
     "answer": 1,
     "explanation": "He says 'none of them ever quite gets finished before the next one comes along'. He is 'not short of ideas', so he isn't uncreative."
+  },
+  {
+    "id": "l-mc-1-0015",
+    "type": "l-mc-1",
+    "level": "C1",
+    "context": "You hear a man talking to a colleague about a training course.",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Man",
+            "voice": "bm_george",
+            "text": "I'd been dreading it, to be honest. A whole day on presentation skills sounded like the kind of thing that's mostly role-play and motivational slogans. And there was some of that. But the trainer filmed each of us giving a two-minute talk, and watching myself back was genuinely eye-opening. I had no idea how often I look down at my notes, or that I say 'basically' every other sentence. I won't pretend I enjoyed it, but I'd recommend it."
+          }
+        ]
+      }
+    ],
+    "question": "What did the man find most useful about the course?",
+    "options": [
+      "the advice on writing slides",
+      "seeing a recording of himself",
+      "practising with other participants"
+    ],
+    "answer": 1,
+    "explanation": "He says watching himself back on film was 'genuinely eye-opening'; the role-play is mentioned negatively.",
+    "source": "bank"
+  },
+  {
+    "id": "l-mc-1-0016",
+    "type": "l-mc-1",
+    "level": "C2",
+    "context": "You hear a writer talking about her daily routine.",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Writer",
+            "voice": "bf_isabella",
+            "text": "People imagine that writers wait for inspiration, and I suppose some do. I've never had that luxury. What I've learnt is that the morning is non-negotiable: two hours, phone in another room, before I've read a single email. Whatever I produce in that time may well be discarded, and frequently is, but the habit itself is what matters. If I skip it, I find I've lost not just the morning but the thread of the whole book. The afternoons I'm far less precious about."
+          }
+        ]
+      }
+    ],
+    "question": "What is the writer's main point?",
+    "options": [
+      "Inspiration tends to come in the afternoon.",
+      "Most of her work is eventually thrown away.",
+      "Keeping to a fixed writing habit is essential."
+    ],
+    "answer": 2,
+    "explanation": "The morning is 'non-negotiable' and 'the habit itself is what matters'; discarding work is mentioned only in passing.",
+    "source": "bank"
+  },
+  {
+    "id": "l-mc-1-0017",
+    "type": "l-mc-1",
+    "level": "C2",
+    "context": "You hear a museum curator talking about a new exhibition.",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Curator",
+            "voice": "am_michael",
+            "text": "The obvious approach would have been to arrange the paintings chronologically, and frankly that's what the board expected. We decided against it. Instead, each room pairs an eighteenth-century work with a contemporary piece dealing with the same theme, so a portrait of a merchant hangs beside a photograph of a delivery driver, for instance. Some visitors find it disorienting at first. That's rather the point. We wanted people to stop admiring the brushwork for a moment and ask what these images say about work and status, then and now."
+          }
+        ]
+      }
+    ],
+    "question": "Why did the curator choose this arrangement?",
+    "options": [
+      "to encourage visitors to compare ideas across periods",
+      "to satisfy the expectations of the board",
+      "to make the exhibition easier to follow"
+    ],
+    "answer": 0,
+    "explanation": "Pairing old and contemporary works on the same theme invites visitors to ask what the images say 'then and now'. It went against the board's expectations.",
+    "source": "bank"
   }
 ]

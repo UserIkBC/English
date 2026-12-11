@@ -635,5 +635,35 @@
       "Customers prefer a single line; this paragraph explains why separate lines feel unfair.",
       "Displayed waiting times are followed by the point that the estimates are 'deliberately pessimistic'. The claim about supermarkets eliminating waiting is not supported by the text."
     ]
+  },
+  {
+    "id": "r-missing-para-0022",
+    "type": "r-missing-para",
+    "level": "C2",
+    "title": "The language of smell",
+    "text": "Ask someone to describe the colour of a ripe tomato and they will answer without hesitation. Ask them to describe its smell and they will very likely flounder. Most speakers of English have a rich vocabulary for colours and shapes, but for smells they fall back on comparison: it smells like grass, like smoke, like something burning.\n\n{{1}}\n\nThat assumption has been challenged by research among hunter-gatherer communities in South-East Asia. Speakers of Jahai, for instance, have a dozen or more basic words for categories of smell, and they name odours as quickly and consistently as English speakers name colours.\n\n{{2}}\n\nIf that is so, the poverty of English smell vocabulary may be cultural rather than biological. Smell matters a great deal in the daily life of a forest-dwelling people – for finding food, detecting danger, even for social rules about what may be eaten together. In industrialised societies, by contrast, it has been increasingly deodorised out of public life.\n\n{{3}}\n\nThe consequences are not merely linguistic. People who lose their sense of smell, for example after a viral infection, often report a surprising degree of distress: food becomes joyless, memories feel distant, and some describe a sense of being cut off from the world.\n\n{{4}}\n\nThere are, however, people in our own culture who do develop a precise vocabulary for smell: perfumers, wine tasters, coffee buyers. Their training shows that the ability can be acquired by adults, provided the practice is regular and the attention deliberate.\n\n{{5}}\n\nPerhaps, then, the question is less why we cannot describe smells than why we have stopped trying.",
+    "options": [
+      "For a long time, scientists took this to be evidence of a basic limitation of the human brain: smell, they assumed, was simply not well connected to language.",
+      "Crucially, this skill does not seem to depend on a superior sense of smell. When tested, Jahai speakers detected odours no better than Europeans did; they were simply far better at naming them.",
+      "We wash, ventilate and perfume our surroundings, and children grow up with little encouragement to notice, let alone discuss, what they smell.",
+      "That reaction suggests that smell plays a larger part in our emotional lives than our meagre vocabulary would lead us to believe.",
+      "Most of them say that the hardest part of their training was not learning to detect smells but learning to put words to them, and to use those words consistently.",
+      "Many of these communities have since abandoned their traditional languages in favour of national ones."
+    ],
+    "answers": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explanations": [
+      "After the claim that English speakers describe smells by comparison, the paragraph introduces the old scientific assumption; the next paragraph says 'That assumption has been challenged'.",
+      "After the Jahai's rich vocabulary, the paragraph explains it is not due to a better nose; the next paragraph begins 'If that is so, … cultural rather than biological'.",
+      "Follows 'deodorised out of public life' with examples of how industrialised societies suppress smell.",
+      "'That reaction' refers to the distress of people who lose their sense of smell.",
+      "'Most of them' refers to perfumers, wine tasters and coffee buyers, and leads to the conclusion that we have stopped trying."
+    ],
+    "source": "bank"
   }
 ]

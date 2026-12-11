@@ -991,5 +991,157 @@
       "Speaker 2: 'It was the acting that convinced me: nothing felt staged.'",
       "Speaker 3: 'a philosophical argument about memory and identity'."
     ]
+  },
+  {
+    "id": "l-match-2-0014",
+    "type": "l-match-2",
+    "level": "C2",
+    "context": "You will hear three people talking about taking a long break from social media.",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 1",
+            "voice": "bm_fable",
+            "text": "I deleted everything after a row with a relative that started over a political post and got completely out of hand. The first fortnight I kept reaching for my phone out of habit. What surprised me was that I'd assumed I'd feel cut off from the news, but I actually feel better informed, because I read a couple of proper articles a day instead of a thousand headlines. My advice would be: don't announce it. Just go quietly."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 2",
+            "voice": "af_heart",
+            "text": "It was a work thing. I run a small business, and I'd convinced myself I needed to post every day. I was exhausted. So I hired a freelancer to handle the business accounts and stepped away personally. Sales didn't drop at all, which was slightly humbling. If I'm honest, the main thing I've noticed is how much more time I have in the evenings. If you're thinking of doing it, set a date to review it rather than giving it up forever."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 3",
+            "voice": "bf_isabella",
+            "text": "My daughter pointed out that I checked my phone during every meal, and she was right. I was mortified. Since then, the biggest change has been in my concentration: I can read a novel for an hour again, which I hadn't done in years. The one downside is missing friends' news, so my tip is to tell the people who matter how to reach you directly."
+          }
+        ]
+      }
+    ],
+    "tasks": [
+      {
+        "question": "Why did each speaker stop using social media?",
+        "options": [
+          "a remark from a family member",
+          "an argument that started online",
+          "pressure related to their job",
+          "worries about privacy",
+          "advice from a doctor"
+        ],
+        "answers": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "question": "What advice does each speaker give?",
+        "options": [
+          "Keep people informed about how to contact you.",
+          "Do it without telling everyone.",
+          "Decide in advance when to reconsider.",
+          "Replace it with a new hobby.",
+          "Start by limiting it to weekends."
+        ],
+        "answers": [
+          1,
+          2,
+          0
+        ]
+      }
+    ],
+    "explanations": [
+      "Speaker 1, reason: a row with a relative over a political post.",
+      "Speaker 2, reason: the pressure of posting every day for her business.",
+      "Speaker 3, reason: her daughter pointed out she checked her phone at every meal.",
+      "Speaker 1, advice: 'don't announce it. Just go quietly.'",
+      "Speaker 2, advice: 'set a date to review it'.",
+      "Speaker 3, advice: tell people how to reach you directly."
+    ],
+    "source": "bank"
+  },
+  {
+    "id": "l-match-2-0015",
+    "type": "l-match-2",
+    "level": "C1",
+    "context": "You will hear three people talking about volunteering abroad.",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 1",
+            "voice": "am_puck",
+            "text": "I spent three months on a turtle conservation project in Costa Rica. I'd chosen it because it looked fun, if I'm honest. The work was mostly night patrols on the beach, which were exhausting. The thing I value most now is the friendships; there were people from eleven countries, and we're still in touch. I'd tell anyone to research who actually runs the project before paying."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 2",
+            "voice": "bf_emma",
+            "text": "I taught English in a village school in Nepal. I went because I'd just qualified as a teacher and wanted experience in a very different setting. Looking back, I think I learnt far more than I taught. The most valuable thing was patience. My tip: learn some of the local language before you go, even just greetings."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 3",
+            "voice": "bm_george",
+            "text": "I helped rebuild houses after a flood in Malawi. My company offered paid leave for it, so it was an opportunity I couldn't turn down. It's given me a lot more confidence in practical things; I'd never used a power tool before. Advice? Pack less. You need about a third of what you think."
+          }
+        ]
+      }
+    ],
+    "tasks": [
+      {
+        "question": "Why did each speaker choose their project?",
+        "options": [
+          "It seemed enjoyable.",
+          "It was supported by their employer.",
+          "It was related to their profession.",
+          "A friend recommended it.",
+          "It was the cheapest option."
+        ],
+        "answers": [
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "question": "What advice does each speaker give?",
+        "options": [
+          "Check the organisation carefully.",
+          "Learn a few words of the language.",
+          "Take fewer things with you.",
+          "Go for as long as possible.",
+          "Travel with a friend."
+        ],
+        "answers": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "explanations": [
+      "Speaker 1, reason: 'it looked fun'.",
+      "Speaker 2, reason: she had just qualified as a teacher.",
+      "Speaker 3, reason: his company offered paid leave.",
+      "Speaker 1, advice: research who runs the project before paying.",
+      "Speaker 2, advice: learn some of the local language.",
+      "Speaker 3, advice: 'Pack less.'"
+    ],
+    "source": "bank"
   }
 ]
