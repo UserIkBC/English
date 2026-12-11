@@ -170,3 +170,18 @@ describe("practice URLs", () => {
     expect(practiceHref({})).toBe("/vocab/practice");
   });
 });
+
+describe("practising a chosen set of words", () => {
+  it("?ids= keeps only those words, own words included, whatever the other filters", async () => {
+    const { parsePracticeParams, initialFilters, matchPractice } = await import("./practice");
+    const p = new URLSearchParams("ids=a,mine:x");
+    expect(parsePracticeParams(p).ids).toEqual(["a", "mine:x"]);
+    const f = initialFilters({ categories: ["idiom"] }, p);
+    const items = [
+      { id: "a", term: "a", translation: "a", category: "collocation", source: "bank" },
+      { id: "b", term: "b", translation: "b", category: "idiom", source: "bank" },
+      { id: "mine:x", term: "x", translation: "x", category: "general-c1", source: "mine" },
+    ] as never;
+    expect(matchPractice(items, new Set(), f).map((i: { id: string }) => i.id)).toEqual(["a", "mine:x"]);
+  });
+});

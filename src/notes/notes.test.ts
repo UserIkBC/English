@@ -65,3 +65,44 @@ describe("notes", () => {
     expect(allTags(notes)).toEqual(["exam", "food", "writing"]);
   });
 });
+
+describe("words in a note", () => {
+  it("adds a new word as one of your own words, in the deck and linked to the note", async () => {
+    const { addWordToNote } = await import("./notes");
+    const { getDeck } = await import("@/vocab/deck");
+    const n = await createNote({ title: "Week 3", body: "" }, 1);
+    const r = await addWordToNote(n.id, { term: "to come in for criticism", translation: "recibir críticas" }, 2);
+    expect(r.ok).toBe(true);
+    const [note] = await getNotes();
+    expect(note.words).toHaveLength(1);
+    expect(note.words![0]).toMatch(/^mine:/);
+    expect((await getDeck()).map((c) => c.itemId)).toContain(note.words![0]);
+  });
+
+  it("uses the bank entry when the word is already in the bank, and never adds it twice", async () => {
+    const { addWordToNote } = await import("./notes");
+    const { getVocab } = await import("@/content/vocabData");
+    const bank = getVocab()[0];
+    const n = await createNote({ title: "Bank", body: "" }, 1);
+    await addWordToNote(n.id, { term: bank.term.toUpperCase(), translation: "" }, 2);
+    await addWordToNote(n.id, { term: bank.term, translation: "" }, 3);
+    expect((await getNotes())[0].words).toEqual([bank.id]);
+  });
+
+  it("needs a translation for a word that is not in the bank", async () => {
+    const { addWordToNote } = await import("./notes");
+    const n = await createNote({ title: "X", body: "" }, 1);
+    expect((await addWordToNote(n.id, { term: "zzqx", translation: " " }, 2)).ok).toBe(false);
+    expect((await getNotes())[0].words ?? []).toEqual([]);
+  });
+
+  it("removes a word from the note and the words sync", async () => {
+    const { addWordToNote, removeWordFromNote } = await import("./notes");
+    const n = await createNote({ title: "X", body: "" }, 1);
+    await addWordToNote(n.id, { term: "zzqx", translation: "algo" }, 2);
+    const id = (await getNotes())[0].words![0];
+    await removeWordFromNote(n.id, id, 3);
+    expect((await getNotes())[0].words).toEqual([]);
+    expect(syncNotesBodySchema.safeParse({ notes: [{ ...(await getNotes())[0], words: [id] }], since: 0 }).success).toBe(true);
+  });
+});

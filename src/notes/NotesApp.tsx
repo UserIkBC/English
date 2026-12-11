@@ -5,8 +5,8 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { SYNCED } from "@/account/AccountSync";
 import { Button } from "@/components/ui/Button";
 import { NOTE_LIMITS } from "@/server/syncSchema";
-import { CustomWordForm } from "@/vocab/CustomWordForm";
 import { allTags, createNote, deleteNote, getNotes, NOTES_CHANGED, parseTags, searchNotes, updateNote, type Note } from "./notes";
+import { NoteWords } from "./NoteWords";
 import styles from "./notes.module.css";
 
 const SAVE_AFTER_MS = 500;
@@ -19,7 +19,6 @@ function Editor({ note, onDeleted }: { note: Note; onDeleted: () => void }) {
   const [tags, setTags] = useState(note.tags.join(", "));
   const [body, setBody] = useState(note.body);
   const [confirm, setConfirm] = useState(false);
-  const [toWord, setToWord] = useState(false);
   const [saved, setSaved] = useState(true);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
@@ -52,7 +51,6 @@ function Editor({ note, onDeleted }: { note: Note; onDeleted: () => void }) {
       <textarea className={styles.body} aria-label="Note" placeholder="Write your note…" value={body} maxLength={NOTE_LIMITS.body} onChange={(e) => edit({ body: e.target.value })} />
       <div className={styles.actions}>
         <span className={styles.muted}>{saved ? `Saved · created ${when(note.createdAt)}` : "Saving…"}</span>
-        <Button onClick={() => setToWord(!toWord)}>Make it a vocabulary word</Button>
         <Button onClick={() => setConfirm(true)}>Delete note</Button>
       </div>
       {confirm && (
@@ -70,11 +68,7 @@ function Editor({ note, onDeleted }: { note: Note; onDeleted: () => void }) {
           <Button onClick={() => setConfirm(false)}>Cancel</Button>
         </div>
       )}
-      {toWord && (
-        <div className={styles.toWord}>
-          <CustomWordForm initial={{ term: title.slice(0, 80), notes: body.slice(0, 300) }} />
-        </div>
-      )}
+      <NoteWords note={note} />
     </section>
   );
 }

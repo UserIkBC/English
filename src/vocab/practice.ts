@@ -20,6 +20,8 @@ export type PracticeFilters = {
   includeOwn: boolean;
   count: PracticeCount;
   modes: Mode[];
+  /** Only these items (a note's words); every other filter is ignored. Comes only from a link. */
+  ids: string[];
 };
 
 export const ALL_MODES: Mode[] = ["flip-en", "flip-es", "choice", "match", "type", "gap", "context", "distinguish", "particle", "form"];
@@ -36,6 +38,7 @@ export const DEFAULT_FILTERS: PracticeFilters = {
   includeOwn: false,
   count: 10,
   modes: ALL_MODES,
+  ids: [],
 };
 
 const pickList = <T extends string>(raw: unknown, allowed: readonly T[]): T[] =>
@@ -63,6 +66,7 @@ export function sanitizeFilters(raw: unknown): PracticeFilters {
     includeOwn: r.includeOwn === true,
     count: (PRACTICE_COUNTS as readonly unknown[]).includes(r.count) ? (r.count as PracticeCount) : 10,
     modes: modes.length ? modes : ALL_MODES,
+    ids: Array.isArray(r.ids) ? [...new Set(r.ids.filter((x): x is string => typeof x === "string" && /^[\w:.\- ']{1,120}$/.test(x)))].slice(0, 100) : [],
   };
 }
 
@@ -79,6 +83,10 @@ export function matchPractice(items: VocabItem[], deckIds: Set<string>, filters:
     particle: phrasal ? filters.particle : null,
     area: filters.categories.includes("legal") ? filters.area : null,
   };
+  if (f.ids.length) {
+    const wanted = new Set(f.ids);
+    return items.filter((it) => wanted.has(it.id));
+  }
   const q = f.search.trim().toLowerCase();
   return items.filter((it) => {
     const own = it.source !== "bank";
@@ -156,6 +164,7 @@ export function parsePracticeParams(p: URLSearchParams): Partial<PracticeFilters
     verb: p.get("verb"),
     particle: p.get("particle"),
     area: p.get("area"),
+    ids: list("ids"),
   });
   const out: Partial<PracticeFilters> = {};
   if (s.categories.length) out.categories = s.categories;
@@ -164,6 +173,7 @@ export function parsePracticeParams(p: URLSearchParams): Partial<PracticeFilters
   if (s.verb) out.verb = s.verb;
   if (s.particle) out.particle = s.particle;
   if (s.area) out.area = s.area;
+  if (s.ids.length) out.ids = s.ids;
   return out;
 }
 
@@ -176,7 +186,7 @@ export function initialFilters(saved: unknown, params: URLSearchParams): Practic
   const fromUrl = parsePracticeParams(params);
   if (Object.keys(fromUrl).length === 0) return stored;
   const { count, modes, includeOwn } = stored;
-  return sanitizeFilters({ ...DEFAULT_FILTERS, count, modes, includeOwn, ...fromUrl });
+  return sanitizeFilters({ ...DEFAULT_FILTERS, count, modes, includeOwn: includeOwn || !!fromUrl.ids, ...fromUrl });
 }
 
 /** Link to the practice page with the given filters already chosen. */

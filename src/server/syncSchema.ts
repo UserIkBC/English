@@ -128,7 +128,7 @@ export const chatRowSchema = z
   .refine((c) => JSON.stringify(c.messages).length <= 400_000, { message: "chat too large" });
 export const syncChatsBodySchema = z.object({ chats: z.array(chatRowSchema).max(100), since: ms });
 
-export const NOTE_LIMITS = { title: 200, body: 20_000, tag: 30, tags: 10 } as const;
+export const NOTE_LIMITS = { title: 200, body: 20_000, tag: 30, tags: 10, words: 100 } as const;
 
 export const noteRowSchema = z.object({
   id: z.string().min(3).max(64),
@@ -142,6 +142,8 @@ export const noteRowSchema = z.object({
       label: z.string().max(200),
     })
     .nullable(),
+  /** Vocabulary items (bank or own words) saved from this note to practise. */
+  words: z.array(z.string().min(1).max(120)).max(NOTE_LIMITS.words).optional(),
   createdAt: ms,
   updatedAt: ms,
   deletedAt: ms.nullable(),

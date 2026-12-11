@@ -114,7 +114,8 @@ export function PracticeSession({ initial, rng = Math.random }: { initial: Pract
   }
 
   async function begin() {
-    await setPref(PRACTICE_FILTERS_KEY, f);
+    // A note's word list is for this session only: don't keep it as the saved filters.
+    await setPref(PRACTICE_FILTERS_KEY, { ...f, ids: [] });
     start(buildPractice(matched, f, items, rng));
   }
 
@@ -339,7 +340,7 @@ export function PracticeSession({ initial, rng = Math.random }: { initial: Pract
         </Button>
         <Button
           onClick={() => {
-            setF((prev) => ({ ...prev, categories: [], topics: [], levels: [], verb: null, particle: null, area: null, deck: "any", search: "", includeOwn: false }));
+            setF((prev) => ({ ...prev, categories: [], topics: [], levels: [], verb: null, particle: null, area: null, deck: "any", search: "", includeOwn: false, ids: [] }));
             setLastChanged(null);
           }}
         >
@@ -347,6 +348,7 @@ export function PracticeSession({ initial, rng = Math.random }: { initial: Pract
         </Button>
       </div>
       {problem && <p className={styles.muted}>{problem}</p>}
+      {f.ids.length > 0 && <p className={styles.muted}>Practising the {matched.length} words from your note. The filters above don&apos;t apply; Reset filters goes back to the whole bank.</p>}
     </div>
   );
 }

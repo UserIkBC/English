@@ -1,6 +1,8 @@
 import { getDb, newUid } from "@/progress/db";
 import { rowSender, syncRows, type SendRowsFn } from "@/progress/rowSync";
-import { NOTE_LIMITS, noteRowSchema } from "@/server/syncSchema";
+import { NOTE_LIMITS, noteRowSchema, VOCAB_LIMITS } from "@/server/syncSchema";
+import { addToDeck } from "@/vocab/deck";
+import { bankIdForTerm } from "@/vocab/items";
 
 export type NoteLink = { kind: "word" | "story" | "exercise" | "writing" | "speaking"; href: string; label: string };
 
@@ -11,6 +13,8 @@ export type Note = {
   body: string;
   tags: string[];
   link: NoteLink | null;
+  /** Vocabulary item ids (bank entries or own words) added from this note to practise. */
+  words?: string[];
   createdAt: number;
   updatedAt: number;
   deletedAt: number | null;
@@ -54,11 +58,49 @@ export async function updateNote(id: string, patch: Partial<Pick<Note, "title" |
   changed();
 }
 
+/**
+ * Adds a word to the note's practice list and to the deck. A term already in the bank uses the bank entry;
+ * any other term becomes one of your own words, and then needs a translation.
+ */
+export async function addWordToNote(
+  noteId: string,
+  w: { term: string; translation: string },
+  now = Date.now(),
+): Promise<{ ok: true; id: string } | { ok: false; error: string }> {
+  const db = await getDb();
+  const n = await db?.notes.get(noteId);
+  if (!db || !n || n.deletedAt !== null) return { ok: false, error: "This browser can't save data." };
+  const term = w.term.trim().slice(0, VOCAB_LIMITS.term);
+  if (!term) return { ok: false, error: "Write the word first." };
+  const words = n.words ?? [];
+  if (words.length >= NOTE_LIMITS.words) return { ok: false, error: `A note can have up to ${NOTE_LIMITS.words} words.` };
+  let id = bankIdForTerm(term);
+  if (!id) {
+    const translation = w.translation.trim().slice(0, VOCAB_LIMITS.translation);
+    if (!translation) return { ok: false, error: "Add the Spanish translation." };
+    id = `mine:${newUid()}`;
+    await db.vocabCustom.put({ id, term, translation, category: "general-c1", notes: n.title ? `From the note “${n.title}”` : undefined, updatedAt: now, deletedAt: null });
+  }
+  await addToDeck(id, id.startsWith("mine:") ? "mine" : "bank", now);
+  if (!words.includes(id)) await db.notes.put({ ...n, words: [...words, id], updatedAt: now });
+  changed();
+  return { ok: true, id };
+}
+
+/** Takes a word off the note's list (it stays in your words and in the deck). */
+export async function removeWordFromNote(noteId: string, itemId: string, now = Date.now()): Promise<void> {
+  const db = await getDb();
+  const n = await db?.notes.get(noteId);
+  if (!db || !n || n.deletedAt !== null) return;
+  await db.notes.put({ ...n, words: (n.words ?? []).filter((x) => x !== itemId), updatedAt: now });
+  changed();
+}
+
 export async function deleteNote(id: string, now = Date.now()): Promise<void> {
   const db = await getDb();
   const n = await db?.notes.get(id);
   if (!db || !n) return;
-  await db.notes.put({ ...n, title: "", body: "", tags: [], link: null, deletedAt: now, updatedAt: now });
+  await db.notes.put({ ...n, title: "", body: "", tags: [], link: null, words: [], deletedAt: now, updatedAt: now });
   changed();
 }
 

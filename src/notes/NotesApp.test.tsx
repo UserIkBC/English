@@ -53,13 +53,30 @@ describe("NotesApp", () => {
     await waitFor(async () => expect(await getNotes()).toEqual([]));
   });
 
-  it("a note can become a vocabulary word", async () => {
-    await createNote({ title: "put up with", body: "tolerate" }, 1);
+  it("words added to a note are listed and can be practised", async () => {
+    await createNote({ title: "Week 3", body: "" }, 1);
     const user = userEvent.setup();
     render(<NotesApp />);
-    await user.click(await screen.findByRole("button", { name: /put up with/ }));
-    await user.click(screen.getByRole("button", { name: "Make it a vocabulary word" }));
-    expect(screen.getByLabelText("Term")).toHaveValue("put up with");
+    await user.click(await screen.findByRole("button", { name: /Week 3/ }));
+    const words = screen.getByRole("region", { name: "Words to practise" });
+    await user.type(within(words).getByLabelText("Word or expression"), "zzqx thing");
+    await user.type(within(words).getByLabelText("Spanish translation"), "una cosa");
+    await user.click(within(words).getByRole("button", { name: "Add word" }));
+    expect(await within(words).findByText("zzqx thing")).toBeInTheDocument();
+    expect(within(words).getByText("una cosa")).toBeInTheDocument();
+    const id = (await getNotes())[0].words![0];
+    expect(within(words).getByRole("link", { name: "Practise these words" })).toHaveAttribute("href", `/vocab/practice?ids=${encodeURIComponent(id)}`);
+  });
+
+  it("says what is missing when a new word has no translation", async () => {
+    await createNote({ title: "Week 4", body: "" }, 1);
+    const user = userEvent.setup();
+    render(<NotesApp />);
+    await user.click(await screen.findByRole("button", { name: /Week 4/ }));
+    const words = screen.getByRole("region", { name: "Words to practise" });
+    await user.type(within(words).getByLabelText("Word or expression"), "zzqx other");
+    await user.click(within(words).getByRole("button", { name: "Add word" }));
+    expect(await within(words).findByText("Add the Spanish translation.")).toBeInTheDocument();
   });
 });
 
