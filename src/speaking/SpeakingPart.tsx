@@ -108,7 +108,7 @@ function speak(text: string) {
 const mmss = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
 
 /** The chosen task with exam-like practice: hear it, hide the text, and time yourself. */
-function ExamPractice({ item }: { item: SpeakingItem }) {
+export function ExamPractice({ item }: { item: SpeakingItem }) {
   const [hidden, setHidden] = useState(false);
   const [left, setLeft] = useState<number | null>(null);
   // Only rendered after a click, so reading the browser here is safe.

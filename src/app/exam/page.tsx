@@ -27,6 +27,7 @@ export default function ExamPage() {
       </GroupedList>
       <SectionLabel>Mock exams</SectionLabel>
       <GroupedList>
+        <GroupedList.Row href="/exam/full" icon="check" label="Full mock exam" sub="Reading, Listening, Writing and Speaking in one sitting, with an overall score" />
         <MockRow />
         <MockRow kind="listening" />
       </GroupedList>

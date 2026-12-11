@@ -20,7 +20,18 @@ type Summary = { score: number; cefr: string; correct: number; total: number; sk
 
 const typeName = (t: ExamType) => [...READING_TYPES, ...LISTENING_TYPES].find((x) => x.id === t)!.name;
 
-export function MockSession({ items, kind = "reading", minutes: minutesProp }: { items: ExamItem[]; kind?: MockKind; minutes?: number }) {
+export function MockSession({
+  items,
+  kind = "reading",
+  minutes: minutesProp,
+  onFinish,
+}: {
+  items: ExamItem[];
+  kind?: MockKind;
+  minutes?: number;
+  /** Called once with the estimated score when the mock ends (used by the full mock exam). */
+  onFinish?: (r: { score: number; cefr: string }) => void;
+}) {
   const config = MOCKS[kind];
   const MOCK_SEQUENCE = config.sequence;
   const minutes = minutesProp ?? config.minutes;
@@ -79,9 +90,10 @@ export function MockSession({ items, kind = "reading", minutes: minutesProp }: {
     const s: Summary = { score, cefr: cefrFor(score), correct, total, skipped: remaining.length, tasks };
     setSummary(s);
     setPhase("done");
+    onFinish?.({ score, cefr: s.cefr });
     if (typeof window !== "undefined") window.scrollTo?.({ top: 0 });
     await recordMock({ kind, score, cefr: s.cefr, correct, total, durationMs: Date.now() - startedAt.current, at: Date.now() });
-  }, [MOCK_SEQUENCE, kind]);
+  }, [MOCK_SEQUENCE, kind, onFinish]);
 
   const start = async () => {
     const attempts = await getAttempts();
