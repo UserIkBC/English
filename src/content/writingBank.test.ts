@@ -13,11 +13,11 @@ const all = (): WritingPrompt[] =>
     .map((x) => writingPromptSchema.parse(x));
 
 describe("writing bank", () => {
-  it("has 30 prompts per part with unique ids", () => {
+  it("has 40 prompts per part with unique ids", () => {
     const r = validateWriting();
     expect(r.errors).toEqual([]);
     expect(r.duplicateIds).toEqual([]);
-    expect(r.count).toEqual({ 1: 30, 2: 30 });
+    expect(r.count).toEqual({ 1: 40, 2: 40 });
   });
 
   it("part 1 prompts have an input email and exactly 3 points", () => {
@@ -61,8 +61,8 @@ describe("writing bank", () => {
   });
 
   it("loads prompts by part and by id", () => {
-    expect(getWritingPrompts(1)).toHaveLength(30);
-    expect(getWritingPrompts()).toHaveLength(60);
+    expect(getWritingPrompts(1)).toHaveLength(40);
+    expect(getWritingPrompts()).toHaveLength(80);
     const first = getWritingPrompts(2)[0];
     expect(getWritingPrompt(first.id)).toEqual(first);
     expect(getWritingPrompt("w9-nope")).toBeUndefined();

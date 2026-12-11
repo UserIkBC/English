@@ -328,5 +328,115 @@
       "the best ways to learn",
       "your own experience with English"
     ]
+  },
+  {
+    "id": "s1-a-difficult-decision",
+    "part": "presentation",
+    "topic": "people",
+    "title": "A difficult decision you made",
+    "points": [
+      "what the decision was",
+      "how you made it",
+      "whether you would do the same again"
+    ]
+  },
+  {
+    "id": "s1-work-life-balance",
+    "part": "presentation",
+    "topic": "work",
+    "title": "Work-life balance",
+    "points": [
+      "what it means to you",
+      "what makes it difficult nowadays",
+      "how employers could help"
+    ]
+  },
+  {
+    "id": "s1-a-place-you-love",
+    "part": "presentation",
+    "topic": "travel",
+    "title": "A place that is special to you",
+    "points": [
+      "where it is and what it is like",
+      "why it matters to you",
+      "how it has changed over time"
+    ]
+  },
+  {
+    "id": "s1-your-ideal-home",
+    "part": "presentation",
+    "topic": "city",
+    "title": "Your ideal home",
+    "points": [
+      "where it would be",
+      "what it would be like",
+      "why it would suit your lifestyle"
+    ]
+  },
+  {
+    "id": "s1-fake-news",
+    "part": "presentation",
+    "topic": "media",
+    "title": "Fake news",
+    "points": [
+      "why false information spreads so easily",
+      "how you check what you read",
+      "who should be responsible for stopping it"
+    ]
+  },
+  {
+    "id": "s1-a-mistake-you-learnt-from",
+    "part": "presentation",
+    "topic": "people",
+    "title": "A mistake you learnt from",
+    "points": [
+      "what happened",
+      "how you dealt with it",
+      "what it taught you"
+    ]
+  },
+  {
+    "id": "s1-food-and-culture",
+    "part": "presentation",
+    "topic": "culture",
+    "title": "Food in your culture",
+    "points": [
+      "a typical dish or meal",
+      "its role in social life",
+      "how eating habits are changing"
+    ]
+  },
+  {
+    "id": "s1-a-goal-for-the-next-five-years",
+    "part": "presentation",
+    "topic": "people",
+    "title": "A goal for the next five years",
+    "points": [
+      "what the goal is",
+      "why it is important to you",
+      "the steps you will take"
+    ]
+  },
+  {
+    "id": "s1-customer-service",
+    "part": "presentation",
+    "topic": "consumer",
+    "title": "Good and bad customer service",
+    "points": [
+      "an experience you remember",
+      "what makes service good",
+      "how technology has changed it"
+    ]
+  },
+  {
+    "id": "s1-cities-of-the-future",
+    "part": "presentation",
+    "topic": "city",
+    "title": "Cities of the future",
+    "points": [
+      "how cities might change in 30 years",
+      "the biggest challenges they face",
+      "what you would like to see in your city"
+    ]
   }
 ]

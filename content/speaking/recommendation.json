@@ -313,5 +313,215 @@
         "details": "Free and healthy · About 1 hour 40 minutes each way"
       }
     ]
+  },
+  {
+    "id": "s3-team-building",
+    "part": "recommendation",
+    "topic": "work",
+    "from": "Your manager",
+    "message": "I'd like to organise an activity to help our new team get to know each other. We're twelve people, the budget is small, and two colleagues can't do anything very physical.",
+    "options": [
+      {
+        "name": "Cooking class",
+        "details": "Everyone cooks together · 3 hours · 45 euros per person"
+      },
+      {
+        "name": "Escape room",
+        "details": "Teams of six solve puzzles · 1 hour · 25 euros per person"
+      },
+      {
+        "name": "Picnic in the park",
+        "details": "Free · Depends on the weather · Games and food brought by staff"
+      }
+    ]
+  },
+  {
+    "id": "s3-learning-instrument",
+    "part": "recommendation",
+    "topic": "leisure",
+    "from": "Leo, a friend",
+    "message": "I want to learn a musical instrument. I've never played one, I live in a flat with thin walls, and I can practise for about half an hour a day.",
+    "options": [
+      {
+        "name": "Guitar",
+        "details": "Popular, many free videos online · Can be loud"
+      },
+      {
+        "name": "Digital piano",
+        "details": "Headphones possible · Expensive and takes up space"
+      },
+      {
+        "name": "Ukulele",
+        "details": "Cheap, small and quick to learn · Limited range"
+      }
+    ]
+  },
+  {
+    "id": "s3-first-car",
+    "part": "recommendation",
+    "topic": "consumer",
+    "from": "Sofia, your cousin",
+    "message": "I've just passed my driving test. I'll mostly drive in the city, I don't have much money, and I care about the environment.",
+    "options": [
+      {
+        "name": "Second-hand petrol car",
+        "details": "Cheap to buy · Higher fuel costs and emissions"
+      },
+      {
+        "name": "Small electric car",
+        "details": "Cheap to run · Expensive to buy, needs a place to charge"
+      },
+      {
+        "name": "Car-sharing membership",
+        "details": "Pay per hour · No parking or insurance costs"
+      }
+    ]
+  },
+  {
+    "id": "s3-study-abroad-city",
+    "part": "recommendation",
+    "topic": "education",
+    "from": "Dan, a student you know",
+    "message": "I'm going to study English abroad for three months. I want lots of practice, I don't want to spend too much, and I'd like to travel at weekends.",
+    "options": [
+      {
+        "name": "London",
+        "details": "Huge choice of schools and activities · Very expensive"
+      },
+      {
+        "name": "Dublin",
+        "details": "Friendly, smaller city · Accommodation hard to find"
+      },
+      {
+        "name": "Malta",
+        "details": "Cheaper and sunny · Many other Spanish students"
+      }
+    ]
+  },
+  {
+    "id": "s3-work-laptop-bag",
+    "part": "recommendation",
+    "topic": "work",
+    "from": "A colleague",
+    "message": "I need a new bag for work. I cycle to the office, I carry a laptop every day, and I often go straight to meetings with clients.",
+    "options": [
+      {
+        "name": "Backpack",
+        "details": "Comfortable on a bike · Looks less formal"
+      },
+      {
+        "name": "Leather briefcase",
+        "details": "Very professional · Heavy and hard to carry when cycling"
+      },
+      {
+        "name": "Waterproof messenger bag",
+        "details": "Fits on a bike · Medium price, casual style"
+      }
+    ]
+  },
+  {
+    "id": "s3-weekend-course",
+    "part": "recommendation",
+    "topic": "education",
+    "from": "Ana, your sister",
+    "message": "I want to do a short course at the weekend to learn something new. I work in an office all week, so I'd like to get out and meet people.",
+    "options": [
+      {
+        "name": "Photography course",
+        "details": "Outdoor walks with a teacher · Need your own camera"
+      },
+      {
+        "name": "First aid course",
+        "details": "Useful certificate · Only one day"
+      },
+      {
+        "name": "Pottery workshop",
+        "details": "Relaxing and creative · Six Saturdays"
+      }
+    ]
+  },
+  {
+    "id": "s3-office-celebration",
+    "part": "recommendation",
+    "topic": "work",
+    "from": "Your team leader",
+    "message": "Our team has just finished a big project and I want to celebrate. Some people have young children, one person doesn't drink alcohol, and the budget is 300 euros.",
+    "options": [
+      {
+        "name": "Dinner at a restaurant",
+        "details": "Friday evening · About 25 euros per person"
+      },
+      {
+        "name": "Long lunch on a weekday",
+        "details": "During working hours · Office closes early"
+      },
+      {
+        "name": "Extra half day off",
+        "details": "No cost · Everyone celebrates separately"
+      }
+    ]
+  },
+  {
+    "id": "s3-keeping-fit-busy",
+    "part": "recommendation",
+    "topic": "health",
+    "from": "Tom, a friend",
+    "message": "I want to get fitter but I work long hours and travel a lot for work. I hate running and I'm not very motivated on my own.",
+    "options": [
+      {
+        "name": "Personal trainer",
+        "details": "Very motivating · 40 euros per session"
+      },
+      {
+        "name": "Fitness app",
+        "details": "Cheap, can be used anywhere · Easy to give up"
+      },
+      {
+        "name": "Team sport",
+        "details": "Social and fun · Fixed times every week"
+      }
+    ]
+  },
+  {
+    "id": "s3-anniversary-trip",
+    "part": "recommendation",
+    "topic": "travel",
+    "from": "Your neighbour",
+    "message": "I'd like to take my partner somewhere for our anniversary weekend. She loves nature and good food, and we don't want to spend hours travelling.",
+    "options": [
+      {
+        "name": "Rural hotel in the mountains",
+        "details": "Walks and a spa · 2 hours by car"
+      },
+      {
+        "name": "City break",
+        "details": "Museums and restaurants · 1 hour by train"
+      },
+      {
+        "name": "Seaside apartment",
+        "details": "Beach and seafood · Busy in summer"
+      }
+    ]
+  },
+  {
+    "id": "s3-reduce-screen-time",
+    "part": "recommendation",
+    "topic": "technology",
+    "from": "Lucia, a colleague",
+    "message": "I spend too much time on my phone, especially at night, and it's affecting my sleep. I need it for work during the day, though.",
+    "options": [
+      {
+        "name": "App time limits",
+        "details": "Phone blocks apps after a set time · Easy to switch off"
+      },
+      {
+        "name": "Basic phone at night",
+        "details": "Only calls and messages after 9 pm · Need two phones"
+      },
+      {
+        "name": "Phone-free bedroom",
+        "details": "Charge the phone in another room · Need an alarm clock"
+      }
+    ]
   }
 ]

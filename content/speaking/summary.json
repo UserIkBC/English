@@ -253,5 +253,175 @@
       "Should cities make it harder to use cars in the centre?",
       "What would make you use public transport more?"
     ]
+  },
+  {
+    "id": "s2-hybrid-office",
+    "part": "summary",
+    "topic": "work",
+    "setting": "An email from your manager about a new hybrid working policy.",
+    "keyPoints": [
+      "From next month, staff will work in the office three days a week.",
+      "Desks will no longer be assigned; employees will book them through an app.",
+      "Team meetings will take place on Tuesdays so that everyone is present.",
+      "The company will pay part of the cost of home office equipment."
+    ],
+    "questions": [
+      "Would you prefer to work from home or in an office?",
+      "What are the risks of not having your own desk?",
+      "How might hybrid work affect relationships between colleagues?"
+    ]
+  },
+  {
+    "id": "s2-museum-late-opening",
+    "part": "summary",
+    "topic": "culture",
+    "setting": "A local radio report about the city museum.",
+    "keyPoints": [
+      "The museum will open until 10 pm on Fridays.",
+      "Entry will be free for under-25s on those evenings.",
+      "There will be live music and guided tours in English.",
+      "The aim is to attract people who never visit museums."
+    ],
+    "questions": [
+      "Do museums do enough to attract young people?",
+      "Should culture always be free?",
+      "What else could the city do to promote culture?"
+    ]
+  },
+  {
+    "id": "s2-supermarket-food-waste",
+    "part": "summary",
+    "topic": "environment",
+    "setting": "A news item about a supermarket chain's new policy.",
+    "keyPoints": [
+      "Food close to its sell-by date will be sold at half price in the evening.",
+      "Unsold food will be given to local charities every night.",
+      "An app will tell customers where discounted food is available.",
+      "The chain hopes to cut food waste by 40% in two years."
+    ],
+    "questions": [
+      "Who is most responsible for food waste: shops or consumers?",
+      "Would you buy food close to its sell-by date?",
+      "What could governments do to reduce waste?"
+    ]
+  },
+  {
+    "id": "s2-apprenticeships",
+    "part": "summary",
+    "topic": "education",
+    "setting": "A talk at a careers fair about apprenticeships.",
+    "keyPoints": [
+      "Apprentices work for a company and study part-time.",
+      "They earn a salary from the first day.",
+      "Most apprenticeships last between two and four years.",
+      "Many companies offer apprentices a permanent job at the end."
+    ],
+    "questions": [
+      "Is university always the best option after school?",
+      "Why do some people look down on vocational training?",
+      "What did you know about your options when you left school?"
+    ]
+  },
+  {
+    "id": "s2-hospital-appointments",
+    "part": "summary",
+    "topic": "health",
+    "setting": "A message from a health centre to its patients.",
+    "keyPoints": [
+      "Patients can now book appointments online at any time.",
+      "Some appointments will be by video call instead of in person.",
+      "Patients who miss two appointments without warning will lose priority.",
+      "A text message will remind patients the day before."
+    ],
+    "questions": [
+      "Would you be happy to see a doctor by video call?",
+      "Is it fair to penalise people who miss appointments?",
+      "How has technology changed healthcare where you live?"
+    ]
+  },
+  {
+    "id": "s2-company-volunteering-day",
+    "part": "summary",
+    "topic": "community",
+    "setting": "An internal announcement in a large company.",
+    "keyPoints": [
+      "Every employee will get one paid day a year to volunteer for a charity.",
+      "The company has chosen five local charities, but staff can propose others.",
+      "Volunteering can be done individually or in teams.",
+      "Employees will share their experiences in the company newsletter."
+    ],
+    "questions": [
+      "Should companies encourage staff to volunteer?",
+      "What kind of volunteering would you choose?",
+      "Can volunteering help people in their careers?"
+    ]
+  },
+  {
+    "id": "s2-tourist-tax",
+    "part": "summary",
+    "topic": "travel",
+    "setting": "A local newspaper article about a new tourist tax.",
+    "keyPoints": [
+      "Visitors will pay 3 euros per night on top of the hotel price.",
+      "Children under 16 will not pay the tax.",
+      "The money will be used to clean and maintain the old town.",
+      "Hotel owners are worried that tourists will go elsewhere."
+    ],
+    "questions": [
+      "Is a tourist tax a good idea?",
+      "How does tourism affect the people who live in a city?",
+      "Would a tax like this change where you go on holiday?"
+    ]
+  },
+  {
+    "id": "s2-reading-challenge",
+    "part": "summary",
+    "topic": "education",
+    "setting": "An announcement from a public library.",
+    "keyPoints": [
+      "The library is launching a summer reading challenge for adults.",
+      "Participants who read six books before September get a certificate.",
+      "Audiobooks and e-books also count.",
+      "There will be monthly meetings to discuss the books."
+    ],
+    "questions": [
+      "Do people read less than they used to?",
+      "Do audiobooks count as reading?",
+      "How could people be encouraged to read more?"
+    ]
+  },
+  {
+    "id": "s2-electric-scooters",
+    "part": "summary",
+    "topic": "city",
+    "setting": "A council statement about electric scooters.",
+    "keyPoints": [
+      "Rental scooters will be banned from pavements.",
+      "Riders will have to be at least 18 and wear a helmet.",
+      "Parking will only be allowed in marked areas.",
+      "Companies breaking the rules could lose their licence."
+    ],
+    "questions": [
+      "Are electric scooters a good way to get around a city?",
+      "Are these rules too strict or not strict enough?",
+      "How should cities share space between cars, bikes and pedestrians?"
+    ]
+  },
+  {
+    "id": "s2-staff-wellbeing-survey",
+    "part": "summary",
+    "topic": "work",
+    "setting": "A summary of the results of a staff survey, shared by HR.",
+    "keyPoints": [
+      "Most staff say their workload has increased this year.",
+      "Many employees would like more flexible hours.",
+      "Staff value training but say they have no time for it.",
+      "HR will set up a working group to propose changes."
+    ],
+    "questions": [
+      "What makes people happy at work?",
+      "Do surveys like this lead to real changes?",
+      "How can companies make time for training?"
+    ]
   }
 ]

@@ -3,7 +3,7 @@ import { getSpeakingItems } from "./load";
 import { SPEAKING_PARTS, speakingItemSchema, type SpeakingPartId } from "./schema/speaking";
 import { validateSpeaking } from "./validate";
 
-const COUNTS: Record<SpeakingPartId, number> = { warmup: 40, presentation: 30, summary: 15, recommendation: 15, argument: 30 };
+const COUNTS: Record<SpeakingPartId, number> = { warmup: 40, presentation: 40, summary: 25, recommendation: 25, argument: 40 };
 
 describe("speaking bank", () => {
   it("has the planned number of tasks per part, valid and with unique ids", () => {

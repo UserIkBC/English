@@ -178,5 +178,65 @@
     "part": "argument",
     "topic": "sport",
     "statement": "Top athletes are paid far too much."
+  },
+  {
+    "id": "s4-unpaid-internships",
+    "part": "argument",
+    "topic": "work",
+    "statement": "Unpaid internships should be banned."
+  },
+  {
+    "id": "s4-retirement-age",
+    "part": "argument",
+    "topic": "work",
+    "statement": "The retirement age should be raised to 70."
+  },
+  {
+    "id": "s4-exams-measure-ability",
+    "part": "argument",
+    "topic": "education",
+    "statement": "Exams are not a fair way to measure ability."
+  },
+  {
+    "id": "s4-gap-year",
+    "part": "argument",
+    "topic": "education",
+    "statement": "Every young person should take a gap year before university."
+  },
+  {
+    "id": "s4-robots-care",
+    "part": "argument",
+    "topic": "technology",
+    "statement": "Robots should be used to look after elderly people."
+  },
+  {
+    "id": "s4-privacy-online",
+    "part": "argument",
+    "topic": "technology",
+    "statement": "People worry too much about their privacy online."
+  },
+  {
+    "id": "s4-zoos",
+    "part": "argument",
+    "topic": "environment",
+    "statement": "Zoos should be closed."
+  },
+  {
+    "id": "s4-ban-cars-cities",
+    "part": "argument",
+    "topic": "city",
+    "statement": "Private cars should be banned from city centres."
+  },
+  {
+    "id": "s4-famous-people-privacy",
+    "part": "argument",
+    "topic": "media",
+    "statement": "Famous people should accept that their private lives are public."
+  },
+  {
+    "id": "s4-success-and-money",
+    "part": "argument",
+    "topic": "society",
+    "statement": "Success should not be measured by how much money you earn."
   }
 ]

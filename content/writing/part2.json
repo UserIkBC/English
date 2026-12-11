@@ -328,5 +328,115 @@
       "In a small business, young employees get real responsibility much sooner.",
       "Starting your own business is the best way to learn."
     ]
+  },
+  {
+    "id": "w2-unpaid-internships",
+    "part": 2,
+    "topic": "work",
+    "statement": "Young people should never work for free, even to gain experience.",
+    "views": [
+      "Unpaid work is unfair and only possible for those whose families can support them.",
+      "An internship can open doors that would otherwise stay closed.",
+      "Companies benefit most from unpaid internships."
+    ]
+  },
+  {
+    "id": "w2-print-books",
+    "part": 2,
+    "topic": "culture",
+    "statement": "Printed books will disappear within a generation.",
+    "views": [
+      "E-books and audiobooks are cheaper and more convenient.",
+      "Many readers prefer the experience of a physical book.",
+      "Libraries and schools have a role in keeping print alive."
+    ]
+  },
+  {
+    "id": "w2-tax-junk-food",
+    "part": 2,
+    "topic": "health",
+    "statement": "Governments should make unhealthy food more expensive to protect public health.",
+    "views": [
+      "Higher prices change people's behaviour.",
+      "Such taxes hit poorer families hardest.",
+      "Education is more effective than taxation."
+    ]
+  },
+  {
+    "id": "w2-home-working-cities",
+    "part": 2,
+    "topic": "city",
+    "statement": "The rise of remote work will be bad for city centres.",
+    "views": [
+      "Shops and cafés depend on office workers.",
+      "Empty offices could become homes, making cities more liveable.",
+      "Remote work allows people to leave expensive cities."
+    ]
+  },
+  {
+    "id": "w2-generational-gap",
+    "part": 2,
+    "topic": "society",
+    "statement": "Older and younger generations have less in common than ever before.",
+    "views": [
+      "Technology has changed how young people communicate and work.",
+      "Housing and job insecurity affect young people in new ways.",
+      "Families and shared values still connect generations."
+    ]
+  },
+  {
+    "id": "w2-compulsory-voting",
+    "part": 2,
+    "topic": "society",
+    "statement": "Voting should be compulsory for all adults.",
+    "views": [
+      "Compulsory voting makes election results more representative.",
+      "Freedom includes the right not to vote.",
+      "Politicians would have to pay attention to all citizens."
+    ]
+  },
+  {
+    "id": "w2-ai-in-education",
+    "part": 2,
+    "topic": "education",
+    "statement": "Students should be allowed to use AI tools for their homework.",
+    "views": [
+      "AI is part of the world students will work in.",
+      "It makes it too easy to avoid learning.",
+      "Teachers need to change the way they set and assess work."
+    ]
+  },
+  {
+    "id": "w2-local-shops",
+    "part": 2,
+    "topic": "consumer",
+    "statement": "People have a duty to support local shops rather than large chains.",
+    "views": [
+      "Local shops keep neighbourhoods alive.",
+      "Large chains offer lower prices, which matters to many families.",
+      "Online shopping is a bigger threat than chains."
+    ]
+  },
+  {
+    "id": "w2-genetic-testing",
+    "part": 2,
+    "topic": "science",
+    "statement": "Everyone should have the right to know their genetic risk of disease.",
+    "views": [
+      "Knowing the risks helps people make healthier choices.",
+      "The information could be misused by employers or insurers.",
+      "Some people would rather not know."
+    ]
+  },
+  {
+    "id": "w2-long-holidays",
+    "part": 2,
+    "topic": "work",
+    "statement": "Long summer holidays are bad for both workers and students.",
+    "views": [
+      "People return rested and more productive.",
+      "Students forget much of what they have learnt.",
+      "Shorter, more frequent breaks would work better."
+    ]
   }
 ]

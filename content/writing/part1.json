@@ -508,5 +508,175 @@
       "describe a device that would help you"
     ],
     "instruction": "Write an email to the research team. Write at least 50 words."
+  },
+  {
+    "id": "w1-noisy-neighbour",
+    "part": 1,
+    "topic": "home",
+    "situation": "Your neighbour has emailed you about noise from your flat.",
+    "inputEmail": {
+      "from": "Mr Collins (Flat 4B)",
+      "subject": "Noise late at night",
+      "body": "Dear neighbour,\n\nI am sorry to bother you, but over the last few weeks there has been loud music coming from your flat after midnight. I start work very early and it is affecting my sleep. Could you let me know what is happening and whether we can find a solution?\n\nKind regards,\nPeter Collins"
+    },
+    "points": [
+      "apologise and explain the situation",
+      "suggest a solution",
+      "offer something to make up for it"
+    ],
+    "instruction": "Write an email to your neighbour. Write at least 50 words."
+  },
+  {
+    "id": "w1-job-reference",
+    "part": 1,
+    "topic": "work",
+    "situation": "A former manager has asked you for some information so that she can write you a reference.",
+    "inputEmail": {
+      "from": "Helen Price",
+      "subject": "Your reference",
+      "body": "Hi,\n\nI'd be happy to write a reference for you. Could you tell me which job you are applying for and why you think it suits you? It would also help to know which of your achievements in our team you would like me to mention.\n\nBest wishes,\nHelen"
+    },
+    "points": [
+      "say which job you are applying for",
+      "explain why it suits you",
+      "suggest achievements to mention"
+    ],
+    "instruction": "Write an email to your former manager. Write at least 50 words."
+  },
+  {
+    "id": "w1-evening-classes-feedback",
+    "part": 1,
+    "topic": "education",
+    "situation": "Your language school has asked students for feedback on its evening classes.",
+    "inputEmail": {
+      "from": "Brightway Language School",
+      "subject": "How are your classes going?",
+      "body": "Dear student,\n\nWe would like to hear your views on our evening classes. What do you enjoy most about them? Is there anything you find difficult, such as the timetable or the materials? And what one change would improve the course for you?\n\nThank you,\nStudent Services"
+    },
+    "points": [
+      "say what you enjoy",
+      "describe a difficulty",
+      "suggest one change"
+    ],
+    "instruction": "Write an email to the school. Write at least 50 words."
+  },
+  {
+    "id": "w1-friend-moving-city",
+    "part": 1,
+    "topic": "people",
+    "situation": "A friend is moving to your city and has emailed you.",
+    "inputEmail": {
+      "from": "Jamie",
+      "subject": "Moving to your city!",
+      "body": "Hi!\n\nGreat news: I've got a job in your city and I'm moving there next month! Which area would you recommend for someone who doesn't have a car? And how can I meet people when I don't know anyone? Also, are you free to meet up when I arrive?\n\nJamie"
+    },
+    "points": [
+      "recommend an area",
+      "suggest ways to meet people",
+      "arrange to meet"
+    ],
+    "instruction": "Write an email to your friend. Write at least 50 words."
+  },
+  {
+    "id": "w1-delayed-refund",
+    "part": 1,
+    "topic": "consumer",
+    "situation": "You returned a product to an online shop a month ago, but you have not received your money back. The shop has emailed you.",
+    "inputEmail": {
+      "from": "ShopFast Customer Care",
+      "subject": "Your return",
+      "body": "Dear customer,\n\nThank you for contacting us about your return. To help us, could you confirm what you returned and when? Please also tell us how you would like us to solve the problem.\n\nKind regards,\nShopFast Customer Care"
+    },
+    "points": [
+      "give details of the return",
+      "explain why you are unhappy",
+      "say what you want them to do"
+    ],
+    "instruction": "Write an email to the shop. Write at least 50 words."
+  },
+  {
+    "id": "w1-company-newsletter",
+    "part": 1,
+    "topic": "work",
+    "situation": "The editor of your company newsletter has asked you to contribute.",
+    "inputEmail": {
+      "from": "Ruth, Newsletter Editor",
+      "subject": "A short piece for the newsletter?",
+      "body": "Hello,\n\nWe're planning a section called 'Meet the team' in next month's newsletter. Would you be willing to write a few lines? We'd like to know what your job involves, what you enjoy most about it and something colleagues might not know about you.\n\nThanks,\nRuth"
+    },
+    "points": [
+      "describe your job",
+      "say what you enjoy most",
+      "share something personal"
+    ],
+    "instruction": "Write an email to the editor. Write at least 50 words."
+  },
+  {
+    "id": "w1-charity-run",
+    "part": 1,
+    "topic": "community",
+    "situation": "A friend has invited you to take part in a charity run.",
+    "inputEmail": {
+      "from": "Nadia",
+      "subject": "Run with us?",
+      "body": "Hey,\n\nA group of us are doing a 10 km charity run in May to raise money for the children's hospital. Do you want to join us? We're training together on Sunday mornings. Let me know if you can come, and if not, maybe you could help in another way?\n\nNadia"
+    },
+    "points": [
+      "reply to the invitation",
+      "explain your situation",
+      "offer another way to help"
+    ],
+    "instruction": "Write an email to your friend. Write at least 50 words."
+  },
+  {
+    "id": "w1-hotel-group-booking",
+    "part": 1,
+    "topic": "travel",
+    "situation": "You are organising a weekend trip for colleagues and a hotel has replied to your enquiry.",
+    "inputEmail": {
+      "from": "Hotel Miramar Reservations",
+      "subject": "Your group enquiry",
+      "body": "Dear Sir or Madam,\n\nThank you for your interest in our hotel. To prepare an offer, we need a few more details. How many rooms will you need and for which dates? Do any guests have special requirements? Would you be interested in our meeting room or restaurant?\n\nYours faithfully,\nReservations Team"
+    },
+    "points": [
+      "give details of the booking",
+      "mention special requirements",
+      "ask about the extra services"
+    ],
+    "instruction": "Write an email to the hotel. Write at least 50 words."
+  },
+  {
+    "id": "w1-council-park-plans",
+    "part": 1,
+    "topic": "city",
+    "situation": "Your local council has asked residents for their opinion about plans for a park.",
+    "inputEmail": {
+      "from": "City Council Planning Office",
+      "subject": "Plans for Riverside Park",
+      "body": "Dear resident,\n\nThe council is planning to improve Riverside Park. We are considering a playground, an outdoor gym or a café. Which option would you prefer and why? Are there any problems in the park at the moment that we should know about?\n\nPlanning Office"
+    },
+    "points": [
+      "say which option you prefer",
+      "explain why",
+      "describe a current problem"
+    ],
+    "instruction": "Write an email to the council. Write at least 50 words."
+  },
+  {
+    "id": "w1-mentor-request",
+    "part": 1,
+    "topic": "work",
+    "situation": "A new colleague has asked you to be her mentor.",
+    "inputEmail": {
+      "from": "Clara",
+      "subject": "Could you help me settle in?",
+      "body": "Hi,\n\nI've just joined the company and everything is a bit overwhelming. Would you be able to give me some advice? I'd like to know how you organise your week and what the most common mistakes are for new people. Could we also meet for coffee sometime?\n\nThanks a lot,\nClara"
+    },
+    "points": [
+      "give advice on organising the week",
+      "warn her about common mistakes",
+      "suggest a time to meet"
+    ],
+    "instruction": "Write an email to your colleague. Write at least 50 words."
   }
 ]
