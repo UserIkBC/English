@@ -5,18 +5,19 @@ import { recallLines, scoreRecall } from "./recall";
 import { taskText } from "./taskText";
 
 describe("template content", () => {
-  it("every section has core templates, the sets mix core and more, and ids are unique", () => {
+  it("every exam task has exactly one master template, plus variants; general Speaking has only phrases; ids are unique", () => {
     const all = getTemplates();
     expect(new Set(all.map((t) => t.id)).size).toBe(all.length);
-    for (const s of TEMPLATE_SECTIONS) expect(all.some((t) => t.section === s && t.set === "core"), s).toBe(true);
-    expect(all.filter((t) => t.set === "more").length).toBeGreaterThanOrEqual(15);
+    for (const s of TEMPLATE_SECTIONS.filter((x) => x !== "speaking")) expect(all.filter((t) => t.section === s && t.set === "master").length, s).toBe(1);
+    expect(all.filter((t) => t.section === "speaking").every((t) => t.set === "phrases")).toBe(true);
+    expect(all.filter((t) => t.set === "variant").length).toBeGreaterThanOrEqual(15);
     expect(getTemplate("t-email-any")?.blocks[0].lines.length).toBeGreaterThanOrEqual(3);
   });
 
-  it("templatesFor gives a practice page its own templates plus the general ones, core first", () => {
+  it("templatesFor gives a practice page its own templates plus the general ones: master, variants, then phrases", () => {
     const writing1 = templatesFor(["email"]);
     expect(writing1.every((t) => t.section === "email")).toBe(true);
-    expect(writing1[0].set).toBe("core");
+    expect(writing1.map((t) => t.set)).toEqual(["master", ...writing1.slice(1, -1).map(() => "variant"), "phrases"]);
     const speaking = templatesFor(["argument", "speaking"]);
     expect(new Set(speaking.map((t) => t.section))).toEqual(new Set(["argument", "speaking"]));
   });
@@ -57,7 +58,7 @@ describe("scoreRecall", () => {
   });
 
   it("recallLines leaves out lines that are only a slot", () => {
-    const t = getTemplate("t-email-semiformal")!;
+    const t = getTemplate("t-email-master")!;
     const lines = recallLines(t);
     expect(lines.some((l) => l.text === "[Your name]")).toBe(false);
     expect(lines[0]).toEqual({ label: "Greeting", text: "Hi [Name]," });

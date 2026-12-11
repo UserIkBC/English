@@ -1,10 +1,9 @@
 import { splitSlots, type Template } from "@/content/schema/templates";
 import styles from "./templates.module.css";
 
-/** One line with its [slots] highlighted. */
-export function TemplateLine({ text }: { text: string }) {
+function Slotted({ text }: { text: string }) {
   return (
-    <p className={styles.line}>
+    <>
       {splitSlots(text).map((p, i) =>
         p.slot ? (
           <mark key={i} className={styles.slot}>
@@ -14,7 +13,34 @@ export function TemplateLine({ text }: { text: string }) {
           <span key={i}>{p.text}</span>
         ),
       )}
+    </>
+  );
+}
+
+/** One line with its [slots] highlighted. */
+export function TemplateLine({ text }: { text: string }) {
+  return (
+    <p className={styles.line}>
+      <Slotted text={text} />
     </p>
+  );
+}
+
+/** The template as one continuous text, a paragraph per block (a line ending in a comma, like a greeting or sign-off, starts a new line). */
+export function TemplateText({ template }: { template: Template }) {
+  return (
+    <section className={styles.text} aria-label="Whole text">
+      {template.blocks.map((b) => (
+        <p key={b.label}>
+          {b.lines.map((l, i) => (
+            <span key={l}>
+              {i > 0 && (b.lines[i - 1].endsWith(",") ? <br /> : " ")}
+              <Slotted text={l} />
+            </span>
+          ))}
+        </p>
+      ))}
+    </section>
   );
 }
 

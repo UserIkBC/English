@@ -3,7 +3,7 @@ import { getTemplate } from "@/content/templates";
 import { promptText, textModel } from "@/test/mockModel";
 import { ANSWER_LENGTH, makeTemplateAnswer } from "./templateAnswer";
 
-const template = getTemplate("t-email-semiformal")!;
+const template = getTemplate("t-email-master")!;
 const task = "Write an email to Laura about the team away day.";
 
 describe("makeTemplateAnswer", () => {

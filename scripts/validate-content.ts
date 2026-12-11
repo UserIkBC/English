@@ -54,4 +54,4 @@ console.log("\nContenido válido.");
 console.log(`Grammar: ${getGrammarLessons().length} lessons.`);
 console.log(`Pronunciation: ${getPronunciationItems().length} sentences.`);
 const templates = getTemplates();
-console.log(`Templates: ${templates.length} (${templates.filter((t) => t.set === "core").length} core, ${templates.filter((t) => t.set === "more").length} more).`);
+console.log(`Templates: ${templates.length} (${templates.filter((t) => t.set === "master").length} master, ${templates.filter((t) => t.set === "variant").length} variants, ${templates.filter((t) => t.set === "phrases").length} phrase banks).`);

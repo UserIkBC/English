@@ -1,276 +1,937 @@
 [
   {
+    "id": "t-email-master",
+    "section": "email",
+    "set": "master",
+    "title": "Master email: fill in the gaps",
+    "when": "Sirve para casi cualquier email del Part 1 (a un jefe, compañero, profesor u organizador): sugerir, recomendar, explicar, avisar o preguntar. Cada párrafo responde a un punto de la tarea, en orden. Solo rellenas los huecos. Sale con 110–140 palabras. Para alguien que no conoces, cambia el saludo y la despedida por los de la plantilla formal.",
+    "blocks": [
+      {
+        "label": "Greeting",
+        "lines": [
+          "Hi [Name],"
+        ]
+      },
+      {
+        "label": "Opening",
+        "lines": [
+          "Thank you for your email about [topic] – it sounds like a fantastic idea, and I'd be more than happy to chip in with a few thoughts."
+        ],
+        "note": "'chip in' = aportar. Funciona con cualquier tema."
+      },
+      {
+        "label": "Point 1 of the task",
+        "lines": [
+          "First and foremost, as regards [point 1], I'd strongly suggest [your idea], not least because [reason]."
+        ],
+        "note": "'as regards' + el punto tal como lo dice la tarea; 'not least because' = sobre todo porque."
+      },
+      {
+        "label": "Point 2 of the task",
+        "lines": [
+          "Turning to [point 2], [your answer].",
+          "What makes this particularly appealing is that [benefit or reason]."
+        ],
+        "note": "Si el punto 2 es una pregunta tuya: 'Turning to [point 2], I was wondering whether [question].'"
+      },
+      {
+        "label": "Point 3 of the task",
+        "lines": [
+          "As for [point 3], [your answer], since [reason]; otherwise, we might well end up [bad result]."
+        ],
+        "note": "Si no encaja 'otherwise…', termina la frase en [reason]."
+      },
+      {
+        "label": "Closing",
+        "lines": [
+          "I hope this proves useful – do let me know if you'd like to go over any of it in more detail."
+        ]
+      },
+      {
+        "label": "Sign-off",
+        "lines": [
+          "Best wishes,",
+          "[Your name]"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t-essay-master",
+    "section": "essay",
+    "set": "master",
+    "title": "Master essay: fill in the gaps",
+    "when": "Sirve para cualquier afirmación del Part 2, estés a favor o en contra: solo cambias [your position]. Usa las tres 'views' del enunciado: dos como tus razones y una como la postura contraria que rebates. Sale con 280–320 palabras.",
+    "blocks": [
+      {
+        "label": "Introduction",
+        "lines": [
+          "Whether [statement in your own words] is a question that has sparked considerable debate in recent years.",
+          "While there are compelling arguments on both sides, I am firmly of the view that [your position], for the reasons outlined below."
+        ],
+        "note": "Parafrasea la afirmación, no la copies. [your position] = 'this is indeed the case' / 'this is far from being the case'."
+      },
+      {
+        "label": "Reason 1 (a view from the task)",
+        "lines": [
+          "First and foremost, it is worth considering that [reason 1].",
+          "There is little doubt that [explanation], and this is particularly evident when it comes to [area].",
+          "A case in point is [example], which clearly illustrates how [effect]."
+        ]
+      },
+      {
+        "label": "Reason 2 (another view)",
+        "lines": [
+          "Furthermore, [reason 2].",
+          "Not only does [subject] [effect 1], but it also [effect 2].",
+          "Were [condition] to [happen], [consequence] would almost certainly follow."
+        ],
+        "note": "Dos estructuras C2 seguidas: inversión con 'Not only does' y condicional invertido con 'Were… to'."
+      },
+      {
+        "label": "Opposing view and rebuttal",
+        "lines": [
+          "Admittedly, those who take the opposite view would contend that [opposing argument].",
+          "There is undoubtedly some merit in this, since [what is true in it].",
+          "Nevertheless, it fails to take into account the fact that [rebuttal], which, to my mind, carries far greater weight."
+        ]
+      },
+      {
+        "label": "Conclusion",
+        "lines": [
+          "In conclusion, although [brief concession], I remain convinced that [your position, reworded].",
+          "Ultimately, the key lies in [final recommendation or thought]."
+        ]
+      }
+    ]
+  },
+  {
     "id": "t-email-any",
     "section": "email",
-    "set": "core",
-    "title": "Openings, links and closings for any email",
+    "set": "phrases",
+    "title": "Phrase bank: openings, links and closings",
     "when": "Frases de nivel C2 que encajan en prácticamente cualquier email. Apréndete una de cada bloque para cada registro y tendrás el principio y el final hechos antes de leer la tarea.",
     "blocks": [
-      { "label": "Opening · semi-formal", "lines": ["Thanks for getting in touch about [topic] – I'd be more than happy to share a few thoughts.", "It was great to hear about [topic], and I'm delighted to have the chance to chip in.", "Many thanks for your message – [topic] sounds like a fantastic initiative."], "note": "'chip in' = aportar (informal-neutro)." },
-      { "label": "Opening · formal", "lines": ["Thank you for your email regarding [topic]. I would welcome the opportunity to contribute.", "I am writing in response to your recent email concerning [topic].", "I was delighted to receive your invitation to share my views on [topic]."] },
-      { "label": "Opening · informal", "lines": ["It was so good to hear from you – it's been far too long!", "Thanks for your message – what fantastic news about [news]!", "Sorry it's taken me a while to get back to you, but things have been hectic."] },
-      { "label": "Linking the three points", "lines": ["To start with, …", "As for [second point], …", "Last but not least, …"], "note": "Usa siempre los mismos tres enlaces: así el examinador ve los tres puntos de la tarea sin buscarlos." },
-      { "label": "Closing · semi-formal", "lines": ["Let me know if you'd like to go over any of this in more detail.", "I hope this helps – do get back to me if anything is unclear."] },
-      { "label": "Closing · formal", "lines": ["I trust these suggestions prove useful. Please do not hesitate to contact me should you require any further information.", "I look forward to hearing from you at your earliest convenience."] },
-      { "label": "Closing · informal", "lines": ["Can't wait to hear how it all goes – keep me posted!", "Anyway, I'd better get going. Write back soon!"] }
+      {
+        "label": "Opening · semi-formal",
+        "lines": [
+          "Thanks for getting in touch about [topic] – I'd be more than happy to share a few thoughts.",
+          "It was great to hear about [topic], and I'm delighted to have the chance to chip in.",
+          "Many thanks for your message – [topic] sounds like a fantastic initiative."
+        ],
+        "note": "'chip in' = aportar (informal-neutro)."
+      },
+      {
+        "label": "Opening · formal",
+        "lines": [
+          "Thank you for your email regarding [topic]. I would welcome the opportunity to contribute.",
+          "I am writing in response to your recent email concerning [topic].",
+          "I was delighted to receive your invitation to share my views on [topic]."
+        ]
+      },
+      {
+        "label": "Opening · informal",
+        "lines": [
+          "It was so good to hear from you – it's been far too long!",
+          "Thanks for your message – what fantastic news about [news]!",
+          "Sorry it's taken me a while to get back to you, but things have been hectic."
+        ]
+      },
+      {
+        "label": "Linking the three points",
+        "lines": [
+          "To start with, …",
+          "As for [second point], …",
+          "Last but not least, …"
+        ],
+        "note": "Usa siempre los mismos tres enlaces: así el examinador ve los tres puntos de la tarea sin buscarlos."
+      },
+      {
+        "label": "Closing · semi-formal",
+        "lines": [
+          "Let me know if you'd like to go over any of this in more detail.",
+          "I hope this helps – do get back to me if anything is unclear."
+        ]
+      },
+      {
+        "label": "Closing · formal",
+        "lines": [
+          "I trust these suggestions prove useful. Please do not hesitate to contact me should you require any further information.",
+          "I look forward to hearing from you at your earliest convenience."
+        ]
+      },
+      {
+        "label": "Closing · informal",
+        "lines": [
+          "Can't wait to hear how it all goes – keep me posted!",
+          "Anyway, I'd better get going. Write back soon!"
+        ]
+      }
     ]
   },
   {
     "id": "t-essay-any",
     "section": "essay",
-    "set": "core",
-    "title": "Openings, links and closings for any essay",
+    "set": "phrases",
+    "title": "Phrase bank: openings, links and closings",
     "when": "Frases C2 que sirven para cualquier afirmación del Part 2, estés a favor, en contra o a medias. Con esto tienes la introducción, las transiciones y la conclusión casi automáticas.",
     "blocks": [
-      { "label": "Opening sentence", "lines": ["It is often argued that [statement in your own words].", "Few issues divide opinion quite as sharply as whether [statement in your own words].", "In recent years, there has been growing debate about whether [statement in your own words]."] },
-      { "label": "Stating your position", "lines": ["While this view is by no means universally shared, I firmly believe that it holds true.", "Although there is a good deal of truth in this claim, I would argue that it tells only part of the story.", "This argument, however persuasive it may seem at first glance, does not stand up to scrutiny."], "note": "Una por postura: de acuerdo, a medias, en contra." },
-      { "label": "Adding a point", "lines": ["Furthermore, there is a strong case to be made that [point].", "Not only does [subject] [verb], but it also [verb].", "Equally important is the fact that [point]."] },
-      { "label": "Giving an example", "lines": ["A case in point is [example], which clearly illustrates how [effect].", "This is borne out by [example]."] },
-      { "label": "Conceding and rebutting", "lines": ["Admittedly, some would contend that [opposing view].", "However, this argument fails to take into account the fact that [rebuttal].", "That is not to say that [partial truth]; yet it hardly follows that [conclusion]."] },
-      { "label": "Concluding", "lines": ["In conclusion, although [concession], the benefits of [topic] far outweigh the drawbacks.", "All things considered, I remain unconvinced that [statement reworded].", "To sum up, I agree with the statement up to a point."] }
-    ]
-  },
-  {
-    "id": "t-email-semiformal",
-    "section": "email",
-    "set": "core",
-    "title": "Semi-formal email (colleague, manager, teacher you know)",
-    "when": "La más útil: la mayoría de emails de Linguaskill son a un jefe, compañero o profesor que conoces. Tono cordial pero cuidado. Responde a los tres puntos en orden, uno por párrafo corto.",
-    "blocks": [
-      { "label": "Greeting", "lines": ["Hi [Name],"] },
-      { "label": "Opening", "lines": ["Thanks for getting in touch about [topic] – it sounds like a great idea, and I'd be more than happy to help."], "note": "Agradece y muestra disposición. Cambia solo el tema." },
-      { "label": "Point 1", "lines": ["To start with, I'd suggest [idea], not least because [reason]."], "note": "'not least because' = sobre todo porque. Suena C2 y encaja con cualquier sugerencia." },
-      { "label": "Point 2", "lines": ["As for [second point], [option] would be ideal, given that [reason]."] },
-      { "label": "Point 3", "lines": ["One thing I'd steer clear of, though, is [thing to avoid], as it could easily [problem]."], "note": "'steer clear of' = evitar. Si el punto 3 no es 'evitar algo', usa 'It might also be worth [-ing], since [reason]'." },
-      { "label": "Closing", "lines": ["Let me know if you'd like to go over any of this in more detail."] },
-      { "label": "Sign-off", "lines": ["Best wishes,", "[Your name]"] }
+      {
+        "label": "Opening sentence",
+        "lines": [
+          "It is often argued that [statement in your own words].",
+          "Few issues divide opinion quite as sharply as whether [statement in your own words].",
+          "In recent years, there has been growing debate about whether [statement in your own words]."
+        ]
+      },
+      {
+        "label": "Stating your position",
+        "lines": [
+          "While this view is by no means universally shared, I firmly believe that it holds true.",
+          "Although there is a good deal of truth in this claim, I would argue that it tells only part of the story.",
+          "This argument, however persuasive it may seem at first glance, does not stand up to scrutiny."
+        ],
+        "note": "Una por postura: de acuerdo, a medias, en contra."
+      },
+      {
+        "label": "Adding a point",
+        "lines": [
+          "Furthermore, there is a strong case to be made that [point].",
+          "Not only does [subject] [verb], but it also [verb].",
+          "Equally important is the fact that [point]."
+        ]
+      },
+      {
+        "label": "Giving an example",
+        "lines": [
+          "A case in point is [example], which clearly illustrates how [effect].",
+          "This is borne out by [example]."
+        ]
+      },
+      {
+        "label": "Conceding and rebutting",
+        "lines": [
+          "Admittedly, some would contend that [opposing view].",
+          "However, this argument fails to take into account the fact that [rebuttal].",
+          "That is not to say that [partial truth]; yet it hardly follows that [conclusion]."
+        ]
+      },
+      {
+        "label": "Concluding",
+        "lines": [
+          "In conclusion, although [concession], the benefits of [topic] far outweigh the drawbacks.",
+          "All things considered, I remain unconvinced that [statement reworded].",
+          "To sum up, I agree with the statement up to a point."
+        ]
+      }
     ]
   },
   {
     "id": "t-email-formal",
     "section": "email",
-    "set": "core",
-    "title": "Formal email (organisation, someone you don't know, senior manager)",
+    "set": "variant",
+    "title": "Formal version (someone you don't know)",
     "when": "Para una empresa, un organizador que no conoces o alguien de mucho rango. Sin contracciones (I am, I would) y con frases largas y corteses.",
     "blocks": [
-      { "label": "Greeting", "lines": ["Dear [Mr/Ms Surname],"], "note": "Si no sabes el nombre: 'Dear Sir or Madam,' y despídete con 'Yours faithfully,'." },
-      { "label": "Opening", "lines": ["Thank you for your email regarding [topic]. I would welcome the opportunity to share my thoughts."] },
-      { "label": "Point 1", "lines": ["First and foremost, I would strongly recommend [suggestion], since it would [benefit]."] },
-      { "label": "Point 2", "lines": ["With regard to [second point], it might be worth considering [idea], which would go a long way towards [goal]."], "note": "'go a long way towards' = contribuir mucho a. Muy C2." },
-      { "label": "Point 3", "lines": ["Finally, I would be inclined to avoid [thing], as it could well [problem]."] },
-      { "label": "Closing", "lines": ["I trust these suggestions prove useful. Please do not hesitate to contact me should you require any further information."], "note": "'should you require' es una inversión condicional (= if you require): sube el nivel sin esfuerzo." },
-      { "label": "Sign-off", "lines": ["Kind regards,", "[Your full name]"] }
+      {
+        "label": "Greeting",
+        "lines": [
+          "Dear [Mr/Ms Surname],"
+        ],
+        "note": "Si no sabes el nombre: 'Dear Sir or Madam,' y despídete con 'Yours faithfully,'."
+      },
+      {
+        "label": "Opening",
+        "lines": [
+          "Thank you for your email regarding [topic]. I would welcome the opportunity to share my thoughts."
+        ]
+      },
+      {
+        "label": "Point 1",
+        "lines": [
+          "First and foremost, I would strongly recommend [suggestion], since it would [benefit]."
+        ]
+      },
+      {
+        "label": "Point 2",
+        "lines": [
+          "With regard to [second point], it might be worth considering [idea], which would go a long way towards [goal]."
+        ],
+        "note": "'go a long way towards' = contribuir mucho a. Muy C2."
+      },
+      {
+        "label": "Point 3",
+        "lines": [
+          "Finally, I would be inclined to avoid [thing], as it could well [problem]."
+        ]
+      },
+      {
+        "label": "Closing",
+        "lines": [
+          "I trust these suggestions prove useful. Please do not hesitate to contact me should you require any further information."
+        ],
+        "note": "'should you require' es una inversión condicional (= if you require): sube el nivel sin esfuerzo."
+      },
+      {
+        "label": "Sign-off",
+        "lines": [
+          "Kind regards,",
+          "[Your full name]"
+        ]
+      }
     ]
   },
   {
     "id": "t-email-informal",
     "section": "email",
-    "set": "core",
-    "title": "Informal email (friend)",
+    "set": "variant",
+    "title": "Informal version (a friend)",
     "when": "Para un amigo o familiar. Contracciones, frases cortas, expresiones idiomáticas. Ojo: informal no significa simple; usa vocabulario rico.",
     "blocks": [
-      { "label": "Greeting", "lines": ["Hi [Name],"] },
-      { "label": "Opening", "lines": ["Great to hear from you! I'm thrilled that you're [news] – you must be over the moon."], "note": "Si la noticia es mala: 'I'm so sorry to hear about [problem] – that must have been really tough.'" },
-      { "label": "Point 1", "lines": ["If I were you, I'd [advice]; it's by far the best way to [goal]."] },
-      { "label": "Point 2", "lines": ["As for [second point], why not [idea]? Trust me, you won't regret it."] },
-      { "label": "Point 3", "lines": ["Just one word of warning: whatever you do, don't [thing], or you might end up [bad result]."] },
-      { "label": "Closing", "lines": ["Can't wait to hear how it all goes – keep me posted!"] },
-      { "label": "Sign-off", "lines": ["Take care,", "[Your name]"] }
+      {
+        "label": "Greeting",
+        "lines": [
+          "Hi [Name],"
+        ]
+      },
+      {
+        "label": "Opening",
+        "lines": [
+          "Great to hear from you! I'm thrilled that you're [news] – you must be over the moon."
+        ],
+        "note": "Si la noticia es mala: 'I'm so sorry to hear about [problem] – that must have been really tough.'"
+      },
+      {
+        "label": "Point 1",
+        "lines": [
+          "If I were you, I'd [advice]; it's by far the best way to [goal]."
+        ]
+      },
+      {
+        "label": "Point 2",
+        "lines": [
+          "As for [second point], why not [idea]? Trust me, you won't regret it."
+        ]
+      },
+      {
+        "label": "Point 3",
+        "lines": [
+          "Just one word of warning: whatever you do, don't [thing], or you might end up [bad result]."
+        ]
+      },
+      {
+        "label": "Closing",
+        "lines": [
+          "Can't wait to hear how it all goes – keep me posted!"
+        ]
+      },
+      {
+        "label": "Sign-off",
+        "lines": [
+          "Take care,",
+          "[Your name]"
+        ]
+      }
     ]
   },
   {
     "id": "t-essay-agree",
     "section": "essay",
-    "set": "core",
+    "set": "variant",
     "title": "Essay: I agree",
     "when": "Cuando estás de acuerdo con la afirmación. Cinco párrafos: introducción, dos razones, una concesión con refutación y conclusión. Unas 280–320 palabras.",
     "blocks": [
-      { "label": "Introduction", "lines": ["It is often argued that [statement in your own words].", "While this view is by no means universally shared, I firmly believe that it holds true, for reasons I will set out below."], "note": "Parafrasea la afirmación: no la copies. Deja clara tu postura desde el principio." },
-      { "label": "Reason 1", "lines": ["The most compelling argument in favour of this position is that [reason 1].", "A case in point is [example], which clearly illustrates how [effect].", "It follows that [consequence]."] },
-      { "label": "Reason 2", "lines": ["Furthermore, there is a strong case to be made that [reason 2].", "Not only does [subject] [benefit 1], but it also [benefit 2]."], "note": "La inversión 'Not only does…' muestra gramática de nivel alto. Usa una de las 'views' del enunciado aquí." },
-      { "label": "Concession", "lines": ["Admittedly, some would contend that [opposing view].", "However, this argument fails to take into account the fact that [rebuttal]."], "note": "Reconocer la otra postura y rebatirla es lo que separa un C1 de un B2." },
-      { "label": "Conclusion", "lines": ["In conclusion, although [brief concession], the benefits of [topic] far outweigh the drawbacks.", "On balance, therefore, I am convinced that [your opinion again, reworded]."] }
+      {
+        "label": "Introduction",
+        "lines": [
+          "It is often argued that [statement in your own words].",
+          "While this view is by no means universally shared, I firmly believe that it holds true, for reasons I will set out below."
+        ],
+        "note": "Parafrasea la afirmación: no la copies. Deja clara tu postura desde el principio."
+      },
+      {
+        "label": "Reason 1",
+        "lines": [
+          "The most compelling argument in favour of this position is that [reason 1].",
+          "A case in point is [example], which clearly illustrates how [effect].",
+          "It follows that [consequence]."
+        ]
+      },
+      {
+        "label": "Reason 2",
+        "lines": [
+          "Furthermore, there is a strong case to be made that [reason 2].",
+          "Not only does [subject] [benefit 1], but it also [benefit 2]."
+        ],
+        "note": "La inversión 'Not only does…' muestra gramática de nivel alto. Usa una de las 'views' del enunciado aquí."
+      },
+      {
+        "label": "Concession",
+        "lines": [
+          "Admittedly, some would contend that [opposing view].",
+          "However, this argument fails to take into account the fact that [rebuttal]."
+        ],
+        "note": "Reconocer la otra postura y rebatirla es lo que separa un C1 de un B2."
+      },
+      {
+        "label": "Conclusion",
+        "lines": [
+          "In conclusion, although [brief concession], the benefits of [topic] far outweigh the drawbacks.",
+          "On balance, therefore, I am convinced that [your opinion again, reworded]."
+        ]
+      }
     ]
   },
   {
     "id": "t-essay-disagree",
     "section": "essay",
-    "set": "core",
+    "set": "variant",
     "title": "Essay: I disagree",
     "when": "Cuando no estás de acuerdo. Misma estructura que 'I agree', pero cada frase ataca la afirmación.",
     "blocks": [
-      { "label": "Introduction", "lines": ["It is frequently claimed that [statement in your own words].", "This argument, however persuasive it may seem at first glance, does not stand up to scrutiny, and I would take issue with it on several grounds."], "note": "'does not stand up to scrutiny' = no resiste un análisis serio. 'take issue with' = discrepar de." },
-      { "label": "Reason 1", "lines": ["The principal flaw in this reasoning is that [reason 1].", "This is borne out by [example], where [what happened]."], "note": "'be borne out by' = verse confirmado por." },
-      { "label": "Reason 2", "lines": ["What is more, the claim overlooks [reason 2].", "Were [condition] to happen, the result would almost certainly be [negative effect]."], "note": "'Were X to happen' es un condicional invertido: gramática C2 en una sola frase." },
-      { "label": "Concession", "lines": ["That is not to say that [partial truth in the statement].", "Yet even if we accept this, it hardly follows that [the statement's conclusion]."] },
-      { "label": "Conclusion", "lines": ["All things considered, I remain unconvinced that [statement reworded].", "A more realistic approach would be to [your alternative]."] }
+      {
+        "label": "Introduction",
+        "lines": [
+          "It is frequently claimed that [statement in your own words].",
+          "This argument, however persuasive it may seem at first glance, does not stand up to scrutiny, and I would take issue with it on several grounds."
+        ],
+        "note": "'does not stand up to scrutiny' = no resiste un análisis serio. 'take issue with' = discrepar de."
+      },
+      {
+        "label": "Reason 1",
+        "lines": [
+          "The principal flaw in this reasoning is that [reason 1].",
+          "This is borne out by [example], where [what happened]."
+        ],
+        "note": "'be borne out by' = verse confirmado por."
+      },
+      {
+        "label": "Reason 2",
+        "lines": [
+          "What is more, the claim overlooks [reason 2].",
+          "Were [condition] to happen, the result would almost certainly be [negative effect]."
+        ],
+        "note": "'Were X to happen' es un condicional invertido: gramática C2 en una sola frase."
+      },
+      {
+        "label": "Concession",
+        "lines": [
+          "That is not to say that [partial truth in the statement].",
+          "Yet even if we accept this, it hardly follows that [the statement's conclusion]."
+        ]
+      },
+      {
+        "label": "Conclusion",
+        "lines": [
+          "All things considered, I remain unconvinced that [statement reworded].",
+          "A more realistic approach would be to [your alternative]."
+        ]
+      }
     ]
   },
   {
     "id": "t-essay-balanced",
     "section": "essay",
-    "set": "core",
+    "set": "variant",
     "title": "Essay: I agree up to a point",
     "when": "Cuando ves argumentos en los dos lados. Es la más segura: aprovecha las tres 'views' del enunciado. Termina con una postura clara, no con 'depende' a secas.",
     "blocks": [
-      { "label": "Introduction", "lines": ["The claim that [statement in your own words] has become increasingly widespread.", "Although there is a good deal of truth in it, I would argue that it tells only part of the story."] },
-      { "label": "On the one hand", "lines": ["On the one hand, it is undeniable that [argument for].", "This is particularly true of [group or situation], for whom [effect]."] },
-      { "label": "On the other hand", "lines": ["On the other hand, it would be naive to overlook [argument against].", "Indeed, [example] shows that [consequence]."] },
-      { "label": "Key factor", "lines": ["Ultimately, whether [topic] proves beneficial depends largely on [key factor].", "Provided that [condition], [positive outcome]; otherwise, [negative outcome]."], "note": "Este párrafo convierte el 'depende' en un argumento: di de qué depende exactamente." },
-      { "label": "Conclusion", "lines": ["To sum up, I agree with the statement up to a point.", "While [concession], I believe the answer lies in striking a balance between [A] and [B]."] }
+      {
+        "label": "Introduction",
+        "lines": [
+          "The claim that [statement in your own words] has become increasingly widespread.",
+          "Although there is a good deal of truth in it, I would argue that it tells only part of the story."
+        ]
+      },
+      {
+        "label": "On the one hand",
+        "lines": [
+          "On the one hand, it is undeniable that [argument for].",
+          "This is particularly true of [group or situation], for whom [effect]."
+        ]
+      },
+      {
+        "label": "On the other hand",
+        "lines": [
+          "On the other hand, it would be naive to overlook [argument against].",
+          "Indeed, [example] shows that [consequence]."
+        ]
+      },
+      {
+        "label": "Key factor",
+        "lines": [
+          "Ultimately, whether [topic] proves beneficial depends largely on [key factor].",
+          "Provided that [condition], [positive outcome]; otherwise, [negative outcome]."
+        ],
+        "note": "Este párrafo convierte el 'depende' en un argumento: di de qué depende exactamente."
+      },
+      {
+        "label": "Conclusion",
+        "lines": [
+          "To sum up, I agree with the statement up to a point.",
+          "While [concession], I believe the answer lies in striking a balance between [A] and [B]."
+        ]
+      }
     ]
   },
   {
     "id": "t-email-request-info",
     "section": "email",
-    "set": "more",
+    "set": "variant",
     "title": "Asking for information",
     "when": "Cuando el email pide preguntar por un curso, un viaje, un evento o un servicio. Formal; tres preguntas indirectas, cada una con una estructura distinta.",
     "blocks": [
-      { "label": "Greeting and purpose", "lines": ["Dear [Name],", "I am writing to enquire about [course/event/service], which I came across [where you saw it]."] },
-      { "label": "Question 1", "lines": ["I would be grateful if you could clarify [first question]."] },
-      { "label": "Question 2", "lines": ["I would also appreciate some further details regarding [second question]."] },
-      { "label": "Question 3", "lines": ["Could you possibly let me know whether [third question]?"], "note": "Preguntas indirectas: el verbo va después del sujeto ('whether it is possible', no 'whether is it possible')." },
-      { "label": "Closing", "lines": ["I look forward to hearing from you at your earliest convenience.", "Yours sincerely,", "[Your name]"] }
+      {
+        "label": "Greeting and purpose",
+        "lines": [
+          "Dear [Name],",
+          "I am writing to enquire about [course/event/service], which I came across [where you saw it]."
+        ]
+      },
+      {
+        "label": "Question 1",
+        "lines": [
+          "I would be grateful if you could clarify [first question]."
+        ]
+      },
+      {
+        "label": "Question 2",
+        "lines": [
+          "I would also appreciate some further details regarding [second question]."
+        ]
+      },
+      {
+        "label": "Question 3",
+        "lines": [
+          "Could you possibly let me know whether [third question]?"
+        ],
+        "note": "Preguntas indirectas: el verbo va después del sujeto ('whether it is possible', no 'whether is it possible')."
+      },
+      {
+        "label": "Closing",
+        "lines": [
+          "I look forward to hearing from you at your earliest convenience.",
+          "Yours sincerely,",
+          "[Your name]"
+        ]
+      }
     ]
   },
   {
     "id": "t-email-complaint",
     "section": "email",
-    "set": "more",
+    "set": "variant",
     "title": "Complaint",
     "when": "Para quejarte de un servicio, un producto o un evento. Firme pero educado: hechos, consecuencias y lo que pides.",
     "blocks": [
-      { "label": "Greeting and purpose", "lines": ["Dear [Name],", "I am writing to express my dissatisfaction with [service/product], which I [bought/used] on [date]."] },
-      { "label": "Problem", "lines": ["Despite [what was promised], [what actually happened]."] },
-      { "label": "Making it worse", "lines": ["To make matters worse, when I raised the issue with [person], I was told that [unhelpful answer]."] },
-      { "label": "What you want", "lines": ["I would therefore ask that you [refund/replace/explain] at your earliest convenience."] },
-      { "label": "Closing", "lines": ["I trust that this matter will be resolved promptly.", "Yours sincerely,", "[Your name]"] }
+      {
+        "label": "Greeting and purpose",
+        "lines": [
+          "Dear [Name],",
+          "I am writing to express my dissatisfaction with [service/product], which I [bought/used] on [date]."
+        ]
+      },
+      {
+        "label": "Problem",
+        "lines": [
+          "Despite [what was promised], [what actually happened]."
+        ]
+      },
+      {
+        "label": "Making it worse",
+        "lines": [
+          "To make matters worse, when I raised the issue with [person], I was told that [unhelpful answer]."
+        ]
+      },
+      {
+        "label": "What you want",
+        "lines": [
+          "I would therefore ask that you [refund/replace/explain] at your earliest convenience."
+        ]
+      },
+      {
+        "label": "Closing",
+        "lines": [
+          "I trust that this matter will be resolved promptly.",
+          "Yours sincerely,",
+          "[Your name]"
+        ]
+      }
     ]
   },
   {
     "id": "t-email-decline",
     "section": "email",
-    "set": "more",
+    "set": "variant",
     "title": "Saying no and offering an alternative",
     "when": "Cuando tienes que rechazar una invitación o una petición. Disculpa, motivo, alternativa. Semiformal.",
     "blocks": [
-      { "label": "Opening", "lines": ["Hi [Name],", "Thank you so much for thinking of me for [event/task]."] },
-      { "label": "Saying no", "lines": ["Unfortunately, I'm afraid I won't be able to [do it], as [reason]."] },
-      { "label": "Regret", "lines": ["I'm genuinely sorry to let you down, especially since [why it matters]."] },
-      { "label": "Alternative", "lines": ["Would it be possible to [alternative] instead? Alternatively, I'd be happy to [another way to help]."] },
-      { "label": "Closing", "lines": ["Once again, apologies, and do keep me in mind for next time.", "All the best,", "[Your name]"] }
+      {
+        "label": "Opening",
+        "lines": [
+          "Hi [Name],",
+          "Thank you so much for thinking of me for [event/task]."
+        ]
+      },
+      {
+        "label": "Saying no",
+        "lines": [
+          "Unfortunately, I'm afraid I won't be able to [do it], as [reason]."
+        ]
+      },
+      {
+        "label": "Regret",
+        "lines": [
+          "I'm genuinely sorry to let you down, especially since [why it matters]."
+        ]
+      },
+      {
+        "label": "Alternative",
+        "lines": [
+          "Would it be possible to [alternative] instead? Alternatively, I'd be happy to [another way to help]."
+        ]
+      },
+      {
+        "label": "Closing",
+        "lines": [
+          "Once again, apologies, and do keep me in mind for next time.",
+          "All the best,",
+          "[Your name]"
+        ]
+      }
     ]
   },
   {
     "id": "t-email-accept",
     "section": "email",
-    "set": "more",
+    "set": "variant",
     "title": "Accepting and asking a question",
     "when": "Cuando te invitan a algo o te ofrecen algo y aceptas. Entusiasmo + ofrecer ayuda + una pregunta práctica.",
     "blocks": [
-      { "label": "Opening", "lines": ["Hi [Name],", "Thanks a million for the invitation to [event] – I'd be delighted to come."] },
-      { "label": "Offer", "lines": ["Is there anything I can do to help? I could easily [offer], if that would be useful."] },
-      { "label": "Question", "lines": ["Just one quick question: [practical question]?"] },
-      { "label": "Looking forward", "lines": ["I'm really looking forward to it – it'll be great to [what you'll enjoy].", "See you soon,", "[Your name]"] }
+      {
+        "label": "Opening",
+        "lines": [
+          "Hi [Name],",
+          "Thanks a million for the invitation to [event] – I'd be delighted to come."
+        ]
+      },
+      {
+        "label": "Offer",
+        "lines": [
+          "Do let me know if there's anything I can do to lend a hand – I'd be more than happy to [offer]."
+        ]
+      },
+      {
+        "label": "Question",
+        "lines": [
+          "One quick question, though: would it be possible to [practical question]?"
+        ]
+      },
+      {
+        "label": "Looking forward",
+        "lines": [
+          "I'm really looking forward to it – it'll be a wonderful opportunity to [what you'll enjoy].",
+          "See you soon,",
+          "[Your name]"
+        ]
+      }
     ]
   },
   {
     "id": "t-email-recommend-place",
     "section": "email",
-    "set": "more",
+    "set": "variant",
     "title": "Recommending a place or activity",
     "when": "Cuando alguien te pide recomendar un sitio, un restaurante, una actividad o un plan. Recomendación + motivo + consejo práctico + aviso.",
     "blocks": [
-      { "label": "Opening", "lines": ["Hi [Name],", "Great question – I've got just the place for you."] },
-      { "label": "Recommendation", "lines": ["If you're looking for [what they want], you can't go wrong with [place].", "It's renowned for [feature], and [extra detail]."] },
-      { "label": "Practical tip", "lines": ["Make sure you [tip], as [reason]."] },
-      { "label": "Warning", "lines": ["The only thing I'd avoid is [thing], which tends to be [problem]."] },
-      { "label": "Closing", "lines": ["Let me know what you decide – I'm sure you'll have a fantastic time.", "Best,", "[Your name]"] }
+      {
+        "label": "Opening",
+        "lines": [
+          "Hi [Name],",
+          "You've come to the right person – I know just the place."
+        ]
+      },
+      {
+        "label": "Recommendation",
+        "lines": [
+          "If you're looking for [what they want], you can't go wrong with [place].",
+          "It's renowned for [feature], and [extra detail]."
+        ]
+      },
+      {
+        "label": "Practical tip",
+        "lines": [
+          "Make sure you [tip], as [reason]."
+        ]
+      },
+      {
+        "label": "Warning",
+        "lines": [
+          "The only thing I'd avoid is [thing], which tends to be [problem]."
+        ]
+      },
+      {
+        "label": "Closing",
+        "lines": [
+          "Let me know what you decide – I'm sure you'll have a fantastic time.",
+          "All the best,",
+          "[Your name]"
+        ]
+      }
     ]
   },
   {
     "id": "t-email-volunteer",
     "section": "email",
-    "set": "more",
+    "set": "variant",
     "title": "Offering to help or volunteering for a role",
     "when": "Cuando el email pide voluntarios o propone un proyecto y quieres participar. Qué quieres hacer, por qué encajas, disponibilidad.",
     "blocks": [
-      { "label": "Opening", "lines": ["Hi [Name],", "I saw your message about [project], and I'd be really keen to get involved."] },
-      { "label": "Role", "lines": ["I think I'd be well suited to [role], having [relevant experience]."] },
-      { "label": "Contribution", "lines": ["In particular, I could take care of [task], which would free up time for [others/something else]."] },
-      { "label": "Availability", "lines": ["I'm available [days/times], and I'd be happy to [extra commitment] if needed."] },
-      { "label": "Closing", "lines": ["Just let me know what the next step is.", "Best wishes,", "[Your name]"] }
+      {
+        "label": "Opening",
+        "lines": [
+          "Hi [Name],",
+          "I came across your message about [project], and I'd be really keen to get involved."
+        ]
+      },
+      {
+        "label": "Role",
+        "lines": [
+          "I believe I'd be ideally suited to [role], having [relevant experience]."
+        ]
+      },
+      {
+        "label": "Contribution",
+        "lines": [
+          "In particular, I could take care of [task], which would free up time for [others/something else]."
+        ]
+      },
+      {
+        "label": "Availability",
+        "lines": [
+          "I'm available [days/times], and I'd be happy to [extra commitment] if needed."
+        ]
+      },
+      {
+        "label": "Closing",
+        "lines": [
+          "Do let me know what the next steps would be.",
+          "Best wishes,",
+          "[Your name]"
+        ]
+      }
     ]
   },
   {
     "id": "t-email-feedback",
     "section": "email",
-    "set": "more",
+    "set": "variant",
     "title": "Giving feedback on an event or course",
     "when": "Cuando te piden opinión sobre algo que ya pasó (una formación, un evento, un viaje). Valoración global, lo mejor, una sugerencia de mejora.",
     "blocks": [
-      { "label": "Opening", "lines": ["Hi [Name],", "Thanks for asking for my thoughts on [event]."] },
-      { "label": "Overall", "lines": ["Overall, I thought it was a resounding success, not least because [reason]."] },
-      { "label": "Highlight", "lines": ["The highlight for me was [highlight], which [why it was good]."] },
-      { "label": "Suggestion", "lines": ["If I had one suggestion, it would be to [improvement], so that [benefit]."] },
-      { "label": "Closing", "lines": ["I hope that helps – and thanks again for organising it.", "Best wishes,", "[Your name]"] }
+      {
+        "label": "Opening",
+        "lines": [
+          "Hi [Name],",
+          "Many thanks for asking for my thoughts on [event]."
+        ]
+      },
+      {
+        "label": "Overall",
+        "lines": [
+          "Overall, I thought it was a resounding success, not least because [reason]."
+        ]
+      },
+      {
+        "label": "Highlight",
+        "lines": [
+          "The highlight for me was [highlight], which [why it was good]."
+        ]
+      },
+      {
+        "label": "Suggestion",
+        "lines": [
+          "If I had one suggestion, it would be to [improvement], so that [benefit]."
+        ]
+      },
+      {
+        "label": "Closing",
+        "lines": [
+          "I hope that helps – and thanks again for putting it all together.",
+          "Best wishes,",
+          "[Your name]"
+        ]
+      }
     ]
   },
   {
     "id": "t-essay-three-views",
     "section": "essay",
-    "set": "more",
+    "set": "variant",
     "title": "Using the three views from the task",
     "when": "El enunciado siempre trae tres 'views'. Esta plantilla dedica un párrafo a cada una: es la forma más rápida de tener contenido y cubrir lo que pide la tarea.",
     "blocks": [
-      { "label": "Introduction", "lines": ["Whether [statement in your own words] is a question that divides opinion.", "Having weighed up the main arguments, I believe that [your position]."] },
-      { "label": "View 1", "lines": ["The view that [view 1 in your own words] carries considerable weight.", "After all, [support with an example]."] },
-      { "label": "View 2", "lines": ["By contrast, the argument that [view 2 in your own words] strikes me as somewhat overstated.", "While [what is true in it], [why it is not decisive]."] },
-      { "label": "View 3", "lines": ["The third consideration, namely that [view 3 in your own words], raises an important point that is often overlooked.", "Unless [condition], [risk]."] },
-      { "label": "Conclusion", "lines": ["Taking all of these points into account, I would maintain that [your position, reworded]."] }
+      {
+        "label": "Introduction",
+        "lines": [
+          "Whether [statement in your own words] is a question that continues to divide opinion.",
+          "Having weighed up the main arguments, I believe that [your position]."
+        ]
+      },
+      {
+        "label": "View 1",
+        "lines": [
+          "The view that [view 1 in your own words] carries considerable weight.",
+          "After all, [support with an example]."
+        ]
+      },
+      {
+        "label": "View 2",
+        "lines": [
+          "By contrast, the argument that [view 2 in your own words] strikes me as somewhat overstated.",
+          "While [what is true in it], [why it is not decisive]."
+        ]
+      },
+      {
+        "label": "View 3",
+        "lines": [
+          "The third consideration, namely that [view 3 in your own words], raises an important point that is often overlooked.",
+          "Unless [condition], [risk]."
+        ]
+      },
+      {
+        "label": "Conclusion",
+        "lines": [
+          "Taking all of these points into account, I would maintain that [your position, reworded]."
+        ]
+      }
     ]
   },
   {
     "id": "t-essay-should",
     "section": "essay",
-    "set": "more",
+    "set": "variant",
     "title": "Statements with 'should' (governments, companies, schools…)",
     "when": "Para afirmaciones del tipo 'The government should…' o 'Companies should…'. Estructura: por qué hace falta actuar, si esta medida es la adecuada, si es viable y conclusión.",
     "blocks": [
-      { "label": "Introduction", "lines": ["There are growing calls for [who] to [action].", "In my view, [your position], although [condition or reservation]."] },
-      { "label": "Why action is needed", "lines": ["There is little doubt that [problem] has become a pressing concern.", "If left unchecked, it is likely to [consequence]."] },
-      { "label": "Is this the right measure?", "lines": ["The question, then, is whether [the measure] is the most effective response.", "There is compelling evidence that [why it works / why it does not]."] },
-      { "label": "Is it practical?", "lines": ["Nevertheless, it would be unrealistic to ignore [cost/practical obstacle].", "For this reason, any such policy would need to be accompanied by [support measure]."] },
-      { "label": "Conclusion", "lines": ["In conclusion, [who] should [your version of the action], but only if [condition]."] }
+      {
+        "label": "Introduction",
+        "lines": [
+          "There are growing calls for [who] to [action].",
+          "In my view, [your position], although [condition or reservation]."
+        ]
+      },
+      {
+        "label": "Why action is needed",
+        "lines": [
+          "There is little doubt that [problem] has become a pressing concern.",
+          "If left unchecked, it is likely to [consequence]."
+        ]
+      },
+      {
+        "label": "Is this the right measure?",
+        "lines": [
+          "The question, then, is whether [the measure] is the most effective response.",
+          "There is compelling evidence that [why it works / why it does not]."
+        ]
+      },
+      {
+        "label": "Is it practical?",
+        "lines": [
+          "Nevertheless, it would be unrealistic to ignore [cost/practical obstacle].",
+          "For this reason, any such policy would need to be accompanied by [support measure]."
+        ]
+      },
+      {
+        "label": "Conclusion",
+        "lines": [
+          "In conclusion, [who] should [your version of the action], but only if [condition]."
+        ]
+      }
     ]
   },
   {
     "id": "t-essay-better-than",
     "section": "essay",
-    "set": "more",
+    "set": "variant",
     "title": "Comparisons ('X is better than Y')",
     "when": "Para afirmaciones que comparan dos cosas (online vs presencial, ciudad vs campo, antes vs ahora). Ventajas de X, ventajas de Y y para quién es mejor cada una.",
     "blocks": [
-      { "label": "Introduction", "lines": ["It is sometimes claimed that [X] is preferable to [Y].", "In my opinion, this comparison is rather too simplistic, since the answer depends on [factor]."] },
-      { "label": "Advantages of X", "lines": ["Admittedly, [X] has a number of clear advantages, the most obvious being [advantage].", "This makes it particularly appealing to [group]."] },
-      { "label": "Advantages of Y", "lines": ["That said, [Y] offers something that [X] cannot easily replicate: [advantage].", "This is especially significant when it comes to [situation]."] },
-      { "label": "Your judgement", "lines": ["On balance, I would argue that [X/Y] is the better choice for [situation], whereas [the other] remains preferable for [other situation]."] },
-      { "label": "Conclusion", "lines": ["To conclude, rather than asking which is better in absolute terms, we should ask which is better suited to [need]."] }
+      {
+        "label": "Introduction",
+        "lines": [
+          "It is sometimes claimed that [X] is preferable to [Y].",
+          "In my opinion, this comparison is rather too simplistic, since the answer depends on [factor]."
+        ]
+      },
+      {
+        "label": "Advantages of X",
+        "lines": [
+          "Admittedly, [X] has a number of clear advantages, the most obvious being [advantage].",
+          "This makes it particularly appealing to [group]."
+        ]
+      },
+      {
+        "label": "Advantages of Y",
+        "lines": [
+          "That said, [Y] offers something that [X] cannot easily replicate: [advantage].",
+          "This is especially significant when it comes to [situation]."
+        ]
+      },
+      {
+        "label": "Your judgement",
+        "lines": [
+          "On balance, I would argue that [X/Y] is the better choice for [situation], whereas [the other] remains preferable for [other situation]."
+        ]
+      },
+      {
+        "label": "Conclusion",
+        "lines": [
+          "To conclude, rather than asking which is better in absolute terms, we should ask which is better suited to [need]."
+        ]
+      }
     ]
   },
   {
     "id": "t-essay-change",
     "section": "essay",
-    "set": "more",
+    "set": "variant",
     "title": "Statements about change ('X has made life better/worse')",
     "when": "Para afirmaciones sobre cambios: tecnología, redes sociales, globalización, teletrabajo. Antes, ahora, quién gana, quién pierde.",
     "blocks": [
-      { "label": "Introduction", "lines": ["Few would dispute that [change] has transformed the way we [activity].", "Whether this transformation has been for the better, however, is far less clear-cut."] },
-      { "label": "Benefits", "lines": ["There is no denying that [benefit].", "Whereas in the past [situation before], nowadays [situation now]."] },
-      { "label": "Costs", "lines": ["Yet this progress has come at a price.", "[Drawback] has become increasingly common, and its effects are felt most acutely by [group]."] },
-      { "label": "Your judgement", "lines": ["In my view, the problem lies not in [change] itself but in the way it is [used/managed]."] },
-      { "label": "Conclusion", "lines": ["In conclusion, [change] has undoubtedly improved [area], but unless [condition], its drawbacks may come to outweigh its benefits."] }
+      {
+        "label": "Introduction",
+        "lines": [
+          "Few would dispute that [change] has transformed the way we [activity].",
+          "Whether this transformation has been for the better, however, is far less clear-cut."
+        ]
+      },
+      {
+        "label": "Benefits",
+        "lines": [
+          "There is no denying that [benefit].",
+          "Whereas in the past [situation before], nowadays [situation now]."
+        ]
+      },
+      {
+        "label": "Costs",
+        "lines": [
+          "Yet this progress has come at a price.",
+          "[Drawback] has become increasingly common, and its effects are felt most acutely by [group]."
+        ]
+      },
+      {
+        "label": "Your judgement",
+        "lines": [
+          "In my view, the problem lies not in [change] itself but in the way it is [used/managed]."
+        ]
+      },
+      {
+        "label": "Conclusion",
+        "lines": [
+          "In conclusion, [change] has undoubtedly improved [area], but unless [condition], its drawbacks may come to outweigh its benefits."
+        ]
+      }
     ]
   }
 ]

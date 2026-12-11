@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { Button } from "@/components/ui/Button";
-import type { Template } from "@/content/schema/templates";
+import { TEMPLATE_SECTION_LABEL, type Template } from "@/content/schema/templates";
 import styles from "./templates.module.css";
 import { TemplateView } from "./TemplateView";
 
@@ -32,8 +32,8 @@ export function TemplateDrawer({ templates }: { templates: Template[] }) {
             <select aria-label="Template" className={styles.select} value={current.id} onChange={(e) => setId(e.target.value)}>
               {templates.map((t) => (
                 <option key={t.id} value={t.id}>
-                  {t.set === "core" ? "★ " : ""}
-                  {t.title}
+                  {t.set === "master" ? "★ " : ""}
+                  {TEMPLATE_SECTION_LABEL[t.section].split(" · ").pop()} — {t.title}
                 </option>
               ))}
             </select>

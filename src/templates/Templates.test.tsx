@@ -10,9 +10,9 @@ import { TEMPLATE_SCORES_KEY } from "./recall";
 import { ModelAnswer } from "./ModelAnswer";
 import { TemplateDrawer } from "./TemplateDrawer";
 import { TemplateRecall } from "./TemplateRecall";
-import { TemplateView } from "./TemplateView";
+import { TemplateText, TemplateView } from "./TemplateView";
 
-const template = getTemplate("t-presentation-core")!;
+const template = getTemplate("t-presentation-master")!;
 
 beforeEach(() => Object.defineProperty(navigator, "onLine", { value: true, configurable: true }));
 afterEach(async () => {
@@ -38,8 +38,8 @@ describe("TemplateRecall", () => {
     const box = screen.getByRole("region", { name: "Memorise" });
     await user.click(within(box).getByRole("button", { name: "Start" }));
     expect(box).toHaveTextContent("Introduction");
-    expect(box).not.toHaveTextContent("something I feel quite strongly about");
-    await user.type(within(box).getByLabelText("Type the sentence"), "I'd like to talk about travel, which is something I feel quite strongly about.");
+    expect(box).not.toHaveTextContent("something I have rather strong feelings about");
+    await user.type(within(box).getByLabelText("Type the sentence"), "I'd like to talk about travel, which is something I have rather strong feelings about.");
     await user.click(within(box).getByRole("button", { name: "Check" }));
     expect(within(box).getByRole("status")).toHaveTextContent("100%");
     // The rest left empty: 1 of 5 lines right.
@@ -49,7 +49,7 @@ describe("TemplateRecall", () => {
     }
     await user.click(within(box).getByRole("button", { name: "Finish" }));
     expect(await within(box).findByText(/Your score: 20%/)).toBeInTheDocument();
-    await waitFor(async () => expect(await getPref<Record<string, number>>(TEMPLATE_SCORES_KEY)).toEqual({ "t-presentation-core": 20 }));
+    await waitFor(async () => expect(await getPref<Record<string, number>>(TEMPLATE_SCORES_KEY)).toEqual({ "t-presentation-master": 20 }));
   });
 });
 
@@ -71,7 +71,7 @@ describe("ModelAnswer", () => {
     await waitFor(() => expect(write).toBeEnabled());
     await user.click(write);
     expect(await screen.findByText("I'd like to talk about travel.")).toBeInTheDocument();
-    expect(calls.find((c) => c.url === "/api/ai/template-answer")?.body).toEqual({ templateId: "t-presentation-core", taskId: "s1-a" });
+    expect(calls.find((c) => c.url === "/api/ai/template-answer")?.body).toEqual({ templateId: "t-presentation-master", taskId: "s1-a" });
   });
 });
 
@@ -88,5 +88,15 @@ describe("TemplateDrawer", () => {
     expect(within(panel).getByRole("heading", { name: "What you learnt" })).toBeInTheDocument();
     await user.click(within(panel).getByRole("button", { name: "Close templates" }));
     expect(screen.queryByRole("complementary", { name: "Templates" })).not.toBeInTheDocument();
+  });
+});
+
+describe("TemplateText", () => {
+  it("lays a master template out as one continuous text, a paragraph per block, with the gaps marked", () => {
+    render(<TemplateText template={getTemplate("t-email-master")!} />);
+    const text = screen.getByRole("region", { name: "Whole text" });
+    expect(text.querySelectorAll("p").length).toBe(getTemplate("t-email-master")!.blocks.length);
+    expect(text).toHaveTextContent("Turning to [point 2], [your answer]. What makes this particularly appealing");
+    expect(within(text).getAllByText("[point 2]")[0].tagName).toBe("MARK");
   });
 });

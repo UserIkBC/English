@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import { LargeTitle } from "@/components/ui/LargeTitle";
-import { TEMPLATE_SECTION_LABEL } from "@/content/schema/templates";
+import { TEMPLATE_SECTION_LABEL, TEMPLATE_SET_LABEL } from "@/content/schema/templates";
 import { getTemplate, getTemplates } from "@/content/templates";
 import { tasksForSection } from "@/server/templateTasks";
 import study from "@/study/study.module.css";
@@ -8,7 +8,7 @@ import { ModelAnswer } from "@/templates/ModelAnswer";
 import { taskText } from "@/templates/taskText";
 import { TemplateRecall } from "@/templates/TemplateRecall";
 import { TemplateScore } from "@/templates/TemplateScore";
-import { TemplateView } from "@/templates/TemplateView";
+import { TemplateText, TemplateView } from "@/templates/TemplateView";
 import styles from "@/templates/templates.module.css";
 import { BackLink } from "@/vocab/BackLink";
 
@@ -24,14 +24,21 @@ export default async function TemplatePage({ params }: PageProps<"/templates/[id
   return (
     <main className="page">
       <BackLink href="/templates" label="Templates" />
-      <LargeTitle eyebrow={`${TEMPLATE_SECTION_LABEL[t.section]} · ${t.set === "core" ? "Core" : "More"}`} title={t.title} />
+      <LargeTitle eyebrow={`${TEMPLATE_SECTION_LABEL[t.section]} · ${TEMPLATE_SET_LABEL[t.set]}`} title={t.title} />
       <p className={styles.when}>{t.when}</p>
+      {t.set !== "phrases" && (
+        <section className={study.card} aria-label="The whole text">
+          <h2 className={study.h2}>The whole text</h2>
+          <TemplateText template={t} />
+        </section>
+      )}
       <section className={study.card} aria-label="Template">
+        <h2 className={study.h2}>{t.set === "phrases" ? "Phrases" : "Block by block"}</h2>
         <TemplateScore id={t.id} />
         <TemplateView template={t} />
       </section>
       <TemplateRecall template={t} />
-      <ModelAnswer templateId={t.id} tasks={tasks} />
+      {t.set !== "phrases" && <ModelAnswer templateId={t.id} tasks={tasks} />}
     </main>
   );
 }

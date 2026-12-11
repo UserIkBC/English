@@ -1,178 +1,485 @@
 [
   {
+    "id": "t-warmup-master",
+    "section": "warmup",
+    "set": "master",
+    "title": "Master warm-up answer",
+    "when": "Un marco para cualquier pregunta personal del principio: respuesta directa, motivo y un detalle. Dos o tres frases bastan. Para preguntas de preferencia o de futuro usa la línea correspondiente.",
+    "blocks": [
+      {
+        "label": "Direct answer",
+        "lines": [
+          "Well, [direct answer to the question]."
+        ]
+      },
+      {
+        "label": "Reason",
+        "lines": [
+          "I suppose that's mainly because [reason]."
+        ]
+      },
+      {
+        "label": "Detail",
+        "lines": [
+          "For instance, [short example or detail], which is something I've always [enjoyed / found rewarding]."
+        ]
+      },
+      {
+        "label": "If it asks you to choose",
+        "lines": [
+          "If I had to choose, I'd go for [option], although I must admit [small concession]."
+        ]
+      },
+      {
+        "label": "If it asks about the future",
+        "lines": [
+          "Looking ahead, I'm hoping to [plan] in the not-too-distant future."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t-presentation-master",
+    "section": "presentation",
+    "set": "master",
+    "title": "Master presentation: fill in the gaps",
+    "when": "Para cualquier tema del Part 1. La tarea trae tres puntos: uno por bloque, en orden, unos 15–20 segundos cada uno. Si se acaba el minuto antes de la conclusión, no pasa nada.",
+    "blocks": [
+      {
+        "label": "Introduction",
+        "lines": [
+          "I'd like to talk about [topic], which is something I have rather strong feelings about."
+        ]
+      },
+      {
+        "label": "Point 1",
+        "lines": [
+          "To begin with, as far as [point 1] is concerned, I'd say that [answer], largely because [reason]."
+        ]
+      },
+      {
+        "label": "Point 2",
+        "lines": [
+          "Moving on to [point 2], a case in point would be [example], when [what happened]."
+        ]
+      },
+      {
+        "label": "Point 3",
+        "lines": [
+          "As for [point 3], I'm inclined to think that [opinion], although I can see why some people might [think otherwise]."
+        ]
+      },
+      {
+        "label": "Conclusion",
+        "lines": [
+          "So, all things considered, [one-sentence conclusion]."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t-summary-master",
+    "section": "summary",
+    "set": "master",
+    "title": "Master summary: fill in the gaps",
+    "when": "Para el Part 2. Cuatro puntos clave en 40 segundos, en orden, con estilo indirecto. Después, el mismo marco de opinión para cada una de las tres preguntas.",
+    "blocks": [
+      {
+        "label": "Introduction",
+        "lines": [
+          "Since you weren't able to make it to the [meeting / lecture], let me bring you up to speed."
+        ],
+        "note": "'bring someone up to speed' = poner a alguien al día."
+      },
+      {
+        "label": "Key point 1",
+        "lines": [
+          "The main point that came up was that [key point 1]."
+        ]
+      },
+      {
+        "label": "Key points 2 and 3",
+        "lines": [
+          "On top of that, they raised the issue of [key point 2], and it was pointed out that [key point 3]."
+        ]
+      },
+      {
+        "label": "Key point 4",
+        "lines": [
+          "Last but not least, it was agreed that [key point 4]."
+        ]
+      },
+      {
+        "label": "Each follow-up question",
+        "lines": [
+          "That's an interesting question. On balance, I'd say [opinion], mainly because [reason].",
+          "Take [example], for instance: [what happens]."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t-recommendation-master",
+    "section": "recommendation",
+    "set": "master",
+    "title": "Master recommendation: fill in the gaps",
+    "when": "Para el Part 3. Eliges una opción, la conectas con lo que la persona dijo que necesita y descartas otra con un motivo.",
+    "blocks": [
+      {
+        "label": "Choice",
+        "lines": [
+          "Thanks for your message. Having weighed up the options, I'd say [option] would suit you down to the ground."
+        ],
+        "note": "'suit someone down to the ground' = venirle perfecto."
+      },
+      {
+        "label": "Reason 1",
+        "lines": [
+          "The main reason is that you mentioned you need [need 1], and [option] [how it meets that need]."
+        ]
+      },
+      {
+        "label": "Reason 2",
+        "lines": [
+          "What's more, it [second advantage], which is ideal given that [need 2]."
+        ]
+      },
+      {
+        "label": "Ruling out another option",
+        "lines": [
+          "Admittedly, [other option] [its advantage], but it [drawback], so it wouldn't really meet your needs."
+        ]
+      },
+      {
+        "label": "Conclusion",
+        "lines": [
+          "So, all things considered, I'd go for [option] without a second thought."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t-argument-master",
+    "section": "argument",
+    "set": "master",
+    "title": "Master argument: fill in the gaps",
+    "when": "Para el Part 4, estés a favor o en contra: solo cambias la primera frase. Dos razones, la otra postura y tu conclusión.",
+    "blocks": [
+      {
+        "label": "Position",
+        "lines": [
+          "This is a statement I'd [broadly agree with / take issue with], and I'll explain why."
+        ]
+      },
+      {
+        "label": "Reason 1",
+        "lines": [
+          "First and foremost, [reason 1], and this is borne out by [example]."
+        ]
+      },
+      {
+        "label": "Reason 2",
+        "lines": [
+          "Another point worth bearing in mind is that [reason 2]."
+        ]
+      },
+      {
+        "label": "Other side",
+        "lines": [
+          "Of course, some people would argue that [opposing view], and I can see where they're coming from."
+        ]
+      },
+      {
+        "label": "Conclusion",
+        "lines": [
+          "Even so, I'd maintain that [your opinion], because at the end of the day [final reason]."
+        ]
+      }
+    ]
+  },
+  {
     "id": "t-speaking-any",
     "section": "speaking",
-    "set": "core",
-    "title": "Phrases for any Speaking part",
+    "set": "phrases",
+    "title": "Phrase bank for any Speaking part",
     "when": "Para ganar tiempo sin quedarte callado, dar tu opinión con matices y corregirte con naturalidad. Sirven en todas las partes.",
     "blocks": [
-      { "label": "Buying time", "lines": ["That's an interesting question – let me think about it for a second.", "I've never really thought about it before, but I suppose [first idea].", "It's hard to say, but if I had to choose, I'd go for [option]."], "note": "Mejor una frase de relleno de calidad que un silencio de cinco segundos." },
-      { "label": "Giving an opinion", "lines": ["As far as I'm concerned, [opinion].", "I'm inclined to think that [opinion].", "I'd go along with that up to a point, but [reservation]."] },
-      { "label": "Giving a reason or example", "lines": ["The main reason is that [reason].", "Take [example], for instance: [what happened]."] },
-      { "label": "Correcting yourself", "lines": ["Or rather, [correction].", "What I mean is that [clearer version]."], "note": "Corregirse bien no resta: demuestra control del idioma." },
-      { "label": "Wrapping up", "lines": ["So, all in all, [short conclusion].", "That's why, at the end of the day, I'd say [opinion]."] }
-    ]
-  },
-  {
-    "id": "t-warmup-core",
-    "section": "warmup",
-    "set": "core",
-    "title": "Warm-up answers",
-    "when": "Para las preguntas personales del principio. Respuesta directa + motivo o ejemplo, en dos o tres frases. No memorices respuestas enteras: aprende estos marcos y rellénalos con datos tuyos.",
-    "blocks": [
-      { "label": "Studies or work", "lines": ["At the moment I'm [studying/working as] [what], which I find [adjective] because [reason]."] },
-      { "label": "What you enjoy", "lines": ["What I enjoy most about it is [thing], mainly because [reason]."] },
-      { "label": "Something you don't do", "lines": ["To be honest, I've never been particularly into [activity], but I do enjoy [other activity]."] },
-      { "label": "Future plans", "lines": ["Looking ahead, I'm hoping to [plan] in the not-too-distant future."] },
-      { "label": "It depends", "lines": ["It depends, really. On weekdays I tend to [routine], whereas at weekends I'd rather [other routine]."] }
-    ]
-  },
-  {
-    "id": "t-presentation-core",
-    "section": "presentation",
-    "set": "core",
-    "title": "One-minute presentation",
-    "when": "Para el Part 1. La tarea trae tres puntos: uno por bloque, en orden. Unos 15–20 segundos por punto.",
-    "blocks": [
-      { "label": "Introduction", "lines": ["I'd like to talk about [topic], which is something I feel quite strongly about."] },
-      { "label": "Point 1", "lines": ["To begin with, as far as [point 1] is concerned, I'd say that [answer], largely because [reason]."] },
-      { "label": "Point 2", "lines": ["Moving on to [point 2], a good example of this would be [example], when [what happened]."] },
-      { "label": "Point 3", "lines": ["As for [point 3], I'm inclined to think that [opinion]."] },
-      { "label": "Conclusion", "lines": ["So, all in all, [one-sentence conclusion]."], "note": "Si se acaba el tiempo antes, no pasa nada: la conclusión es opcional." }
-    ]
-  },
-  {
-    "id": "t-summary-core",
-    "section": "summary",
-    "set": "core",
-    "title": "Summary of a meeting or tutorial",
-    "when": "Para el Part 2. Cuatro puntos clave en 40 segundos: unos 10 segundos por punto, con lenguaje de 'reported speech'. Después, tres preguntas de opinión.",
-    "blocks": [
-      { "label": "Introduction", "lines": ["Since you missed the [meeting/tutorial], let me bring you up to speed."], "note": "'bring someone up to speed' = poner a alguien al día." },
-      { "label": "Point 1", "lines": ["The main thing that came up was that [key point 1]."] },
-      { "label": "Points 2 and 3", "lines": ["They also raised the issue of [key point 2], and it was pointed out that [key point 3]."] },
-      { "label": "Point 4", "lines": ["Finally, it was agreed that [key point 4]."] },
-      { "label": "Follow-up questions", "lines": ["That's a good question. On balance, I'd say [opinion], mainly because [reason].", "For instance, [example]."], "note": "En cada pregunta: opinión + motivo + ejemplo. Nunca solo 'yes' o 'no'." }
-    ]
-  },
-  {
-    "id": "t-recommendation-core",
-    "section": "recommendation",
-    "set": "core",
-    "title": "Recommending one option",
-    "when": "Para el Part 3. Elige una opción, conéctala con lo que la persona dijo que necesita y explica por qué las otras no encajan tan bien.",
-    "blocks": [
-      { "label": "Choice", "lines": ["Thanks for your message – I've had a look at the options, and I think [option] would suit you best."] },
-      { "label": "Reason 1", "lines": ["The main reason is that you said you need [need 1], and [option] offers [feature]."], "note": "Repite lo que la persona dijo que necesita: demuestra que has entendido el mensaje." },
-      { "label": "Reason 2", "lines": ["On top of that, it [second advantage], which is ideal given that [need 2]."] },
-      { "label": "Other options", "lines": ["Admittedly, [other option] [its advantage], but it [drawback], so it wouldn't really meet your needs."] },
-      { "label": "Conclusion", "lines": ["So, all things considered, I'd definitely go for [option]."] }
-    ]
-  },
-  {
-    "id": "t-argument-core",
-    "section": "argument",
-    "set": "core",
-    "title": "Giving your opinion on a statement",
-    "when": "Para el Part 4. Postura clara, dos razones, reconocer la otra postura y reafirmar la tuya.",
-    "blocks": [
-      { "label": "Position", "lines": ["This is a statement I'd broadly agree with."], "note": "Si no estás de acuerdo: 'This is a statement I'd take issue with.'" },
-      { "label": "Reason 1", "lines": ["The main reason is that [reason], and this is borne out by [example]."] },
-      { "label": "Reason 2", "lines": ["Another point worth bearing in mind is that [reason 2]."] },
-      { "label": "Other side", "lines": ["Of course, some people would argue that [opposing view], and I can see where they're coming from."] },
-      { "label": "Conclusion", "lines": ["Even so, I'd maintain that [your opinion], because at the end of the day [final reason]."] }
+      {
+        "label": "Buying time",
+        "lines": [
+          "That's an interesting question – let me think about it for a second.",
+          "I've never really thought about it before, but I suppose [first idea].",
+          "It's hard to say, but if I had to choose, I'd go for [option]."
+        ],
+        "note": "Mejor una frase de relleno de calidad que un silencio de cinco segundos."
+      },
+      {
+        "label": "Giving an opinion",
+        "lines": [
+          "As far as I'm concerned, [opinion].",
+          "I'm inclined to think that [opinion].",
+          "I'd go along with that up to a point, but [reservation]."
+        ]
+      },
+      {
+        "label": "Giving a reason or example",
+        "lines": [
+          "The main reason is that [reason].",
+          "Take [example], for instance: [what happened]."
+        ]
+      },
+      {
+        "label": "Correcting yourself",
+        "lines": [
+          "Or rather, [correction].",
+          "What I mean is that [clearer version]."
+        ],
+        "note": "Corregirse bien no resta: demuestra control del idioma."
+      },
+      {
+        "label": "Wrapping up",
+        "lines": [
+          "So, all in all, [short conclusion].",
+          "That's why, at the end of the day, I'd say [opinion]."
+        ]
+      }
     ]
   },
   {
     "id": "t-warmup-more",
     "section": "warmup",
-    "set": "more",
+    "set": "variant",
     "title": "Warm-up: likes, places and habits",
     "when": "Más marcos para el warm-up: gustos, tu ciudad, tu tiempo libre y cambios en tu vida.",
     "blocks": [
-      { "label": "Where you live", "lines": ["I live in [place], which is [description]. What I like most about it is [thing], although [small drawback]."] },
-      { "label": "Free time", "lines": ["Whenever I get the chance, I [activity] – it's a great way to [benefit]."] },
-      { "label": "A change", "lines": ["I used to [old habit], but these days I [new habit], mainly because [reason]."] },
-      { "label": "Since childhood", "lines": ["Ever since I was a child, I've been fascinated by [interest]."] }
+      {
+        "label": "Where you live",
+        "lines": [
+          "I live in [place], which is [description]. What I like most about it is [thing], although [small drawback]."
+        ]
+      },
+      {
+        "label": "Free time",
+        "lines": [
+          "Whenever I get the chance, I [activity] – there's nothing quite like it for [benefit, with -ing]."
+        ]
+      },
+      {
+        "label": "A change",
+        "lines": [
+          "I used to [old habit], but these days I [new habit], mainly because [reason]."
+        ]
+      },
+      {
+        "label": "Since childhood",
+        "lines": [
+          "Ever since I was a child, I've been fascinated by [interest]."
+        ]
+      }
     ]
   },
   {
     "id": "t-presentation-experience",
     "section": "presentation",
-    "set": "more",
+    "set": "variant",
     "title": "Presentation about a personal experience",
     "when": "Cuando los tres puntos piden contar algo que te pasó (un viaje, un reto, una decisión): qué pasó, cómo te sentiste, qué aprendiste.",
     "blocks": [
-      { "label": "Introduction", "lines": ["I'd like to tell you about [experience], which took place [when]."] },
-      { "label": "What happened", "lines": ["It all started when [beginning], and before I knew it, [what happened next]."] },
-      { "label": "Feelings", "lines": ["At the time, I felt [feeling], not least because [reason]."] },
-      { "label": "What you learnt", "lines": ["Looking back, it taught me that [lesson], and I've tried to [change] ever since."] }
+      {
+        "label": "Introduction",
+        "lines": [
+          "I'd like to tell you about [experience], which took place [when]."
+        ]
+      },
+      {
+        "label": "What happened",
+        "lines": [
+          "It all started when [beginning], and before I knew it, [what happened next]."
+        ]
+      },
+      {
+        "label": "Feelings",
+        "lines": [
+          "At the time, I felt [feeling], not least because [reason]."
+        ]
+      },
+      {
+        "label": "What you learnt",
+        "lines": [
+          "Looking back, it taught me that [lesson], and I've tried to [change] ever since."
+        ]
+      }
     ]
   },
   {
     "id": "t-presentation-opinion",
     "section": "presentation",
-    "set": "more",
+    "set": "variant",
     "title": "Presentation about a general topic",
     "when": "Cuando los puntos piden ventajas, inconvenientes y tu opinión sobre un tema general (tecnología, trabajo, educación).",
     "blocks": [
-      { "label": "Introduction", "lines": ["[Topic] is something that affects almost all of us nowadays."] },
-      { "label": "Advantages", "lines": ["The most obvious advantage is that [advantage]; for example, [example]."] },
-      { "label": "Disadvantages", "lines": ["That said, there are some downsides, the biggest being [disadvantage]."] },
-      { "label": "Your view", "lines": ["Personally, I think the key is to [your view], so that we get the best of both worlds."] }
+      {
+        "label": "Introduction",
+        "lines": [
+          "[Topic] is something that touches almost every aspect of our lives nowadays."
+        ]
+      },
+      {
+        "label": "Advantages",
+        "lines": [
+          "The most obvious advantage is that [advantage]; take [example], for instance."
+        ]
+      },
+      {
+        "label": "Disadvantages",
+        "lines": [
+          "That said, it's not without its drawbacks, the most significant being [disadvantage]."
+        ]
+      },
+      {
+        "label": "Your view",
+        "lines": [
+          "Personally, I'd say the key lies in [your view, with -ing], so that we get the best of both worlds."
+        ]
+      }
     ]
   },
   {
     "id": "t-summary-followup",
     "section": "summary",
-    "set": "more",
+    "set": "variant",
     "title": "Answering the follow-up questions",
     "when": "Para las tres preguntas después del resumen. Un marco para cada tipo de respuesta: de acuerdo, depende y en desacuerdo.",
     "blocks": [
-      { "label": "Agreeing", "lines": ["I'm all for it, to be honest. [Reason], and it would also [extra benefit]."] },
-      { "label": "It depends", "lines": ["I think it depends on [factor]. If [condition], then [result]; but if not, [other result]."] },
-      { "label": "Disagreeing", "lines": ["I'm not entirely convinced, actually. My main concern is that [problem]."] },
-      { "label": "Example", "lines": ["I remember when [personal example], and that really showed me that [conclusion]."] }
+      {
+        "label": "Agreeing",
+        "lines": [
+          "I'm all for it, to be honest: [reason], and on top of that, it would [extra benefit]."
+        ]
+      },
+      {
+        "label": "It depends",
+        "lines": [
+          "To my mind, it largely hinges on [factor]. If [condition], then [result]; if not, [other result]."
+        ]
+      },
+      {
+        "label": "Disagreeing",
+        "lines": [
+          "I'm not entirely convinced, actually. My main concern is that [problem]."
+        ]
+      },
+      {
+        "label": "Example",
+        "lines": [
+          "I remember when [personal example], and that really brought home to me that [conclusion]."
+        ]
+      }
     ]
   },
   {
     "id": "t-recommendation-close-call",
     "section": "recommendation",
-    "set": "more",
+    "set": "variant",
     "title": "Recommendation when two options are good",
     "when": "Cuando dos opciones tienen ventajas claras. Reconoce las dos y decide por el factor que más importa a la persona.",
     "blocks": [
-      { "label": "Both are good", "lines": ["Both [option A] and [option B] have a lot going for them, so it's a close call."] },
-      { "label": "Option A", "lines": ["[Option A] is ideal if [priority 1] is your top priority, because [feature]."] },
-      { "label": "Option B", "lines": ["[Option B], on the other hand, would be better if you're more concerned about [priority 2]."] },
-      { "label": "Decision", "lines": ["Given that you mentioned [what they said], I'd lean towards [option], but it's worth checking [detail] first."] }
+      {
+        "label": "Both are good",
+        "lines": [
+          "Both [option A] and [option B] have a lot going for them, so it's a close call."
+        ]
+      },
+      {
+        "label": "Option A",
+        "lines": [
+          "[Option A] is ideal if [priority 1] is your top priority, because [feature]."
+        ]
+      },
+      {
+        "label": "Option B",
+        "lines": [
+          "[Option B], on the other hand, would be better if you're more concerned about [priority 2]."
+        ]
+      },
+      {
+        "label": "Decision",
+        "lines": [
+          "Given that you mentioned [what they said], I'd lean towards [option], but it's worth checking [detail] first."
+        ]
+      }
     ]
   },
   {
     "id": "t-argument-against",
     "section": "argument",
-    "set": "more",
+    "set": "variant",
     "title": "Disagreeing strongly with a statement",
     "when": "Para el Part 4 cuando estás claramente en contra.",
     "blocks": [
-      { "label": "Position", "lines": ["I have to say I'd take issue with this statement."] },
-      { "label": "Main flaw", "lines": ["The problem is that it assumes [assumption], which simply isn't the case."] },
-      { "label": "Example", "lines": ["Just look at [example]: [what happened]."] },
-      { "label": "Concession", "lines": ["I'll admit that [partial truth], but that doesn't mean [statement's conclusion]."] },
-      { "label": "Conclusion", "lines": ["So, for me, [your opinion] – and I think most people would agree if they [condition]."] }
+      {
+        "label": "Position",
+        "lines": [
+          "I have to say I'd take issue with this statement."
+        ]
+      },
+      {
+        "label": "Main flaw",
+        "lines": [
+          "The problem is that it assumes [assumption], which simply isn't the case."
+        ]
+      },
+      {
+        "label": "Example",
+        "lines": [
+          "You only have to look at [example] to see that [what it shows]."
+        ]
+      },
+      {
+        "label": "Concession",
+        "lines": [
+          "I'll grant you that [partial truth], but it doesn't necessarily follow that [statement's conclusion]."
+        ]
+      },
+      {
+        "label": "Conclusion",
+        "lines": [
+          "So, as far as I'm concerned, [your opinion] – and I suspect most people would agree if they [condition]."
+        ]
+      }
     ]
   },
   {
     "id": "t-argument-balanced",
     "section": "argument",
-    "set": "more",
+    "set": "variant",
     "title": "Agreeing up to a point",
     "when": "Para el Part 4 cuando ves los dos lados. Termina siempre con una postura.",
     "blocks": [
-      { "label": "Position", "lines": ["I'd agree with this up to a point, but I don't think it's quite that simple."] },
-      { "label": "What's true", "lines": ["It's certainly true that [argument for], especially when it comes to [area]."] },
-      { "label": "What's missing", "lines": ["Having said that, we shouldn't forget that [argument against]."] },
-      { "label": "Conclusion", "lines": ["So, on balance, I'd say [your position], provided that [condition]."] }
+      {
+        "label": "Position",
+        "lines": [
+          "I'd agree with this up to a point, but I don't think it's quite that simple."
+        ]
+      },
+      {
+        "label": "What's true",
+        "lines": [
+          "It's certainly true that [argument for], especially when it comes to [area]."
+        ]
+      },
+      {
+        "label": "What's missing",
+        "lines": [
+          "Having said that, we shouldn't forget that [argument against]."
+        ]
+      },
+      {
+        "label": "Conclusion",
+        "lines": [
+          "So, on balance, I'd say [your position], provided that [condition]."
+        ]
+      }
     ]
   }
 ]

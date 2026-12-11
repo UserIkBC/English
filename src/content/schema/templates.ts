@@ -15,8 +15,13 @@ export const TEMPLATE_SECTION_LABEL: Record<TemplateSection, string> = {
   argument: "Speaking Part 4 · Argument",
 };
 
-/** "core": the few, solid templates to learn first. "more": one per type of task, to mix and take ideas from. */
-export const TEMPLATE_SETS = ["core", "more"] as const;
+/**
+ * "master": one per exam task, a complete text where you only fill the gaps. "variant": versions for particular
+ * types of task, to mix with the master. "phrases": a bank of phrases for openings, links and closings.
+ */
+export const TEMPLATE_SETS = ["master", "variant", "phrases"] as const;
+
+export const TEMPLATE_SET_LABEL: Record<(typeof TEMPLATE_SETS)[number], string> = { master: "Master template", variant: "Variant", phrases: "Phrase bank" };
 export type TemplateSet = (typeof TEMPLATE_SETS)[number];
 
 const str = z.string().trim().min(1);
