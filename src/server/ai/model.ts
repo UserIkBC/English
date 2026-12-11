@@ -1,5 +1,13 @@
 import "server-only";
 import { aiConfig } from "./config";
+import { madridDay } from "./usage";
+
+/** The Madrid day on which the main model ran out of its daily quota; until it ends, requests go straight to the fallback. */
+let mainOutOn: string | null = null;
+
+export function resetMainModelQuota(): void {
+  mainOutOn = null;
+}
 
 type Obj = { statusCode?: unknown; lastError?: unknown; cause?: unknown; message?: unknown; responseBody?: unknown };
 
@@ -45,10 +53,14 @@ export async function withFallback<T>(
   run: (modelId: string) => Promise<T>,
   onExtraCall: () => Promise<boolean>,
   cfg: { model: string; fallbackModel: string } = aiConfig(),
+  now = Date.now(),
 ): Promise<T> {
+  const fallbackOnly = cfg.fallbackModel !== cfg.model && mainOutOn === madridDay(now);
+  if (fallbackOnly) return run(cfg.fallbackModel);
   try {
     return await run(cfg.model);
   } catch (e) {
+    if (isQuotaError(e) && isDailyQuota(e)) mainOutOn = madridDay(now);
     if (!(isQuotaError(e) || isBusyError(e)) || cfg.fallbackModel === cfg.model || !(await onExtraCall())) throw e;
     return run(cfg.fallbackModel);
   }

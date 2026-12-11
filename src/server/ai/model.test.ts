@@ -1,18 +1,18 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { aiConfig } from "./config";
-import { aiError, failureKind, failureMessage, isBusyError, isQuotaError, NoAnswerInTime, withFallback } from "./model";
+import { aiError, failureKind, failureMessage, isBusyError, isQuotaError, NoAnswerInTime, resetMainModelQuota, withFallback } from "./model";
 
 const quota = Object.assign(new Error("Resource has been exhausted"), { statusCode: 429 });
 
 afterEach(() => vi.unstubAllEnvs());
 
 describe("aiConfig", () => {
-  it("defaults to the flash aliases and a limit of 50", () => {
+  it("defaults to the flash aliases and a limit of 500", () => {
     vi.stubEnv("GOOGLE_GENERATIVE_AI_API_KEY", "");
     vi.stubEnv("GEMINI_MODEL", "");
     vi.stubEnv("GEMINI_FALLBACK_MODEL", "");
     vi.stubEnv("AI_DAILY_LIMIT", "");
-    expect(aiConfig()).toEqual({ configured: false, model: "gemini-flash-latest", fallbackModel: "gemini-flash-lite-latest", dailyLimit: 50 });
+    expect(aiConfig()).toEqual({ configured: false, model: "gemini-flash-latest", fallbackModel: "gemini-flash-lite-latest", dailyLimit: 500 });
   });
 
   it("reads the environment", () => {
@@ -140,5 +140,32 @@ describe("aiError", () => {
       expect(r.status).toBe(status);
       expect(await r.json()).toEqual({ error, kind });
     }
+  });
+});
+
+describe("withFallback after the main model runs out for the day", () => {
+  const daily = Object.assign(new Error("You exceeded your current quota."), {
+    statusCode: 429,
+    responseBody: '{"error":{"details":[{"violations":[{"quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier"}]}]}}',
+  });
+  const cfg = { model: "main", fallbackModel: "lite" };
+  afterEach(() => resetMainModelQuota());
+
+  it("goes straight to the fallback model for the rest of the day, without spending an extra use", async () => {
+    const day1 = Date.parse("2026-12-11T10:00:00Z");
+    const used: string[] = [];
+    const run = async (id: string) => {
+      used.push(id);
+      if (id === "main") throw daily;
+      return "ok";
+    };
+    await withFallback(run, async () => true, cfg, day1);
+    const extra = vi.fn(async () => true);
+    await withFallback(run, extra, cfg, day1 + 3_600_000);
+    expect(used).toEqual(["main", "lite", "lite"]);
+    expect(extra).not.toHaveBeenCalled();
+    // The next day (Madrid time) the main model is tried again.
+    await withFallback(run, async () => true, cfg, day1 + 24 * 3_600_000);
+    expect(used.slice(3)).toEqual(["main", "lite"]);
   });
 });
