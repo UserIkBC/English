@@ -13,7 +13,7 @@ import { countWords } from "@/writing/feedback";
 import { requestFeedback } from "@/writing/grade";
 import { getWritings, saveWriting, setWritingResult } from "@/writing/attempts";
 import { MAX_WRITING_CHARS, PromptView } from "@/writing/WritingSession";
-import { FULL_STAGES, fullMockResult, pickFullMock, type FullScores, type FullStage } from "./fullMock";
+import { FULL_STAGES, fullMockResult, pickFullMock, type FullMockPool, type FullScores, type FullStage } from "./fullMock";
 import { MockSession } from "./MockSession";
 import styles from "./fullMock.module.css";
 
@@ -188,7 +188,17 @@ export function FullSpeaking({
 }
 
 /** The whole exam in one sitting: Reading, Listening, Writing and Speaking, then an overall estimate. */
-export function FullMock({ reading, listening, createRecorder }: { reading: ExamItem[]; listening: ExamItem[]; createRecorder?: () => Recorder }) {
+export function FullMock({
+  reading,
+  listening,
+  pool,
+  createRecorder,
+}: {
+  reading: ExamItem[];
+  listening: ExamItem[];
+  pool: FullMockPool;
+  createRecorder?: () => Recorder;
+}) {
   const [stage, setStage] = useState<FullStage | "intro" | "results">("intro");
   const [scores, setScores] = useState<FullScores>({ reading: null, listening: null, writing: null, speaking: null });
   const [ready, setReady] = useState<FullStage | null>(null);
@@ -196,7 +206,7 @@ export function FullMock({ reading, listening, createRecorder }: { reading: Exam
 
   const begin = async () => {
     const [w, s] = await Promise.all([getWritings(), getSpeakings()]);
-    setTasks(pickFullMock(new Set([...w.map((x) => x.promptId), ...s.map((x) => x.itemId)])));
+    setTasks(pickFullMock(pool, new Set([...w.map((x) => x.promptId), ...s.map((x) => x.itemId)])));
     setStage("reading");
   };
   const nextStage = (from: FullStage) => {

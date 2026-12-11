@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { LargeTitle } from "@/components/ui/LargeTitle";
-import { getListeningItems, getReadingItems } from "@/content/load";
+import { getListeningItems, getReadingItems, getSpeakingItems, getWritingPrompts } from "@/content/load";
+import { SPEAKING_PARTS } from "@/content/schema/speaking";
 import { FullMock } from "@/exam/FullMockExam";
 
 export default function FullMockPage() {
@@ -10,7 +11,11 @@ export default function FullMockPage() {
         ‹ Exam
       </Link>
       <LargeTitle eyebrow="Mock exam" title="Full exam: all four skills" />
-      <FullMock reading={getReadingItems()} listening={getListeningItems()} />
+      <FullMock
+        reading={getReadingItems()}
+        listening={getListeningItems()}
+        pool={{ prompts: getWritingPrompts(), speaking: SPEAKING_PARTS.filter((p) => p.id !== "warmup").flatMap((p) => getSpeakingItems(p.id)) }}
+      />
     </main>
   );
 }

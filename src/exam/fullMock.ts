@@ -1,4 +1,3 @@
-import { getSpeakingItems, getWritingPrompts } from "@/content/load";
 import type { SpeakingItem } from "@/content/schema/speaking";
 import type { WritingPrompt } from "@/content/schema/writing";
 import { pickPrompt } from "@/writing/WritingSession";
@@ -19,16 +18,19 @@ export function fullMockResult(s: FullScores): { score: number | null; cefr: str
 
 export const SPEAKING_MARKED = ["presentation", "summary", "recommendation", "argument"] as const;
 
+/** Every task a full mock can use (loaded on the server and passed to the page). */
+export type FullMockPool = { prompts: WritingPrompt[]; speaking: SpeakingItem[] };
+
 /** The Writing and Speaking tasks for one full mock, preferring ones not done yet. */
-export function pickFullMock(done: Set<string>, rng: () => number = Math.random): { email: WritingPrompt; essay: WritingPrompt; speaking: SpeakingItem[] } {
+export function pickFullMock(pool: FullMockPool, done: Set<string>, rng: () => number = Math.random): { email: WritingPrompt; essay: WritingPrompt; speaking: SpeakingItem[] } {
   const pickOne = <T extends { id: string }>(xs: T[]): T => {
     const fresh = xs.filter((x) => !done.has(x.id));
     const pool = fresh.length ? fresh : xs;
     return pool[Math.floor(rng() * pool.length)];
   };
   return {
-    email: pickPrompt(getWritingPrompts(1), done, rng),
-    essay: pickPrompt(getWritingPrompts(2), done, rng),
-    speaking: SPEAKING_MARKED.map((p) => pickOne(getSpeakingItems(p))),
+    email: pickPrompt(pool.prompts.filter((p) => p.part === 1), done, rng),
+    essay: pickPrompt(pool.prompts.filter((p) => p.part === 2), done, rng),
+    speaking: SPEAKING_MARKED.map((p) => pickOne(pool.speaking.filter((s) => s.part === p))),
   };
 }

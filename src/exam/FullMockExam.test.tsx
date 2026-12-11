@@ -38,7 +38,7 @@ const fakeRecorder = (): Recorder => ({ start: async () => {}, stop: async () =>
 describe("FullMock", () => {
   it("explains the four parts and starts with Reading", async () => {
     const user = userEvent.setup();
-    render(<FullMock reading={[]} listening={[]} />);
+    render(<FullMock reading={[]} listening={[]} pool={{ prompts: getWritingPrompts(), speaking: (["presentation", "summary", "recommendation", "argument"] as const).flatMap((p) => getSpeakingItems(p)) }} />);
     expect(screen.getByText(/2 hours and 20 minutes/)).toBeInTheDocument();
     await user.click(screen.getByRole("button", { name: "Start the full mock exam" }));
     const steps = await screen.findByRole("list", { name: "Exam sections" });

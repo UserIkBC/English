@@ -1,5 +1,9 @@
 import { describe, expect, it } from "vitest";
+import { getSpeakingItems, getWritingPrompts } from "@/content/load";
+import { SPEAKING_PARTS } from "@/content/schema/speaking";
 import { FULL_STAGES, fullMockResult, pickFullMock } from "./fullMock";
+
+const pool = { prompts: getWritingPrompts(), speaking: SPEAKING_PARTS.flatMap((p) => getSpeakingItems(p.id)) };
 
 describe("full mock", () => {
   it("runs the four skills in exam order", () => {
@@ -17,11 +21,11 @@ describe("full mock", () => {
   });
 
   it("picks one email, one essay and one task per marked Speaking part, avoiding ones already done", () => {
-    const p = pickFullMock(new Set(), () => 0);
+    const p = pickFullMock(pool, new Set(), () => 0);
     expect(p.email.part).toBe(1);
     expect(p.essay.part).toBe(2);
     expect(p.speaking.map((s) => s.part)).toEqual(["presentation", "summary", "recommendation", "argument"]);
-    const again = pickFullMock(new Set([p.email.id, p.essay.id, ...p.speaking.map((s) => s.id)]), () => 0);
+    const again = pickFullMock(pool, new Set([p.email.id, p.essay.id, ...p.speaking.map((s) => s.id)]), () => 0);
     expect(again.email.id).not.toBe(p.email.id);
     expect(again.speaking[0].id).not.toBe(p.speaking[0].id);
   });
