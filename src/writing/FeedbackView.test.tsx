@@ -47,3 +47,16 @@ describe("FeedbackView", () => {
     expect(screen.getByText(/the weather\./)).toBeInTheDocument();
   });
 });
+
+describe("C2 structures", () => {
+  it("lists the C2 structures used and the ones to try, only when the marking has them", () => {
+    const fb = { ...feedback, c2: { used: ["Not only does it…"], toTry: ["Inversión: 'Were this to happen, …'"] } };
+    const { unmount } = render(<FeedbackView text={text} feedback={fb} />);
+    const box = screen.getByRole("region", { name: "C2 structures" });
+    expect(box).toHaveTextContent("Not only does it…");
+    expect(box).toHaveTextContent("Were this to happen");
+    unmount();
+    render(<FeedbackView text={text} feedback={feedback} />);
+    expect(screen.queryByRole("region", { name: "C2 structures" })).toBeNull();
+  });
+});

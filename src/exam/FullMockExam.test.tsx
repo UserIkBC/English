@@ -82,3 +82,22 @@ describe("FullMock", () => {
     expect(onDone).toHaveBeenCalledWith(176);
   });
 });
+
+describe("Writing and Speaking mock", () => {
+  it("with only Writing and Speaking it explains those two parts and starts with Writing", async () => {
+    const user = userEvent.setup();
+    render(
+      <FullMock
+        stages={["writing", "speaking"]}
+        reading={[]}
+        listening={[]}
+        pool={{ prompts: getWritingPrompts(), speaking: (["presentation", "summary", "recommendation", "argument"] as const).flatMap((p) => getSpeakingItems(p)) }}
+      />,
+    );
+    expect(screen.queryByText(/Reading/)).toBeNull();
+    expect(screen.getByText(/about 1 hour and 15 minutes/)).toBeInTheDocument();
+    await user.click(screen.getByRole("button", { name: "Start the Writing and Speaking mock" }));
+    expect(await screen.findByRole("list", { name: "Exam sections" })).toHaveTextContent(/^WritingSpeaking$/);
+    expect(screen.getByLabelText("Your email")).toBeInTheDocument();
+  });
+});

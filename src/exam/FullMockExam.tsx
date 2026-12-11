@@ -193,7 +193,10 @@ export function FullMock({
   listening,
   pool,
   createRecorder,
+  stages = FULL_STAGES,
 }: {
+  /** Which parts to sit, in order (all four by default). */
+  stages?: readonly FullStage[];
   reading: ExamItem[];
   listening: ExamItem[];
   pool: FullMockPool;
@@ -207,12 +210,12 @@ export function FullMock({
   const begin = async () => {
     const [w, s] = await Promise.all([getWritings(), getSpeakings()]);
     setTasks(pickFullMock(pool, new Set([...w.map((x) => x.promptId), ...s.map((x) => x.itemId)])));
-    setStage("reading");
+    setStage(stages[0]);
   };
   const nextStage = (from: FullStage) => {
-    const i = FULL_STAGES.indexOf(from);
+    const i = stages.indexOf(from);
     setReady(null);
-    setStage(i + 1 < FULL_STAGES.length ? FULL_STAGES[i + 1] : "results");
+    setStage(i + 1 < stages.length ? stages[i + 1] : "results");
     if (typeof window !== "undefined") window.scrollTo?.({ top: 0 });
   };
   const record = (k: FullStage) => (score: number | null) => setScores((s) => ({ ...s, [k]: score }));
@@ -227,7 +230,7 @@ export function FullMock({
 
   const steps = (
     <ol className={styles.steps} aria-label="Exam sections">
-      {FULL_STAGES.map((k) => (
+      {stages.map((k) => (
         <li key={k} aria-current={stage === k ? "step" : undefined} className={stage === k ? styles.current : scores[k] !== null ? styles.doneStep : undefined}>
           {LABEL[k]}
         </li>
@@ -235,17 +238,22 @@ export function FullMock({
     </ol>
   );
 
+  const all = stages.length === FULL_STAGES.length;
   if (stage === "intro") {
     return (
       <section className={styles.intro}>
-        <p>The four parts of Linguaskill General, one after another, as on exam day:</p>
+        <p>{all ? "The four parts of Linguaskill General, one after another, as on exam day:" : "Writing and Speaking, one after the other, in exam conditions:"}</p>
         <ol>
-          <li>
-            <strong>Reading</strong> — adaptive, about 40 minutes.
-          </li>
-          <li>
-            <strong>Listening</strong> — adaptive, each recording at most twice, about 40 minutes.
-          </li>
+          {all && (
+            <>
+              <li>
+                <strong>Reading</strong> — adaptive, about 40 minutes.
+              </li>
+              <li>
+                <strong>Listening</strong> — adaptive, each recording at most twice, about 40 minutes.
+              </li>
+            </>
+          )}
           <li>
             <strong>Writing</strong> — an email and an essay under one {WRITING_MINUTES}-minute clock, marked by AI.
           </li>
@@ -254,11 +262,11 @@ export function FullMock({
           </li>
         </ol>
         <p className={styles.muted}>
-          Allow about 2 hours and 20 minutes, with headphones and a microphone. You get an estimated score for each skill and an overall
+          Allow {all ? "about 2 hours and 20 minutes" : "about 1 hour and 15 minutes"}, with headphones and a microphone. You get an estimated score for each skill and an overall
           score. It uses 6 of your daily AI uses (2 for Writing, 4 for Speaking).
         </p>
         <Button variant="primary" onClick={() => void begin()}>
-          Start the full mock exam
+          {all ? "Start the full mock exam" : "Start the Writing and Speaking mock"}
         </Button>
       </section>
     );
@@ -266,18 +274,19 @@ export function FullMock({
 
   if (stage === "results") {
     const r = fullMockResult(scores);
+    const missing = r.missing.filter((k) => stages.includes(k));
     return (
       <section className={styles.result} aria-label="Full mock result">
-        <p className={styles.kicker}>Overall estimated score</p>
+        <p className={styles.kicker}>{all ? "Overall estimated score" : "Writing and Speaking estimated score"}</p>
         <p className={styles.score}>{r.score === null ? "—" : `${r.score} · ${r.cefr}`}</p>
         <ul className={styles.skills}>
-          {FULL_STAGES.map((k) => (
+          {stages.map((k) => (
             <li key={k}>
               <span>{LABEL[k]}</span> <strong>{scores[k] ?? "not marked"}</strong>
             </li>
           ))}
         </ul>
-        {r.missing.length > 0 && <p className={styles.muted}>Not included in the overall score: {r.missing.map((k) => LABEL[k]).join(", ")}.</p>}
+        {missing.length > 0 && <p className={styles.muted}>Not included in the overall score: {missing.map((k) => LABEL[k]).join(", ")}.</p>}
         <p className={styles.muted}>
           An estimate from our exercises and AI marking, not an official Cambridge score. Every result is saved in your progress.
         </p>
@@ -299,7 +308,7 @@ export function FullMock({
             {LABEL[stage]} finished: <strong>{scores[stage]}</strong>
           </span>
           <Button variant="primary" onClick={() => nextStage(stage)}>
-            Continue to {LABEL[FULL_STAGES[FULL_STAGES.indexOf(stage) + 1]]}
+            Continue to {LABEL[stages[stages.indexOf(stage) + 1]]}
           </Button>
         </div>
       )}

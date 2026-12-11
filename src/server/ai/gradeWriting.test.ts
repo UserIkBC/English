@@ -85,3 +85,13 @@ describe("gradeWriting", () => {
     expect(p).toContain(`${text.trim().split(/\s+/).length} words`);
   });
 });
+
+describe("C2 structures in the marking", () => {
+  it("asks the examiner to list the C2 structures used and to suggest ones to try", async () => {
+    const { gradingSystem } = await import("./gradeWriting");
+    const { getWritingPrompts } = await import("@/content/load");
+    const sys = gradingSystem(getWritingPrompts(2)[0], 280);
+    expect(sys).toContain("c2.used");
+    expect(sys).toContain("c2.toTry");
+  });
+});

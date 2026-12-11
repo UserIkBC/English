@@ -26,6 +26,7 @@ export function gradingSystem(p: WritingPrompt, words: number): string {
     "List the candidate's errors. Every quote must be copied exactly from the candidate's text; never invent or paraphrase text the candidate did not write.",
     "Write every comment, explanation, strength and tip in Spanish (Spain). Corrections stay in English.",
     "nextLevel: concrete steps to reach the next CEFR level.",
+    "c2.used: up to 6 C2 structures the candidate actually used (inversion, cleft sentences, participle clauses, nominalisation, hedging, advanced linkers, idiomatic collocations), each quoted exactly from the text; empty if none. c2.toTry: 2-4 C2 structures they could have used here, each in Spanish with a short English example adapted to their text.",
     ...(p.part === 2
       ? [
           "As in the real exam: the candidate may agree, disagree or take a balanced view, but must give reasons. The three views are optional ideas; they need not all be used. Sentences copied from the task do not show the candidate's own range: say so if you find any. Bullet points are not appropriate in an essay.",

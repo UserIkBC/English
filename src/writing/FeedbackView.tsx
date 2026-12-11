@@ -83,6 +83,31 @@ export function FeedbackView({ text, feedback, part }: { text: string; feedback:
           <li key={s}>{s}</li>
         ))}
       </ul>
+      {feedback.c2 && (feedback.c2.used.length > 0 || feedback.c2.toTry.length > 0) && (
+        <section aria-label="C2 structures">
+          <h3 className={styles.h3}>C2 structures</h3>
+          {feedback.c2.used.length > 0 && (
+            <>
+              <p className={styles.hint}>You used:</p>
+              <ul className={styles.list}>
+                {feedback.c2.used.map((s) => (
+                  <li key={s}>{s}</li>
+                ))}
+              </ul>
+            </>
+          )}
+          {feedback.c2.toTry.length > 0 && (
+            <>
+              <p className={styles.hint}>Try next time:</p>
+              <ul className={styles.list}>
+                {feedback.c2.toTry.map((s) => (
+                  <li key={s}>{s}</li>
+                ))}
+              </ul>
+            </>
+          )}
+        </section>
+      )}
       <PhrasesUsed text={text} section={part === 1 ? "email" : part === 2 ? "essay" : undefined} />
     </section>
   );

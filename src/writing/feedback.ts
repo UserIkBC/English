@@ -19,6 +19,8 @@ export const writingFeedbackSchema = z.object({
     .max(30),
   strengths: z.array(z.string().min(1)).min(1).max(3),
   nextLevel: z.array(z.string().min(1)).min(2).max(4),
+  /** C2 structures: quoted from the text, and suggestions to try. Optional: older marking does not have it. */
+  c2: z.object({ used: z.array(z.string().min(1)).max(6), toTry: z.array(z.string().min(1)).max(4) }).optional(),
 });
 
 export type RawWritingFeedback = z.infer<typeof writingFeedbackSchema>;
