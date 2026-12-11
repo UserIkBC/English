@@ -108,8 +108,8 @@ describe("gap fillers and filled-in examples", () => {
     expect(templateSchema.safeParse({ ...base, set: "master", example: "Hi Laura,\n\nI'd suggest a picnic." }).success).toBe(true);
   });
 
-  it("every master has a filled-in example and C2 fillers for every gap except names", () => {
-    for (const t of getTemplates().filter((x) => x.set === "master")) {
+  it("every master and every variant has a filled-in example and C2 fillers for every gap except names", () => {
+    for (const t of getTemplates().filter((x) => x.set !== "phrases")) {
       expect(t.example, t.id).toBeTruthy();
       for (const b of t.blocks)
         for (const slot of b.lines.flatMap((l) => splitSlots(l).filter((p) => p.slot).map((p) => p.text)))

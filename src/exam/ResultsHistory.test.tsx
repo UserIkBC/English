@@ -1,6 +1,6 @@
 import "fake-indexeddb/auto";
 import Dexie from "dexie";
-import { render, screen, within } from "@testing-library/react";
+import { render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { afterEach, describe, expect, it } from "vitest";
 import { resetDb } from "@/progress/db";
@@ -59,8 +59,8 @@ describe("results history", () => {
     expect(dialog).toHaveTextContent(/estimated score/);
     await user.click(within(dialog).getByRole("button", { name: "Delete" }));
     await expect.poll(async () => (await getSpeakings()).map((s) => s.itemId)).toEqual(["s2-a"]);
-    expect(await getRemoved()).toHaveLength(2);
-    expect(within(list).queryByRole("checkbox", { name: /Part 1 · Presentation/ })).toBeNull();
+    await expect.poll(async () => (await getRemoved()).length).toBe(2);
+    await waitFor(() => expect(within(list).queryByRole("checkbox", { name: /Part 1 · Presentation/ })).toBeNull());
   });
 
   it("filters by skill", async () => {

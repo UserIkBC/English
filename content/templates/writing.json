@@ -436,10 +436,8 @@
   },
   {
     "id": "t-email-formal",
-    "section": "email",
-    "set": "variant",
     "title": "Formal version (someone you don't know)",
-    "when": "Para una empresa, un organizador que no conoces o alguien de mucho rango. Sin contracciones (I am, I would) y con frases largas y corteses.",
+    "when": "La plantilla maestra en registro formal: para una empresa, un organizador que no conoces o alguien de mucho rango. Sin contracciones (I am, I would). Mismos tres puntos, en orden.",
     "blocks": [
       {
         "label": "Greeting",
@@ -451,34 +449,87 @@
       {
         "label": "Opening",
         "lines": [
-          "Thank you for your email regarding [topic]. I would welcome the opportunity to share my thoughts."
-        ]
+          "Thank you for your email regarding [topic], on which I would be glad to offer a few thoughts."
+        ],
+        "fills": {
+          "[topic]": [
+            "the proposed staff wellbeing programme",
+            "the forthcoming conference",
+            "the planned changes to the library's opening hours"
+          ]
+        }
       },
       {
         "label": "Point 1",
         "lines": [
-          "First and foremost, I would strongly recommend [suggestion], since it would [benefit]."
-        ]
+          "With regard to [point 1], I would strongly recommend [suggestion], not least because it would [benefit]."
+        ],
+        "fills": {
+          "[point 1]": [
+            "the activities on offer",
+            "the choice of speakers",
+            "the new timetable"
+          ],
+          "[suggestion]": [
+            "a series of short, practical workshops",
+            "inviting at least one speaker from outside the sector",
+            "extending the opening hours on weekday evenings"
+          ],
+          "[benefit]": [
+            "appeal to a far wider range of staff",
+            "bring a refreshing perspective to the discussions",
+            "cater for those who work during the day"
+          ]
+        }
       },
       {
         "label": "Point 2",
         "lines": [
-          "With regard to [second point], it might be worth considering [idea], which would go a long way towards [goal]."
+          "As regards [point 2], it might be worth considering [idea], which would go a long way towards [goal]."
         ],
-        "note": "'go a long way towards' = contribuir mucho a. Muy C2."
+        "note": "'go a long way towards' + -ing/sustantivo = contribuir mucho a.",
+        "fills": {
+          "[point 2]": [
+            "the format",
+            "the venue",
+            "how the changes are communicated"
+          ],
+          "[idea]": [
+            "a mix of online and face-to-face sessions",
+            "a venue with good public transport links",
+            "a short notice on the website a month in advance"
+          ],
+          "[goal]": [
+            "maximising attendance",
+            "reducing the event's carbon footprint",
+            "minimising any inconvenience to users"
+          ]
+        }
       },
       {
         "label": "Point 3",
         "lines": [
-          "Finally, I would be inclined to avoid [thing], as it could well [problem]."
-        ]
+          "Finally, I would be inclined to avoid [thing to avoid], as it could well [problem]."
+        ],
+        "fills": {
+          "[thing to avoid]": [
+            "scheduling sessions during lunch breaks",
+            "overly long plenary sessions",
+            "closing the building entirely at weekends"
+          ],
+          "[problem]": [
+            "discourage the very people it is intended to help",
+            "leave delegates disengaged",
+            "alienate a significant number of regular users"
+          ]
+        }
       },
       {
         "label": "Closing",
         "lines": [
           "I trust these suggestions prove useful. Please do not hesitate to contact me should you require any further information."
         ],
-        "note": "'should you require' es una inversión condicional (= if you require): sube el nivel sin esfuerzo."
+        "note": "'should you require' = inversión condicional (= if you require)."
       },
       {
         "label": "Sign-off",
@@ -487,14 +538,15 @@
           "[Your full name]"
         ]
       }
-    ]
+    ],
+    "example": "Dear Ms Patel,\n\nThank you for your email regarding the proposed staff wellbeing programme, on which I would be glad to offer a few thoughts.\n\nWith regard to the activities on offer, I would strongly recommend a series of short, practical workshops, not least because it would appeal to a far wider range of staff than a single lecture.\n\nAs regards the format, it might be worth considering a mix of online and face-to-face sessions, which would go a long way towards maximising attendance.\n\nFinally, I would be inclined to avoid scheduling sessions during lunch breaks, as it could well discourage the very people it is intended to help.\n\nI trust these suggestions prove useful. Please do not hesitate to contact me should you require any further information.\n\nKind regards,\nAlex Martín",
+    "section": "email",
+    "set": "variant"
   },
   {
     "id": "t-email-informal",
-    "section": "email",
-    "set": "variant",
     "title": "Informal version (a friend)",
-    "when": "Para un amigo o familiar. Contracciones, frases cortas, expresiones idiomáticas. Ojo: informal no significa simple; usa vocabulario rico.",
+    "when": "Para un amigo o familiar. Contracciones, frases cortas y expresiones idiomáticas. Informal no significa simple: el vocabulario tiene que ser rico.",
     "blocks": [
       {
         "label": "Greeting",
@@ -505,27 +557,70 @@
       {
         "label": "Opening",
         "lines": [
-          "Great to hear from you! I'm thrilled that you're [news] – you must be over the moon."
+          "It was so good to hear from you – and what fantastic news about [news]! You must be over the moon."
         ],
-        "note": "Si la noticia es mala: 'I'm so sorry to hear about [problem] – that must have been really tough.'"
+        "note": "Si la noticia es mala: 'I'm so sorry to hear about [problem] – that must have been really tough.'",
+        "fills": {
+          "[news]": [
+            "the new job",
+            "your move to Edinburgh",
+            "getting into the course"
+          ]
+        }
       },
       {
         "label": "Point 1",
         "lines": [
-          "If I were you, I'd [advice]; it's by far the best way to [goal]."
-        ]
+          "If I were in your shoes, I'd [advice] – it's by far the best way to [goal]."
+        ],
+        "fills": {
+          "[advice]": [
+            "take a week off before you start",
+            "get to know the neighbourhood on foot",
+            "track down people who've done the course already"
+          ],
+          "[goal]": [
+            "hit the ground running",
+            "get your bearings",
+            "find out what you're letting yourself in for"
+          ]
+        }
       },
       {
         "label": "Point 2",
         "lines": [
-          "As for [second point], why not [idea]? Trust me, you won't regret it."
-        ]
+          "As for [point 2], why not [idea]? Trust me, you won't regret it."
+        ],
+        "fills": {
+          "[point 2]": [
+            "somewhere to stay",
+            "the weekend",
+            "making friends"
+          ],
+          "[idea]": [
+            "try one of those house-shares near the centre",
+            "head up to the Highlands for a couple of days",
+            "join a club or two in the first week"
+          ]
+        }
       },
       {
         "label": "Point 3",
         "lines": [
-          "Just one word of warning: whatever you do, don't [thing], or you might end up [bad result]."
-        ]
+          "Just one word of warning, though: whatever you do, don't [thing], or you might end up [bad result]."
+        ],
+        "fills": {
+          "[thing]": [
+            "sign anything without reading the small print",
+            "leave it until the last minute to book",
+            "take on too much at once"
+          ],
+          "[bad result]": [
+            "paying through the nose",
+            "stuck with the worst options",
+            "burning out before you've even settled in"
+          ]
+        }
       },
       {
         "label": "Closing",
@@ -540,70 +635,158 @@
           "[Your name]"
         ]
       }
-    ]
+    ],
+    "example": "Hi Sam,\n\nIt was so good to hear from you – and what fantastic news about your move to Edinburgh! You must be over the moon.\n\nIf I were in your shoes, I'd get to know the neighbourhood on foot – it's by far the best way to get your bearings.\n\nAs for the weekend, why not head up to the Highlands for a couple of days? Trust me, you won't regret it.\n\nJust one word of warning, though: whatever you do, don't sign anything without reading the small print, or you might end up paying through the nose.\n\nCan't wait to hear how it all goes – keep me posted!\n\nTake care,\nAlex",
+    "section": "email",
+    "set": "variant"
   },
   {
     "id": "t-essay-agree",
-    "section": "essay",
-    "set": "variant",
     "title": "Essay: I agree",
-    "when": "Cuando estás de acuerdo con la afirmación. Cinco párrafos: introducción, dos razones, una concesión con refutación y conclusión. Unas 280–320 palabras.",
+    "when": "Cuando estás claramente de acuerdo con la afirmación. Introducción, dos razones, una concesión con refutación y conclusión.",
     "blocks": [
       {
         "label": "Introduction",
         "lines": [
-          "It is often argued that [statement in your own words].",
-          "While this view is by no means universally shared, I firmly believe that it holds true, for reasons I will set out below."
+          "It has become something of a truism that [statement in your own words].",
+          "Yet, while the claim is by no means universally accepted, I firmly believe that it holds true – and for more compelling reasons than are usually put forward."
         ],
-        "note": "Parafrasea la afirmación: no la copies. Deja clara tu postura desde el principio."
+        "note": "'truism' = algo tan repetido que se da por sentado. El final ('for more compelling reasons…') anuncia que vas a aportar algo propio.",
+        "fills": {
+          "[statement in your own words]": [
+            "learning a foreign language should be compulsory throughout a child's education",
+            "public transport in cities should be free",
+            "everyone should do some form of voluntary work"
+          ]
+        }
       },
       {
         "label": "Reason 1",
         "lines": [
-          "The most compelling argument in favour of this position is that [reason 1].",
-          "A case in point is [example], which clearly illustrates how [effect].",
+          "The most persuasive argument in its favour is that [reason 1].",
+          "A case in point is [example], which demonstrates just how [effect].",
           "It follows that [consequence]."
-        ]
+        ],
+        "fills": {
+          "[reason 1]": [
+            "languages are far easier to acquire in childhood than in later life",
+            "cost is the main barrier that keeps people in their cars",
+            "giving time to others builds skills that no classroom can teach"
+          ],
+          "[example]": [
+            "the Netherlands",
+            "Tallinn, which made its buses free for residents",
+            "the countless young people who found their first job through volunteering"
+          ],
+          "[effect]": [
+            "fluent an entire population can become when exposure starts early",
+            "quickly habits change once the price disappears",
+            "much practical experience counts with employers"
+          ],
+          "[consequence]": [
+            "delaying language learning squanders an opportunity that may never return",
+            "fares are a false economy if they keep roads congested",
+            "volunteering is as much an investment as a sacrifice"
+          ]
+        }
       },
       {
         "label": "Reason 2",
         "lines": [
-          "Furthermore, there is a strong case to be made that [reason 2].",
+          "Equally compelling is [reason 2].",
           "Not only does [subject] [benefit 1], but it also [benefit 2]."
         ],
-        "note": "La inversión 'Not only does…' muestra gramática de nivel alto. Usa una de las 'views' del enunciado aquí."
+        "note": "'Equally compelling is' + sustantivo: inversión con nominalización.",
+        "fills": {
+          "[reason 2]": [
+            "the effect on young people's outlook",
+            "the environmental dividend",
+            "the benefit to the wider community"
+          ],
+          "[subject]": [
+            "learning another language",
+            "free transport",
+            "volunteering"
+          ],
+          "[benefit 1]": [
+            "broaden their career prospects",
+            "cut congestion",
+            "fill gaps that public services cannot cover"
+          ],
+          "[benefit 2]": [
+            "fosters a genuine curiosity about other cultures",
+            "improves air quality almost overnight",
+            "strengthens the bonds between neighbours"
+          ]
+        }
       },
       {
-        "label": "Concession",
+        "label": "Concession and rebuttal",
         "lines": [
           "Admittedly, some would contend that [opposing view].",
           "However, this argument fails to take into account the fact that [rebuttal]."
         ],
-        "note": "Reconocer la otra postura y rebatirla es lo que separa un C1 de un B2."
+        "fills": {
+          "[opposing view]": [
+            "the timetable is already overloaded",
+            "taxpayers cannot afford such a scheme",
+            "compulsory volunteering is a contradiction in terms"
+          ],
+          "[rebuttal]": [
+            "bilingual pupils consistently perform as well as, if not better than, their peers in other subjects",
+            "the savings on road maintenance and healthcare largely offset the cost",
+            "most schemes simply require people to choose a cause, not to work against their will"
+          ]
+        }
       },
       {
         "label": "Conclusion",
         "lines": [
-          "In conclusion, although [brief concession], the benefits of [topic] far outweigh the drawbacks.",
-          "On balance, therefore, I am convinced that [your opinion again, reworded]."
-        ]
+          "In short, although [brief concession], the benefits of [topic] far outweigh the drawbacks.",
+          "I am therefore convinced that [your opinion, reworded]."
+        ],
+        "fills": {
+          "[brief concession]": [
+            "making languages compulsory poses real challenges for schools",
+            "free transport is not cheap to run",
+            "not everyone has time to spare"
+          ],
+          "[topic]": [
+            "early language learning",
+            "free public transport",
+            "voluntary work"
+          ],
+          "[your opinion, reworded]": [
+            "every child deserves the chance to master at least one other language before leaving school",
+            "free fares are an investment rather than a cost",
+            "volunteering should become a normal part of adult life"
+          ]
+        }
       }
-    ]
+    ],
+    "example": "It has become something of a truism that learning a foreign language should be compulsory throughout a child's education. Yet, while the claim is by no means universally accepted, I firmly believe that it holds true – and for more compelling reasons than are usually put forward.\n\nThe most persuasive argument in its favour is that languages are far easier to acquire in childhood than in later life. A case in point is the Netherlands, which demonstrates just how fluent an entire population can become when exposure starts early: most Dutch teenagers switch effortlessly into English. It follows that delaying language learning squanders an opportunity that may never return.\n\nEqually compelling is the effect on young people's outlook. Not only does learning another language broaden their career prospects, but it also fosters a genuine curiosity about other cultures – something that no amount of travel can instil on its own. In an increasingly interconnected world, that curiosity is arguably worth as much as the language itself.\n\nAdmittedly, some would contend that the timetable is already overloaded, and that every hour spent on languages is an hour lost to maths or science. However, this argument fails to take into account the fact that bilingual pupils consistently perform as well as, if not better than, their peers in other subjects, since switching between languages appears to sharpen concentration and memory.\n\nIn short, although making languages compulsory poses real challenges for schools, the benefits of early language learning far outweigh the drawbacks. I am therefore convinced that every child deserves the chance to master at least one other language before leaving school.",
+    "section": "essay",
+    "set": "variant"
   },
   {
     "id": "t-essay-disagree",
-    "section": "essay",
-    "set": "variant",
     "title": "Essay: I disagree",
-    "when": "Cuando no estás de acuerdo. Misma estructura que 'I agree', pero cada frase ataca la afirmación.",
+    "when": "Cuando no estás de acuerdo. Misma estructura que 'I agree', pero cada párrafo desmonta la afirmación.",
     "blocks": [
       {
         "label": "Introduction",
         "lines": [
           "It is frequently claimed that [statement in your own words].",
-          "This argument, however persuasive it may seem at first glance, does not stand up to scrutiny, and I would take issue with it on several grounds."
+          "This argument, however persuasive it may seem at first glance, does not withstand closer scrutiny, and I would take issue with it on several grounds."
         ],
-        "note": "'does not stand up to scrutiny' = no resiste un análisis serio. 'take issue with' = discrepar de."
+        "note": "'does not withstand closer scrutiny' = no resiste un análisis serio. 'take issue with' = discrepar de.",
+        "fills": {
+          "[statement in your own words]": [
+            "social media has enriched public debate by giving everyone a voice",
+            "exams are the fairest way to assess students",
+            "economic growth should be every government's top priority"
+          ]
+        }
       },
       {
         "label": "Reason 1",
@@ -611,251 +794,601 @@
           "The principal flaw in this reasoning is that [reason 1].",
           "This is borne out by [example], where [what happened]."
         ],
-        "note": "'be borne out by' = verse confirmado por."
+        "note": "'be borne out by' = verse confirmado por.",
+        "fills": {
+          "[reason 1]": [
+            "having a voice is not the same as being heard",
+            "a single exam captures only a fraction of what a student can do",
+            "growth figures say nothing about how wealth is distributed"
+          ],
+          "[example]": [
+            "recent election campaigns",
+            "the many gifted students who freeze under pressure",
+            "countries with booming economies and stagnant wages"
+          ],
+          "[what happened]": [
+            "fabricated stories routinely spread faster than any correction",
+            "years of work are judged on a single bad morning",
+            "most of the gains have gone to a small minority"
+          ]
+        }
       },
       {
         "label": "Reason 2",
         "lines": [
           "What is more, the claim overlooks [reason 2].",
-          "Were [condition] to happen, the result would almost certainly be [negative effect]."
+          "Were [this] to [happen], the result would almost certainly be [negative effect]."
         ],
-        "note": "'Were X to happen' es un condicional invertido: gramática C2 en una sola frase."
+        "note": "'Were… to…' = condicional invertido: gramática C2 en una sola frase.",
+        "fills": {
+          "[reason 2]": [
+            "the way algorithms shape what we see",
+            "the skills that exams cannot measure",
+            "the environmental cost of growth at any price"
+          ],
+          "[this]": [
+            "this trend",
+            "exams",
+            "this approach"
+          ],
+          "[happen]": [
+            "continue unchecked",
+            "remain the only yardstick",
+            "go unchallenged"
+          ],
+          "[negative effect]": [
+            "a public sphere in which opposing sides no longer share even a basic set of facts",
+            "a generation taught to memorise rather than to think",
+            "damage that no amount of growth could repair"
+          ]
+        }
       },
       {
         "label": "Concession",
         "lines": [
           "That is not to say that [partial truth in the statement].",
           "Yet even if we accept this, it hardly follows that [the statement's conclusion]."
-        ]
+        ],
+        "fills": {
+          "[partial truth in the statement]": [
+            "social media has brought no benefits",
+            "exams serve no purpose at all",
+            "growth is unimportant"
+          ],
+          "[the statement's conclusion]": [
+            "the overall quality of debate has improved",
+            "they should remain the sole means of assessment",
+            "it should override every other consideration"
+          ]
+        }
       },
       {
         "label": "Conclusion",
         "lines": [
           "All things considered, I remain unconvinced that [statement reworded].",
           "A more realistic approach would be to [your alternative]."
-        ]
+        ],
+        "fills": {
+          "[statement reworded]": [
+            "social media has made public debate any healthier",
+            "exams offer a fair picture of a student's ability",
+            "growth deserves to be the overriding priority"
+          ],
+          "[your alternative]": [
+            "hold platforms accountable for what their algorithms amplify",
+            "combine exams with continuous assessment",
+            "measure progress by well-being as well as output"
+          ]
+        }
       }
-    ]
+    ],
+    "example": "It is frequently claimed that social media has enriched public debate by giving everyone a voice. This argument, however persuasive it may seem at first glance, does not withstand closer scrutiny, and I would take issue with it on several grounds.\n\nThe principal flaw in this reasoning is that having a voice is not the same as being heard. Platforms reward whatever provokes the strongest reaction, so measured contributions are drowned out by outrage. This is borne out by recent election campaigns, where fabricated stories routinely spread faster than any correction.\n\nWhat is more, the claim overlooks the way algorithms shape what we see. By feeding users content that confirms their existing views, they wall people off from the very disagreements on which healthy debate depends. Few users, moreover, ever realise how narrow their feed has become. Were this trend to continue unchecked, the result would almost certainly be a public sphere in which opposing sides no longer share even a basic set of facts.\n\nThat is not to say that social media has brought no benefits. Campaigners have used it to draw attention to injustices that traditional media long ignored. Yet even if we accept this, it hardly follows that the overall quality of debate has improved; reach, after all, is no substitute for reason.\n\nAll things considered, I remain unconvinced that social media has made public debate any healthier. A more realistic approach would be to hold platforms accountable for what their algorithms amplify, while teaching young people to evaluate what they read with a critical eye.",
+    "section": "essay",
+    "set": "variant"
   },
   {
     "id": "t-essay-balanced",
-    "section": "essay",
-    "set": "variant",
     "title": "Essay: I agree up to a point",
-    "when": "Cuando ves argumentos en los dos lados. Es la más segura: aprovecha las tres 'views' del enunciado. Termina con una postura clara, no con 'depende' a secas.",
+    "when": "Cuando ves argumentos en los dos lados. Termina con una postura clara, no con un 'depende' a secas: di de qué depende.",
     "blocks": [
       {
         "label": "Introduction",
         "lines": [
-          "The claim that [statement in your own words] has become increasingly widespread.",
+          "The claim that [statement in your own words] has gained considerable currency in recent years.",
           "Although there is a good deal of truth in it, I would argue that it tells only part of the story."
-        ]
+        ],
+        "note": "'gain currency' = extenderse, ganar aceptación.",
+        "fills": {
+          "[statement in your own words]": [
+            "tourism does more harm than good to the places people visit",
+            "technology has made us less sociable",
+            "working longer hours leads to greater success"
+          ]
+        }
       },
       {
         "label": "On the one hand",
         "lines": [
           "On the one hand, it is undeniable that [argument for].",
           "This is particularly true of [group or situation], for whom [effect]."
-        ]
+        ],
+        "fills": {
+          "[argument for]": [
+            "mass tourism can overwhelm popular destinations",
+            "many of us spend more time on screens than with people",
+            "hard work is a prerequisite for success in most fields"
+          ],
+          "[group or situation]": [
+            "residents of historic cities such as Venice or Barcelona",
+            "teenagers",
+            "people at the start of their careers"
+          ],
+          "[effect]": [
+            "soaring rents have made their own neighbourhoods unaffordable",
+            "online approval can come to matter more than real friendships",
+            "putting in extra hours is often the only way to stand out"
+          ]
+        }
       },
       {
         "label": "On the other hand",
         "lines": [
           "On the other hand, it would be naive to overlook [argument against].",
           "Indeed, [example] shows that [consequence]."
-        ]
+        ],
+        "fills": {
+          "[argument against]": [
+            "the economic lifeline that tourism provides",
+            "the ways technology keeps people connected",
+            "the toll that long hours take"
+          ],
+          "[example]": [
+            "the collapse of visitor numbers during the pandemic",
+            "the boom in video calls during lockdowns",
+            "the rise in burnout among young professionals"
+          ],
+          "[consequence]": [
+            "entire regions depend on it for jobs and investment",
+            "it can bring people together as well as drive them apart",
+            "beyond a certain point, longer hours actually reduce performance"
+          ]
+        }
       },
       {
-        "label": "Key factor",
+        "label": "What it depends on",
         "lines": [
-          "Ultimately, whether [topic] proves beneficial depends largely on [key factor].",
+          "Ultimately, whether [topic] proves beneficial hinges largely on [key factor].",
           "Provided that [condition], [positive outcome]; otherwise, [negative outcome]."
         ],
-        "note": "Este párrafo convierte el 'depende' en un argumento: di de qué depende exactamente."
+        "note": "Este párrafo convierte el 'depende' en un argumento: di exactamente de qué depende.",
+        "fills": {
+          "[topic]": [
+            "tourism",
+            "technology",
+            "hard work"
+          ],
+          "[key factor]": [
+            "how it is managed",
+            "how we choose to use it",
+            "whether it is sustainable"
+          ],
+          "[condition]": [
+            "local authorities cap visitor numbers and regulate short-term rentals",
+            "it complements face-to-face contact rather than replacing it",
+            "people have time to rest and recover"
+          ],
+          "[positive outcome]": [
+            "residents and visitors can coexist",
+            "it enriches our social lives",
+            "effort pays off"
+          ],
+          "[negative outcome]": [
+            "the very charm that attracts people will gradually be destroyed",
+            "it leaves us lonelier than ever",
+            "it leads straight to exhaustion"
+          ]
+        }
       },
       {
         "label": "Conclusion",
         "lines": [
-          "To sum up, I agree with the statement up to a point.",
+          "To sum up, I agree with the statement only up to a point.",
           "While [concession], I believe the answer lies in striking a balance between [A] and [B]."
-        ]
+        ],
+        "fills": {
+          "[concession]": [
+            "unchecked tourism clearly takes a heavy toll",
+            "screens can certainly isolate us",
+            "success rarely comes without effort"
+          ],
+          "[A]": [
+            "economic benefit",
+            "online",
+            "ambition"
+          ],
+          "[B]": [
+            "the well-being of local communities",
+            "offline connection",
+            "a sustainable pace of work"
+          ]
+        }
       }
-    ]
+    ],
+    "example": "The claim that tourism does more harm than good to the places people visit has gained considerable currency in recent years. Although there is a good deal of truth in it, I would argue that it tells only part of the story.\n\nOn the one hand, it is undeniable that mass tourism can overwhelm popular destinations. This is particularly true of residents of historic cities such as Venice or Barcelona, for whom soaring rents have made their own neighbourhoods unaffordable. Crowds, litter and noise only add to the strain, and many long-standing residents have simply given up and moved away.\n\nOn the other hand, it would be naive to overlook the economic lifeline that tourism provides. Indeed, the collapse of visitor numbers during the pandemic shows that entire regions depend on it for jobs and investment, and that its sudden absence can be devastating for local businesses. Tourism also funds the restoration of monuments that might otherwise fall into disrepair.\n\nUltimately, whether tourism proves beneficial hinges largely on how it is managed. Provided that local authorities cap visitor numbers and regulate short-term rentals, residents and visitors can coexist; otherwise, the very charm that attracts people will gradually be destroyed. Tourist taxes, reinvested in housing and public services, could go a long way towards restoring that balance.\n\nTo sum up, I agree with the statement only up to a point. While unchecked tourism clearly takes a heavy toll, I believe the answer lies in striking a balance between economic benefit and the well-being of local communities.",
+    "section": "essay",
+    "set": "variant"
   },
   {
     "id": "t-email-request-info",
-    "section": "email",
-    "set": "variant",
     "title": "Asking for information",
     "when": "Cuando el email pide preguntar por un curso, un viaje, un evento o un servicio. Formal; tres preguntas indirectas, cada una con una estructura distinta.",
     "blocks": [
       {
-        "label": "Greeting and purpose",
+        "label": "Greeting",
         "lines": [
-          "Dear [Name],",
-          "I am writing to enquire about [course/event/service], which I came across [where you saw it]."
+          "Dear [Name],"
         ]
+      },
+      {
+        "label": "Purpose",
+        "lines": [
+          "I am writing to enquire about [course/event/service], which I came across [where you saw it]."
+        ],
+        "fills": {
+          "[course/event/service]": [
+            "your intensive summer course in business English",
+            "the photography exhibition opening next month",
+            "the coworking spaces you offer"
+          ],
+          "[where you saw it]": [
+            "on your website",
+            "in a recent newsletter",
+            "through a colleague's recommendation"
+          ]
+        }
       },
       {
         "label": "Question 1",
         "lines": [
           "I would be grateful if you could clarify [first question]."
-        ]
+        ],
+        "fills": {
+          "[first question]": [
+            "whether the course leads to a recognised qualification",
+            "what the opening hours are at weekends",
+            "what the monthly membership includes"
+          ]
+        }
       },
       {
         "label": "Question 2",
         "lines": [
           "I would also appreciate some further details regarding [second question]."
-        ]
+        ],
+        "fills": {
+          "[second question]": [
+            "the size of the groups",
+            "the guided tours on offer",
+            "the availability of private meeting rooms"
+          ]
+        }
       },
       {
         "label": "Question 3",
         "lines": [
           "Could you possibly let me know whether [third question]?"
         ],
-        "note": "Preguntas indirectas: el verbo va después del sujeto ('whether it is possible', no 'whether is it possible')."
+        "note": "Preguntas indirectas: el verbo va después del sujeto ('whether it is possible', no 'whether is it possible').",
+        "fills": {
+          "[third question]": [
+            "accommodation can be arranged through the school",
+            "group discounts are available",
+            "it would be possible to try the space for a day beforehand"
+          ]
+        }
       },
       {
         "label": "Closing",
         "lines": [
-          "I look forward to hearing from you at your earliest convenience.",
+          "Thank you in advance for your help. I look forward to hearing from you at your earliest convenience."
+        ]
+      },
+      {
+        "label": "Sign-off",
+        "lines": [
           "Yours sincerely,",
           "[Your name]"
         ]
       }
-    ]
+    ],
+    "example": "Dear Mr Hughes,\n\nI am writing to enquire about your intensive summer course in business English, which I came across on your website.\n\nI would be grateful if you could clarify whether the course leads to a recognised qualification.\n\nI would also appreciate some further details regarding the size of the groups.\n\nCould you possibly let me know whether accommodation can be arranged through the school?\n\nThank you in advance for your help. I look forward to hearing from you at your earliest convenience.\n\nYours sincerely,\nAlex Martín",
+    "section": "email",
+    "set": "variant"
   },
   {
     "id": "t-email-complaint",
-    "section": "email",
-    "set": "variant",
     "title": "Complaint",
-    "when": "Para quejarte de un servicio, un producto o un evento. Firme pero educado: hechos, consecuencias y lo que pides.",
+    "when": "Para quejarte de un servicio, un producto o un evento. Firme pero educado: los hechos, lo que lo empeoró y lo que pides.",
     "blocks": [
       {
-        "label": "Greeting and purpose",
+        "label": "Greeting",
         "lines": [
-          "Dear [Name],",
-          "I am writing to express my dissatisfaction with [service/product], which I [bought/used] on [date]."
+          "Dear [Name],"
         ]
       },
       {
-        "label": "Problem",
+        "label": "Purpose",
+        "lines": [
+          "I am writing to express my dissatisfaction with [service/product], which I [bought/used] on [date]."
+        ],
+        "fills": {
+          "[service/product]": [
+            "the cleaning service provided at our office",
+            "a laptop",
+            "the conference I attended"
+          ],
+          "[bought/used]": [
+            "used",
+            "purchased",
+            "attended"
+          ],
+          "[date]": [
+            "12 March",
+            "Friday last week",
+            "the 3rd of this month"
+          ]
+        }
+      },
+      {
+        "label": "The problem",
         "lines": [
           "Despite [what was promised], [what actually happened]."
-        ]
+        ],
+        "note": "'Despite' + sustantivo o -ing. Nunca 'despite of'.",
+        "fills": {
+          "[what was promised]": [
+            "assurances that the work would be completed by nine",
+            "being advertised as brand new",
+            "the programme promising a hands-on workshop"
+          ],
+          "[what actually happened]": [
+            "the cleaners did not arrive until midday",
+            "it arrived with a cracked screen",
+            "the session consisted entirely of a lecture"
+          ]
+        }
       },
       {
         "label": "Making it worse",
         "lines": [
           "To make matters worse, when I raised the issue with [person], I was told that [unhelpful answer]."
-        ]
+        ],
+        "fills": {
+          "[person]": [
+            "your customer service team",
+            "the shop assistant",
+            "the organisers"
+          ],
+          "[unhelpful answer]": [
+            "nothing could be done until the following week",
+            "the damage must have occurred after delivery",
+            "the programme was merely 'indicative'"
+          ]
+        }
       },
       {
         "label": "What you want",
         "lines": [
-          "I would therefore ask that you [refund/replace/explain] at your earliest convenience."
-        ]
+          "I would therefore ask that you [action] at your earliest convenience."
+        ],
+        "note": "'ask that you + infinitivo sin to' (subjuntivo): muy C2.",
+        "fills": {
+          "[action]": [
+            "refund the cost of the missed session",
+            "replace the laptop",
+            "provide a full explanation"
+          ]
+        }
       },
       {
         "label": "Closing",
         "lines": [
-          "I trust that this matter will be resolved promptly.",
+          "I trust that this matter will be resolved promptly."
+        ]
+      },
+      {
+        "label": "Sign-off",
+        "lines": [
           "Yours sincerely,",
           "[Your name]"
         ]
       }
-    ]
+    ],
+    "example": "Dear Ms Collins,\n\nI am writing to express my dissatisfaction with a laptop, which I purchased on 12 March.\n\nDespite being advertised as brand new, it arrived with a cracked screen.\n\nTo make matters worse, when I raised the issue with your customer service team, I was told that the damage must have occurred after delivery.\n\nI would therefore ask that you replace the laptop at your earliest convenience.\n\nI trust that this matter will be resolved promptly.\n\nYours sincerely,\nAlex Martín",
+    "section": "email",
+    "set": "variant"
   },
   {
     "id": "t-email-decline",
-    "section": "email",
-    "set": "variant",
     "title": "Saying no and offering an alternative",
-    "when": "Cuando tienes que rechazar una invitación o una petición. Disculpa, motivo, alternativa. Semiformal.",
+    "when": "Cuando tienes que rechazar una invitación o una petición. Agradecer, decir que no con un motivo, lamentarlo y ofrecer una alternativa. Semiformal.",
     "blocks": [
       {
-        "label": "Opening",
+        "label": "Greeting",
         "lines": [
-          "Hi [Name],",
-          "Thank you so much for thinking of me for [event/task]."
+          "Hi [Name],"
         ]
+      },
+      {
+        "label": "Thanks",
+        "lines": [
+          "Thank you so much for thinking of me for [event/task]."
+        ],
+        "fills": {
+          "[event/task]": [
+            "the charity run",
+            "the new project team",
+            "Saturday's workshop"
+          ]
+        }
       },
       {
         "label": "Saying no",
         "lines": [
           "Unfortunately, I'm afraid I won't be able to [do it], as [reason]."
-        ]
+        ],
+        "fills": {
+          "[do it]": [
+            "take part this time",
+            "join the team",
+            "make it on Saturday"
+          ],
+          "[reason]": [
+            "I've just picked up a knee injury",
+            "I'm already stretched to the limit with the audit",
+            "I'm away at a family wedding that weekend"
+          ]
+        }
       },
       {
         "label": "Regret",
         "lines": [
           "I'm genuinely sorry to let you down, especially since [why it matters]."
-        ]
+        ],
+        "fills": {
+          "[why it matters]": [
+            "it's for such a worthwhile cause",
+            "it's exactly the kind of project I'd relish",
+            "I know how much work has gone into organising it"
+          ]
+        }
       },
       {
         "label": "Alternative",
         "lines": [
-          "Would it be possible to [alternative] instead? Alternatively, I'd be happy to [another way to help]."
-        ]
+          "Would it be possible to [alternative] instead? Failing that, I'd be more than happy to [another way to help]."
+        ],
+        "note": "'Failing that' = si no es posible.",
+        "fills": {
+          "[alternative]": [
+            "help out at the finish line",
+            "join at the next stage, once the audit is over",
+            "catch up on what I've missed over coffee next week"
+          ],
+          "[another way to help]": [
+            "spread the word among my colleagues",
+            "review the proposal before it goes out",
+            "share my notes from last year"
+          ]
+        }
       },
       {
         "label": "Closing",
         "lines": [
-          "Once again, apologies, and do keep me in mind for next time.",
+          "Once again, apologies – and do keep me in mind for next time."
+        ]
+      },
+      {
+        "label": "Sign-off",
+        "lines": [
           "All the best,",
           "[Your name]"
         ]
       }
-    ]
+    ],
+    "example": "Hi Rachel,\n\nThank you so much for thinking of me for the new project team.\n\nUnfortunately, I'm afraid I won't be able to join the team, as I'm already stretched to the limit with the audit.\n\nI'm genuinely sorry to let you down, especially since it's exactly the kind of project I'd relish.\n\nWould it be possible to join at the next stage, once the audit is over, instead? Failing that, I'd be more than happy to review the proposal before it goes out.\n\nOnce again, apologies – and do keep me in mind for next time.\n\nAll the best,\nAlex",
+    "section": "email",
+    "set": "variant"
   },
   {
     "id": "t-email-accept",
-    "section": "email",
-    "set": "variant",
     "title": "Accepting and asking a question",
-    "when": "Cuando te invitan a algo o te ofrecen algo y aceptas. Entusiasmo + ofrecer ayuda + una pregunta práctica.",
+    "when": "Cuando te invitan a algo o te ofrecen algo y aceptas. Entusiasmo, ofrecer ayuda y una pregunta práctica.",
     "blocks": [
       {
-        "label": "Opening",
+        "label": "Greeting",
         "lines": [
-          "Hi [Name],",
-          "Thanks a million for the invitation to [event] – I'd be delighted to come."
+          "Hi [Name],"
         ]
+      },
+      {
+        "label": "Accepting",
+        "lines": [
+          "Thanks a million for the invitation to [event] – I'd be delighted to come."
+        ],
+        "fills": {
+          "[event]": [
+            "your leaving do",
+            "the launch on Friday",
+            "the alumni dinner"
+          ]
+        }
       },
       {
         "label": "Offer",
         "lines": [
           "Do let me know if there's anything I can do to lend a hand – I'd be more than happy to [offer]."
-        ]
+        ],
+        "fills": {
+          "[offer]": [
+            "help with the decorations",
+            "bring along some food",
+            "give a few people a lift"
+          ]
+        }
       },
       {
         "label": "Question",
         "lines": [
           "One quick question, though: would it be possible to [practical question]?"
-        ]
+        ],
+        "fills": {
+          "[practical question]": [
+            "bring my partner along",
+            "arrive a little late, as I'm coming straight from work",
+            "let me know if there's a dress code"
+          ]
+        }
       },
       {
         "label": "Looking forward",
         "lines": [
-          "I'm really looking forward to it – it'll be a wonderful opportunity to [what you'll enjoy].",
+          "I'm really looking forward to it – it'll be a wonderful opportunity to [what you'll enjoy]."
+        ],
+        "fills": {
+          "[what you'll enjoy]": [
+            "catch up with everyone",
+            "see the new office at last",
+            "reminisce about our university days"
+          ]
+        }
+      },
+      {
+        "label": "Sign-off",
+        "lines": [
           "See you soon,",
           "[Your name]"
         ]
       }
-    ]
+    ],
+    "example": "Hi Ben,\n\nThanks a million for the invitation to the alumni dinner – I'd be delighted to come.\n\nDo let me know if there's anything I can do to lend a hand – I'd be more than happy to give a few people a lift.\n\nOne quick question, though: would it be possible to arrive a little late, as I'm coming straight from work?\n\nI'm really looking forward to it – it'll be a wonderful opportunity to reminisce about our university days.\n\nSee you soon,\nAlex",
+    "section": "email",
+    "set": "variant"
   },
   {
     "id": "t-email-recommend-place",
-    "section": "email",
-    "set": "variant",
     "title": "Recommending a place or activity",
-    "when": "Cuando alguien te pide recomendar un sitio, un restaurante, una actividad o un plan. Recomendación + motivo + consejo práctico + aviso.",
+    "when": "Cuando alguien te pide recomendar un sitio, un restaurante, una actividad o un plan. Recomendación, motivo, consejo práctico y aviso.",
     "blocks": [
+      {
+        "label": "Greeting",
+        "lines": [
+          "Hi [Name],"
+        ]
+      },
       {
         "label": "Opening",
         "lines": [
-          "Hi [Name],",
           "You've come to the right person – I know just the place."
         ]
       },
@@ -864,282 +1397,745 @@
         "lines": [
           "If you're looking for [what they want], you can't go wrong with [place].",
           "It's renowned for [feature], and [extra detail]."
-        ]
+        ],
+        "fills": {
+          "[what they want]": [
+            "somewhere quiet to celebrate",
+            "a day out with the kids",
+            "a decent place to work from"
+          ],
+          "[place]": [
+            "a little Basque restaurant called Txoko, just off the main square",
+            "the science museum by the river",
+            "the café on the top floor of the central library"
+          ],
+          "[feature]": [
+            "its seafood",
+            "its hands-on exhibits",
+            "its views over the old town"
+          ],
+          "[extra detail]": [
+            "the staff couldn't be more welcoming",
+            "the children's section is completely free",
+            "the Wi-Fi is surprisingly reliable"
+          ]
+        }
       },
       {
         "label": "Practical tip",
         "lines": [
           "Make sure you [tip], as [reason]."
-        ]
+        ],
+        "fills": {
+          "[tip]": [
+            "book well in advance",
+            "get there first thing in the morning",
+            "grab a table by the window"
+          ],
+          "[reason]": [
+            "it's packed most evenings",
+            "it gets swamped by school groups after ten",
+            "they're the only ones near a plug"
+          ]
+        }
       },
       {
         "label": "Warning",
         "lines": [
-          "The only thing I'd avoid is [thing], which tends to be [problem]."
-        ]
+          "The only thing I'd steer clear of is [thing], which tends to be [problem]."
+        ],
+        "fills": {
+          "[thing]": [
+            "the set menu",
+            "the café on the ground floor",
+            "going there at lunchtime"
+          ],
+          "[problem]": [
+            "rather overpriced for what you get",
+            "noisy and chaotic",
+            "full of people on their lunch break"
+          ]
+        }
       },
       {
         "label": "Closing",
         "lines": [
-          "Let me know what you decide – I'm sure you'll have a fantastic time.",
+          "Let me know what you decide – I'm sure you'll have a fantastic time."
+        ]
+      },
+      {
+        "label": "Sign-off",
+        "lines": [
           "All the best,",
           "[Your name]"
         ]
       }
-    ]
+    ],
+    "example": "Hi Emma,\n\nYou've come to the right person – I know just the place.\n\nIf you're looking for somewhere quiet to celebrate, you can't go wrong with a little Basque restaurant called Txoko, just off the main square. It's renowned for its seafood, and the staff couldn't be more welcoming.\n\nMake sure you book well in advance, as it's packed most evenings.\n\nThe only thing I'd steer clear of is the set menu, which tends to be rather overpriced for what you get.\n\nLet me know what you decide – I'm sure you'll have a fantastic time.\n\nAll the best,\nAlex",
+    "section": "email",
+    "set": "variant"
   },
   {
     "id": "t-email-volunteer",
-    "section": "email",
-    "set": "variant",
     "title": "Offering to help or volunteering for a role",
-    "when": "Cuando el email pide voluntarios o propone un proyecto y quieres participar. Qué quieres hacer, por qué encajas, disponibilidad.",
+    "when": "Cuando el email pide voluntarios o propone un proyecto y quieres participar. Qué quieres hacer, por qué encajas y tu disponibilidad.",
     "blocks": [
       {
-        "label": "Opening",
+        "label": "Greeting",
         "lines": [
-          "Hi [Name],",
-          "I came across your message about [project], and I'd be really keen to get involved."
+          "Hi [Name],"
         ]
       },
       {
-        "label": "Role",
+        "label": "Opening",
+        "lines": [
+          "I came across your message about [project], and I'd be really keen to get involved."
+        ],
+        "fills": {
+          "[project]": [
+            "the new mentoring scheme",
+            "the neighbourhood clean-up",
+            "the company's sustainability group"
+          ]
+        }
+      },
+      {
+        "label": "Why you're suited",
         "lines": [
           "I believe I'd be ideally suited to [role], having [relevant experience]."
-        ]
+        ],
+        "note": "'having + participio' = participle clause: muy C2.",
+        "fills": {
+          "[role]": [
+            "mentoring new trainees",
+            "coordinating the volunteers",
+            "running the group's social media"
+          ],
+          "[relevant experience]": [
+            "been through the same programme myself only two years ago",
+            "organised a similar event at university",
+            "managed the accounts for a local charity"
+          ]
+        }
       },
       {
         "label": "Contribution",
         "lines": [
-          "In particular, I could take care of [task], which would free up time for [others/something else]."
-        ]
+          "In particular, I could take charge of [task], which would free up time for [others/something else]."
+        ],
+        "fills": {
+          "[task]": [
+            "the welcome sessions",
+            "the rota",
+            "the monthly newsletter"
+          ],
+          "[others/something else]": [
+            "the senior staff",
+            "the organisers to focus on the bigger picture",
+            "the rest of the group to concentrate on the projects themselves"
+          ]
+        }
       },
       {
         "label": "Availability",
         "lines": [
-          "I'm available [days/times], and I'd be happy to [extra commitment] if needed."
-        ]
+          "I'm available [days/times], and I'd be happy to [extra commitment] if need be."
+        ],
+        "fills": {
+          "[days/times]": [
+            "most weekday evenings",
+            "every other Saturday",
+            "on Tuesday and Thursday afternoons"
+          ],
+          "[extra commitment]": [
+            "put in a few extra hours at the start",
+            "attend the training session",
+            "cover for anyone who drops out"
+          ]
+        }
       },
       {
         "label": "Closing",
         "lines": [
-          "Do let me know what the next steps would be.",
+          "Do let me know what the next steps would be."
+        ]
+      },
+      {
+        "label": "Sign-off",
+        "lines": [
           "Best wishes,",
           "[Your name]"
         ]
       }
-    ]
+    ],
+    "example": "Hi Mark,\n\nI came across your message about the new mentoring scheme, and I'd be really keen to get involved.\n\nI believe I'd be ideally suited to mentoring new trainees, having been through the same programme myself only two years ago.\n\nIn particular, I could take charge of the welcome sessions, which would free up time for the senior staff.\n\nI'm available most weekday evenings, and I'd be happy to attend the training session if need be.\n\nDo let me know what the next steps would be.\n\nBest wishes,\nAlex",
+    "section": "email",
+    "set": "variant"
   },
   {
     "id": "t-email-feedback",
-    "section": "email",
-    "set": "variant",
     "title": "Giving feedback on an event or course",
-    "when": "Cuando te piden opinión sobre algo que ya pasó (una formación, un evento, un viaje). Valoración global, lo mejor, una sugerencia de mejora.",
+    "when": "Cuando te piden opinión sobre algo que ya pasó (una formación, un evento, un viaje). Valoración global, lo mejor y una sugerencia de mejora.",
     "blocks": [
+      {
+        "label": "Greeting",
+        "lines": [
+          "Hi [Name],"
+        ]
+      },
       {
         "label": "Opening",
         "lines": [
-          "Hi [Name],",
           "Many thanks for asking for my thoughts on [event]."
-        ]
+        ],
+        "fills": {
+          "[event]": [
+            "last week's training day",
+            "the team trip to Lisbon",
+            "the new induction course"
+          ]
+        }
       },
       {
         "label": "Overall",
         "lines": [
-          "Overall, I thought it was a resounding success, not least because [reason]."
-        ]
+          "On the whole, I thought it was a resounding success, not least because [reason]."
+        ],
+        "fills": {
+          "[reason]": [
+            "it was pitched at just the right level",
+            "everything ran like clockwork",
+            "it struck the right balance between work and fun"
+          ]
+        }
       },
       {
         "label": "Highlight",
         "lines": [
           "The highlight for me was [highlight], which [why it was good]."
-        ]
+        ],
+        "fills": {
+          "[highlight]": [
+            "the session on negotiation",
+            "the walking tour on the second day",
+            "meeting colleagues from other departments"
+          ],
+          "[why it was good]": [
+            "was packed with ideas I've already put into practice",
+            "gave us a real feel for the city",
+            "made the whole company feel far less compartmentalised"
+          ]
+        }
       },
       {
         "label": "Suggestion",
         "lines": [
           "If I had one suggestion, it would be to [improvement], so that [benefit]."
-        ]
+        ],
+        "fills": {
+          "[improvement]": [
+            "build in more time for questions",
+            "spread the activities over a longer period",
+            "send out the materials beforehand"
+          ],
+          "[benefit]": [
+            "people can apply the ideas to their own work",
+            "nobody feels rushed",
+            "participants come along better prepared"
+          ]
+        }
       },
       {
         "label": "Closing",
         "lines": [
-          "I hope that helps – and thanks again for putting it all together.",
+          "I hope that helps – and thanks again for putting it all together."
+        ]
+      },
+      {
+        "label": "Sign-off",
+        "lines": [
           "Best wishes,",
           "[Your name]"
         ]
       }
-    ]
+    ],
+    "example": "Hi Claire,\n\nMany thanks for asking for my thoughts on last week's training day.\n\nOn the whole, I thought it was a resounding success, not least because it was pitched at just the right level.\n\nThe highlight for me was the session on negotiation, which was packed with ideas I've already put into practice.\n\nIf I had one suggestion, it would be to build in more time for questions, so that people can apply the ideas to their own work.\n\nI hope that helps – and thanks again for putting it all together.\n\nBest wishes,\nAlex",
+    "section": "email",
+    "set": "variant"
   },
   {
     "id": "t-essay-three-views",
-    "section": "essay",
-    "set": "variant",
     "title": "Using the three views from the task",
-    "when": "El enunciado siempre trae tres 'views'. Esta plantilla dedica un párrafo a cada una: es la forma más rápida de tener contenido y cubrir lo que pide la tarea.",
+    "when": "El enunciado siempre trae tres 'views'. Esta plantilla dedica un párrafo a cada una: es la forma más rápida de tener contenido y cubrir todo lo que pide la tarea.",
     "blocks": [
       {
         "label": "Introduction",
         "lines": [
           "Whether [statement in your own words] is a question that continues to divide opinion.",
           "Having weighed up the main arguments, I believe that [your position]."
-        ]
+        ],
+        "fills": {
+          "[statement in your own words]": [
+            "private cars should be banned from city centres",
+            "children should be allowed to use smartphones at school",
+            "museums should be free for everyone"
+          ],
+          "[your position]": [
+            "such a ban is not only justified but long overdue",
+            "a blanket ban would do more harm than good",
+            "free entry is well worth the cost"
+          ]
+        }
       },
       {
         "label": "View 1",
         "lines": [
           "The view that [view 1 in your own words] carries considerable weight.",
           "After all, [support with an example]."
-        ]
+        ],
+        "fills": {
+          "[view 1 in your own words]": [
+            "removing cars would dramatically improve air quality",
+            "phones help pupils research and learn",
+            "free entry attracts far more visitors"
+          ],
+          "[support with an example]": [
+            "cities such as Oslo and Pontevedra have seen pollution fall sharply since pedestrianising their centres",
+            "most pupils already rely on their phones to look things up",
+            "visitor numbers at British national museums soared once charges were scrapped"
+          ]
+        }
       },
       {
         "label": "View 2",
         "lines": [
           "By contrast, the argument that [view 2 in your own words] strikes me as somewhat overstated.",
           "While [what is true in it], [why it is not decisive]."
-        ]
+        ],
+        "fills": {
+          "[view 2 in your own words]": [
+            "local businesses would lose customers",
+            "phones are a constant distraction",
+            "museums would lose vital income"
+          ],
+          "[what is true in it]": [
+            "some shops may initially see fewer visitors who arrive by car",
+            "phones can certainly distract",
+            "ticket revenue does matter"
+          ],
+          "[why it is not decisive]": [
+            "footfall and spending tend to rise once people can stroll without dodging traffic",
+            "clear rules about when they can be used would address the problem",
+            "the shortfall can be made up through donations and public funding"
+          ]
+        }
       },
       {
         "label": "View 3",
         "lines": [
-          "The third consideration, namely that [view 3 in your own words], raises an important point that is often overlooked.",
+          "The third consideration, namely that [view 3 in your own words], raises an important point that is all too often overlooked.",
           "Unless [condition], [risk]."
-        ]
+        ],
+        "fills": {
+          "[view 3 in your own words]": [
+            "people with reduced mobility rely on their cars",
+            "not every family can afford a smartphone",
+            "free entry benefits those who already visit most"
+          ],
+          "[condition]": [
+            "exemptions and accessible alternatives are built in from the outset",
+            "schools provide devices for those who need them",
+            "museums actively reach out to new audiences"
+          ],
+          "[risk]": [
+            "a measure intended to benefit everyone could end up excluding the most vulnerable",
+            "a gap could open up between richer and poorer pupils",
+            "free entry may simply subsidise the well-off"
+          ]
+        }
       },
       {
         "label": "Conclusion",
         "lines": [
-          "Taking all of these points into account, I would maintain that [your position, reworded]."
-        ]
+          "Taking all of these points into account, I would maintain that [your position, reworded], provided that [condition]."
+        ],
+        "fills": {
+          "[your position, reworded]": [
+            "city centres should indeed be closed to private cars",
+            "phones should be allowed in class under clear rules",
+            "museums should remain free"
+          ],
+          "[condition]": [
+            "exemptions for disabled residents and reliable public transport are firmly in place",
+            "teachers decide when they can be used",
+            "they make a real effort to reach people who rarely visit"
+          ]
+        }
       }
-    ]
+    ],
+    "example": "Whether private cars should be banned from city centres is a question that continues to divide opinion. Having weighed up the main arguments, I believe that such a ban is not only justified but long overdue.\n\nThe view that removing cars would dramatically improve air quality carries considerable weight. After all, cities such as Oslo and Pontevedra have seen pollution fall sharply since pedestrianising their centres, and their streets have been reclaimed by pedestrians, cyclists and children at play.\n\nBy contrast, the argument that local businesses would lose customers strikes me as somewhat overstated. While some shops may initially see fewer visitors who arrive by car, footfall and spending tend to rise once people can stroll without dodging traffic. Cafés and independent shops, in particular, thrive on precisely the kind of unhurried browsing that busy roads discourage. Delivery vans, meanwhile, can be given access at set times of day.\n\nThe third consideration, namely that people with reduced mobility rely on their cars, raises an important point that is all too often overlooked. Unless exemptions and accessible alternatives are built in from the outset, a measure intended to benefit everyone could end up excluding the most vulnerable members of the community. Door-to-door shuttle services and generous parking permits for those who need them would go a long way towards preventing this.\n\nTaking all of these points into account, I would maintain that city centres should indeed be closed to private cars, provided that exemptions for disabled residents and reliable public transport are firmly in place.",
+    "section": "essay",
+    "set": "variant"
   },
   {
     "id": "t-essay-should",
-    "section": "essay",
-    "set": "variant",
     "title": "Statements with 'should' (governments, companies, schools…)",
-    "when": "Para afirmaciones del tipo 'The government should…' o 'Companies should…'. Estructura: por qué hace falta actuar, si esta medida es la adecuada, si es viable y conclusión.",
+    "when": "Para afirmaciones del tipo 'The government should…' o 'Companies should…'. Por qué hace falta actuar, si esta medida es la adecuada, si es viable y conclusión.",
     "blocks": [
       {
         "label": "Introduction",
         "lines": [
-          "There are growing calls for [who] to [action].",
+          "There have been growing calls for [who] to [action].",
           "In my view, [your position], although [condition or reservation]."
-        ]
+        ],
+        "fills": {
+          "[who]": [
+            "governments",
+            "companies",
+            "schools"
+          ],
+          "[action]": [
+            "impose a tax on sugary drinks",
+            "offer every employee the option of a four-day week",
+            "teach financial literacy as a compulsory subject"
+          ],
+          "[your position]": [
+            "such a tax is both justified and effective",
+            "the idea deserves serious consideration",
+            "this is long overdue"
+          ],
+          "[condition or reservation]": [
+            "it should not be seen as a cure-all",
+            "it will not suit every sector",
+            "it must not come at the expense of core subjects"
+          ]
+        }
       },
       {
         "label": "Why action is needed",
         "lines": [
           "There is little doubt that [problem] has become a pressing concern.",
           "If left unchecked, it is likely to [consequence]."
-        ]
+        ],
+        "fills": {
+          "[problem]": [
+            "rising obesity, particularly among children",
+            "burnout",
+            "young people's lack of financial knowledge"
+          ],
+          "[consequence]": [
+            "place an unsustainable burden on health services",
+            "drive talented staff out of the workforce",
+            "leave a generation trapped in debt"
+          ]
+        }
       },
       {
         "label": "Is this the right measure?",
         "lines": [
           "The question, then, is whether [the measure] is the most effective response.",
           "There is compelling evidence that [why it works / why it does not]."
-        ]
+        ],
+        "fills": {
+          "[the measure]": [
+            "a tax on sugary drinks",
+            "a shorter working week",
+            "a new compulsory subject"
+          ],
+          "[why it works / why it does not]": [
+            "it is: when the UK introduced its levy, many manufacturers cut the sugar in their drinks to avoid it",
+            "productivity holds steady, or even rises, when hours are reduced",
+            "pupils who are taught to budget early make better decisions as adults"
+          ]
+        }
       },
       {
         "label": "Is it practical?",
         "lines": [
           "Nevertheless, it would be unrealistic to ignore [cost/practical obstacle].",
           "For this reason, any such policy would need to be accompanied by [support measure]."
-        ]
+        ],
+        "fills": {
+          "[cost/practical obstacle]": [
+            "the fact that such taxes hit low-income households hardest",
+            "the difficulty of applying it in hospitals or factories",
+            "the shortage of teachers qualified to teach it"
+          ],
+          "[support measure]": [
+            "measures that make healthy alternatives more affordable",
+            "flexible arrangements tailored to each sector",
+            "proper training for existing staff"
+          ]
+        }
       },
       {
         "label": "Conclusion",
         "lines": [
           "In conclusion, [who] should [your version of the action], but only if [condition]."
-        ]
+        ],
+        "fills": {
+          "[who]": [
+            "governments",
+            "companies",
+            "schools"
+          ],
+          "[your version of the action]": [
+            "tax sugary drinks",
+            "at least trial a four-day week",
+            "make financial literacy part of the curriculum"
+          ],
+          "[condition]": [
+            "the money raised is reinvested in making the healthy choice the easy choice",
+            "it is adapted to the realities of each sector",
+            "teachers receive the support they need"
+          ]
+        }
       }
-    ]
+    ],
+    "example": "There have been growing calls for governments to impose a tax on sugary drinks. In my view, such a tax is both justified and effective, although it should not be seen as a cure-all.\n\nThere is little doubt that rising obesity, particularly among children, has become a pressing concern. If left unchecked, it is likely to place an unsustainable burden on health services already stretched to breaking point, not to mention the toll it takes on people's quality of life. Persuasion alone has clearly failed: decades of public health campaigns have barely dented consumption.\n\nThe question, then, is whether a tax on sugary drinks is the most effective response. There is compelling evidence that it is: when the UK introduced its levy, many manufacturers cut the sugar in their drinks to avoid it, so that consumers ended up consuming far less sugar without having to change their habits at all. Several other countries have since followed suit with similar results.\n\nNevertheless, it would be unrealistic to ignore the fact that such taxes hit low-income households hardest, since they spend a larger share of their budgets on food and drink. For this reason, any such policy would need to be accompanied by measures that make healthy alternatives more affordable, such as free drinking water in schools and subsidies for fresh produce, ideally funded by the revenue the tax itself generates.\n\nIn conclusion, governments should tax sugary drinks, but only if the money raised is reinvested in making the healthy choice the easy choice for everyone.",
+    "section": "essay",
+    "set": "variant"
   },
   {
     "id": "t-essay-better-than",
-    "section": "essay",
-    "set": "variant",
     "title": "Comparisons ('X is better than Y')",
-    "when": "Para afirmaciones que comparan dos cosas (online vs presencial, ciudad vs campo, antes vs ahora). Ventajas de X, ventajas de Y y para quién es mejor cada una.",
+    "when": "Para afirmaciones que comparan dos cosas (online o presencial, ciudad o campo, antes o ahora). Ventajas de X, ventajas de Y y para quién es mejor cada una.",
     "blocks": [
       {
         "label": "Introduction",
         "lines": [
           "It is sometimes claimed that [X] is preferable to [Y].",
           "In my opinion, this comparison is rather too simplistic, since the answer depends on [factor]."
-        ]
+        ],
+        "fills": {
+          "[X]": [
+            "studying online",
+            "living in a city",
+            "working for a large company"
+          ],
+          "[Y]": [
+            "studying in a classroom",
+            "living in the countryside",
+            "working for a start-up"
+          ],
+          "[factor]": [
+            "what, and who, is being taught",
+            "the stage of life you are at",
+            "what you hope to gain from your job"
+          ]
+        }
       },
       {
         "label": "Advantages of X",
         "lines": [
           "Admittedly, [X] has a number of clear advantages, the most obvious being [advantage].",
           "This makes it particularly appealing to [group]."
-        ]
+        ],
+        "fills": {
+          "[X]": [
+            "online learning",
+            "city life",
+            "a large company"
+          ],
+          "[advantage]": [
+            "its flexibility",
+            "the sheer range of opportunities on offer",
+            "the security it offers"
+          ],
+          "[group]": [
+            "adults juggling a career with further education",
+            "young professionals",
+            "people with families to support"
+          ]
+        }
       },
       {
         "label": "Advantages of Y",
         "lines": [
           "That said, [Y] offers something that [X] cannot easily replicate: [advantage].",
           "This is especially significant when it comes to [situation]."
-        ]
+        ],
+        "fills": {
+          "[Y]": [
+            "the classroom",
+            "the countryside",
+            "a start-up"
+          ],
+          "[X]": [
+            "online courses",
+            "the city",
+            "a large corporation"
+          ],
+          "[advantage]": [
+            "the spontaneous exchange of ideas between students and teachers",
+            "space, quiet and a slower pace of life",
+            "the chance to take on real responsibility from day one"
+          ],
+          "[situation]": [
+            "younger learners, who depend on structure and personal contact",
+            "bringing up children",
+            "learning quickly early in your career"
+          ]
+        }
       },
       {
         "label": "Your judgement",
         "lines": [
-          "On balance, I would argue that [X/Y] is the better choice for [situation], whereas [the other] remains preferable for [other situation]."
-        ]
+          "On balance, I would argue that [X/Y] is the better choice for [situation 1], whereas [the other] remains preferable for [situation 2]."
+        ],
+        "fills": {
+          "[X/Y]": [
+            "online study",
+            "the city",
+            "a start-up"
+          ],
+          "[situation 1]": [
+            "self-motivated adults seeking specific skills",
+            "people in their twenties",
+            "those willing to take risks"
+          ],
+          "[the other]": [
+            "the classroom",
+            "the countryside",
+            "a large company"
+          ],
+          "[situation 2]": [
+            "children and for subjects that rely on debate or hands-on practice",
+            "families and those nearing retirement",
+            "anyone who values stability above all"
+          ]
+        }
       },
       {
         "label": "Conclusion",
         "lines": [
-          "To conclude, rather than asking which is better in absolute terms, we should ask which is better suited to [need]."
-        ]
+          "Rather than asking which is better in absolute terms, then, we should ask which is better suited to [need]."
+        ],
+        "fills": {
+          "[need]": [
+            "the learner's needs",
+            "each stage of our lives",
+            "the kind of career we want"
+          ]
+        }
       }
-    ]
+    ],
+    "example": "It is sometimes claimed that studying online is preferable to studying in a classroom. In my opinion, this comparison is rather too simplistic, since the answer depends on what, and who, is being taught.\n\nAdmittedly, online learning has a number of clear advantages, the most obvious being its flexibility. Students can work at their own pace, revisit difficult material as often as they need and fit their studies around work and family commitments. This makes it particularly appealing to adults juggling a career with further education, for whom a fixed timetable would be out of the question. It is also considerably cheaper, both for providers and for students.\n\nThat said, the classroom offers something that online courses cannot easily replicate: the spontaneous exchange of ideas between students and teachers. A follow-up question, a puzzled look or a heated discussion over coffee can spark insights that no discussion forum ever will. Practical subjects, from chemistry to music, are harder still to teach through a screen. This is especially significant when it comes to younger learners, who depend on structure and personal contact to stay motivated.\n\nOn balance, I would argue that online study is the better choice for self-motivated adults seeking specific skills, whereas the classroom remains preferable for children and for subjects that rely on debate or hands-on practice.\n\nRather than asking which is better in absolute terms, then, we should ask which is better suited to the learner's needs – and, increasingly, the answer may well be a carefully designed blend of both.",
+    "section": "essay",
+    "set": "variant"
   },
   {
     "id": "t-essay-change",
-    "section": "essay",
-    "set": "variant",
     "title": "Statements about change ('X has made life better/worse')",
-    "when": "Para afirmaciones sobre cambios: tecnología, redes sociales, globalización, teletrabajo. Antes, ahora, quién gana, quién pierde.",
+    "when": "Para afirmaciones sobre cambios: tecnología, redes sociales, globalización, teletrabajo. Antes y ahora, quién gana, quién pierde y dónde está el problema de verdad.",
     "blocks": [
       {
         "label": "Introduction",
         "lines": [
           "Few would dispute that [change] has transformed the way we [activity].",
           "Whether this transformation has been for the better, however, is far less clear-cut."
-        ]
+        ],
+        "fills": {
+          "[change]": [
+            "the smartphone",
+            "online shopping",
+            "globalisation"
+          ],
+          "[activity]": [
+            "communicate, work and entertain ourselves",
+            "buy almost everything",
+            "live and work"
+          ]
+        }
       },
       {
         "label": "Benefits",
         "lines": [
           "There is no denying that [benefit].",
           "Whereas in the past [situation before], nowadays [situation now]."
-        ]
+        ],
+        "fills": {
+          "[benefit]": [
+            "smartphones have made everyday life immeasurably more convenient",
+            "online shopping has made a huge range of goods accessible to all",
+            "globalisation has lifted millions out of poverty"
+          ],
+          "[situation before]": [
+            "finding your way around an unfamiliar city could take considerable effort",
+            "people in small towns had little choice",
+            "many countries were cut off from world markets"
+          ],
+          "[situation now]": [
+            "it can be done in seconds",
+            "almost anything can be delivered to your door",
+            "they trade with the rest of the world"
+          ]
+        }
       },
       {
         "label": "Costs",
         "lines": [
           "Yet this progress has come at a price.",
           "[Drawback] has become increasingly common, and its effects are felt most acutely by [group]."
-        ]
+        ],
+        "fills": {
+          "[Drawback]": [
+            "Constant distraction",
+            "The closure of high-street shops",
+            "Job insecurity"
+          ],
+          "[group]": [
+            "teenagers",
+            "older people and small communities",
+            "workers in traditional industries"
+          ]
+        }
       },
       {
-        "label": "Your judgement",
+        "label": "Where the problem really lies",
         "lines": [
           "In my view, the problem lies not in [change] itself but in the way it is [used/managed]."
-        ]
+        ],
+        "note": "'lies not in X but in Y': estructura de contraste muy C2 que replantea el debate.",
+        "fills": {
+          "[change]": [
+            "the smartphone",
+            "online shopping",
+            "globalisation"
+          ],
+          "[used/managed]": [
+            "designed and used",
+            "regulated",
+            "managed"
+          ]
+        }
       },
       {
         "label": "Conclusion",
         "lines": [
-          "In conclusion, [change] has undoubtedly improved [area], but unless [condition], its drawbacks may come to outweigh its benefits."
-        ]
+          "In conclusion, [change] has undoubtedly improved [area], but unless [condition], its drawbacks may yet come to outweigh its benefits."
+        ],
+        "fills": {
+          "[change]": [
+            "the smartphone",
+            "online shopping",
+            "globalisation"
+          ],
+          "[area]": [
+            "our access to information and to one another",
+            "consumer choice",
+            "living standards worldwide"
+          ],
+          "[condition]": [
+            "we learn to use it more mindfully",
+            "town centres are given the support they need",
+            "its gains are shared more fairly"
+          ]
+        }
       }
-    ]
+    ],
+    "example": "Few would dispute that the smartphone has transformed the way we communicate, work and entertain ourselves. Whether this transformation has been for the better, however, is far less clear-cut.\n\nThere is no denying that smartphones have made everyday life immeasurably more convenient. Whereas in the past finding your way around an unfamiliar city could take considerable effort, nowadays it can be done in seconds, along with paying bills or checking the news. For people living far from their families, video calls have also made distance far easier to bear.\n\nYet this progress has come at a price. Constant distraction has become increasingly common, and its effects are felt most acutely by teenagers, many of whom report anxiety, disrupted sleep and a corrosive tendency to compare themselves with the carefully curated lives they see online. Even adults find it increasingly difficult to read a book or hold a conversation without reaching for their phones, a habit that would have seemed bizarre only twenty years ago.\n\nIn my view, the problem lies not in the smartphone itself but in the way it is designed and used. Many apps are deliberately engineered to capture as much of our attention as possible, and few of us have developed the habits needed to resist them. Simple measures, such as switching off notifications or keeping phones out of the bedroom, can make a remarkable difference.\n\nIn conclusion, the smartphone has undoubtedly improved our access to information and to one another, but unless we learn to use it more mindfully, its drawbacks may yet come to outweigh its benefits.",
+    "section": "essay",
+    "set": "variant"
   }
 ]
