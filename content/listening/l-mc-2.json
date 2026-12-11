@@ -868,5 +868,65 @@
       }
     ],
     "source": "bank"
+  },
+  {
+    "id": "l-mc-2-0018",
+    "type": "l-mc-2",
+    "level": "C2",
+    "context": "You hear two colleagues discussing a proposal to introduce a four-day working week.",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Woman",
+            "voice": "bf_emma",
+            "text": "So, have you read the proposal? I have to say, on the face of it, I was all for it."
+          },
+          {
+            "speaker": "Man",
+            "voice": "bm_george",
+            "text": "On the face of it? That sounds like there's a 'but' coming."
+          },
+          {
+            "speaker": "Woman",
+            "voice": "bf_emma",
+            "text": "Well, it assumes we can fit five days' work into four simply by cutting out meetings. And some meetings could certainly go. But our clients expect someone to pick up the phone on a Friday, and the proposal just doesn't address that."
+          },
+          {
+            "speaker": "Man",
+            "voice": "bm_george",
+            "text": "I'm less worried about clients, to be honest. A rota would sort that out. What bothers me is that the trial only lasts three months. Everyone will be on their best behaviour for three months. The real test is whether it still works after a year, when the novelty's worn off."
+          },
+          {
+            "speaker": "Woman",
+            "voice": "bf_emma",
+            "text": "Fair point. So we're both in favour, just not of this version."
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What is the woman's main concern about the proposal?",
+        "options": [
+          "It would mean cancelling too many meetings.",
+          "It ignores the need to cover for clients.",
+          "It would make the working week too intense."
+        ],
+        "answer": 1,
+        "explanation": "She says clients 'expect someone to pick up the phone on a Friday, and the proposal just doesn't address that'. She agrees some meetings could go."
+      },
+      {
+        "prompt": "Why does the man have doubts about the trial?",
+        "options": [
+          "It is too short to show the long-term effects.",
+          "Staff may not take it seriously.",
+          "It would be difficult to organise a rota."
+        ],
+        "answer": 0,
+        "explanation": "He worries that people will be on their best behaviour for three months and that 'the real test is whether it still works after a year'. He thinks a rota would solve the client problem."
+      }
+    ],
+    "source": "bank"
   }
 ]

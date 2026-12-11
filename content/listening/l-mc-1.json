@@ -484,5 +484,57 @@
     "answer": 0,
     "explanation": "Pairing old and contemporary works on the same theme invites visitors to ask what the images say 'then and now'. It went against the board's expectations.",
     "source": "bank"
+  },
+  {
+    "id": "l-mc-1-0018",
+    "type": "l-mc-1",
+    "level": "C2",
+    "context": "You hear a manager talking to her team about a project.",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Manager",
+            "voice": "bf_emma",
+            "text": "I'm not going to pretend the launch went the way we'd hoped. The numbers are disappointing, and some of that is down to timing, which nobody could have predicted. But I'd be doing you a disservice if I let us hide behind that. We cut corners on testing because we were afraid of missing the deadline, and customers noticed. What I'd like from the next fortnight isn't a list of excuses or, frankly, a search for someone to blame. It's an honest account of where our process let us down."
+          }
+        ]
+      }
+    ],
+    "question": "What does the manager want the team to do?",
+    "options": [
+      "identify weaknesses in the way they worked",
+      "explain why the timing of the launch was wrong",
+      "find out which person was responsible for the problems"
+    ],
+    "answer": 0,
+    "explanation": "She wants 'an honest account of where our process let us down'. She dismisses timing as an excuse and explicitly rejects 'a search for someone to blame'.",
+    "source": "bank"
+  },
+  {
+    "id": "l-mc-1-0019",
+    "type": "l-mc-1",
+    "level": "C2",
+    "context": "You hear a novelist talking about her writing routine.",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Novelist",
+            "voice": "bf_isabella",
+            "text": "People assume I must write for hours every day, and I used to feel guilty that I didn't. These days I aim for two hours in the morning, and if the words won't come, I don't force them. What I've learned is that the real work often happens away from the desk – on a walk, or while I'm cooking – when a problem I've been stuck on suddenly resolves itself. So I've stopped measuring my progress in hours, or even in words. The question I ask is whether the book is any closer to what I want it to be."
+          }
+        ]
+      }
+    ],
+    "question": "What has changed about the way the novelist works?",
+    "options": [
+      "She now writes for longer than she used to.",
+      "She judges her progress differently.",
+      "She only writes when she feels inspired."
+    ],
+    "answer": 1,
+    "explanation": "She has 'stopped measuring my progress in hours, or even in words' and now asks whether the book is closer to what she wants. She still writes every morning, so it isn't only when inspired.",
+    "source": "bank"
   }
 ]

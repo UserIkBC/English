@@ -352,5 +352,47 @@
     "answer": 1,
     "explanation": "Those who 'can no longer attend' should tell the organisers so the place goes to someone on the waiting list.",
     "source": "bank"
+  },
+  {
+    "id": "r-short-mc-0026",
+    "type": "r-short-mc",
+    "level": "C2",
+    "text": "STAFF NOTICE\nThe revised expenses policy takes effect on 1 March. Claims submitted after that date will be assessed under the new rules, irrespective of when the expense was incurred. Staff with outstanding receipts are therefore strongly advised to submit them before the changeover.",
+    "options": [
+      "Expenses incurred before 1 March will always be assessed under the old rules.",
+      "Staff may benefit from submitting older claims before the new policy applies.",
+      "Claims for expenses incurred after 1 March will no longer be accepted."
+    ],
+    "answer": 1,
+    "explanation": "What matters is when the claim is submitted, 'irrespective of when the expense was incurred', so submitting outstanding receipts early keeps them under the old rules. The first option contradicts this; nothing says later claims are refused.",
+    "source": "bank"
+  },
+  {
+    "id": "r-short-mc-0027",
+    "type": "r-short-mc",
+    "level": "C2",
+    "text": "Hi Priya,\nI've read the proposal and I can see the appeal, but I'd be wary of committing the whole budget to a single supplier at this stage. Could we run a small pilot first? If it delivers, I'll happily back a larger order.\nTom",
+    "options": [
+      "Tom rejects the proposal because the supplier is unreliable.",
+      "Tom supports the idea in principle but wants it tested on a smaller scale first.",
+      "Tom agrees to the full order provided the price is reduced."
+    ],
+    "answer": 1,
+    "explanation": "'I can see the appeal' and 'I'll happily back a larger order' if a pilot 'delivers' show conditional support. He never criticises the supplier's reliability or mentions price.",
+    "source": "bank"
+  },
+  {
+    "id": "r-short-mc-0028",
+    "type": "r-short-mc",
+    "level": "C2",
+    "text": "Gallery visitors please note: photography is permitted in the permanent collection, but not in the temporary exhibition, where several works are on loan from private collectors who have requested that they not be reproduced.",
+    "options": [
+      "Photography is banned throughout the gallery at the request of private collectors.",
+      "Visitors may take photos of some works but not of those lent by private owners.",
+      "The temporary exhibition can be photographed only with the owners' permission."
+    ],
+    "answer": 1,
+    "explanation": "Photos are allowed in the permanent collection but not in the temporary exhibition, because the lenders asked for their works not to be reproduced. There is no gallery-wide ban and no option to seek permission.",
+    "source": "bank"
   }
 ]

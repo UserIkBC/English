@@ -1143,5 +1143,81 @@
       "Speaker 3, advice: 'Pack less.'"
     ],
     "source": "bank"
+  },
+  {
+    "id": "l-match-2-0016",
+    "type": "l-match-2",
+    "level": "C2",
+    "context": "You will hear three people talking about moving from a city to the countryside.",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 1",
+            "voice": "bf_emma",
+            "text": "We moved for the children, really – more space, cleaner air, all the things you'd expect. And they've thrived. What I underestimated was how dependent we'd become on the car. Everything is a twenty-minute drive, and I seem to spend half my life ferrying people about. If I'm honest, I miss being able to walk to a café on a whim."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 2",
+            "voice": "bm_george",
+            "text": "For me it was about work. Once my job went fully remote, there was no reason to pay city rents. I'd worried I'd be lonely, but the village is surprisingly sociable – there's a quiz night, a running club. The thing I really struggle with is the broadband. It drops out every time it rains, which is awkward when you're presenting to clients."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 3",
+            "voice": "af_sarah",
+            "text": "I'd been unwell for a while and needed to slow down. The quiet has done me a world of good. The downside, which I genuinely hadn't anticipated, is how hard it's been to get to know people. Everyone's perfectly friendly, but they've known each other for decades, and as a newcomer it's difficult to find a way in."
+          }
+        ]
+      }
+    ],
+    "tasks": [
+      {
+        "question": "Why did each speaker move to the countryside?",
+        "options": [
+          "for health reasons",
+          "to be closer to family",
+          "for the sake of their children",
+          "because they could work from anywhere",
+          "to save money for retirement"
+        ],
+        "answers": [
+          2,
+          3,
+          0
+        ]
+      },
+      {
+        "question": "What does each speaker find most difficult?",
+        "options": [
+          "an unreliable internet connection",
+          "the cost of living",
+          "having to drive everywhere",
+          "making friends locally",
+          "the lack of things to do"
+        ],
+        "answers": [
+          2,
+          0,
+          3
+        ]
+      }
+    ],
+    "explanations": [
+      "Speaker 1 moved 'for the children'.",
+      "Speaker 2 moved because the job 'went fully remote'.",
+      "Speaker 3 had been unwell and needed to slow down.",
+      "Speaker 1 is now 'dependent on the car' and spends half her life ferrying people about.",
+      "Speaker 2 struggles with broadband that 'drops out every time it rains'. He finds the village sociable.",
+      "Speaker 3 finds it 'hard to get to know people' because everyone has known each other for decades."
+    ],
+    "source": "bank"
   }
 ]

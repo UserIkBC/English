@@ -376,5 +376,50 @@
     "answer": 0,
     "explanation": "'Implement measures' is the standard collocation. 'Realise' means to achieve an aim; 'perform' goes with tasks; 'effect' goes with 'change'.",
     "source": "bank"
+  },
+  {
+    "id": "r-gap-mc-1-0026",
+    "type": "r-gap-mc-1",
+    "level": "C2",
+    "sentence": "The minister's remarks, though {{1}} intended as a joke, caused considerable offence among the families affected.",
+    "options": [
+      "presumably",
+      "allegedly",
+      "supposedly",
+      "arguably"
+    ],
+    "answer": 0,
+    "explanation": "'Presumably' = we assume this was the intention, which fits a reasonable inference. 'Allegedly' implies an accusation, 'supposedly' suggests doubt about a claim someone made, and 'arguably' introduces a debatable opinion.",
+    "source": "bank"
+  },
+  {
+    "id": "r-gap-mc-1-0027",
+    "type": "r-gap-mc-1",
+    "level": "C2",
+    "sentence": "Far from {{1}} the problem, the new software seems to have made the delays even worse.",
+    "options": [
+      "alleviating",
+      "relieving",
+      "lightening",
+      "softening"
+    ],
+    "answer": 0,
+    "explanation": "'Alleviate a problem' is the natural collocation. We 'relieve' pain or someone of a duty, 'lighten' a load, and 'soften' a blow or a tone.",
+    "source": "bank"
+  },
+  {
+    "id": "r-gap-mc-1-0028",
+    "type": "r-gap-mc-1",
+    "level": "C2",
+    "sentence": "She was adamant that she would not be {{1}} into accepting a contract she considered unfair.",
+    "options": [
+      "pressured",
+      "convinced",
+      "insisted",
+      "compelled"
+    ],
+    "answer": 0,
+    "explanation": "'Be pressured into doing something' = be pushed to do it against your will. 'Convince' takes 'to do' or 'that', not 'into'; 'insist' cannot be used like this in the passive; 'compelled' takes 'to do'.",
+    "source": "bank"
   }
 ]

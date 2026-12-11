@@ -1638,5 +1638,120 @@
       }
     ],
     "source": "bank"
+  },
+  {
+    "id": "l-mc-5-0017",
+    "type": "l-mc-5",
+    "level": "C2",
+    "context": "You will hear an interview with an urban planner about making cities more walkable.",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Host",
+            "voice": "bm_fable",
+            "text": "My guest today is urban planner Leila Haddad. Leila, 'walkable cities' has become something of a buzzword. Is that a problem?"
+          },
+          {
+            "speaker": "Leila",
+            "voice": "bf_isabella",
+            "text": "It can be. When a term becomes fashionable, it gets attached to all sorts of projects that have very little to do with walking. I've seen car parks described as 'walkable' because they have a pavement around the edge. So yes, I think we need to be quite precise about what we mean."
+          },
+          {
+            "speaker": "Host",
+            "voice": "bm_fable",
+            "text": "And what do you mean?"
+          },
+          {
+            "speaker": "Leila",
+            "voice": "bf_isabella",
+            "text": "Essentially, that most of what you need day to day is within a short walk, and that the walk itself is pleasant. People often focus on the first part – distances – and forget the second. A shop may be five minutes away, but if the route runs alongside a dual carriageway with no shade, people will drive."
+          },
+          {
+            "speaker": "Host",
+            "voice": "bm_fable",
+            "text": "Critics say these schemes mostly benefit wealthier areas."
+          },
+          {
+            "speaker": "Leila",
+            "voice": "bf_isabella",
+            "text": "That criticism has some force. Improvements to streets do tend to push up property values, and that can price out the very people who rely most on walking. But the answer isn't to stop improving streets in poorer neighbourhoods. It's to pair those improvements with measures that protect existing residents – rent controls, social housing – from the outset rather than as an afterthought."
+          },
+          {
+            "speaker": "Host",
+            "voice": "bm_fable",
+            "text": "What about businesses? Shopkeepers often oppose removing parking."
+          },
+          {
+            "speaker": "Leila",
+            "voice": "bf_isabella",
+            "text": "They do, and understandably – they're worried about their livelihoods. The evidence, though, is fairly consistent: shopkeepers tend to overestimate how many of their customers arrive by car, sometimes by a factor of two. People on foot visit more often, even if they spend a little less each time. Over a month, they're frequently the better customers."
+          },
+          {
+            "speaker": "Host",
+            "voice": "bm_fable",
+            "text": "Finally, what single change would make the biggest difference?"
+          },
+          {
+            "speaker": "Leila",
+            "voice": "bf_isabella",
+            "text": "It's tempting to say something dramatic, like banning cars from city centres. But honestly, I'd start with something far less glamorous: making crossings quicker and safer. Waiting three minutes at a junction to cross a road sends a very clear message about who the street is for."
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What does Leila say about the term 'walkable cities'?",
+        "options": [
+          "It is often applied to projects that don't deserve it.",
+          "It is too vague to be of any use to planners.",
+          "It has finally been accepted by local governments."
+        ],
+        "answer": 0,
+        "explanation": "She says the fashionable term 'gets attached to all sorts of projects that have very little to do with walking', like car parks with a pavement."
+      },
+      {
+        "prompt": "According to Leila, what do people often overlook?",
+        "options": [
+          "how far people are willing to walk",
+          "whether the route is pleasant to walk",
+          "how many shops a neighbourhood needs"
+        ],
+        "answer": 1,
+        "explanation": "People focus on distances 'and forget the second' part: that 'the walk itself is pleasant'."
+      },
+      {
+        "prompt": "How does Leila respond to the criticism about wealthier areas?",
+        "options": [
+          "She rejects it as unfounded.",
+          "She suggests improvements should be limited to richer areas.",
+          "She accepts it but argues for protecting residents early on."
+        ],
+        "answer": 2,
+        "explanation": "'That criticism has some force', but the answer is to protect residents 'from the outset rather than as an afterthought'."
+      },
+      {
+        "prompt": "What point does Leila make about shopkeepers?",
+        "options": [
+          "They misjudge how their customers travel.",
+          "They lose money when parking is removed.",
+          "They should offer discounts to pedestrians."
+        ],
+        "answer": 0,
+        "explanation": "They 'overestimate how many of their customers arrive by car, sometimes by a factor of two'."
+      },
+      {
+        "prompt": "What change would Leila make first?",
+        "options": [
+          "banning cars from city centres",
+          "improving pedestrian crossings",
+          "reducing speed limits"
+        ],
+        "answer": 1,
+        "explanation": "She rejects the 'dramatic' option and would start with 'making crossings quicker and safer'."
+      }
+    ],
+    "source": "bank"
   }
 ]

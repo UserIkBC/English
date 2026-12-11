@@ -1017,5 +1017,48 @@
       }
     ],
     "source": "bank"
+  },
+  {
+    "id": "r-open-gap-5-0024",
+    "type": "r-open-gap-5",
+    "level": "C2",
+    "title": "The trouble with targets",
+    "text": "Targets are meant to focus effort, and up to a point they do. The difficulty arises when the measure becomes the goal {{1}} its own right. Hospitals told to cut waiting times have been known to delay registering patients, so that the clock starts later; schools judged on exam results may steer weaker pupils away from difficult subjects. {{2}} of this is necessarily dishonest, but the effect is the same: the number improves while the thing it was supposed to measure does {{3}}. Economists even have a name for the phenomenon. {{4}} a target is set, people find ways to meet it that its designers never intended. This is not an argument for abandoning measurement altogether, {{5}} for treating any single figure with healthy suspicion.",
+    "gaps": [
+      {
+        "accepted": [
+          "in"
+        ],
+        "explanation": "'In its own right' is a fixed phrase: considered independently, for its own sake."
+      },
+      {
+        "accepted": [
+          "none"
+        ],
+        "explanation": "'None of this is…' = not any part of it. The verb is singular because 'this' is uncountable."
+      },
+      {
+        "accepted": [
+          "not"
+        ],
+        "explanation": "'Does not' completes the contrast: the number improves while the real thing does not (improve)."
+      },
+      {
+        "accepted": [
+          "once",
+          "whenever",
+          "when",
+          "as soon as"
+        ],
+        "explanation": "A time conjunction introducing the condition: 'Once a target is set…'."
+      },
+      {
+        "accepted": [
+          "but"
+        ],
+        "explanation": "'Not an argument for X, but for Y' is the correlative structure."
+      }
+    ],
+    "source": "bank"
   }
 ]

@@ -665,5 +665,35 @@
       "'Most of them' refers to perfumers, wine tasters and coffee buyers, and leads to the conclusion that we have stopped trying."
     ],
     "source": "bank"
+  },
+  {
+    "id": "r-missing-para-0023",
+    "type": "r-missing-para",
+    "level": "C2",
+    "title": "The return of the night train",
+    "text": "For decades, the sleeper train seemed destined for the history books. Cheap flights had made the overnight journey look slow and quaint, and one operator after another quietly withdrew its services.\n\n{{1}}\n\nThat calculation has now shifted. Growing unease about the environmental cost of flying has sent travellers in search of alternatives, and governments keen to be seen acting on emissions have discovered a fresh enthusiasm for rail.\n\n{{2}}\n\nThe revival has not been entirely smooth. Rolling stock built for overnight travel is expensive and in short supply, and some of the first relaunched routes were plagued by delays and cancellations.\n\n{{3}}\n\nPrice remains the sticking point. A berth in a sleeping compartment can cost several times as much as a budget flight covering the same distance, even before the cost of a hotel is taken into account.\n\n{{4}}\n\nIt would be easy to dismiss all this as a fashion. Yet the economics of short-haul flying may themselves be about to change, as fuel taxes rise and airports struggle with capacity.\n\n{{5}}",
+    "options": [
+      "Operators argue that the comparison is misleading. A night train, they point out, saves the traveller a night's accommodation and delivers them to the centre of a city rather than to an airport an hour away.",
+      "The reasoning was simple enough. Sleeper trains require large numbers of staff, occupy valuable track at night and carry far fewer passengers per carriage than day services. Once airlines could undercut them, they made little commercial sense.",
+      "In that case, the sleeper may yet come to look less like a nostalgic indulgence and more like a sensible way of crossing a continent.",
+      "Passengers' complaints have, if anything, been more about the experience than the punctuality: cramped cabins, indifferent food and the difficulty of sleeping on an older line.",
+      "Since then, new routes have linked cities such as Vienna, Paris, Brussels and Amsterdam, and several more are planned. Some services sell out weeks in advance.",
+      "Even so, early teething problems are not unusual for a new service, and most of the routes have since settled into a more reliable pattern."
+    ],
+    "answers": [
+      1,
+      4,
+      5,
+      0,
+      2
+    ],
+    "explanations": [
+      "Gap 1 explains why operators withdrew the services ('The reasoning was simple enough…'), and the next paragraph begins 'That calculation has now shifted'.",
+      "Gap 2 follows the renewed enthusiasm of travellers and governments with concrete results: new routes and sold-out services.",
+      "Gap 3 answers the problems just described ('delays and cancellations') with 'Even so, early teething problems are not unusual…'.",
+      "Gap 4 replies to the price comparison: operators argue the comparison is misleading because the train saves a hotel night.",
+      "Gap 5 completes the final conditional: if flying becomes more expensive, 'In that case' the sleeper may look sensible. The paragraph about the experience (D) is not needed."
+    ],
+    "source": "bank"
   }
 ]

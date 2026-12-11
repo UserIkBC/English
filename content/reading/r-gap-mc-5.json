@@ -1348,5 +1348,65 @@
       }
     ],
     "source": "bank"
+  },
+  {
+    "id": "r-gap-mc-5-0024",
+    "type": "r-gap-mc-5",
+    "level": "C2",
+    "title": "Why we overrate our memories",
+    "text": "Most of us trust our memories far more than we should. We tend to assume that a vivid recollection is an accurate one, yet research consistently shows that confidence and accuracy are only {{1}} related. Each time we recall an event, we do not so much replay it as reconstruct it, and in doing so we may {{2}} details from later conversations, photographs or even our own expectations. Over time, these additions become {{3}} from the original. The consequences can be serious: eyewitness testimony, once regarded as the gold standard of evidence, has been {{4}} in a significant number of wrongful convictions. None of this means memory is worthless, but it does suggest that we should hold our recollections a little more {{5}}.",
+    "gaps": [
+      {
+        "options": [
+          "loosely",
+          "slightly",
+          "vaguely",
+          "remotely"
+        ],
+        "answer": 0,
+        "explanation": "'Loosely related' = connected but not closely. 'Remotely' usually appears in negatives ('not remotely related'); 'vaguely' and 'slightly' don't collocate as naturally here."
+      },
+      {
+        "options": [
+          "incorporate",
+          "include",
+          "insert",
+          "involve"
+        ],
+        "answer": 0,
+        "explanation": "'Incorporate details from…' = absorb them into the whole. 'Insert' suggests a deliberate act; 'include' and 'involve' don't convey the unconscious blending."
+      },
+      {
+        "options": [
+          "indistinguishable",
+          "inseparable",
+          "indivisible",
+          "indifferent"
+        ],
+        "answer": 0,
+        "explanation": "'Indistinguishable from' = impossible to tell apart. 'Inseparable from' means they can't be separated, not that they look the same."
+      },
+      {
+        "options": [
+          "implicated",
+          "involved",
+          "accused",
+          "concerned"
+        ],
+        "answer": 0,
+        "explanation": "'Be implicated in' = shown to play a part in something bad. 'Involved' is weaker and less formal; 'accused' and 'concerned' don't fit an inanimate subject."
+      },
+      {
+        "options": [
+          "lightly",
+          "loosely",
+          "softly",
+          "gently"
+        ],
+        "answer": 0,
+        "explanation": "'Hold something lightly' = not cling to it too firmly, treat it with some scepticism. The others don't form this idiom."
+      }
+    ],
+    "source": "bank"
   }
 ]

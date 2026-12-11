@@ -969,5 +969,62 @@
       }
     ],
     "source": "bank"
+  },
+  {
+    "id": "l-sentence-0018",
+    "type": "l-sentence",
+    "level": "C2",
+    "context": "You will hear a marine biologist giving a talk about coral reefs.",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Biologist",
+            "voice": "bf_emma",
+            "text": "Coral reefs cover less than one per cent of the ocean floor, yet they support roughly a quarter of all marine species, which is why they're often described as the rainforests of the sea. Corals themselves are animals, not plants, but they depend on tiny algae living inside their tissues, which supply most of their food through photosynthesis. When the water becomes too warm, the corals expel these algae, and because the algae give coral its colour, the reef turns white. This is what we call bleaching. A bleached reef isn't dead – it can recover if temperatures fall quickly enough – but repeated bleaching leaves too little time for recovery. What gives me some hope is the work being done on so-called heat-tolerant corals, which researchers are breeding in nurseries and transplanting onto damaged reefs. It's no substitute for cutting emissions, but it may buy us valuable time."
+          }
+        ]
+      }
+    ],
+    "text": "Coral reefs are home to about {{1}} of all marine species.\nCorals get most of their food from algae that use {{2}}.\nCoral turns white because the algae that give it its {{3}} are expelled.\nRepeated bleaching does not allow enough time for {{4}}.\nResearchers are breeding {{5}} corals in nurseries.",
+    "gaps": [
+      {
+        "accepted": [
+          "a quarter",
+          "one quarter",
+          "25%",
+          "25 per cent",
+          "quarter"
+        ],
+        "explanation": "'roughly a quarter of all marine species'."
+      },
+      {
+        "accepted": [
+          "photosynthesis"
+        ],
+        "explanation": "The algae 'supply most of their food through photosynthesis'."
+      },
+      {
+        "accepted": [
+          "colour",
+          "color"
+        ],
+        "explanation": "'because the algae give coral its colour, the reef turns white'."
+      },
+      {
+        "accepted": [
+          "recovery"
+        ],
+        "explanation": "'repeated bleaching leaves too little time for recovery'."
+      },
+      {
+        "accepted": [
+          "heat-tolerant",
+          "heat tolerant"
+        ],
+        "explanation": "'so-called heat-tolerant corals, which researchers are breeding in nurseries'."
+      }
+    ],
+    "source": "bank"
   }
 ]

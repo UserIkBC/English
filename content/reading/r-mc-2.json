@@ -699,5 +699,37 @@
       }
     ],
     "source": "bank"
+  },
+  {
+    "id": "r-mc-2-0024",
+    "type": "r-mc-2",
+    "level": "C2",
+    "title": "In praise of the second-best",
+    "text": "We are forever being urged to find the best: the best school, the best phone contract, the best route home. Psychologists who study decision-making, however, distinguish between 'maximisers', who insist on examining every option before choosing, and 'satisficers', who settle for the first option that meets their criteria. One might expect maximisers to end up happier, since their choices are objectively better. In practice, the reverse tends to be true. Having weighed up every alternative, maximisers are acutely aware of what they gave up, and they are more prone to regret. Satisficers, meanwhile, are spared the exhausting search and rarely look back.\n\nNone of this is to say that care is wasted. When the stakes are high, as with a mortgage or a medical decision, a thorough search makes sense. The point is rather that applying the same rigour to everything – a toaster, a restaurant, a holiday rental – exacts a cost that is seldom counted.",
+    "questions": [
+      {
+        "prompt": "According to the first paragraph, why are maximisers often less happy?",
+        "options": [
+          "Their decisions usually turn out to be worse than satisficers'.",
+          "Considering so many options makes them dwell on what they missed.",
+          "They take so long to choose that the best options have gone.",
+          "They are less clear about what they really want."
+        ],
+        "answer": 1,
+        "explanation": "Having weighed up every alternative, they are 'acutely aware of what they gave up' and 'more prone to regret'. The text says their choices are objectively better, not worse."
+      },
+      {
+        "prompt": "What is the writer's main point in the second paragraph?",
+        "options": [
+          "Careful research is a waste of time for most decisions.",
+          "Important decisions should be left to experts.",
+          "The effort we put into a choice should match its importance.",
+          "Satisficers make poor decisions when the stakes are high."
+        ],
+        "answer": 2,
+        "explanation": "A thorough search 'makes sense' when stakes are high, but applying the same rigour to everything has a hidden cost. So effort should be proportionate. The writer explicitly says 'None of this is to say that care is wasted.'"
+      }
+    ],
+    "source": "bank"
   }
 ]

@@ -1188,5 +1188,84 @@
       "Speaker 5: becoming vegetarian meant she had to learn."
     ],
     "source": "bank"
+  },
+  {
+    "id": "l-match-1-0016",
+    "type": "l-match-1",
+    "level": "C2",
+    "context": "You will hear five people talking about learning a musical instrument as an adult.",
+    "question": "What does each speaker say surprised them most?",
+    "clips": [
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 1",
+            "voice": "bf_emma",
+            "text": "I'd assumed the hardest part would be my fingers – I'm nearly fifty, after all. But they adapted far more quickly than I expected. What I hadn't bargained for was how exposed I'd feel playing in front of my teacher. I'm used to being competent at work, and suddenly I was a beginner again, making mistakes in front of someone. That took some getting used to."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 2",
+            "voice": "am_michael",
+            "text": "I took up the cello to switch off from work, and I'd imagined it as a sort of relaxation. It's anything but. You can't think about anything else while you're playing, which is wonderful, but it's also mentally exhausting. Half an hour and I'm ready for a lie-down."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 3",
+            "voice": "bf_isabella",
+            "text": "Everyone warned me that progress would be slow, and it is. What nobody told me was how much I'd enjoy the slowness itself. There's something very satisfying about noticing that a passage you couldn't play last month now comes almost without thinking."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 4",
+            "voice": "bm_george",
+            "text": "I joined an amateur orchestra after about a year, which felt terrifying. I was convinced the others would be impatient with me. In fact they couldn't have been more generous – half of them had started late too, and they remembered exactly what it felt like."
+          }
+        ]
+      },
+      {
+        "segments": [
+          {
+            "speaker": "Speaker 5",
+            "voice": "af_sarah",
+            "text": "I bought a cheap guitar online, thinking I'd upgrade if I stuck with it. What I discovered was that a poor instrument makes everything harder: it wouldn't stay in tune and the strings hurt. When I finally borrowed a decent one, I made more progress in a week than I had in two months."
+          }
+        ]
+      }
+    ],
+    "options": [
+      "how tiring it was",
+      "how welcoming other musicians were",
+      "how much the quality of the instrument mattered",
+      "how uncomfortable it was to be a beginner",
+      "how quickly they improved",
+      "how pleasant gradual progress could be",
+      "how expensive the lessons were",
+      "how hard it was to find time to practise"
+    ],
+    "answers": [
+      3,
+      0,
+      5,
+      1,
+      2
+    ],
+    "explanations": [
+      "Speaker 1 expected physical difficulty but was surprised by 'how exposed I'd feel' as a beginner in front of the teacher.",
+      "Speaker 2 expected relaxation but finds it 'mentally exhausting'.",
+      "Speaker 3 was surprised by 'how much I'd enjoy the slowness itself'.",
+      "Speaker 4 expected impatience but the other players 'couldn't have been more generous'.",
+      "Speaker 5 discovered that 'a poor instrument makes everything harder'."
+    ],
+    "source": "bank"
   }
 ]
