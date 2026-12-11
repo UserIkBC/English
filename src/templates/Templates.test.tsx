@@ -8,6 +8,7 @@ import { getPref } from "@/vocab/prefs";
 import { getTemplate, templatesFor } from "@/content/templates";
 import { TEMPLATE_SCORES_KEY } from "./recall";
 import { ModelAnswer } from "./ModelAnswer";
+import { TemplateDrill } from "./TemplateDrill";
 import { TemplateDrawer } from "./TemplateDrawer";
 import { TemplateRecall } from "./TemplateRecall";
 import { FilledExample, TemplateText, TemplateView } from "./TemplateView";
@@ -115,5 +116,39 @@ describe("C2 fillers and the filled-in example", () => {
     const box = screen.getByRole("region", { name: "Filled-in example" });
     expect(box.querySelectorAll("p").length).toBe(5);
     expect(box).toHaveTextContent("Few questions polarise opinion quite as sharply as whether remote working");
+  });
+});
+
+describe("TemplateDrill", () => {
+  it("you fill only the gaps for a real task, see the whole text with its word count, and the AI marks each gap", async () => {
+    const calls: { url: string; body?: { values?: Record<string, string> } }[] = [];
+    const feedback = {
+      level: "C1",
+      summary: "Buen trabajo; afina el motivo.",
+      gaps: [{ block: "Point 1 of the task", slot: "[reason]", verdict: "weak", comment: "Demasiado simple.", better: "it would foster a far stronger sense of team spirit" }],
+    };
+    vi.stubGlobal(
+      "fetch",
+      vi.fn(async (url: string, init?: RequestInit) => {
+        calls.push({ url, body: init?.body ? JSON.parse(String(init.body)) : undefined });
+        const body = url.includes("/api/ai/status") ? { signedIn: true, configured: true, used: 0, limit: 500 } : { feedback };
+        return new Response(JSON.stringify(body), { status: 200, headers: { "Content-Type": "application/json" } });
+      }),
+    );
+    const user = userEvent.setup();
+    render(<TemplateDrill template={getTemplate("t-email-master")!} tasks={[{ id: "w1-a", text: "Write to Laura about the away day." }]} />);
+    const card = screen.getByRole("region", { name: "Practise with a real task" });
+    expect(within(card).getByText("Write to Laura about the away day.")).toBeInTheDocument();
+    await user.type(within(card).getByRole("textbox", { name: "Greeting · [Name]" }), "Laura");
+    await user.type(within(card).getByRole("textbox", { name: "Point 1 of the task · [reason]" }), "it is fun");
+    expect(within(card).getByLabelText("Your text")).toHaveTextContent("Hi Laura,");
+    expect(within(card).getByText(/words · minimum 50/)).toBeInTheDocument();
+    const check = within(card).getByRole("button", { name: "Check my gaps (1 AI use)" });
+    await waitFor(() => expect(check).toBeEnabled());
+    await user.click(check);
+    expect(await within(card).findByText("Level of your gaps: C1")).toBeInTheDocument();
+    expect(within(card).getByText("it would foster a far stronger sense of team spirit")).toBeInTheDocument();
+    const sent = calls.find((c) => c.url.includes("template-drill"))!.body!;
+    expect(sent.values).toMatchObject({ "0:[Name]": "Laura", "2:[reason]": "it is fun" });
   });
 });

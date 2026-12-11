@@ -1,7 +1,7 @@
 import { splitSlots, type Template } from "@/content/schema/templates";
 import styles from "./templates.module.css";
 
-function Slotted({ text }: { text: string }) {
+export function Slotted({ text }: { text: string }) {
   return (
     <>
       {splitSlots(text).map((p, i) =>

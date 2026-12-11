@@ -30,3 +30,15 @@
 .fills dt { margin-top: 8px; }
 .fills dd { margin: 2px 0 0 16px; color: var(--secondary); }
 .fills dd::before { content: "→ "; }
+.drill { list-style: none; margin: 12px 0 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.drillHint { margin: 12px 0 4px; font-size: 14px; line-height: 1.5; color: var(--text-2); }
+.drillGap { display: flex; align-items: flex-start; gap: 8px; }
+.drillGap mark { flex: none; margin-top: 8px; font-size: 13px; }
+.drillGap textarea { flex: 1; min-height: 36px; padding: 6px 10px; border-radius: 8px; border: 0.5px solid var(--hair); background: var(--surface); color: var(--text); font: inherit; font-size: 15px; resize: vertical; field-sizing: content; }
+.drillText { margin-top: 16px; padding: 12px; border-radius: 8px; border: 0.5px solid var(--hair); line-height: 1.6; font-size: 15px; }
+.drillText p { margin: 0 0 10px; }
+.drillText p:last-child { margin: 0; }
+.drillResult { margin-top: 12px; line-height: 1.5; font-size: 15px; }
+.drillResult ul { margin: 8px 0 0; padding-left: 18px; display: flex; flex-direction: column; gap: 8px; }
+.drillResult li[data-verdict="great"] strong { color: var(--accent); }
+.drillLevel { font-weight: 700; font-size: 17px; margin: 0 0 4px; }

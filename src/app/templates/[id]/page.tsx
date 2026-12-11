@@ -6,6 +6,7 @@ import { tasksForSection } from "@/server/templateTasks";
 import study from "@/study/study.module.css";
 import { ModelAnswer } from "@/templates/ModelAnswer";
 import { taskText } from "@/templates/taskText";
+import { TemplateDrill } from "@/templates/TemplateDrill";
 import { TemplateRecall } from "@/templates/TemplateRecall";
 import { TemplateScore } from "@/templates/TemplateScore";
 import { FilledExample, TemplateText, TemplateView } from "@/templates/TemplateView";
@@ -45,6 +46,7 @@ export default async function TemplatePage({ params }: PageProps<"/templates/[id
         </section>
       )}
       <TemplateRecall template={t} />
+      {t.set !== "phrases" && <TemplateDrill template={t} tasks={tasks} />}
       {t.set !== "phrases" && <ModelAnswer templateId={t.id} tasks={tasks} />}
     </main>
   );
