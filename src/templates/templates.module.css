@@ -1,0 +1,19 @@
+.block { margin: 0 0 var(--space-4); }
+.block h3 { margin: 0 0 4px; font-size: 13px; letter-spacing: 0.4px; text-transform: uppercase; color: var(--accent-3); font-weight: 600; }
+.line { margin: 0 0 4px; font-size: 17px; line-height: 1.6; }
+.slot { background: color-mix(in srgb, var(--accent) 16%, transparent); color: inherit; padding: 0 3px; border-radius: 4px; font-style: italic; }
+.note { margin: 4px 0 0; font-size: 14px; color: var(--secondary); }
+.when { margin: 0 0 var(--space-4); color: var(--secondary); line-height: 1.5; }
+.hint { font-size: 17px; color: var(--secondary); margin: 4px 0 12px; }
+.miss { text-decoration: underline wavy #c2410c; color: #c2410c; }
+.task { white-space: pre-wrap; background: color-mix(in srgb, var(--accent) 6%, transparent); border-radius: 8px; padding: 12px; font-size: 15px; line-height: 1.5; }
+.answer { white-space: pre-wrap; line-height: 1.6; font-size: 16px; }
+/* Left of the AI assistant button, which sits in the bottom-right corner. */
+.toggle { position: fixed; right: calc(var(--space-4) + 68px); bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom) + var(--space-4)); z-index: 30; min-height: 52px; box-shadow: 0 4px 14px rgb(0 0 0 / 0.18); }
+@media (min-width: 900px) { .toggle { right: calc(var(--space-5) + 68px); bottom: var(--space-5); } }
+.drawer { position: fixed; top: 0; right: 0; bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom)); width: min(440px, 100vw); z-index: 50; background: var(--bg); border-left: 0.5px solid var(--hair); box-shadow: -8px 0 24px rgb(0 0 0 / 0.08); padding: var(--space-4); overflow-y: auto; }
+.drawerHead { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+.drawerHead h2 { margin: 0; font-size: 20px; }
+.select { font: inherit; font-size: 15px; padding: 8px 10px; border: 1px solid var(--hair); border-radius: 8px; width: 100%; margin-bottom: 16px; background: transparent; color: inherit; }
+.close { font: inherit; font-size: 22px; line-height: 1; background: none; border: 0; color: var(--secondary); cursor: pointer; min-width: 44px; min-height: 44px; }
+@media (min-width: 900px) { .drawer { bottom: 0; } }

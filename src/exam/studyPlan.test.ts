@@ -97,6 +97,7 @@ describe("studyPlan with the study tools", () => {
     expect(hrefs).not.toContain("/grammar/g-a");
     expect(hrefs).toContain("/exam/pronunciation");
     expect(hrefs).toContain("/exam/phrases");
+    expect(hrefs).toContain("/templates");
   });
 
   it("the day before the exam keeps it light: no new grammar or pronunciation", () => {

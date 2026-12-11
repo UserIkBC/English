@@ -115,6 +115,7 @@ export function studyPlan(input: {
   const builders: PlanTask[] = [
     ...(lesson ? [{ id: "grammar", label: `Grammar · ${lesson.title}`, detail: "Read the lesson and do the exercises", href: `/grammar/${lesson.id}`, minutes: 15 }] : []),
     { id: "pronunciation", label: "Pronunciation · one sound", detail: "Listen, repeat and fix the sounds the AI points out", href: "/exam/pronunciation", minutes: 10 },
+    { id: "templates", label: "Templates · learn one by heart", detail: "Memorise a Writing or Speaking template, then use it in your next task", href: "/templates", minutes: 10 },
     { id: "phrases", label: "Useful exam phrases", detail: "Learn a few phrases for the email, the essay or Speaking", href: "/exam/phrases", minutes: 10 },
   ];
   if (study) tasks.push(builders[day % builders.length]);

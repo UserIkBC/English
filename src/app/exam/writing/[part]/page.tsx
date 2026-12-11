@@ -5,6 +5,8 @@ import { LargeTitle } from "@/components/ui/LargeTitle";
 import { getWritingPrompts } from "@/content/load";
 import { WRITING_PARTS, type WritingPart } from "@/content/schema/writing";
 import { WritingSession } from "@/writing/WritingSession";
+import { templatesFor } from "@/content/templates";
+import { TemplateDrawer } from "@/templates/TemplateDrawer";
 
 export function generateStaticParams() {
   return WRITING_PARTS.map((p) => ({ part: String(p.part) }));
@@ -25,6 +27,7 @@ export default async function WritingPartPage({ params }: PageProps<"/exam/writi
         <AddToNotes link={{ kind: "writing", href: `/exam/writing/${n}`, label: `Writing · ${info.label}` }} />
       </div>
       <WritingSession part={n} prompts={getWritingPrompts(n)} />
+      <TemplateDrawer templates={templatesFor([n === 1 ? "email" : "essay"])} />
     </main>
   );
 }

@@ -1,5 +1,6 @@
 import { getPronunciationItems } from "../src/content/pronunciation";
 import { getGrammarLessons } from "../src/content/grammar";
+import { getTemplates } from "../src/content/templates";
 import { validateBank, validateSpeaking, validateStories, validateVocab, validateWriting } from "../src/content/validate";
 
 let failed = false;
@@ -52,3 +53,5 @@ console.log("\nContenido válido.");
 // Grammar lessons: the loader parses them and fails on any problem.
 console.log(`Grammar: ${getGrammarLessons().length} lessons.`);
 console.log(`Pronunciation: ${getPronunciationItems().length} sentences.`);
+const templates = getTemplates();
+console.log(`Templates: ${templates.length} (${templates.filter((t) => t.set === "core").length} core, ${templates.filter((t) => t.set === "more").length} more).`);

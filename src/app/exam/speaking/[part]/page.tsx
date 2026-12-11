@@ -6,6 +6,8 @@ import { getSpeakingItems, getSpeakingVocab } from "@/content/load";
 import { SPEAKING_MODELS } from "@/content/schema/speakingModels";
 import { SPEAKING_PARTS } from "@/content/schema/speaking";
 import { SpeakingPart } from "@/speaking/SpeakingPart";
+import { templatesFor } from "@/content/templates";
+import { TemplateDrawer } from "@/templates/TemplateDrawer";
 
 export function generateStaticParams() {
   return SPEAKING_PARTS.map((p) => ({ part: p.id }));
@@ -30,6 +32,7 @@ export default async function SpeakingPartPage({ params }: PageProps<"/exam/spea
         vocab={Object.fromEntries([...new Set(getSpeakingItems(info.id).map((i) => i.topic))].map((t) => [t, getSpeakingVocab(t)]))}
         model={SPEAKING_MODELS[info.id]}
       />
+      <TemplateDrawer templates={templatesFor([info.id, "speaking"])} />
     </main>
   );
 }
