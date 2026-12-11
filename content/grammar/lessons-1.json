@@ -1,0 +1,225 @@
+[
+  {
+    "id": "g-inversion-negative",
+    "title": "Inversion after negative adverbials",
+    "level": "C1",
+    "summary": "Cuando una frase empieza con una expresión negativa o restrictiva (Never, Rarely, Not only, No sooner…), el verbo auxiliar va antes del sujeto, como en una pregunta. Es típico del registro formal: sube nota en el essay y aparece en los huecos del Reading.",
+    "sections": [
+      {
+        "heading": "La forma",
+        "text": "Expresión negativa + auxiliar + sujeto + verbo. Si no hay auxiliar (presente o pasado simple), se usa do/does/did, igual que en las preguntas.",
+        "examples": ["Never have I seen such a well-organised event.", "Rarely does the committee change its mind.", "Seldom did we hear from him after he moved abroad."]
+      },
+      {
+        "heading": "Not only… but (also)",
+        "text": "La inversión va solo en la primera parte; la segunda parte lleva el orden normal.",
+        "examples": ["Not only did she finish the report, but she also presented it to the board.", "Not only is the plan expensive, but it is also unrealistic."]
+      },
+      {
+        "heading": "No sooner… than / Hardly… when",
+        "text": "Para decir que una cosa pasó justo después de otra. Normalmente con pasado perfecto. Ojo: No sooner va con than; Hardly, Scarcely y Barely van con when.",
+        "examples": ["No sooner had we arrived than it started to rain.", "Hardly had the meeting begun when the fire alarm went off."]
+      },
+      {
+        "heading": "Only… / Under no circumstances / Little",
+        "text": "Con Only after, Only when, Only then, Only by, la inversión va en la frase principal, no en la de tiempo. Little + did expresa que alguien no tenía ni idea.",
+        "examples": ["Only when I read the contract did I understand the risk.", "Under no circumstances should you share your password.", "Little did they know that the company was about to close."]
+      }
+    ],
+    "pitfalls": [
+      "Olvidar el auxiliar: *Never I have seen* o *Rarely the committee changes*. Siempre auxiliar antes del sujeto.",
+      "Invertir en la parte equivocada con Only when: *Only when did I read the contract I understood*. La inversión va en la segunda parte.",
+      "Mezclar No sooner con when, o Hardly con than."
+    ],
+    "exercises": [
+      { "kind": "gap", "prompt": "Never ___ I been so nervous before an interview.", "answers": ["have"], "explanation": "Never + presente perfecto invertido: have + I + been." },
+      { "kind": "gap", "prompt": "Rarely ___ the manager arrive before nine.", "answers": ["does"], "explanation": "Presente simple sin auxiliar: se añade does, como en una pregunta." },
+      { "kind": "gap", "prompt": "No sooner had I sat down ___ the phone rang.", "answers": ["than"], "explanation": "No sooner siempre va con than." },
+      { "kind": "gap", "prompt": "Hardly had the film started ___ the power went off.", "answers": ["when", "before"], "explanation": "Hardly va con when (o before), nunca con than." },
+      { "kind": "gap", "prompt": "Little ___ she realise how much the decision would cost her.", "answers": ["did"], "explanation": "Little + did + sujeto + infinitivo: ella no tenía ni idea." },
+      { "kind": "choice", "prompt": "Choose the correct sentence.", "options": ["Only after the results were published did we celebrate.", "Only after were the results published we celebrated.", "Only after the results were published we did celebrate."], "answer": 0, "explanation": "Con Only after + frase, la inversión va en la frase principal: did we celebrate." },
+      { "kind": "rewrite", "prompt": "You must not leave the building under any circumstances.", "start": "Under no circumstances", "answers": ["must you leave the building", "should you leave the building"], "explanation": "Under no circumstances + auxiliar (must/should) + sujeto." },
+      { "kind": "rewrite", "prompt": "She not only wrote the song but also produced it.", "start": "Not only", "answers": ["did she write the song but she also produced it", "did she write the song, but she also produced it", "did she write the song but also produced it", "did she write the song, but also produced it", "did she write the song but she produced it as well"], "explanation": "Not only + did + sujeto en la primera parte; la segunda parte va sin invertir." }
+    ]
+  },
+  {
+    "id": "g-conditionals-mixed",
+    "title": "Mixed conditionals",
+    "level": "C1",
+    "summary": "Los condicionales mixtos combinan tiempos: una condición del pasado con un resultado en el presente, o al revés. Sirven para hablar de consecuencias y arrepentimientos con precisión, muy útil en el essay y en la parte de argumentar del Speaking.",
+    "sections": [
+      {
+        "heading": "Pasado → presente",
+        "text": "If + pasado perfecto, would + infinitivo. Una condición irreal en el pasado con un resultado irreal ahora.",
+        "examples": ["If I had studied medicine, I would be a doctor now.", "If they hadn't missed the train, they would be here by now."]
+      },
+      {
+        "heading": "Presente → pasado",
+        "text": "If + pasado simple, would have + participio. Algo que no es verdad en general explica algo que no ocurrió en el pasado.",
+        "examples": ["If she spoke French, she would have got the job in Paris.", "If I weren't so busy, I would have helped you yesterday."]
+      },
+      {
+        "heading": "Repaso rápido de los tipos básicos",
+        "text": "Segundo condicional (irreal presente): If + pasado, would + infinitivo. Tercer condicional (irreal pasado): If + pasado perfecto, would have + participio. Los mixtos cruzan las dos mitades.",
+        "examples": ["If I had more time, I would learn Japanese.", "If we had left earlier, we would have caught the plane."]
+      }
+    ],
+    "pitfalls": [
+      "Poner would en la parte del if: *If I would have known*. En la condición nunca va would.",
+      "Usar el tercer condicional entero cuando el resultado es presente: *If I had taken the job, I would have lived in London now* → I would be living / would live in London now."
+    ],
+    "exercises": [
+      { "kind": "gap", "prompt": "If I had accepted the offer, I ___ be living in Berlin now.", "answers": ["would", "might", "could"], "explanation": "Condición pasada (had accepted) con resultado presente (now): would + infinitivo." },
+      { "kind": "gap", "prompt": "If he weren't so stubborn, he would ___ listened to our advice last week.", "answers": ["have"], "explanation": "Rasgo presente (stubborn) con resultado pasado (last week): would have + participio." },
+      { "kind": "gap", "prompt": "If we ___ invested in that company in 2015, we would be rich today.", "answers": ["had"], "explanation": "Condición pasada: pasado perfecto (had invested)." },
+      { "kind": "choice", "prompt": "Choose the correct sentence.", "options": ["If I had slept more, I wouldn't feel so tired now.", "If I would have slept more, I wouldn't feel so tired now.", "If I slept more, I wouldn't have felt so tired now."], "answer": 0, "explanation": "Pasado (had slept) → presente (wouldn't feel now). Nunca would en la parte del if." },
+      { "kind": "gap", "prompt": "If she ___ more confident, she would have applied for the promotion.", "answers": ["were", "was"], "explanation": "Rasgo general presente: pasado simple (were/was). Were es más formal." },
+      { "kind": "rewrite", "prompt": "I didn't save money, so I can't buy a car now.", "start": "If I had saved money,", "answers": ["I could buy a car now", "I would be able to buy a car now", "I could buy a car"], "explanation": "Pasado irreal (had saved) → presente irreal (could buy now)." },
+      { "kind": "rewrite", "prompt": "He doesn't speak English well, so he didn't pass the interview.", "start": "If he spoke English well,", "answers": ["he would have passed the interview", "he might have passed the interview", "he could have passed the interview"], "explanation": "Presente irreal (spoke) → pasado irreal (would have passed)." }
+    ]
+  },
+  {
+    "id": "g-conditionals-inverted",
+    "title": "Inverted conditionals and alternatives to if",
+    "level": "C2",
+    "summary": "En inglés formal se puede quitar if e invertir el auxiliar: Had I known, Should you need, Were it not for. Además hay conectores que sustituyen a if (provided that, unless, but for, otherwise). Aparecen en textos formales del Reading y dan un registro de C2 al escribir.",
+    "sections": [
+      {
+        "heading": "Tres inversiones",
+        "text": "Had + sujeto + participio = If + pasado perfecto. Should + sujeto + infinitivo = If + algo improbable (muy usado en emails formales). Were + sujeto + to/infinitivo o Were it not for = If + pasado irreal.",
+        "examples": ["Had I known about the delay, I would have taken a taxi.", "Should you have any questions, please do not hesitate to contact me.", "Were it not for her help, the project would fail.", "Were the company to close, hundreds would lose their jobs."]
+      },
+      {
+        "heading": "Alternativas a if",
+        "text": "Provided (that), providing, as long as, on condition that = solo si. Unless = if not. But for + sustantivo = si no hubiera sido por. Otherwise = si no (une dos frases). Supposing / Suppose = imagina que.",
+        "examples": ["You can borrow the car provided that you return it by six.", "We won't finish unless we get more staff.", "But for the rain, the match would have been perfect.", "Leave now; otherwise, you'll miss the bus."]
+      }
+    ],
+    "pitfalls": [
+      "Negar mal la inversión: *Hadn't I known* → Had I not known.",
+      "Usar unless con otra negación: *unless you don't hurry* → unless you hurry."
+    ],
+    "exercises": [
+      { "kind": "gap", "prompt": "___ you require further information, please contact our office.", "answers": ["should", "if"], "explanation": "Should + sujeto + infinitivo: fórmula típica de email formal (= If you require)." },
+      { "kind": "gap", "prompt": "___ it not been for the scholarship, I could never have studied abroad.", "answers": ["had"], "explanation": "Resultado pasado (could have studied): Had it not been for = si no hubiera sido por." },
+      { "kind": "gap", "prompt": "Had we ___ the warning signs, we would have acted sooner.", "answers": ["noticed", "seen", "recognised", "recognized", "spotted"], "explanation": "Had + sujeto + participio = If we had noticed." },
+      { "kind": "gap", "prompt": "You won't improve ___ you practise every day.", "answers": ["unless"], "explanation": "Unless = if not: no mejorarás si no practicas." },
+      { "kind": "gap", "prompt": "But ___ your support, I would have given up.", "answers": ["for"], "explanation": "But for + sustantivo = si no hubiera sido por." },
+      { "kind": "choice", "prompt": "Choose the correct sentence.", "options": ["Had I not seen the email, I would have missed the deadline.", "Hadn't I seen the email, I would have missed the deadline.", "Had I didn't see the email, I would have missed the deadline."], "answer": 0, "explanation": "La negación va después del sujeto: Had I not seen." },
+      { "kind": "rewrite", "prompt": "If I had known you were coming, I would have cooked something.", "start": "Had", "answers": ["I known you were coming, I would have cooked something", "I known you were coming I would have cooked something"], "explanation": "Se quita if y se invierte: Had I known…" },
+      { "kind": "rewrite", "prompt": "You can use the room only if you keep it tidy.", "start": "You can use the room provided", "answers": ["that you keep it tidy", "you keep it tidy"], "explanation": "Provided (that) = solo si." }
+    ]
+  },
+  {
+    "id": "g-cleft-emphasis",
+    "title": "Cleft sentences and emphasis",
+    "level": "C1",
+    "summary": "Las frases hendidas (It was… that, What… is) y otras estructuras de énfasis (do enfático, so/such… that) sirven para destacar la idea importante. Dan variedad y fuerza al Speaking y al essay, y son una de las marcas de un C1.",
+    "sections": [
+      {
+        "heading": "It is/was… that/who",
+        "text": "Se destaca un elemento poniéndolo entre It is/was y that (o who para personas).",
+        "examples": ["It was the price that made me change my mind.", "It's not the money that worries me, it's the time.", "It was my sister who told me."]
+      },
+      {
+        "heading": "What… is/was",
+        "text": "What + sujeto + verbo + is/was + lo que se destaca. También All (that) I want is… y The thing that / The reason why… is that.",
+        "examples": ["What I need is a long holiday.", "What surprised me was how quickly they agreed.", "All I want is a bit of peace and quiet.", "The reason why I left is that I wasn't learning anything."]
+      },
+      {
+        "heading": "Do enfático y so/such",
+        "text": "Do/does/did + infinitivo da énfasis o contraste. So + adjetivo/adverbio y such (a) + sustantivo introducen una consecuencia con that.",
+        "examples": ["I do understand your concerns, but we have no choice.", "She did call you; you just didn't answer.", "The lecture was so boring that half the audience left.", "It was such a good offer that I accepted immediately."]
+      }
+    ],
+    "pitfalls": [
+      "Usar which en vez de what: *Which I need is a holiday* → What I need is.",
+      "Confundir so y such: *such boring* → so boring; *so a good offer* → such a good offer.",
+      "Con The reason why… is because, mejor is that."
+    ],
+    "exercises": [
+      { "kind": "gap", "prompt": "___ I find most difficult is listening to fast speakers.", "answers": ["what"], "explanation": "What + sujeto + verbo + is: frase hendida con what." },
+      { "kind": "gap", "prompt": "It was the noise ___ kept me awake, not the heat.", "answers": ["that", "which"], "explanation": "It was + elemento destacado + that." },
+      { "kind": "gap", "prompt": "It was ___ an interesting talk that nobody wanted it to end.", "answers": ["such"], "explanation": "Such + a/an + (adjetivo) + sustantivo + that." },
+      { "kind": "gap", "prompt": "The traffic was ___ heavy that we arrived an hour late.", "answers": ["so"], "explanation": "So + adjetivo + that." },
+      { "kind": "gap", "prompt": "I ___ appreciate your help, even if I don't always say so.", "answers": ["do"], "explanation": "Do enfático: subraya que es verdad." },
+      { "kind": "choice", "prompt": "Choose the most natural sentence.", "options": ["The reason why I called is that I need your advice.", "The reason why I called is because of I need your advice.", "The reason which I called is that I need your advice."], "answer": 0, "explanation": "The reason why… is that + frase." },
+      { "kind": "rewrite", "prompt": "Her attitude annoys me.", "start": "What", "answers": ["annoys me is her attitude"], "explanation": "What + verbo + is + lo destacado." },
+      { "kind": "rewrite", "prompt": "Tom broke the window, not Sarah.", "start": "It was", "answers": ["Tom who broke the window, not Sarah", "Tom that broke the window, not Sarah", "Tom who broke the window not Sarah", "Tom who broke the window"], "explanation": "It was + persona + who." }
+    ]
+  },
+  {
+    "id": "g-passive-reporting",
+    "title": "Reporting passives and advanced passives",
+    "level": "C1",
+    "summary": "Con verbos como say, believe, think, report, expect se puede decir lo que 'se dice' sin nombrar quién lo dice: It is believed that… o He is believed to… Es el estilo de los textos periodísticos y académicos del Reading y queda muy bien en el essay.",
+    "sections": [
+      {
+        "heading": "Dos estructuras",
+        "text": "It + is/was + participio + that + frase, o Sujeto + is/was + participio + to + infinitivo.",
+        "examples": ["It is said that the castle is haunted.", "The castle is said to be haunted.", "It was reported that two people had been injured.", "Two people were reported to have been injured."]
+      },
+      {
+        "heading": "El tiempo del infinitivo",
+        "text": "Si lo que se dice ocurre al mismo tiempo: to + infinitivo. Si ocurrió antes: to have + participio. Si está en curso: to be + -ing.",
+        "examples": ["She is thought to live in Madrid.", "She is thought to have lived in Madrid as a child.", "The company is believed to be planning job cuts."]
+      },
+      {
+        "heading": "Have / get something done",
+        "text": "Para algo que otra persona hace por ti: have/get + objeto + participio.",
+        "examples": ["I'm having my flat painted next week.", "We need to get the contract checked by a lawyer."]
+      }
+    ],
+    "pitfalls": [
+      "Mezclar las dos estructuras: *It is said to be* con sujeto real → The castle is said to be / It is said that the castle is.",
+      "Usar to + infinitivo simple para algo del pasado: *He is believed to escape last night* → to have escaped."
+    ],
+    "exercises": [
+      { "kind": "gap", "prompt": "The painting is believed ___ been stolen in the 1990s.", "answers": ["to have"], "explanation": "Algo anterior: to have + participio." },
+      { "kind": "gap", "prompt": "It ___ expected that prices will rise next year.", "answers": ["is"], "explanation": "It is expected that + frase." },
+      { "kind": "gap", "prompt": "The minister is reported to ___ considering resignation.", "answers": ["be"], "explanation": "Acción en curso: to be + -ing." },
+      { "kind": "gap", "prompt": "I had my car ___ yesterday because the brakes were failing.", "answers": ["repaired", "fixed", "serviced", "checked"], "explanation": "Have + objeto + participio: otra persona lo arregló." },
+      { "kind": "choice", "prompt": "Choose the correct sentence.", "options": ["He is said to have left the country last month.", "He is said to leave the country last month.", "It is said him to have left the country last month."], "answer": 0, "explanation": "Pasado → to have + participio, con el sujeto real delante." },
+      { "kind": "rewrite", "prompt": "People think that the president is ill.", "start": "The president is", "answers": ["thought to be ill"], "explanation": "Sujeto + is thought + to + infinitivo." },
+      { "kind": "rewrite", "prompt": "They say that the company lost millions last year.", "start": "The company is", "answers": ["said to have lost millions last year"], "explanation": "Algo del pasado: is said to have lost." },
+      { "kind": "rewrite", "prompt": "Experts believe that the bridge was built by the Romans.", "start": "It is", "answers": ["believed that the bridge was built by the Romans", "believed by experts that the bridge was built by the Romans"], "explanation": "It is believed that + frase completa." }
+    ]
+  },
+  {
+    "id": "g-modal-perfect",
+    "title": "Modal perfects: speculating about the past",
+    "level": "C1",
+    "summary": "Must have, can't have, might have, should have… sirven para deducir o criticar lo que pasó. Son muy frecuentes en el Listening (lo que alguien supone o lamenta) y en las preguntas de inferencia del Reading.",
+    "sections": [
+      {
+        "heading": "Deducción",
+        "text": "Must have + participio: casi seguro que sí. Can't/couldn't have: casi seguro que no. May/might/could have: es posible.",
+        "examples": ["The lights are off; they must have gone to bed.", "She can't have seen us, or she would have waved.", "He might have missed the bus."]
+      },
+      {
+        "heading": "Crítica y arrepentimiento",
+        "text": "Should have / ought to have: habría sido lo correcto (y no se hizo). Shouldn't have: se hizo y no debía. Could have: era posible pero no se hizo.",
+        "examples": ["You should have told me earlier.", "I shouldn't have eaten so much.", "You could have warned us about the traffic!"]
+      },
+      {
+        "heading": "Needn't have vs didn't need to",
+        "text": "Needn't have + participio: lo hiciste, pero no hacía falta. Didn't need to + infinitivo: no hacía falta (normalmente no se hizo).",
+        "examples": ["I needn't have brought an umbrella; it didn't rain.", "I didn't need to buy a ticket, so I saved some money."]
+      }
+    ],
+    "pitfalls": [
+      "Usar mustn't have para deducir algo negativo: *He mustn't have heard* → He can't have heard.",
+      "Decir *must have to* o olvidar have: *She must left* → She must have left."
+    ],
+    "exercises": [
+      { "kind": "gap", "prompt": "The ground is wet. It ___ have rained during the night.", "answers": ["must"], "explanation": "Deducción casi segura: must have." },
+      { "kind": "gap", "prompt": "He ___ have written this report; he doesn't speak a word of German.", "answers": ["can't", "cannot", "couldn't"], "explanation": "Imposible: can't have." },
+      { "kind": "gap", "prompt": "You should ___ asked for help instead of doing it all yourself.", "answers": ["have"], "explanation": "Crítica: should have + participio." },
+      { "kind": "gap", "prompt": "I ___ have cooked so much food; only three people came.", "answers": ["needn't", "need not", "shouldn't"], "explanation": "Lo hice y no hacía falta: needn't have." },
+      { "kind": "choice", "prompt": "Sarah isn't answering. Which sentence speculates correctly?", "options": ["She might have left her phone at home.", "She might left her phone at home.", "She mustn't have heard it."], "answer": 0, "explanation": "Posibilidad: might have + participio. Para negar una deducción se usa can't have." },
+      { "kind": "rewrite", "prompt": "I'm sure she forgot about the meeting.", "start": "She must", "answers": ["have forgotten about the meeting", "have forgotten the meeting"], "explanation": "Seguro que sí: must have + participio." },
+      { "kind": "rewrite", "prompt": "It was a mistake to sell the house.", "start": "We shouldn't", "answers": ["have sold the house"], "explanation": "Arrepentimiento: shouldn't have + participio." },
+      { "kind": "rewrite", "prompt": "It's impossible that they finished the work already.", "start": "They can't", "answers": ["have finished the work already", "have already finished the work"], "explanation": "Imposible: can't have + participio." }
+    ]
+  }
+]

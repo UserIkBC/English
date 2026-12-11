@@ -26,6 +26,10 @@ export default function ExamPage() {
         <GroupedList.Row href="/exam/errors" icon="notebook" label="Your frequent mistakes" sub="Mistakes from your marked writings and recordings, with practice" />
         <GroupedList.Row href="/exam/review" icon="chart" label="Review your mistakes" sub="The exercises you got wrong, until you get them right twice in a row" />
       </GroupedList>
+      <SectionLabel>Study tools</SectionLabel>
+      <GroupedList>
+        <GroupedList.Row href="/grammar" icon="book" label="Grammar C1–C2" sub="Short lessons with practice: inversion, conditionals, clefts, passives…" />
+      </GroupedList>
       <SectionLabel>Mock exams</SectionLabel>
       <GroupedList>
         <GroupedList.Row href="/exam/full" icon="check" label="Full mock exam" sub="Reading, Listening, Writing and Speaking in one sitting, with an overall score" />

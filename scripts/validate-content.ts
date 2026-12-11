@@ -1,3 +1,4 @@
+import { getGrammarLessons } from "../src/content/grammar";
 import { validateBank, validateSpeaking, validateStories, validateVocab, validateWriting } from "../src/content/validate";
 
 let failed = false;
@@ -46,3 +47,6 @@ if (speakingProblems.length) {
 }
 if (failed) process.exit(1);
 console.log("\nContenido válido.");
+
+// Grammar lessons: the loader parses them and fails on any problem.
+console.log(`Grammar: ${getGrammarLessons().length} lessons.`);

@@ -1,0 +1,218 @@
+[
+  {
+    "id": "g-wish-unreal-past",
+    "title": "Wish, if only, would rather, it's time",
+    "level": "C1",
+    "summary": "Para deseos, quejas y preferencias sobre situaciones irreales, el inglés 'retrocede' un tiempo verbal: I wish I knew (ahora), I wish I had known (antes). Lo mismo con if only, would rather, it's time y as if.",
+    "sections": [
+      {
+        "heading": "Wish / If only",
+        "text": "Presente irreal: wish + pasado simple. Pasado irreal: wish + pasado perfecto. Queja sobre lo que otra persona hace: wish + would. If only es igual, pero más intenso.",
+        "examples": ["I wish I had more free time.", "I wish I hadn't said that.", "I wish you would stop interrupting me.", "If only we had left earlier!"]
+      },
+      {
+        "heading": "Would rather / It's (high) time",
+        "text": "Would rather + otra persona + pasado simple (preferencia sobre lo que hace otro). Would rather + infinitivo si es el mismo sujeto. It's time / It's high time + sujeto + pasado simple: ya va siendo hora.",
+        "examples": ["I'd rather you didn't smoke in here.", "I'd rather stay at home tonight.", "It's high time the government did something about housing."]
+      },
+      {
+        "heading": "As if / as though",
+        "text": "Con pasado para algo irreal o poco probable; con presente si puede ser verdad.",
+        "examples": ["He talks as if he owned the company.", "You look as if you haven't slept."]
+      }
+    ],
+    "pitfalls": [
+      "Usar would para tus propios deseos: *I wish I would have a car* → I wish I had a car.",
+      "Usar presente tras it's time + sujeto: *It's time we go* → It's time we went."
+    ],
+    "exercises": [
+      { "kind": "gap", "prompt": "I wish I ___ how to fix this, but I've no idea.", "answers": ["knew"], "explanation": "Deseo sobre el presente: wish + pasado simple." },
+      { "kind": "gap", "prompt": "If only I ___ listened to my parents when I was younger.", "answers": ["had"], "explanation": "Arrepentimiento sobre el pasado: if only + pasado perfecto." },
+      { "kind": "gap", "prompt": "It's high time you ___ a proper job.", "answers": ["got", "found", "had"], "explanation": "It's high time + sujeto + pasado simple." },
+      { "kind": "gap", "prompt": "I'd rather you ___ tell anyone about this yet.", "answers": ["didn't", "did not"], "explanation": "Would rather + otra persona + pasado simple (en negativa, didn't)." },
+      { "kind": "gap", "prompt": "I wish my neighbours ___ stop playing loud music at night.", "answers": ["would"], "explanation": "Queja sobre lo que hace otra persona: wish + would." },
+      { "kind": "choice", "prompt": "Choose the correct sentence.", "options": ["He behaves as if he were the boss.", "He behaves as if he is being the boss.", "He behaves as if he would be the boss."], "answer": 0, "explanation": "As if + pasado (were) para algo que no es verdad." },
+      { "kind": "rewrite", "prompt": "I regret not taking that job.", "start": "I wish I", "answers": ["had taken that job"], "explanation": "Arrepentimiento del pasado: wish + had + participio." },
+      { "kind": "rewrite", "prompt": "We should leave now.", "start": "It's time we", "answers": ["left", "left now"], "explanation": "It's time + sujeto + pasado simple." }
+    ]
+  },
+  {
+    "id": "g-participle-clauses",
+    "title": "Participle clauses",
+    "level": "C1",
+    "summary": "Las participle clauses (Having finished…, Not knowing…, Built in 1900…) condensan dos ideas en una frase. Hacen el texto más denso y formal: ideales para el essay y frecuentes en los textos largos del Reading.",
+    "sections": [
+      {
+        "heading": "Presente (-ing)",
+        "text": "Acción al mismo tiempo o causa. El sujeto tiene que ser el mismo en las dos partes.",
+        "examples": ["Walking home, I saw an accident.", "Not knowing what to say, she stayed silent.", "Being a lawyer, he understood the risks."]
+      },
+      {
+        "heading": "Perfecto (having + participio)",
+        "text": "Acción anterior a la otra, o causa que viene de antes.",
+        "examples": ["Having finished the report, she went home.", "Having lived abroad for years, he speaks three languages."]
+      },
+      {
+        "heading": "Pasado (participio)",
+        "text": "Sentido pasivo: el sujeto recibe la acción.",
+        "examples": ["Built in 1890, the station is the oldest in the city.", "Asked about the delay, the manager apologised.", "Given the circumstances, we did our best."]
+      }
+    ],
+    "pitfalls": [
+      "El participio 'colgante': *Walking into the room, the lights went out* (las luces no entran). El sujeto de la frase principal tiene que hacer la acción.",
+      "Negar con don't: *Don't knowing* → Not knowing."
+    ],
+    "exercises": [
+      { "kind": "gap", "prompt": "___ finished her degree, she moved to London.", "answers": ["having"], "explanation": "Acción anterior: having + participio." },
+      { "kind": "gap", "prompt": "___ knowing anyone at the party, I left early.", "answers": ["not"], "explanation": "La negación de una participle clause es not + -ing." },
+      { "kind": "gap", "prompt": "___ in 1920, the hotel has been renovated several times.", "answers": ["built", "opened", "founded", "constructed"], "explanation": "Sentido pasivo: participio pasado (el hotel fue construido)." },
+      { "kind": "gap", "prompt": "___ the bad weather, the event went surprisingly well.", "answers": ["given", "considering", "despite"], "explanation": "Given + sustantivo = teniendo en cuenta." },
+      { "kind": "choice", "prompt": "Choose the correct sentence.", "options": ["Opening the door, I saw a strange man in the garden.", "Opening the door, a strange man was in the garden.", "Opened the door, I saw a strange man in the garden."], "answer": 0, "explanation": "El sujeto que abre la puerta (I) tiene que ser el de la frase principal." },
+      { "kind": "rewrite", "prompt": "After she had read the email, she called her boss.", "start": "Having", "answers": ["read the email, she called her boss", "read the email she called her boss"], "explanation": "Having + participio sustituye a After she had…" },
+      { "kind": "rewrite", "prompt": "Because he was tired, he went to bed early.", "start": "Being", "answers": ["tired, he went to bed early", "tired he went to bed early"], "explanation": "Being + adjetivo expresa la causa." }
+    ]
+  },
+  {
+    "id": "g-subjunctive",
+    "title": "The subjunctive after suggest, insist, recommend",
+    "level": "C2",
+    "summary": "Tras verbos y expresiones de propuesta u obligación (suggest, recommend, insist, demand, it is essential that…) el inglés formal usa el infinitivo sin to para todas las personas: I suggest that he be informed. Es muy útil en el email formal y en la parte de recomendación del Speaking.",
+    "sections": [
+      {
+        "heading": "La forma",
+        "text": "Verbo/expresión + that + sujeto + infinitivo sin to (sin -s en la tercera persona, be para todos). En inglés británico menos formal también vale should + infinitivo.",
+        "examples": ["I suggest that he take a few days off.", "The doctor recommended that she not eat sugar.", "It is essential that every member be informed.", "They insisted that we should stay for dinner."]
+      },
+      {
+        "heading": "Suggest y recommend: otras estructuras",
+        "text": "Suggest/recommend + -ing (sin decir quién) o + that-clause. Nunca suggest + persona + to.",
+        "examples": ["I suggest meeting on Friday.", "I'd recommend booking in advance.", "I suggest (that) you book in advance."]
+      }
+    ],
+    "pitfalls": [
+      "*I suggest you to call him* → I suggest (that) you call him / I suggest calling him.",
+      "Añadir -s: *It is vital that he arrives* es aceptable en registro informal, pero en formal: that he arrive."
+    ],
+    "exercises": [
+      { "kind": "gap", "prompt": "The committee recommended that the proposal ___ rejected.", "answers": ["be"], "explanation": "Subjuntivo: be para todas las personas." },
+      { "kind": "gap", "prompt": "It is vital that every employee ___ the safety rules.", "answers": ["follow", "know", "understand", "respect", "obey"], "explanation": "It is vital that + sujeto + infinitivo sin -s." },
+      { "kind": "gap", "prompt": "I suggest ___ the meeting until next week.", "answers": ["postponing", "delaying", "moving"], "explanation": "Suggest + -ing cuando no decimos quién." },
+      { "kind": "gap", "prompt": "She insisted that he ___ apologise to everyone.", "answers": ["should"], "explanation": "Alternativa británica: insist that + should + infinitivo." },
+      { "kind": "choice", "prompt": "Which sentence is correct in formal English?", "options": ["I recommend that she apply before the deadline.", "I recommend her to apply before the deadline.", "I recommend that she applies to before the deadline."], "answer": 0, "explanation": "Recommend that + sujeto + infinitivo sin to." },
+      { "kind": "rewrite", "prompt": "\"You should see a specialist,\" the doctor told him.", "start": "The doctor suggested that he", "answers": ["see a specialist", "should see a specialist"], "explanation": "Suggest that + sujeto + infinitivo (o should + infinitivo)." },
+      { "kind": "rewrite", "prompt": "All applicants must submit their forms by Friday. This is essential.", "start": "It is essential that all applicants", "answers": ["submit their forms by Friday", "should submit their forms by Friday"], "explanation": "It is essential that + sujeto + infinitivo." }
+    ]
+  },
+  {
+    "id": "g-relative-advanced",
+    "title": "Advanced relative clauses",
+    "level": "C1",
+    "summary": "Más allá de who/which/that: preposición + which/whom, whose, whereby, some of which, y which para referirse a una frase entera. Permiten unir ideas con precisión, algo que se valora mucho en el criterio de organización del Writing.",
+    "sections": [
+      {
+        "heading": "Preposición + which / whom",
+        "text": "En registro formal la preposición va delante del relativo. Con personas, whom. Después de preposición nunca se usa that.",
+        "examples": ["The company for which she works is based in Dublin.", "The person to whom I spoke was very helpful.", "This is the room in which the treaty was signed."]
+      },
+      {
+        "heading": "Cuantificador + of which / of whom",
+        "text": "Some of which, most of whom, none of which, all of which, both of whom.",
+        "examples": ["He wrote three novels, none of which were successful.", "The team has ten members, most of whom work remotely."]
+      },
+      {
+        "heading": "Which para toda una frase / whereby / whose",
+        "text": "Which (tras coma) puede referirse a toda la idea anterior. Whereby = por el cual (un sistema o acuerdo). Whose = cuyo, también para cosas.",
+        "examples": ["She passed the exam, which surprised everyone.", "They introduced a system whereby staff can work from home twice a week.", "It's a city whose history goes back 2,000 years."]
+      }
+    ],
+    "pitfalls": [
+      "*The people which* → the people who. *Some of them* en una relativa → some of whom.",
+      "Usar what como relativo: *Everything what he said* → everything (that) he said. What no lleva antecedente."
+    ],
+    "exercises": [
+      { "kind": "gap", "prompt": "The manager, to ___ I sent my complaint, never replied.", "answers": ["whom"], "explanation": "Preposición + whom para personas." },
+      { "kind": "gap", "prompt": "I received fifty emails, most of ___ were spam.", "answers": ["which"], "explanation": "Cuantificador + of which para cosas." },
+      { "kind": "gap", "prompt": "He arrived two hours late, ___ annoyed everyone.", "answers": ["which"], "explanation": "Which se refiere a toda la frase anterior." },
+      { "kind": "gap", "prompt": "They reached an agreement ___ the profits would be shared equally.", "answers": ["whereby", "by which", "under which"], "explanation": "Whereby = según el cual (acuerdo, sistema)." },
+      { "kind": "gap", "prompt": "That's the author ___ latest book won the prize.", "answers": ["whose"], "explanation": "Whose = cuyo." },
+      { "kind": "choice", "prompt": "Choose the correct sentence.", "options": ["I have two brothers, both of whom live abroad.", "I have two brothers, both of them live abroad who.", "I have two brothers, both of who live abroad."], "answer": 0, "explanation": "Both of whom (tras preposición, whom)." },
+      { "kind": "rewrite", "prompt": "This is the problem. We talked about it yesterday.", "start": "This is the problem about", "answers": ["which we talked yesterday"], "explanation": "Preposición delante + which." },
+      { "kind": "rewrite", "prompt": "She has three children. None of them likes vegetables.", "start": "She has three children, none of", "answers": ["whom likes vegetables", "whom like vegetables"], "explanation": "None of whom (no 'of them') en una relativa." }
+    ]
+  },
+  {
+    "id": "g-contrast-linkers",
+    "title": "Linkers of contrast and concession",
+    "level": "C1",
+    "summary": "Although, despite, whereas, however, albeit, even so… Cada conector exige una estructura distinta (frase completa, sustantivo o -ing, o una nueva oración). Usarlos bien es clave para el criterio de organización del Writing y para los ejercicios de huecos.",
+    "sections": [
+      {
+        "heading": "Con frase completa",
+        "text": "Although, even though, though, whereas (contraste entre dos cosas), while.",
+        "examples": ["Although it was late, we kept working.", "Some prefer cities, whereas others enjoy the countryside."]
+      },
+      {
+        "heading": "Con sustantivo o -ing",
+        "text": "Despite, in spite of, notwithstanding. Para poner una frase: despite the fact that.",
+        "examples": ["Despite the rain, the match went ahead.", "In spite of having little experience, she got the job.", "Despite the fact that he was ill, he came to work."]
+      },
+      {
+        "heading": "Entre oraciones y albeit",
+        "text": "However, nevertheless, nonetheless, even so: empiezan oración nueva o van tras punto y coma. Albeit (= aunque) va seguido de adjetivo, adverbio o sustantivo, no de frase.",
+        "examples": ["The plan is risky. However, it could work.", "The results were positive; nevertheless, more research is needed.", "It was a success, albeit a limited one."]
+      }
+    ],
+    "pitfalls": [
+      "*Despite it was raining* → Despite the rain / Although it was raining.",
+      "*Despite of* no existe: despite, o in spite of.",
+      "*However it was late, we stayed* → However se usa entre oraciones; aquí, Although."
+    ],
+    "exercises": [
+      { "kind": "gap", "prompt": "___ the high price, the tickets sold out in an hour.", "answers": ["despite", "notwithstanding"], "explanation": "Despite + sustantivo." },
+      { "kind": "gap", "prompt": "In spite ___ feeling ill, she gave the presentation.", "answers": ["of"], "explanation": "In spite of + -ing." },
+      { "kind": "gap", "prompt": "My brother loves football, ___ I can't stand it.", "answers": ["whereas", "while", "whilst"], "explanation": "Whereas contrasta dos personas o cosas." },
+      { "kind": "gap", "prompt": "The project was completed, ___ two months late.", "answers": ["albeit", "although", "though"], "explanation": "Albeit + expresión corta (sin verbo)." },
+      { "kind": "gap", "prompt": "The hotel was expensive. ___, it was worth every penny.", "answers": ["however", "nevertheless", "nonetheless", "even so", "still"], "explanation": "Conector entre oraciones: However / Nevertheless." },
+      { "kind": "choice", "prompt": "Choose the correct sentence.", "options": ["Despite the fact that he trained hard, he lost.", "Despite he trained hard, he lost.", "Despite of training hard, he lost."], "answer": 0, "explanation": "Despite the fact that + frase. Despite of no existe." },
+      { "kind": "rewrite", "prompt": "Although it was snowing, the flight left on time.", "start": "Despite", "answers": ["the snow, the flight left on time", "the snow the flight left on time", "the fact that it was snowing, the flight left on time", "it snowing, the flight left on time"], "explanation": "Despite + sustantivo (the snow) o + the fact that." },
+      { "kind": "rewrite", "prompt": "She had no qualifications. Even so, she got the job.", "start": "Although", "answers": ["she had no qualifications, she got the job", "she had no qualifications she got the job"], "explanation": "Although + frase completa, y la principal sin conector." }
+    ]
+  },
+  {
+    "id": "g-gerund-infinitive",
+    "title": "Gerund or infinitive: verbs that change meaning",
+    "level": "C1",
+    "summary": "Algunos verbos cambian de significado según vayan con -ing o con to + infinitivo (stop, remember, regret, try, go on), y used to / be used to / get used to se confunden mucho. Es de lo que más cae en los huecos de una palabra del Reading.",
+    "sections": [
+      {
+        "heading": "Cambian de significado",
+        "text": "Remember/forget + -ing: recordar algo que ya pasó. + to: acordarse de hacer algo. Stop + -ing: dejar de hacer; + to: parar para hacer otra cosa. Regret + -ing: arrepentirse; + to: lamentar comunicar algo. Try + -ing: probar algo como solución; + to: intentar (con esfuerzo). Go on + -ing: seguir; + to: pasar a hacer otra cosa.",
+        "examples": ["I remember meeting her in 2015.", "Remember to lock the door.", "He stopped smoking last year.", "We stopped to have lunch.", "We regret to inform you that your application was unsuccessful.", "Try restarting the computer.", "After the introduction, she went on to explain the results."]
+      },
+      {
+        "heading": "Used to / be used to / get used to",
+        "text": "Used to + infinitivo: hábito pasado que ya no existe. Be used to + -ing o sustantivo: estar acostumbrado. Get used to + -ing: acostumbrarse.",
+        "examples": ["I used to live in Seville.", "I'm used to working at night.", "It took me months to get used to driving on the left."]
+      },
+      {
+        "heading": "Tras preposición, siempre -ing",
+        "text": "Look forward to, object to, be committed to, in addition to: aquí to es preposición, así que va -ing.",
+        "examples": ["I look forward to hearing from you.", "We are committed to reducing our emissions."]
+      }
+    ],
+    "pitfalls": [
+      "*I look forward to hear from you* → to hearing. Error clásico al final de un email formal.",
+      "*I'm used to work late* → I'm used to working late."
+    ],
+    "exercises": [
+      { "kind": "gap", "prompt": "I look forward to ___ from you soon.", "answers": ["hearing"], "explanation": "Look forward to + -ing (to es preposición)." },
+      { "kind": "gap", "prompt": "Don't forget ___ the tickets before Friday.", "answers": ["to book", "to buy"], "explanation": "Forget + to: acordarse de hacer algo (en futuro)." },
+      { "kind": "gap", "prompt": "I'll never forget ___ the Grand Canyon for the first time.", "answers": ["seeing", "visiting"], "explanation": "Forget + -ing: un recuerdo de algo que pasó." },
+      { "kind": "gap", "prompt": "We regret ___ inform you that the course has been cancelled.", "answers": ["to"], "explanation": "Regret to inform: fórmula formal para dar una mala noticia." },
+      { "kind": "gap", "prompt": "After living in Japan for a year, she finally got used to ___ with chopsticks.", "answers": ["eating"], "explanation": "Get used to + -ing." },
+      { "kind": "choice", "prompt": "The printer isn't working. Which suggestion makes sense?", "options": ["Try turning it off and on again.", "Try to turning it off and on again.", "Try turn it off and on again."], "answer": 0, "explanation": "Try + -ing: probar algo como posible solución." },
+      { "kind": "rewrite", "prompt": "I gave up eating meat two years ago.", "start": "I stopped", "answers": ["eating meat two years ago"], "explanation": "Stop + -ing = dejar de hacer algo." },
+      { "kind": "rewrite", "prompt": "Getting up early is normal for me.", "start": "I'm used", "answers": ["to getting up early"], "explanation": "Be used to + -ing = estar acostumbrado." }
+    ]
+  }
+]
