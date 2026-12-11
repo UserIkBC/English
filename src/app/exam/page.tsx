@@ -22,6 +22,7 @@ export default function ExamPage() {
       <SectionLabel>Progress</SectionLabel>
       <GroupedList>
         <GroupedList.Row href="/exam/progress" icon="chart" label="Your progress" sub="Estimated score over time, accuracy by task type and what to practise" />
+        <GroupedList.Row href="/exam/review" icon="chart" label="Review your mistakes" sub="The exercises you got wrong, until you get them right twice in a row" />
       </GroupedList>
       <SectionLabel>Mock exams</SectionLabel>
       <GroupedList>
