@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { PhrasesUsed } from "@/vocab/PhrasesUsed";
 import { findQuote, type WritingFeedback } from "./feedback";
 import styles from "./writing.module.css";
 
@@ -32,7 +33,7 @@ function pieces(text: string, errors: WritingFeedback["errors"]): Piece[] {
 }
 
 /** The AI feedback for one writing: estimate, criteria, the text with its errors, strengths and next steps. */
-export function FeedbackView({ text, feedback }: { text: string; feedback: WritingFeedback }) {
+export function FeedbackView({ text, feedback, part }: { text: string; feedback: WritingFeedback; part?: 1 | 2 }) {
   const [open, setOpen] = useState<number | null>(null);
   const err = open === null ? null : feedback.errors[open];
   return (
@@ -82,6 +83,7 @@ export function FeedbackView({ text, feedback }: { text: string; feedback: Writi
           <li key={s}>{s}</li>
         ))}
       </ul>
+      <PhrasesUsed text={text} section={part === 1 ? "email" : part === 2 ? "essay" : undefined} />
     </section>
   );
 }

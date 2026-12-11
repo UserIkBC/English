@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { PhrasesUsed } from "@/vocab/PhrasesUsed";
 import { aiUsed } from "@/ai/useAiStatus";
 import { Button } from "@/components/ui/Button";
 import type { SpeakingItem } from "@/content/schema/speaking";
@@ -93,6 +94,7 @@ export function SpeakingFeedbackView({ feedback }: { feedback: SpeakingFeedback 
           <li key={s}>{s}</li>
         ))}
       </ul>
+      <PhrasesUsed text={feedback.transcript} section="speaking" />
     </section>
   );
 }

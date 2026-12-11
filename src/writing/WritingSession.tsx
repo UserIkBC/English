@@ -188,7 +188,7 @@ export function WritingSession({ part, prompts }: { part: WritingPart; prompts: 
     return (
       <>
         <PromptView prompt={prompt} />
-        <FeedbackView text={result.text} feedback={result.feedback} />
+        <FeedbackView text={result.text} feedback={result.feedback} part={prompt.part} />
         <Button variant="primary" block onClick={() => choose(prompt.id)}>
           Write another
         </Button>

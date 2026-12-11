@@ -12,11 +12,16 @@ export const VOCAB_CATEGORIES = [
   "confusable",
   "dependent-preposition",
   "word-formation",
+  "exam-phrase",
 ] as const;
 export type VocabCategory = (typeof VOCAB_CATEGORIES)[number];
 
 export const LEGAL_AREAS = ["ma", "contracts", "corporate", "finance", "litigation-arbitration", "insolvency", "general"] as const;
 export type LegalArea = (typeof LEGAL_AREAS)[number];
+
+/** Which part of the exam a useful phrase is for. */
+export const PHRASE_SECTIONS = ["email", "essay", "speaking"] as const;
+export type PhraseSection = (typeof PHRASE_SECTIONS)[number];
 
 export const VOCAB_LEVELS = ["B2", "C1", "C2"] as const;
 
@@ -119,6 +124,9 @@ export const vocabEntrySchema = z
     root: str.optional(),
     /** word-formation only: other forms of the word family. */
     family: z.array(str).optional(),
+    /** exam-phrase only: the part of the exam and what the phrase does ("Opening a formal email"). */
+    section: z.enum(PHRASE_SECTIONS).optional(),
+    use: str.optional(),
   })
   .superRefine((e, ctx) => {
     const re = termRegex(e.term);
@@ -131,6 +139,8 @@ export const vocabEntrySchema = z
     if (e.category === "phrasal-verb" && phrasalParts(e.term).particles.length === 0) fail("term", "phrasal verbs need a particle");
     if (e.category === "word-formation" && !e.root) fail("root", "word-formation entries need root");
     if (e.category !== "word-formation" && (e.root || e.family)) fail("root", "root is only for word-formation");
+    if (e.category === "exam-phrase" && (!e.section || !e.use)) fail("section", "exam phrases need section and use");
+    if (e.category !== "exam-phrase" && (e.section || e.use)) fail("section", "section and use are only for exam phrases");
     if (e.category === "confusable" && !e.confusables?.length) fail("confusables", "confusable entries need confusables");
     if (e.category === "dependent-preposition") {
       const last = e.term.trim().toLowerCase().split(/\s+/).pop() ?? "";

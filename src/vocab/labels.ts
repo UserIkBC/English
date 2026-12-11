@@ -12,6 +12,7 @@ export const CATEGORY_LABEL: Record<VocabCategory, string> = {
   confusable: "Commonly confused words",
   "dependent-preposition": "Dependent prepositions",
   "word-formation": "Word formation",
+  "exam-phrase": "Useful exam phrases",
 };
 
 export const TOPIC_LABEL: Record<Topic, string> = {

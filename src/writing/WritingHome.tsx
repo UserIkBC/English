@@ -49,7 +49,7 @@ function HistoryRow({ w }: { w: WritingAttempt }) {
           {message}
         </p>
       )}
-      {open && w.result && <FeedbackView text={w.text} feedback={w.result} />}
+      {open && w.result && <FeedbackView text={w.text} feedback={w.result} part={w.part} />}
     </li>
   );
 }

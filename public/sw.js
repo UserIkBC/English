@@ -4,7 +4,7 @@
 // - Datos de navegación interna (RSC): nunca se guardan. Sin conexión fallan,
 //   y Next.js recurre entonces a una navegación completa, que sí sale de la caché.
 // - Recursos estáticos (/_next/static, iconos): caché primero y actualización en segundo plano.
-const VERSION = "v11";
+const VERSION = "v12";
 const PAGES = `pages-${VERSION}`;
 const ASSETS = `assets-${VERSION}`;
 const READING_TYPES = [
@@ -20,7 +20,7 @@ const READING_TYPES = [
 ];
 const LISTENING_TYPES = ["l-mc-1", "l-mc-2", "l-mc-5", "l-sentence", "l-match-1", "l-match-2"];
 // Same list as VOCAB_CATEGORIES in src/content/schema/vocab.ts.
-const VOCAB_CATEGORIES = ["legal", "phrasal-verb", "false-friend", "collocation", "idiom", "linking-formal", "general-c1", "confusable", "dependent-preposition", "word-formation"];
+const VOCAB_CATEGORIES = ["legal", "phrasal-verb", "false-friend", "collocation", "idiom", "linking-formal", "general-c1", "confusable", "dependent-preposition", "word-formation", "exam-phrase"];
 const SHELL = [
   "/",
   "/exam",

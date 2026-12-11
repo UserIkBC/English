@@ -14,6 +14,6 @@ describe("service worker offline shell", () => {
   it("lists the writing pages and bumps the cache version", () => {
     const sw = readFileSync(join(process.cwd(), "public/sw.js"), "utf8");
     for (const p of ['"/exam/writing"', '"/exam/writing/1"', '"/exam/writing/2"']) expect(sw).toContain(p);
-    expect(sw).toContain('const VERSION = "v11"');
+    expect(sw).toContain('const VERSION = "v12"');
   });
 });

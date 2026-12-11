@@ -1,0 +1,1346 @@
+[
+ {
+  "id": "v-phr-i-am-writing-to",
+  "term": "I am writing to",
+  "category": "exam-phrase",
+  "level": "B2",
+  "translation": "le escribo para",
+  "definition": "Formal way to state why you are writing, in the first line.",
+  "examples": [
+   "I am writing to complain about the delay in my order."
+  ],
+  "notes": "Formal emails: state the reason at once. Informal alternative: Just a quick message to…",
+  "misuse": {
+   "sentence": "Hey Tom! I am writing to say the party was awesome, mate!",
+   "why": "Too formal for a chatty message to a friend; say \"Just wanted to say…\"."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "email",
+  "use": "Opening a formal email"
+ },
+ {
+  "id": "v-phr-i-am-writing-with-regard-to",
+  "term": "I am writing with regard to",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "le escribo en relación con",
+  "definition": "Formal opener that names the topic of the email.",
+  "examples": [
+   "I am writing with regard to the vacancy advertised on your website."
+  ],
+  "notes": "With regard to + noun. Also: in relation to, regarding.",
+  "misuse": {
+   "sentence": "I am writing with regard to tell you about my holiday.",
+   "why": "With regard to needs a noun, not a verb: \"with regard to my holiday\"."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "email",
+  "use": "Opening a formal email"
+ },
+ {
+  "id": "v-phr-further-to",
+  "term": "Further to",
+  "category": "exam-phrase",
+  "level": "B2",
+  "translation": "en relación con / tras",
+  "definition": "Formal link to a previous email, call or meeting.",
+  "examples": [
+   "Further to our conversation yesterday, I attach the revised schedule."
+  ],
+  "notes": "Typical in business emails; followed by a noun.",
+  "misuse": {
+   "sentence": "Further to I called you, here is the file.",
+   "why": "Further to is followed by a noun phrase: \"Further to my call\"."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "email",
+  "use": "Opening a formal email"
+ },
+ {
+  "id": "v-phr-it-was-great-to-hear-from-you",
+  "term": "It was great to hear from you",
+  "category": "exam-phrase",
+  "level": "B2",
+  "translation": "me alegró mucho saber de ti",
+  "definition": "Friendly opening that answers a message from a friend.",
+  "examples": [
+   "It was great to hear from you and to know you're settling in well."
+  ],
+  "notes": "Informal emails: react to their news before your own.",
+  "misuse": {
+   "sentence": "Dear Sir or Madam, it was great to hear from you regarding my invoice.",
+   "why": "Too warm for a formal email to a stranger; say \"Thank you for your email\"."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "email",
+  "use": "Opening an informal email"
+ },
+ {
+  "id": "v-phr-sorry-it-s-taken-me-so-long-to-reply",
+  "term": "Sorry it's taken me so long to reply",
+  "category": "exam-phrase",
+  "level": "B2",
+  "translation": "perdona que haya tardado tanto en contestar",
+  "definition": "Informal apology for a late reply.",
+  "examples": [
+   "Sorry it's taken me so long to reply, it's been a crazy week."
+  ],
+  "notes": "Formal version: I apologise for the delay in replying.",
+  "misuse": {
+   "sentence": "Dear Director, sorry it's taken me so long to reply, it's been a crazy week.",
+   "why": "Too casual for a formal email; use \"I apologise for the delay in replying\"."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "email",
+  "use": "Opening an informal email"
+ },
+ {
+  "id": "v-phr-i-would-be-grateful-if-you-could",
+  "term": "I would be grateful if you could",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "le agradecería que pudiera",
+  "definition": "Polite formal request.",
+  "examples": [
+   "I would be grateful if you could send me the details by Friday."
+  ],
+  "notes": "Followed by the base form. Very safe in any formal email.",
+  "misuse": {
+   "sentence": "I would be grateful if you could to send me the details.",
+   "why": "No \"to\" after could: \"if you could send\"."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "email",
+  "use": "Making a request"
+ },
+ {
+  "id": "v-phr-would-you-mind",
+  "term": "Would you mind",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "le importaría",
+  "definition": "Polite request, neutral or informal.",
+  "examples": [
+   "Would you mind sending me a copy of the programme?"
+  ],
+  "notes": "Followed by -ing.",
+  "misuse": {
+   "sentence": "Would you mind to send me a copy?",
+   "why": "Would you mind is followed by -ing: \"sending\"."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "email",
+  "use": "Making a request"
+ },
+ {
+  "id": "v-phr-i-was-wondering-if-you-could",
+  "term": "I was wondering if you could",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "me preguntaba si podría",
+  "definition": "Very polite, indirect request.",
+  "examples": [
+   "I was wondering if you could help me with the arrangements."
+  ],
+  "notes": "Softer than \"Can you…?\"; good for asking favours.",
+  "misuse": {
+   "sentence": "I was wondering if you could to help me.",
+   "why": "No \"to\" after could: \"if you could help\"."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "email",
+  "use": "Making a request"
+ },
+ {
+  "id": "v-phr-i-wish-to-express-my-dissatisfaction-with",
+  "term": "I wish to express my dissatisfaction with",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "deseo expresar mi descontento con",
+  "definition": "Formal opening for a complaint.",
+  "examples": [
+   "I wish to express my dissatisfaction with the service I received."
+  ],
+  "notes": "Strong but polite. Follow it with facts and what you expect.",
+  "misuse": {
+   "sentence": "I wish to express my dissatisfaction with how fun your party was!",
+   "why": "It expresses a complaint, not enjoyment."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "email",
+  "use": "Complaining"
+ },
+ {
+  "id": "v-phr-i-trust-that-you-will",
+  "term": "I trust that you will",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "confío en que",
+  "definition": "Formal way to say what you expect the reader to do.",
+  "examples": [
+   "I trust that you will deal with this matter promptly."
+  ],
+  "notes": "Firm but polite; good at the end of a complaint.",
+  "misuse": {
+   "sentence": "I trust that you will love the cake I made for you, Grandma.",
+   "why": "Too formal and cold for family; say \"I hope you'll love…\"."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "email",
+  "use": "Complaining"
+ },
+ {
+  "id": "v-phr-please-accept-my-apologies-for",
+  "term": "Please accept my apologies for",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "le ruego acepte mis disculpas por",
+  "definition": "Formal apology.",
+  "examples": [
+   "Please accept my apologies for any inconvenience this may have caused."
+  ],
+  "notes": "Followed by a noun or -ing.",
+  "misuse": {
+   "sentence": "Please accept my apologies for to be late.",
+   "why": "Use a noun or -ing after for: \"for being late\"."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "email",
+  "use": "Apologising"
+ },
+ {
+  "id": "v-phr-please-find-attached",
+  "term": "Please find attached",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "adjunto le envío",
+  "definition": "Formal way to say a file is attached.",
+  "examples": [
+   "Please find attached my CV and a covering letter."
+  ],
+  "notes": "Informal: I've attached…",
+  "misuse": {
+   "sentence": "Please find attached in the email my opinion about the film.",
+   "why": "It refers to an attached file, not to the text of the email."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "email",
+  "use": "Giving information"
+ },
+ {
+  "id": "v-phr-i-am-pleased-to-inform-you-that",
+  "term": "I am pleased to inform you that",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "me complace comunicarle que",
+  "definition": "Formal way to give good news.",
+  "examples": [
+   "I am pleased to inform you that your application has been accepted."
+  ],
+  "notes": "Bad news: We regret to inform you that…",
+  "misuse": {
+   "sentence": "I am pleased to inform you that your application has been rejected.",
+   "why": "It introduces good news; for bad news use \"I regret to inform you that\"."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "email",
+  "use": "Giving information"
+ },
+ {
+  "id": "v-phr-it-might-be-worth",
+  "term": "It might be worth",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "quizás valdría la pena",
+  "definition": "Polite suggestion.",
+  "examples": [
+   "It might be worth booking a table in advance."
+  ],
+  "notes": "Followed by -ing. Neutral register.",
+  "misuse": {
+   "sentence": "It might be worth to book a table.",
+   "why": "Worth is followed by -ing: \"worth booking\"."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "email",
+  "use": "Suggesting"
+ },
+ {
+  "id": "v-phr-why-don-t-we",
+  "term": "Why don't we",
+  "category": "exam-phrase",
+  "level": "B2",
+  "translation": "¿por qué no…?",
+  "definition": "Informal suggestion to a friend.",
+  "examples": [
+   "Why don't we meet at the station and walk from there?"
+  ],
+  "notes": "Informal; in formal emails use \"I would suggest…\".",
+  "misuse": {
+   "sentence": "Dear Sir, why don't we cancel my contract?",
+   "why": "Too informal for a formal email; use \"I would like to cancel…\"."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "email",
+  "use": "Suggesting"
+ },
+ {
+  "id": "v-phr-if-i-were-you",
+  "term": "If I were you",
+  "category": "exam-phrase",
+  "level": "B2",
+  "translation": "yo que tú",
+  "definition": "Informal advice.",
+  "examples": [
+   "If I were you, I'd book the flights now."
+  ],
+  "notes": "Followed by would/'d + verb.",
+  "misuse": {
+   "sentence": "If I were you, I will book the flights now.",
+   "why": "Use would, not will: \"I'd book\"."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "email",
+  "use": "Giving advice"
+ },
+ {
+  "id": "v-phr-i-look-forward-to-hearing-from-you",
+  "term": "I look forward to hearing from you",
+  "category": "exam-phrase",
+  "level": "B2",
+  "translation": "quedo a la espera de su respuesta",
+  "definition": "Standard formal closing line before the sign-off.",
+  "examples": [
+   "I look forward to hearing from you at your earliest convenience."
+  ],
+  "notes": "To is a preposition here: hearing, never \"hear\".",
+  "misuse": {
+   "sentence": "I look forward to hearing from you, babe!",
+   "why": "It is a formal closing; to a partner or friend say \"Can't wait to hear from you\"."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "email",
+  "use": "Closing a formal email"
+ },
+ {
+  "id": "v-phr-do-not-hesitate-to-contact-me",
+  "term": "Do not hesitate to contact me",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "no dude en ponerse en contacto conmigo",
+  "definition": "Formal offer of further help.",
+  "examples": [
+   "Should you need any further information, do not hesitate to contact me."
+  ],
+  "notes": "Formal; informal: Just let me know if you need anything.",
+  "misuse": {
+   "sentence": "Do not hesitate to contact me if you fancy a pizza later.",
+   "why": "Too formal for an informal invitation."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "email",
+  "use": "Closing a formal email"
+ },
+ {
+  "id": "v-phr-thank-you-in-advance-for",
+  "term": "Thank you in advance for",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "gracias de antemano por",
+  "definition": "Thanks for help you expect to receive.",
+  "examples": [
+   "Thank you in advance for your assistance."
+  ],
+  "notes": "Followed by a noun or -ing.",
+  "misuse": {
+   "sentence": "Thank you in advance for helping me yesterday.",
+   "why": "In advance means before it happens, so it cannot refer to yesterday."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "email",
+  "use": "Closing a formal email"
+ },
+ {
+  "id": "v-phr-give-my-love-to",
+  "term": "Give my love to",
+  "category": "exam-phrase",
+  "level": "B2",
+  "translation": "dale recuerdos a",
+  "definition": "Warm informal closing.",
+  "examples": [
+   "Give my love to your parents and see you soon!"
+  ],
+  "notes": "Informal only.",
+  "misuse": {
+   "sentence": "Give my love to your HR department, Mr Jones.",
+   "why": "Too personal for a formal email; say \"Please pass on my regards\"."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "email",
+  "use": "Closing an informal email"
+ },
+ {
+  "id": "v-phr-let-me-know-what-you-think",
+  "term": "Let me know what you think",
+  "category": "exam-phrase",
+  "level": "B2",
+  "translation": "dime qué te parece",
+  "definition": "Informal request for an answer.",
+  "examples": [
+   "Let me know what you think about the plan."
+  ],
+  "notes": "Formal: I would appreciate your feedback.",
+  "misuse": {
+   "sentence": "Let me know what you think, Your Honour.",
+   "why": "Too casual for a very formal reader."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "email",
+  "use": "Closing an informal email"
+ },
+ {
+  "id": "v-phr-can-t-wait-to-see-you",
+  "term": "Can't wait to see you",
+  "category": "exam-phrase",
+  "level": "B2",
+  "translation": "tengo muchas ganas de verte",
+  "definition": "Informal, enthusiastic closing.",
+  "examples": [
+   "Can't wait to see you next month!"
+  ],
+  "notes": "Informal only; no subject is normal in this phrase.",
+  "misuse": {
+   "sentence": "Can't wait to see you at the disciplinary hearing.",
+   "why": "Enthusiasm does not fit the situation or the formal register."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "email",
+  "use": "Closing an informal email"
+ },
+ {
+  "id": "v-phr-it-is-often-argued-that",
+  "term": "It is often argued that",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "a menudo se argumenta que",
+  "definition": "Introduces a common opinion to discuss.",
+  "examples": [
+   "It is often argued that technology makes people less sociable."
+  ],
+  "notes": "Good first sentence of an essay; then give your view.",
+  "misuse": {
+   "sentence": "It is often argued that I had pasta for lunch.",
+   "why": "It introduces a general debate, not a personal fact."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "essay",
+  "use": "Introducing the topic"
+ },
+ {
+  "id": "v-phr-there-is-no-denying-that",
+  "term": "There is no denying that",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "no se puede negar que",
+  "definition": "Introduces a fact everybody accepts.",
+  "examples": [
+   "There is no denying that tourism brings money to the region."
+  ],
+  "notes": "Use it before a concession: … However, …",
+  "misuse": {
+   "sentence": "There is no denying that maybe it is a little bit true.",
+   "why": "It expresses certainty, so it cannot be followed by doubt words."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "essay",
+  "use": "Introducing the topic"
+ },
+ {
+  "id": "v-phr-this-essay-will-examine",
+  "term": "This essay will examine",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "este ensayo analizará",
+  "definition": "States what the essay will do.",
+  "examples": [
+   "This essay will examine the advantages and drawbacks of remote work."
+  ],
+  "notes": "Neutral, academic.",
+  "misuse": {
+   "sentence": "This essay will examine that remote work is good.",
+   "why": "Examine takes a noun phrase or a wh-clause: \"whether remote work is good\"."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "essay",
+  "use": "Introducing the topic"
+ },
+ {
+  "id": "v-phr-in-my-view",
+  "term": "In my view",
+  "category": "exam-phrase",
+  "level": "B2",
+  "translation": "en mi opinión",
+  "definition": "Introduces your opinion.",
+  "examples": [
+   "In my view, the benefits clearly outweigh the risks."
+  ],
+  "notes": "Also: From my perspective. Avoid \"In my opinion, I think\".",
+  "misuse": {
+   "sentence": "In my view I think that the plan is good.",
+   "why": "Redundant: \"In my view\" already means \"I think\"."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "essay",
+  "use": "Giving your opinion"
+ },
+ {
+  "id": "v-phr-i-am-firmly-convinced-that",
+  "term": "I am firmly convinced that",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "estoy firmemente convencido de que",
+  "definition": "Strong opinion.",
+  "examples": [
+   "I am firmly convinced that education should be free."
+  ],
+  "notes": "Use it once, in the introduction or conclusion.",
+  "misuse": {
+   "sentence": "I am firmly convinced that it might possibly rain.",
+   "why": "Firm conviction does not combine with hedging like \"might possibly\"."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "essay",
+  "use": "Giving your opinion"
+ },
+ {
+  "id": "v-phr-i-would-argue-that",
+  "term": "I would argue that",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "yo sostendría que",
+  "definition": "Introduces your position with a slightly cautious tone.",
+  "examples": [
+   "I would argue that the government should invest more in public transport."
+  ],
+  "notes": "Academic and persuasive.",
+  "misuse": {
+   "sentence": "I would argue that hello, my name is Ana.",
+   "why": "It introduces a claim to defend, not a greeting."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "essay",
+  "use": "Giving your opinion"
+ },
+ {
+  "id": "v-phr-furthermore",
+  "term": "Furthermore",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "además",
+  "definition": "Adds another argument.",
+  "examples": [
+   "Furthermore, public transport reduces pollution."
+  ],
+  "notes": "Formal; starts a sentence, followed by a comma.",
+  "misuse": {
+   "sentence": "Furthermore the city is big but it is small.",
+   "why": "Furthermore adds a point in the same direction; it cannot introduce a contradiction."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "essay",
+  "use": "Adding a point"
+ },
+ {
+  "id": "v-phr-not-only-that-but",
+  "term": "Not only that, but",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "y no solo eso, sino que",
+  "definition": "Adds a stronger point.",
+  "examples": [
+   "Not only that, but it also creates jobs."
+  ],
+  "notes": "Use \"also\" in the second part.",
+  "misuse": {
+   "sentence": "Not only that, but nevertheless it is cheap.",
+   "why": "It adds a point; nevertheless introduces contrast."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "essay",
+  "use": "Adding a point"
+ },
+ {
+  "id": "v-phr-what-is-more",
+  "term": "What is more",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "lo que es más",
+  "definition": "Adds an even stronger point.",
+  "examples": [
+   "What is more, the scheme costs almost nothing."
+  ],
+  "notes": "Neutral to formal.",
+  "misuse": {
+   "sentence": "What is more, however, the scheme is expensive.",
+   "why": "It adds a point; however signals contrast."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "essay",
+  "use": "Adding a point"
+ },
+ {
+  "id": "v-phr-on-the-other-hand",
+  "term": "On the other hand",
+  "category": "exam-phrase",
+  "level": "B2",
+  "translation": "por otro lado",
+  "definition": "Introduces the opposite side.",
+  "examples": [
+   "On the other hand, living in a city can be stressful."
+  ],
+  "notes": "Use \"On the one hand\" only if you also use \"On the other hand\".",
+  "misuse": {
+   "sentence": "On the other hand, I agree completely with the previous point.",
+   "why": "It introduces a contrasting point, not agreement."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "essay",
+  "use": "Contrasting"
+ },
+ {
+  "id": "v-phr-that-said",
+  "term": "That said",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "dicho esto",
+  "definition": "Introduces a reservation after a point.",
+  "examples": [
+   "The plan is ambitious. That said, it is not impossible."
+  ],
+  "notes": "Neutral; very natural in essays and Speaking.",
+  "misuse": {
+   "sentence": "That said, my name is Iker.",
+   "why": "It qualifies what came before; it cannot introduce unrelated information."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "essay",
+  "use": "Contrasting"
+ },
+ {
+  "id": "v-phr-while-it-is-true-that",
+  "term": "While it is true that",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "si bien es cierto que",
+  "definition": "Admits a point before arguing against it.",
+  "examples": [
+   "While it is true that cars are convenient, they are a major source of pollution."
+  ],
+  "notes": "Shows balance, which examiners reward.",
+  "misuse": {
+   "sentence": "While it is true that cars are convenient.",
+   "why": "It is a subordinate clause: it needs a main clause after it."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "essay",
+  "use": "Conceding"
+ },
+ {
+  "id": "v-phr-admittedly",
+  "term": "Admittedly",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "es cierto que / hay que reconocer que",
+  "definition": "Admits a weakness in your argument.",
+  "examples": [
+   "Admittedly, the scheme would be expensive at first."
+  ],
+  "notes": "Usually followed later by but / however.",
+  "misuse": {
+   "sentence": "Admittedly, I completely reject this idea.",
+   "why": "It admits a point; it cannot introduce a rejection."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "essay",
+  "use": "Conceding"
+ },
+ {
+  "id": "v-phr-a-case-in-point-is",
+  "term": "A case in point is",
+  "category": "exam-phrase",
+  "level": "B2",
+  "translation": "un buen ejemplo es",
+  "definition": "Introduces a clear example.",
+  "examples": [
+   "A case in point is Copenhagen, where most people cycle to work."
+  ],
+  "notes": "More varied than \"for example\".",
+  "misuse": {
+   "sentence": "A case in point is that I don't agree.",
+   "why": "It introduces an example, not an opinion."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "essay",
+  "use": "Giving examples"
+ },
+ {
+  "id": "v-phr-this-is-particularly-true-of",
+  "term": "This is particularly true of",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "esto es especialmente cierto en el caso de",
+  "definition": "Narrows a general point to a specific case.",
+  "examples": [
+   "This is particularly true of young people living in big cities."
+  ],
+  "notes": "Followed by a noun.",
+  "misuse": {
+   "sentence": "This is particularly true of to be young.",
+   "why": "Of is followed by a noun or -ing: \"of being young\"."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "essay",
+  "use": "Giving examples"
+ },
+ {
+  "id": "v-phr-as-a-result",
+  "term": "As a result",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "como resultado",
+  "definition": "Introduces a consequence.",
+  "examples": [
+   "Rents have risen sharply. As a result, many young people live with their parents."
+  ],
+  "notes": "Starts a sentence, followed by a comma.",
+  "misuse": {
+   "sentence": "As a result of, I stayed at home.",
+   "why": "As a result of needs a noun after it; alone, use \"As a result,\"."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "essay",
+  "use": "Explaining results"
+ },
+ {
+  "id": "v-phr-this-in-turn-leads-to",
+  "term": "This, in turn, leads to",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "esto, a su vez, conduce a",
+  "definition": "Links a chain of causes.",
+  "examples": [
+   "Stress affects sleep. This, in turn, leads to lower productivity."
+  ],
+  "notes": "Shows clear organisation.",
+  "misuse": {
+   "sentence": "This, in turn, leads to the reasons are many.",
+   "why": "Leads to needs a noun phrase: \"leads to many problems\"."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "essay",
+  "use": "Explaining results"
+ },
+ {
+  "id": "v-phr-it-could-be-argued-that",
+  "term": "It could be argued that",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "podría argumentarse que",
+  "definition": "Presents a view cautiously.",
+  "examples": [
+   "It could be argued that social media has done more harm than good."
+  ],
+  "notes": "Good for presenting the other side.",
+  "misuse": {
+   "sentence": "It could be argued that I like football.",
+   "why": "It introduces a debatable claim, not a personal preference."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "essay",
+  "use": "Hedging"
+ },
+ {
+  "id": "v-phr-on-balance",
+  "term": "On balance",
+  "category": "exam-phrase",
+  "level": "B2",
+  "translation": "en resumen / sopesándolo todo",
+  "definition": "Introduces your final judgement after weighing both sides.",
+  "examples": [
+   "On balance, I believe the advantages are greater."
+  ],
+  "notes": "Good first words of a conclusion.",
+  "misuse": {
+   "sentence": "On balance, my first argument is that…",
+   "why": "It belongs in the conclusion, not at the start of the arguments."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "essay",
+  "use": "Concluding"
+ },
+ {
+  "id": "v-phr-all-things-considered",
+  "term": "All things considered",
+  "category": "exam-phrase",
+  "level": "B2",
+  "translation": "considerándolo todo",
+  "definition": "Introduces the conclusion.",
+  "examples": [
+   "All things considered, the proposal deserves support."
+  ],
+  "notes": "Neutral; good alternative to \"In conclusion\".",
+  "misuse": {
+   "sentence": "All things considered, I will now consider the first thing.",
+   "why": "It sums up, so it cannot introduce the first argument."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "essay",
+  "use": "Concluding"
+ },
+ {
+  "id": "v-phr-to-sum-up",
+  "term": "To sum up",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "en resumen",
+  "definition": "Introduces a short summary.",
+  "examples": [
+   "To sum up, both options have merits, but the second is more realistic."
+  ],
+  "notes": "Follow it with a short summary, not new ideas.",
+  "misuse": {
+   "sentence": "To sum up, here is a completely new argument.",
+   "why": "A summary should not introduce new points."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "essay",
+  "use": "Concluding"
+ },
+ {
+  "id": "v-phr-i-d-like-to-talk-about",
+  "term": "I'd like to talk about",
+  "category": "exam-phrase",
+  "level": "B2",
+  "translation": "me gustaría hablar de",
+  "definition": "Introduces the topic of a talk.",
+  "examples": [
+   "I'd like to talk about a teacher who had a big influence on me."
+  ],
+  "notes": "Natural start for the one-minute presentation.",
+  "misuse": {
+   "sentence": "I'd like to talk about that teachers are important.",
+   "why": "About needs a noun or -ing: \"about why teachers are important\"."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "speaking",
+  "use": "Starting a presentation"
+ },
+ {
+  "id": "v-phr-there-are-a-couple-of-reasons-why",
+  "term": "There are a couple of reasons why",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "hay un par de razones por las que",
+  "definition": "Signals the structure of your answer.",
+  "examples": [
+   "There are a couple of reasons why I chose this job."
+  ],
+  "notes": "Helps the examiner follow you (discourse management).",
+  "misuse": {
+   "sentence": "There are a couple of reasons why. I like it.",
+   "why": "It needs a clause after why: \"why I like it\"."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "speaking",
+  "use": "Starting a presentation"
+ },
+ {
+  "id": "v-phr-first-of-all",
+  "term": "First of all",
+  "category": "exam-phrase",
+  "level": "B2",
+  "translation": "en primer lugar",
+  "definition": "Introduces the first point.",
+  "examples": [
+   "First of all, it was very close to my home."
+  ],
+  "notes": "Then: Secondly / On top of that / Finally.",
+  "misuse": {
+   "sentence": "First of all, finally, I liked it.",
+   "why": "Do not combine with \"finally\"; it opens a list."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "speaking",
+  "use": "Organising your answer"
+ },
+ {
+  "id": "v-phr-on-top-of-that",
+  "term": "On top of that",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "además de eso",
+  "definition": "Adds a point in speech.",
+  "examples": [
+   "On top of that, the people were really friendly."
+  ],
+  "notes": "Natural spoken alternative to furthermore.",
+  "misuse": {
+   "sentence": "On top of that, but it was boring.",
+   "why": "It adds a point; it cannot be followed by \"but\"."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "speaking",
+  "use": "Organising your answer"
+ },
+ {
+  "id": "v-phr-the-main-reason-is-that",
+  "term": "The main reason is that",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "la razón principal es que",
+  "definition": "Gives your most important reason.",
+  "examples": [
+   "The main reason is that it saves a lot of time."
+  ],
+  "notes": "Avoid \"The main reason is because\".",
+  "misuse": {
+   "sentence": "The main reason is that because it is cheap.",
+   "why": "Do not add \"because\" after \"that\"."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "speaking",
+  "use": "Organising your answer"
+ },
+ {
+  "id": "v-phr-that-s-an-interesting-question",
+  "term": "That's an interesting question",
+  "category": "exam-phrase",
+  "level": "B2",
+  "translation": "es una pregunta interesante",
+  "definition": "Gives you a moment to think.",
+  "examples": [
+   "That's an interesting question. I've never really thought about it."
+  ],
+  "notes": "Use it once; don't repeat it in every answer.",
+  "misuse": {
+   "sentence": "That's an interesting question. Yes.",
+   "why": "After buying time you need to develop the answer, not stop."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "speaking",
+  "use": "Buying time"
+ },
+ {
+  "id": "v-phr-let-me-think-about-that-for-a-moment",
+  "term": "Let me think about that for a moment",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "déjame pensarlo un momento",
+  "definition": "Buys thinking time politely.",
+  "examples": [
+   "Let me think about that for a moment… I'd say the price matters most."
+  ],
+  "notes": "Better than a long silence.",
+  "misuse": {
+   "sentence": "Let me think about that for a moment. I don't know.",
+   "why": "If you ask for time, give an answer afterwards."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "speaking",
+  "use": "Buying time"
+ },
+ {
+  "id": "v-phr-the-speaker-s-main-point-is-that",
+  "term": "The speaker's main point is that",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "la idea principal del hablante es que",
+  "definition": "Introduces the summary of what you heard or read.",
+  "examples": [
+   "The speaker's main point is that cities should ban cars from the centre."
+  ],
+  "notes": "Useful in the summary part: start with the main idea.",
+  "misuse": {
+   "sentence": "The speaker's main point is that he wears a blue shirt.",
+   "why": "A main point is the key idea, not a detail."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "speaking",
+  "use": "Summarising"
+ },
+ {
+  "id": "v-phr-according-to-the-text",
+  "term": "According to the text",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "según el texto",
+  "definition": "Reports what a source says.",
+  "examples": [
+   "According to the text, the scheme reduced traffic by a third."
+  ],
+  "notes": "Then add your own view clearly separated: Personally, …",
+  "misuse": {
+   "sentence": "According to the text, I think it's a great idea.",
+   "why": "According to introduces what the source says, not your opinion."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "speaking",
+  "use": "Summarising"
+ },
+ {
+  "id": "v-phr-the-key-takeaway-is-that",
+  "term": "The key takeaway is that",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "la idea clave es que",
+  "definition": "Introduces the most important idea of what you heard or read.",
+  "examples": [
+   "The key takeaway is that small changes in diet can have a big effect."
+  ],
+  "notes": "Useful to end a summary with the main message.",
+  "misuse": {
+   "sentence": "The key takeaway is that the speaker has a nice voice.",
+   "why": "A takeaway is the main message, not a minor detail."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "speaking",
+  "use": "Summarising"
+ },
+ {
+  "id": "v-phr-if-i-had-to-choose",
+  "term": "If I had to choose",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "si tuviera que elegir",
+  "definition": "Introduces your choice in the recommendation part.",
+  "examples": [
+   "If I had to choose, I'd go for the second option."
+  ],
+  "notes": "Followed by would / 'd.",
+  "misuse": {
+   "sentence": "If I had to choose, I will go for the second option.",
+   "why": "Use would, not will: \"I'd go for\"."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "speaking",
+  "use": "Recommending"
+ },
+ {
+  "id": "v-phr-i-d-go-for",
+  "term": "I'd go for",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "yo me quedaría con / elegiría",
+  "definition": "Says which option you choose.",
+  "examples": [
+   "I'd go for the cooking class, mainly because it's more sociable."
+  ],
+  "notes": "Natural spoken English.",
+  "misuse": {
+   "sentence": "I'd go for to choose the cooking class.",
+   "why": "Go for + noun: \"go for the cooking class\"."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "speaking",
+  "use": "Recommending"
+ },
+ {
+  "id": "v-phr-the-main-drawback-is-that",
+  "term": "The main drawback is that",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "el principal inconveniente es que",
+  "definition": "Gives the weakness of an option.",
+  "examples": [
+   "The main drawback is that it's quite expensive."
+  ],
+  "notes": "Balances your recommendation.",
+  "misuse": {
+   "sentence": "The main drawback is that it's fantastic.",
+   "why": "A drawback is a disadvantage."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "speaking",
+  "use": "Recommending"
+ },
+ {
+  "id": "v-phr-would-be-better-suited-to",
+  "term": "would be better suited to",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "sería más adecuado para",
+  "definition": "Compares how well options fit someone.",
+  "examples": [
+   "The gym would be better suited to someone who works long hours."
+  ],
+  "notes": "Followed by a noun or -ing.",
+  "misuse": {
+   "sentence": "The gym would be better suited to train at night.",
+   "why": "To is a preposition here: \"suited to training\"."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "speaking",
+  "use": "Recommending"
+ },
+ {
+  "id": "v-phr-i-see-your-point-but",
+  "term": "I see your point, but",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "entiendo lo que dices, pero",
+  "definition": "Accepts another view before disagreeing.",
+  "examples": [
+   "I see your point, but I think the costs are too high."
+  ],
+  "notes": "Sounds polite and balanced.",
+  "misuse": {
+   "sentence": "I see your point, but I completely agree.",
+   "why": "But introduces disagreement, not agreement."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "speaking",
+  "use": "Arguing"
+ },
+ {
+  "id": "v-phr-it-depends-on",
+  "term": "It depends on",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "depende de",
+  "definition": "Introduces conditions for your opinion.",
+  "examples": [
+   "It depends on how much money the city has."
+  ],
+  "notes": "Never \"depends of\".",
+  "misuse": {
+   "sentence": "It depends on, really.",
+   "why": "It depends on needs an object (\"It depends on the price\"); on its own, just say \"It depends\"."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "speaking",
+  "use": "Arguing"
+ },
+ {
+  "id": "v-phr-having-said-that",
+  "term": "Having said that",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "dicho esto",
+  "definition": "Adds a reservation to what you just said.",
+  "examples": [
+   "Having said that, there are some risks we shouldn't ignore."
+  ],
+  "notes": "Very natural in Speaking.",
+  "misuse": {
+   "sentence": "Having said that, also I agree.",
+   "why": "It introduces a contrast or reservation."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "speaking",
+  "use": "Arguing"
+ },
+ {
+  "id": "v-phr-to-be-honest",
+  "term": "To be honest",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "la verdad es que",
+  "definition": "Introduces a frank opinion.",
+  "examples": [
+   "To be honest, I don't think it would work."
+  ],
+  "notes": "Spoken; avoid in formal writing.",
+  "misuse": {
+   "sentence": "To be honest, I am lying.",
+   "why": "It announces sincerity."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "speaking",
+  "use": "Arguing"
+ },
+ {
+  "id": "v-phr-there-s-a-lot-to-be-said-for",
+  "term": "There's a lot to be said for",
+  "category": "exam-phrase",
+  "level": "C2",
+  "translation": "hay mucho a favor de",
+  "definition": "Shows you see advantages in something.",
+  "examples": [
+   "There's a lot to be said for working from home."
+  ],
+  "notes": "Followed by a noun or -ing.",
+  "misuse": {
+   "sentence": "There's a lot to be said for to work from home.",
+   "why": "For + noun or -ing: \"for working\"."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "speaking",
+  "use": "Arguing"
+ },
+ {
+  "id": "v-phr-so-overall",
+  "term": "So, overall",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "así que, en general",
+  "definition": "Rounds off a spoken answer.",
+  "examples": [
+   "So, overall, I think it's a positive change."
+  ],
+  "notes": "Signals you have finished.",
+  "misuse": {
+   "sentence": "So, overall, my first point is that…",
+   "why": "It concludes, so it cannot introduce the first point."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "speaking",
+  "use": "Concluding"
+ },
+ {
+  "id": "v-phr-that-s-why-i-believe",
+  "term": "That's why I believe",
+  "category": "exam-phrase",
+  "level": "C1",
+  "translation": "por eso creo",
+  "definition": "Links your reasons to your conclusion.",
+  "examples": [
+   "That's why I believe young people should travel more."
+  ],
+  "notes": "Clear conclusion that ties back to your reasons.",
+  "misuse": {
+   "sentence": "That's why I believe. It is good.",
+   "why": "It needs a clause after it: \"That's why I believe it is good\"."
+  },
+  "topics": [
+   "communication"
+  ],
+  "section": "speaking",
+  "use": "Concluding"
+ }
+]
