@@ -8,7 +8,7 @@ import { ModelAnswer } from "@/templates/ModelAnswer";
 import { taskText } from "@/templates/taskText";
 import { TemplateRecall } from "@/templates/TemplateRecall";
 import { TemplateScore } from "@/templates/TemplateScore";
-import { TemplateText, TemplateView } from "@/templates/TemplateView";
+import { FilledExample, TemplateText, TemplateView } from "@/templates/TemplateView";
 import styles from "@/templates/templates.module.css";
 import { BackLink } from "@/vocab/BackLink";
 
@@ -37,6 +37,13 @@ export default async function TemplatePage({ params }: PageProps<"/templates/[id
         <TemplateScore id={t.id} />
         <TemplateView template={t} />
       </section>
+      {t.example && (
+        <section className={study.card} aria-label="Filled-in example">
+          <h2 className={study.h2}>Filled-in example</h2>
+          <p className={study.muted}>The same template answering a real task at C2: the fixed wording is the template, the rest is what goes in the gaps.</p>
+          <FilledExample template={t} />
+        </section>
+      )}
       <TemplateRecall template={t} />
       {t.set !== "phrases" && <ModelAnswer templateId={t.id} tasks={tasks} />}
     </main>

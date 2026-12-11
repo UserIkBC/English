@@ -10,7 +10,7 @@ import { TEMPLATE_SCORES_KEY } from "./recall";
 import { ModelAnswer } from "./ModelAnswer";
 import { TemplateDrawer } from "./TemplateDrawer";
 import { TemplateRecall } from "./TemplateRecall";
-import { TemplateText, TemplateView } from "./TemplateView";
+import { FilledExample, TemplateText, TemplateView } from "./TemplateView";
 
 const template = getTemplate("t-presentation-master")!;
 
@@ -38,8 +38,8 @@ describe("TemplateRecall", () => {
     const box = screen.getByRole("region", { name: "Memorise" });
     await user.click(within(box).getByRole("button", { name: "Start" }));
     expect(box).toHaveTextContent("Introduction");
-    expect(box).not.toHaveTextContent("something I have rather strong feelings about");
-    await user.type(within(box).getByLabelText("Type the sentence"), "I'd like to talk about travel, which is something I have rather strong feelings about.");
+    expect(box).not.toHaveTextContent("surprisingly strong feelings");
+    await user.type(within(box).getByLabelText("Type the sentence"), "I'd like to talk about travel – something I have surprisingly strong feelings about, as it happens.");
     await user.click(within(box).getByRole("button", { name: "Check" }));
     expect(within(box).getByRole("status")).toHaveTextContent("100%");
     // The rest left empty: 1 of 5 lines right.
@@ -96,7 +96,24 @@ describe("TemplateText", () => {
     render(<TemplateText template={getTemplate("t-email-master")!} />);
     const text = screen.getByRole("region", { name: "Whole text" });
     expect(text.querySelectorAll("p").length).toBe(getTemplate("t-email-master")!.blocks.length);
-    expect(text).toHaveTextContent("Turning to [point 2], [your answer]. What makes this particularly appealing");
+    expect(text).toHaveTextContent("When it comes to [point 2], [your answer]. What makes this especially appealing");
     expect(within(text).getAllByText("[point 2]")[0].tagName).toBe("MARK");
+  });
+});
+
+describe("C2 fillers and the filled-in example", () => {
+  it("TemplateView lists the C2 fillers for each gap of a block", async () => {
+    const user = userEvent.setup();
+    render(<TemplateView template={getTemplate("t-email-master")!} />);
+    const block = screen.getByRole("region", { name: "Point 1 of the task" });
+    await user.click(within(block).getByText("C2 fillers"));
+    expect(within(block).getByText("it would spare everyone a long and costly journey")).toBeVisible();
+  });
+
+  it("FilledExample shows the master filled in for a real task, paragraph by paragraph", () => {
+    render(<FilledExample template={getTemplate("t-essay-master")!} />);
+    const box = screen.getByRole("region", { name: "Filled-in example" });
+    expect(box.querySelectorAll("p").length).toBe(5);
+    expect(box).toHaveTextContent("Few questions polarise opinion quite as sharply as whether remote working");
   });
 });

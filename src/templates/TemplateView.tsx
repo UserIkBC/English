@@ -55,8 +55,39 @@ export function TemplateView({ template, notes = true }: { template: Template; n
             <TemplateLine key={l} text={l} />
           ))}
           {notes && b.note && <p className={styles.note}>{b.note}</p>}
+          {b.fills && (
+            <details className={styles.fills}>
+              <summary>C2 fillers</summary>
+              <dl>
+                {Object.entries(b.fills).map(([slot, options]) => (
+                  <div key={slot}>
+                    <dt>
+                      <mark className={styles.slot}>{slot}</mark>
+                    </dt>
+                    {options.map((o) => (
+                      <dd key={o}>{o}</dd>
+                    ))}
+                  </div>
+                ))}
+              </dl>
+            </details>
+          )}
         </section>
       ))}
     </div>
+  );
+}
+
+/** A master template filled in for a real task, at C2. */
+export function FilledExample({ template }: { template: Template }) {
+  if (!template.example) return null;
+  return (
+    <section className={styles.text} aria-label="Filled-in example">
+      {template.example.split(/\n\n/).map((para, i) => (
+        <p key={i} style={{ whiteSpace: "pre-line" }}>
+          {para}
+        </p>
+      ))}
+    </section>
   );
 }

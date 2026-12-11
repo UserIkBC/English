@@ -4,39 +4,91 @@
     "section": "warmup",
     "set": "master",
     "title": "Master warm-up answer",
-    "when": "Un marco para cualquier pregunta personal del principio: respuesta directa, motivo y un detalle. Dos o tres frases bastan. Para preguntas de preferencia o de futuro usa la línea correspondiente.",
+    "when": "Un marco para cualquier pregunta personal del principio: respuesta directa, qué te atrae y un ejemplo reciente. Dos o tres frases. Para preguntas de preferencia o de futuro usa la línea correspondiente. Suena natural, no de libro.",
     "blocks": [
       {
         "label": "Direct answer",
         "lines": [
-          "Well, [direct answer to the question]."
-        ]
+          "Well, [direct answer], actually."
+        ],
+        "fills": {
+          "[direct answer]": [
+            "I work as a junior lawyer in Madrid",
+            "I spend most of my free time playing padel",
+            "I live in a small town just outside the city"
+          ]
+        }
       },
       {
-        "label": "Reason",
+        "label": "What draws you to it",
         "lines": [
-          "I suppose that's mainly because [reason]."
-        ]
+          "What really draws me to it is [aspect]."
+        ],
+        "note": "Cleft sentence: más natural y más C2 que 'I like it because…'.",
+        "fills": {
+          "[aspect]": [
+            "the fact that no two days are ever quite the same",
+            "the sense of camaraderie you get from playing with friends",
+            "the peace and quiet, especially after a hectic week"
+          ]
+        }
       },
       {
-        "label": "Detail",
+        "label": "A recent example",
         "lines": [
-          "For instance, [short example or detail], which is something I've always [enjoyed / found rewarding]."
-        ]
+          "Only last [week / month], for instance, I [recent example], which [why it mattered]."
+        ],
+        "fills": {
+          "[week / month]": [
+            "week",
+            "month",
+            "weekend"
+          ],
+          "[recent example]": [
+            "was put in charge of a case on my own for the first time",
+            "managed to win a tournament against a far stronger pair",
+            "went for a long walk in the hills just behind my house"
+          ],
+          "[why it mattered]": [
+            "was quite a milestone for me",
+            "did wonders for my confidence",
+            "reminded me how lucky I am to live there"
+          ]
+        }
       },
       {
         "label": "If it asks you to choose",
         "lines": [
-          "If I had to choose, I'd go for [option], although I must admit [small concession]."
-        ]
+          "If I had to choose, I'd probably opt for [option], although I can certainly see the appeal of [other option]."
+        ],
+        "fills": {
+          "[option]": [
+            "a quiet evening in",
+            "travelling by train",
+            "living in the countryside"
+          ],
+          "[other option]": [
+            "a night out with friends",
+            "the convenience of flying",
+            "being in the thick of things in a city"
+          ]
+        }
       },
       {
         "label": "If it asks about the future",
         "lines": [
-          "Looking ahead, I'm hoping to [plan] in the not-too-distant future."
-        ]
+          "Looking ahead, I'm hoping to [plan] in the not-too-distant future – fingers crossed."
+        ],
+        "fills": {
+          "[plan]": [
+            "specialise in international law",
+            "spend some time working abroad",
+            "finally get my C2 certificate"
+          ]
+        }
       }
-    ]
+    ],
+    "example": "Well, I work as a junior lawyer in Madrid, actually. What really draws me to it is the fact that no two days are ever quite the same. Only last week, for instance, I was put in charge of a case on my own for the first time, which was quite a milestone for me."
   },
   {
     "id": "t-presentation-master",
@@ -48,75 +100,205 @@
       {
         "label": "Introduction",
         "lines": [
-          "I'd like to talk about [topic], which is something I have rather strong feelings about."
-        ]
+          "I'd like to talk about [topic] – something I have surprisingly strong feelings about, as it happens."
+        ],
+        "fills": {
+          "[topic]": [
+            "a teacher who influenced me",
+            "the way we use our phones",
+            "a city I'd love to live in"
+          ]
+        }
       },
       {
         "label": "Point 1",
         "lines": [
-          "To begin with, as far as [point 1] is concerned, I'd say that [answer], largely because [reason]."
-        ]
+          "To begin with, as far as [point 1] is concerned, what strikes me most is [answer], largely because [reason]."
+        ],
+        "fills": {
+          "[point 1]": [
+            "the person herself",
+            "our daily habits",
+            "the city itself"
+          ],
+          "[answer]": [
+            "how much she expected of us",
+            "how rarely we put them down",
+            "its extraordinary blend of old and new"
+          ],
+          "[reason]": [
+            "nobody had ever pushed me that hard before",
+            "they're designed to be as addictive as possible",
+            "you can turn a corner and find yourself in a different century"
+          ]
+        }
       },
       {
         "label": "Point 2",
         "lines": [
-          "Moving on to [point 2], a case in point would be [example], when [what happened]."
-        ]
+          "Turning to [point 2], a case in point would be [example], when [what happened] – and that really brought home to me that [lesson]."
+        ],
+        "note": "'bring home to someone that…' = hacer que alguien se dé cuenta de verdad de algo.",
+        "fills": {
+          "[point 2]": [
+            "the help she gave me",
+            "the effect on our relationships",
+            "my reasons for wanting to live there"
+          ],
+          "[example]": [
+            "my final year at school",
+            "a family dinner a few months ago",
+            "a weekend I spent there last spring"
+          ],
+          "[what happened]": [
+            "she stayed behind every Friday to help me prepare for my exams",
+            "everyone round the table was scrolling instead of talking",
+            "I stumbled across a tiny jazz bar in the old town"
+          ],
+          "[lesson]": [
+            "a good teacher can change the course of your life",
+            "we've lost the art of simply being together",
+            "it's the unexpected moments that stay with you"
+          ]
+        }
       },
       {
         "label": "Point 3",
         "lines": [
-          "As for [point 3], I'm inclined to think that [opinion], although I can see why some people might [think otherwise]."
-        ]
+          "As for [point 3], I'm inclined to think that [opinion], though I can see why some people might [think otherwise]."
+        ],
+        "fills": {
+          "[point 3]": [
+            "the recognition teachers get",
+            "possible solutions",
+            "the practicalities of moving"
+          ],
+          "[opinion]": [
+            "they are chronically undervalued",
+            "setting aside phone-free time would go a long way",
+            "I'd jump at the chance if the right job came along"
+          ],
+          "[think otherwise]": [
+            "argue that the long holidays make up for it",
+            "find that unrealistic",
+            "find the cost of living off-putting"
+          ]
+        }
       },
       {
         "label": "Conclusion",
         "lines": [
           "So, all things considered, [one-sentence conclusion]."
-        ]
+        ],
+        "fills": {
+          "[one-sentence conclusion]": [
+            "I owe her far more than I ever realised at the time",
+            "it's high time we took back control of our attention",
+            "it's a place I keep coming back to, at least in my head"
+          ]
+        }
       }
-    ]
+    ],
+    "example": "I'd like to talk about a teacher who influenced me – something I have surprisingly strong feelings about, as it happens. To begin with, as far as the person herself is concerned, what strikes me most is how much she expected of us, largely because nobody had ever pushed me that hard before. Turning to the help she gave me, a case in point would be my final year at school, when she stayed behind every Friday to help me prepare for my exams – and that really brought home to me that a good teacher can change the course of your life. As for the recognition teachers get, I'm inclined to think that they are chronically undervalued, though I can see why some people might argue that the long holidays make up for it. So, all things considered, I owe her far more than I ever realised at the time."
   },
   {
     "id": "t-summary-master",
     "section": "summary",
     "set": "master",
     "title": "Master summary: fill in the gaps",
-    "when": "Para el Part 2. Cuatro puntos clave en 40 segundos, en orden, con estilo indirecto. Después, el mismo marco de opinión para cada una de las tres preguntas.",
+    "when": "Para el Part 2. Cuatro puntos clave en 40 segundos, en orden, con estilo indirecto y alguna pasiva. Después, el mismo marco de opinión para cada una de las tres preguntas.",
     "blocks": [
       {
         "label": "Introduction",
         "lines": [
           "Since you weren't able to make it to the [meeting / lecture], let me bring you up to speed."
         ],
-        "note": "'bring someone up to speed' = poner a alguien al día."
+        "note": "'bring someone up to speed' = poner a alguien al día.",
+        "fills": {
+          "[meeting / lecture]": [
+            "meeting",
+            "seminar",
+            "planning session"
+          ]
+        }
       },
       {
         "label": "Key point 1",
         "lines": [
           "The main point that came up was that [key point 1]."
-        ]
+        ],
+        "fills": {
+          "[key point 1]": [
+            "the office will be closed for refurbishment in March",
+            "attendance at the evening classes has fallen sharply",
+            "the budget for next year has been cut by ten per cent"
+          ]
+        }
       },
       {
         "label": "Key points 2 and 3",
         "lines": [
-          "On top of that, they raised the issue of [key point 2], and it was pointed out that [key point 3]."
-        ]
+          "On top of that, the issue of [key point 2] was raised, and it was pointed out that [key point 3]."
+        ],
+        "note": "Pasivas ('was raised', 'it was pointed out'): típicas de un resumen de reunión.",
+        "fills": {
+          "[key point 2]": [
+            "where everyone will work in the meantime",
+            "the timing of the classes",
+            "staff training"
+          ],
+          "[key point 3]": [
+            "the meeting rooms on the third floor will remain open",
+            "many students simply can't get there by six",
+            "online courses would cost far less"
+          ]
+        }
       },
       {
         "label": "Key point 4",
         "lines": [
           "Last but not least, it was agreed that [key point 4]."
-        ]
+        ],
+        "fills": {
+          "[key point 4]": [
+            "we'll review the arrangements after two weeks",
+            "a short survey will go out to all students",
+            "the final decision will be taken next month"
+          ]
+        }
       },
       {
         "label": "Each follow-up question",
         "lines": [
-          "That's an interesting question. On balance, I'd say [opinion], mainly because [reason].",
+          "That's an interesting one. On balance, I'd say [opinion], chiefly because [reason] – though I'd hesitate to generalise.",
           "Take [example], for instance: [what happens]."
-        ]
+        ],
+        "note": "'though I'd hesitate to generalise' es hedging: matiza tu opinión, rasgo típico de C2.",
+        "fills": {
+          "[opinion]": [
+            "working from home for a few weeks is perfectly manageable",
+            "evening classes still have a future",
+            "online training is a false economy"
+          ],
+          "[reason]": [
+            "most of our work can be done remotely",
+            "people value the chance to meet face to face",
+            "people rarely give it their full attention"
+          ],
+          "[example]": [
+            "my own team",
+            "the language school near my flat",
+            "the compliance course we all had to take last year"
+          ],
+          "[what happens]": [
+            "we hardly ever need to be in the same room",
+            "its classes are always full despite the late start",
+            "most of us had it running in the background while we did other things"
+          ]
+        }
       }
-    ]
+    ],
+    "example": "Since you weren't able to make it to the meeting, let me bring you up to speed. The main point that came up was that the office will be closed for refurbishment in March. On top of that, the issue of where everyone will work in the meantime was raised, and it was pointed out that the meeting rooms on the third floor will remain open. Last but not least, it was agreed that we'll review the arrangements after two weeks.\n\nThat's an interesting one. On balance, I'd say working from home for a few weeks is perfectly manageable, chiefly because most of our work can be done remotely – though I'd hesitate to generalise. Take my own team, for instance: we hardly ever need to be in the same room."
   },
   {
     "id": "t-recommendation-master",
@@ -128,35 +310,98 @@
       {
         "label": "Choice",
         "lines": [
-          "Thanks for your message. Having weighed up the options, I'd say [option] would suit you down to the ground."
+          "Thanks for your message. Having weighed up the options, I reckon [option] would suit you down to the ground."
         ],
-        "note": "'suit someone down to the ground' = venirle perfecto."
+        "note": "'suit someone down to the ground' = venirle perfecto.",
+        "fills": {
+          "[option]": [
+            "the weekend course in Bath",
+            "the second flat you sent me",
+            "the smaller laptop"
+          ]
+        }
       },
       {
         "label": "Reason 1",
         "lines": [
-          "The main reason is that you mentioned you need [need 1], and [option] [how it meets that need]."
-        ]
+          "What tips the balance for me is that you mentioned [need 1], and [option] [how it meets that need]."
+        ],
+        "note": "'What tips the balance is…' = lo que decanta la balanza (cleft sentence).",
+        "fills": {
+          "[need 1]": [
+            "you can only get away at weekends",
+            "you need somewhere close to the station",
+            "you're always on the move"
+          ],
+          "[option]": [
+            "the Bath course",
+            "that flat",
+            "the smaller model"
+          ],
+          "[how it meets that need]": [
+            "runs entirely on Saturdays and Sundays",
+            "is barely five minutes' walk away",
+            "weighs next to nothing"
+          ]
+        }
       },
       {
         "label": "Reason 2",
         "lines": [
-          "What's more, it [second advantage], which is ideal given that [need 2]."
-        ]
+          "On top of that, it [second advantage], which is ideal given that [need 2]."
+        ],
+        "fills": {
+          "[second advantage]": [
+            "includes accommodation",
+            "comes fully furnished",
+            "has a battery that lasts all day"
+          ],
+          "[need 2]": [
+            "you're keen to keep costs down",
+            "you're moving at short notice",
+            "you often work on trains"
+          ]
+        }
       },
       {
         "label": "Ruling out another option",
         "lines": [
-          "Admittedly, [other option] [its advantage], but it [drawback], so it wouldn't really meet your needs."
-        ]
+          "Admittedly, [other option] [its advantage], but it [drawback], so it would fall short of what you're after."
+        ],
+        "note": "'fall short of' = no llegar a cumplir lo que buscas.",
+        "fills": {
+          "[other option]": [
+            "the London course",
+            "the first flat",
+            "the larger model"
+          ],
+          "[its advantage]": [
+            "has a better reputation",
+            "is a little cheaper",
+            "has a bigger screen"
+          ],
+          "[drawback]": [
+            "runs on weekdays",
+            "is a long way from the station",
+            "is far too heavy to carry around"
+          ]
+        }
       },
       {
         "label": "Conclusion",
         "lines": [
           "So, all things considered, I'd go for [option] without a second thought."
-        ]
+        ],
+        "fills": {
+          "[option]": [
+            "the Bath course",
+            "the second flat",
+            "the smaller laptop"
+          ]
+        }
       }
-    ]
+    ],
+    "example": "Thanks for your message. Having weighed up the options, I reckon the weekend course in Bath would suit you down to the ground. What tips the balance for me is that you mentioned you can only get away at weekends, and the Bath course runs entirely on Saturdays and Sundays. On top of that, it includes accommodation, which is ideal given that you're keen to keep costs down. Admittedly, the London course has a better reputation, but it runs on weekdays, so it would fall short of what you're after. So, all things considered, I'd go for the Bath course without a second thought."
   },
   {
     "id": "t-argument-master",
@@ -168,50 +413,97 @@
       {
         "label": "Position",
         "lines": [
-          "This is a statement I'd [broadly agree with / take issue with], and I'll explain why."
-        ]
+          "This is a statement I'd [broadly go along with / take issue with], and I'll explain why."
+        ],
+        "fills": {
+          "[broadly go along with / take issue with]": [
+            "broadly go along with",
+            "take issue with",
+            "only partly agree with"
+          ]
+        }
       },
       {
         "label": "Reason 1",
         "lines": [
-          "First and foremost, [reason 1], and this is borne out by [example]."
-        ]
+          "What it boils down to, for me, is that [reason 1] – and this is borne out by [example]."
+        ],
+        "note": "'What it boils down to is…' = en el fondo, se reduce a… 'be borne out by' = verse confirmado por.",
+        "fills": {
+          "[reason 1]": [
+            "people learn far more by doing than by listening",
+            "convenience almost always wins in the end",
+            "trust is far harder to rebuild than to lose"
+          ],
+          "[example]": [
+            "the success of apprenticeship schemes",
+            "the decline of the high street",
+            "the countless scandals of recent years"
+          ]
+        }
       },
       {
         "label": "Reason 2",
         "lines": [
           "Another point worth bearing in mind is that [reason 2]."
-        ]
+        ],
+        "fills": {
+          "[reason 2]": [
+            "the skills employers value most are rarely taught in a lecture hall",
+            "younger generations have very different expectations",
+            "the costs tend to fall on those least able to bear them"
+          ]
+        }
       },
       {
         "label": "Other side",
         "lines": [
-          "Of course, some people would argue that [opposing view], and I can see where they're coming from."
-        ]
+          "Of course, there are those who'd argue that [opposing view], and I can see where they're coming from."
+        ],
+        "fills": {
+          "[opposing view]": [
+            "a solid theoretical grounding is indispensable",
+            "this is just a passing trend",
+            "regulation would stifle innovation"
+          ]
+        }
       },
       {
         "label": "Conclusion",
         "lines": [
           "Even so, I'd maintain that [your opinion], because at the end of the day [final reason]."
-        ]
+        ],
+        "fills": {
+          "[your opinion]": [
+            "practical experience should come first",
+            "the change is here to stay",
+            "some form of regulation is long overdue"
+          ],
+          "[final reason]": [
+            "that's what actually prepares people for the real world",
+            "people rarely go back once they've tasted the alternative",
+            "the stakes are simply too high to leave it to chance"
+          ]
+        }
       }
-    ]
+    ],
+    "example": "This is a statement I'd broadly go along with, and I'll explain why. What it boils down to, for me, is that people learn far more by doing than by listening – and this is borne out by the success of apprenticeship schemes. Another point worth bearing in mind is that the skills employers value most are rarely taught in a lecture hall. Of course, there are those who'd argue that a solid theoretical grounding is indispensable, and I can see where they're coming from. Even so, I'd maintain that practical experience should come first, because at the end of the day that's what actually prepares people for the real world."
   },
   {
     "id": "t-speaking-any",
     "section": "speaking",
     "set": "phrases",
     "title": "Phrase bank for any Speaking part",
-    "when": "Para ganar tiempo sin quedarte callado, dar tu opinión con matices y corregirte con naturalidad. Sirven en todas las partes.",
+    "when": "Para ganar tiempo sin quedarte callado, dar tu opinión con matices y corregirte con naturalidad. Sirven en todas las partes. C2 hablado es natural e idiomático, no 'de libro'.",
     "blocks": [
       {
         "label": "Buying time",
         "lines": [
-          "That's an interesting question – let me think about it for a second.",
-          "I've never really thought about it before, but I suppose [first idea].",
-          "It's hard to say, but if I had to choose, I'd go for [option]."
+          "That's an interesting one – let me just gather my thoughts for a second.",
+          "I can't say I've ever given it much thought, but off the top of my head, I'd say [first idea].",
+          "It's a tricky one, but if push came to shove, I'd go for [option]."
         ],
-        "note": "Mejor una frase de relleno de calidad que un silencio de cinco segundos."
+        "note": "'off the top of my head' = así de primeras; 'if push came to shove' = si no me quedara más remedio."
       },
       {
         "label": "Giving an opinion",
@@ -222,24 +514,33 @@
         ]
       },
       {
+        "label": "Emphasising",
+        "lines": [
+          "What really gets me is [thing].",
+          "The thing is, [key point].",
+          "If anything, [stronger version of the point]."
+        ],
+        "note": "Cleft sentences habladas: dan énfasis y fluidez."
+      },
+      {
         "label": "Giving a reason or example",
         "lines": [
-          "The main reason is that [reason].",
-          "Take [example], for instance: [what happened]."
+          "What it boils down to is that [reason].",
+          "You only have to look at [example] to see that [what it shows]."
         ]
       },
       {
         "label": "Correcting yourself",
         "lines": [
           "Or rather, [correction].",
-          "What I mean is that [clearer version]."
+          "What I'm trying to say is that [clearer version]."
         ],
-        "note": "Corregirse bien no resta: demuestra control del idioma."
+        "note": "Corregirse con naturalidad no resta: demuestra control del idioma."
       },
       {
         "label": "Wrapping up",
         "lines": [
-          "So, all in all, [short conclusion].",
+          "So, all things considered, [short conclusion].",
           "That's why, at the end of the day, I'd say [opinion]."
         ]
       }

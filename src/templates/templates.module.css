@@ -24,3 +24,9 @@
 .links { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 6px 0 12px; }
 .links a { display: inline-block; padding: 6px 12px; border: 1px solid var(--hair); border-radius: 999px; font-size: 14px; color: inherit; text-decoration: none; }
 .links a:hover { border-color: var(--accent); }
+.fills { margin: 6px 0 0; font-size: 14px; }
+.fills summary { cursor: pointer; color: var(--accent); font-weight: 600; min-height: 32px; line-height: 32px; }
+.fills dl { margin: 4px 0 0; }
+.fills dt { margin-top: 8px; }
+.fills dd { margin: 2px 0 0 16px; color: var(--secondary); }
+.fills dd::before { content: "→ "; }

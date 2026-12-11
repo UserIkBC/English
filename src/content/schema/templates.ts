@@ -27,7 +27,13 @@ export type TemplateSet = (typeof TEMPLATE_SETS)[number];
 const str = z.string().trim().min(1);
 
 /** A line is a sentence to learn; the parts to change are in [square brackets]. */
-const block = z.object({ label: str, lines: z.array(str).min(1), note: str.optional() });
+const block = z.object({
+  label: str,
+  lines: z.array(str).min(1),
+  note: str.optional(),
+  /** C2 examples of what to put in each gap of this block, keyed by the gap as written: "[reason]". */
+  fills: z.record(z.string(), z.array(str).min(2).max(3)).optional(),
+});
 
 export const templateSchema = z
   .object({
@@ -38,14 +44,19 @@ export const templateSchema = z
     /** In Spanish: when to use it. */
     when: str,
     blocks: z.array(block).min(2),
+    /** The template filled in for a real task, at C2 (paragraphs separated by a blank line). Required for masters. */
+    example: str.optional(),
   })
   .superRefine((t, ctx) => {
+    if (t.set === "master" && !t.example) ctx.addIssue({ code: "custom", path: ["example"], message: "Una plantilla maestra necesita un ejemplo completo" });
     for (const [i, b] of t.blocks.entries()) {
       for (const [j, line] of b.lines.entries()) {
         const open = (line.match(/\[/g) ?? []).length;
         const close = (line.match(/\]/g) ?? []).length;
         if (open !== close || /\[[^\]]*\[/.test(line)) ctx.addIssue({ code: "custom", path: ["blocks", i, "lines", j], message: "Corchetes sin cerrar" });
       }
+      for (const key of Object.keys(b.fills ?? {}))
+        if (!b.lines.some((l) => l.includes(key))) ctx.addIssue({ code: "custom", path: ["blocks", i, "fills", key], message: "Ese hueco no está en el bloque" });
     }
   });
 

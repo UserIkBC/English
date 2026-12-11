@@ -4,7 +4,7 @@
     "section": "email",
     "set": "master",
     "title": "Master email: fill in the gaps",
-    "when": "Sirve para casi cualquier email del Part 1 (a un jefe, compañero, profesor u organizador): sugerir, recomendar, explicar, avisar o preguntar. Cada párrafo responde a un punto de la tarea, en orden. Solo rellenas los huecos. Sale con 110–140 palabras. Para alguien que no conoces, cambia el saludo y la despedida por los de la plantilla formal.",
+    "when": "Sirve para casi cualquier email del Part 1 (a un jefe, compañero, profesor u organizador): sugerir, recomendar, explicar, avisar o preguntar. Cada párrafo responde a un punto de la tarea, en orden. Solo rellenas los huecos; debajo de cada bloque tienes ejemplos C2 para cada hueco. Sale con unas 150–170 palabras: de sobra para el mínimo de 50 y cabe en 15 minutos. Para alguien que no conoces, usa la versión formal.",
     "blocks": [
       {
         "label": "Greeting",
@@ -15,117 +15,305 @@
       {
         "label": "Opening",
         "lines": [
-          "Thank you for your email about [topic] – it sounds like a fantastic idea, and I'd be more than happy to chip in with a few thoughts."
+          "Many thanks for your email about [topic] – it sounds like a terrific initiative, and I'd be only too happy to share a few thoughts."
         ],
-        "note": "'chip in' = aportar. Funciona con cualquier tema."
+        "note": "'only too happy to' = encantadísimo de. Más natural y más C2 que 'more than happy'.",
+        "fills": {
+          "[topic]": [
+            "the team away day",
+            "next month's open day",
+            "the new mentoring scheme"
+          ]
+        }
       },
       {
         "label": "Point 1 of the task",
         "lines": [
-          "First and foremost, as regards [point 1], I'd strongly suggest [your idea], not least because [reason]."
+          "To my mind, the obvious place to start is [point 1]: what I'd suggest is [your idea], not least because [reason]."
         ],
-        "note": "'as regards' + el punto tal como lo dice la tarea; 'not least because' = sobre todo porque."
+        "note": "'what I'd suggest is…' es una cleft sentence: pone el foco en tu idea. 'not least because' = sobre todo porque.",
+        "fills": {
+          "[point 1]": [
+            "the activities",
+            "the choice of venue",
+            "the timing"
+          ],
+          "[your idea]": [
+            "a half-day cookery workshop followed by a relaxed lunch",
+            "somewhere within walking distance of the office",
+            "a short, hands-on session rather than a lecture"
+          ],
+          "[reason]": [
+            "it would foster a far stronger sense of team spirit than yet another presentation",
+            "it would spare everyone a long and costly journey",
+            "people tend to retain far more when they are actively involved"
+          ]
+        }
       },
       {
         "label": "Point 2 of the task",
         "lines": [
-          "Turning to [point 2], [your answer].",
-          "What makes this particularly appealing is that [benefit or reason]."
+          "When it comes to [point 2], [your answer].",
+          "What makes this especially appealing is that [benefit]."
         ],
-        "note": "Si el punto 2 es una pregunta tuya: 'Turning to [point 2], I was wondering whether [question].'"
+        "note": "Si el punto 2 es una pregunta tuya: 'When it comes to [point 2], I was wondering whether [question].'",
+        "fills": {
+          "[point 2]": [
+            "the venue",
+            "the budget",
+            "getting people on board"
+          ],
+          "[your answer]": [
+            "the riverside conference centre would be ideal",
+            "we could keep costs down considerably by booking well in advance",
+            "a quick online poll would be the simplest way to gauge interest"
+          ],
+          "[benefit]": [
+            "it caters for every taste without breaking the bank",
+            "it strikes the right balance between cost and impact",
+            "everyone would feel they had a genuine say in the matter"
+          ]
+        }
       },
       {
         "label": "Point 3 of the task",
         "lines": [
-          "As for [point 3], [your answer], since [reason]; otherwise, we might well end up [bad result]."
+          "As for [point 3], I'd be inclined to [your answer], if only because [reason]; otherwise, we may well end up [bad result]."
         ],
-        "note": "Si no encaja 'otherwise…', termina la frase en [reason]."
+        "note": "'if only because' = aunque solo sea porque. 'end up' + -ing o + with: 'end up wasting…', 'end up with…'.",
+        "fills": {
+          "[point 3]": [
+            "anything to avoid",
+            "the date",
+            "what happens afterwards"
+          ],
+          "[your answer]": [
+            "steer clear of anything overly competitive",
+            "hold off until the end-of-year rush is over",
+            "circulate a brief summary of the day"
+          ],
+          "[reason]": [
+            "such activities tend to alienate quieter colleagues",
+            "people will be far more relaxed once the deadlines have passed",
+            "it would keep the momentum going"
+          ],
+          "[bad result]": [
+            "putting people off altogether",
+            "with half the team unable to attend",
+            "with all the good ideas quickly forgotten"
+          ]
+        }
       },
       {
         "label": "Closing",
         "lines": [
-          "I hope this proves useful – do let me know if you'd like to go over any of it in more detail."
-        ]
+          "I hope some of this proves useful – do give me a shout if you'd like to talk any of it through."
+        ],
+        "note": "'give me a shout' = dímelo (semiformal y muy natural). 'talk something through' = comentarlo con calma."
       },
       {
         "label": "Sign-off",
         "lines": [
-          "Best wishes,",
+          "All the best,",
           "[Your name]"
         ]
       }
-    ]
+    ],
+    "example": "Hi Laura,\n\nMany thanks for your email about the team away day – it sounds like a terrific initiative, and I'd be only too happy to share a few thoughts.\n\nTo my mind, the obvious place to start is the activities: what I'd suggest is a half-day cookery workshop followed by a relaxed lunch, not least because it would foster a far stronger sense of team spirit than yet another presentation.\n\nWhen it comes to the venue, the riverside conference centre would be ideal. What makes this especially appealing is that it's within walking distance of the office, so nobody would face a long journey.\n\nAs for anything to avoid, I'd be inclined to steer clear of anything overly competitive, if only because such activities tend to alienate quieter colleagues; otherwise, we may well end up putting people off altogether.\n\nI hope some of this proves useful – do give me a shout if you'd like to talk any of it through.\n\nAll the best,\nAlex"
   },
   {
     "id": "t-essay-master",
     "section": "essay",
     "set": "master",
     "title": "Master essay: fill in the gaps",
-    "when": "Sirve para cualquier afirmación del Part 2, estés a favor o en contra: solo cambias [your position]. Usa las tres 'views' del enunciado: dos como tus razones y una como la postura contraria que rebates. Sale con 280–320 palabras.",
+    "when": "Sirve para cualquier afirmación del Part 2, estés a favor o en contra: solo cambias [your position]. Usa las tres 'views' del enunciado: dos como tus razones y una como la postura contraria que rebates. Sale con unas 275–320 palabras (mínimo 250). Debajo de cada bloque tienes ejemplos C2 para cada hueco (sobre el teletrabajo, para que veas cómo encajan).",
     "blocks": [
       {
         "label": "Introduction",
         "lines": [
-          "Whether [statement in your own words] is a question that has sparked considerable debate in recent years.",
-          "While there are compelling arguments on both sides, I am firmly of the view that [your position], for the reasons outlined below."
+          "Few questions polarise opinion quite as sharply as whether [statement in your own words].",
+          "Having weighed up the arguments, I would contend that [your position] – though not, perhaps, for the reasons most commonly advanced."
         ],
-        "note": "Parafrasea la afirmación, no la copies. [your position] = 'this is indeed the case' / 'this is far from being the case'."
+        "note": "Parafrasea la afirmación, no la copies. 'Having weighed up' es una participle clause; 'though not, perhaps, for the reasons most commonly advanced' añade un matiz que suena muy maduro.",
+        "fills": {
+          "[statement in your own words]": [
+            "remote working benefits employees and employers alike",
+            "social media has done more harm than good to public debate",
+            "university education should be free for everyone"
+          ],
+          "[your position]": [
+            "this is broadly the case",
+            "the claim is considerably overstated",
+            "the benefits do outweigh the costs, albeit by a narrower margin than is often assumed"
+          ]
+        }
       },
       {
         "label": "Reason 1 (a view from the task)",
         "lines": [
-          "First and foremost, it is worth considering that [reason 1].",
-          "There is little doubt that [explanation], and this is particularly evident when it comes to [area].",
-          "A case in point is [example], which clearly illustrates how [effect]."
-        ]
+          "What lends this view particular weight is the fact that [reason 1].",
+          "This is nowhere more evident than in [area], where [what happens].",
+          "A telling example is [example], which illustrates just how [effect]."
+        ],
+        "note": "Tres estructuras C2: cleft sentence ('What lends…'), comparación negativa ('nowhere more evident than') y 'just how' + adjetivo/adverbio.",
+        "fills": {
+          "[reason 1]": [
+            "the daily commute exacts a heavy toll on both time and well-being",
+            "flexibility has become a decisive factor in attracting and retaining talent",
+            "productivity hinges far more on autonomy than on physical presence"
+          ],
+          "[area]": [
+            "large cities",
+            "the technology sector",
+            "families with young children"
+          ],
+          "[what happens]": [
+            "employees routinely spend well over an hour a day in transit",
+            "firms that refuse to offer it struggle to fill vacancies",
+            "parents juggle childcare and work on a daily basis"
+          ],
+          "[example]": [
+            "the four-day-week trials carried out in the UK",
+            "the abrupt shift to home working during the pandemic",
+            "the experience of companies that have gone fully remote"
+          ],
+          "[effect]": [
+            "resilient organisations can prove when they are forced to adapt",
+            "much productivity depends on trust rather than supervision",
+            "quickly long-standing habits can change"
+          ]
+        }
       },
       {
         "label": "Reason 2 (another view)",
         "lines": [
-          "Furthermore, [reason 2].",
+          "Equally significant is [reason 2].",
           "Not only does [subject] [effect 1], but it also [effect 2].",
-          "Were [condition] to [happen], [consequence] would almost certainly follow."
+          "Were [this trend] to [be reversed], [consequence] would almost inevitably follow."
         ],
-        "note": "Dos estructuras C2 seguidas: inversión con 'Not only does' y condicional invertido con 'Were… to'."
+        "note": "'Equally significant is' + sustantivo: inversión con nominalización. Después, 'Not only does…' y el condicional invertido 'Were… to…'.",
+        "fills": {
+          "[reason 2]": [
+            "the considerable saving on office space",
+            "the growing reliance on digital tools",
+            "the impact on employees' mental health"
+          ],
+          "[subject]": [
+            "it",
+            "remote work",
+            "this arrangement"
+          ],
+          "[effect 1]": [
+            "reduce overheads",
+            "free up valuable time",
+            "foster a sense of autonomy"
+          ],
+          "[effect 2]": [
+            "widens the pool of potential recruits",
+            "cuts carbon emissions",
+            "boosts morale"
+          ],
+          "[this trend]": [
+            "this trend",
+            "such a policy",
+            "employers"
+          ],
+          "[be reversed]": [
+            "be reversed",
+            "be abandoned",
+            "insist on a full return to the office"
+          ],
+          "[consequence]": [
+            "a wave of resignations",
+            "a sharp decline in morale",
+            "the loss of hard-won flexibility"
+          ]
+        }
       },
       {
         "label": "Opposing view and rebuttal",
         "lines": [
-          "Admittedly, those who take the opposite view would contend that [opposing argument].",
-          "There is undoubtedly some merit in this, since [what is true in it].",
-          "Nevertheless, it fails to take into account the fact that [rebuttal], which, to my mind, carries far greater weight."
-        ]
+          "Admittedly, it could be argued that [opposing argument], and this objection is not without merit, since [what is true in it].",
+          "Yet it rests on the questionable assumption that [flawed assumption], and overlooks [what it ignores]."
+        ],
+        "note": "Concedes y luego desmontas la premisa ('rests on the questionable assumption that'): así se rebate a nivel C2.",
+        "fills": {
+          "[opposing argument]": [
+            "remote work erodes team cohesion",
+            "junior staff miss out on learning from experienced colleagues",
+            "the boundary between work and home becomes dangerously blurred"
+          ],
+          "[what is true in it]": [
+            "spontaneous collaboration is undeniably harder at a distance",
+            "much know-how is passed on informally",
+            "many people do find it hard to switch off"
+          ],
+          "[flawed assumption]": [
+            "collaboration can only flourish in an office",
+            "presence is a reliable proxy for productivity",
+            "the problem lies in the location rather than in the way work is organised"
+          ],
+          "[what it ignores]": [
+            "the wealth of digital tools designed precisely for that purpose",
+            "the growing body of evidence from hybrid teams",
+            "the role that clear boundaries and good management can play"
+          ]
+        }
       },
       {
         "label": "Conclusion",
         "lines": [
-          "In conclusion, although [brief concession], I remain convinced that [your position, reworded].",
-          "Ultimately, the key lies in [final recommendation or thought]."
-        ]
+          "On balance, then, while [brief concession], I remain convinced that [your position, reworded].",
+          "Ultimately, the real question is not whether [the statement's issue], but how [the more useful question]."
+        ],
+        "note": "La última frase ('not whether… but how…') replantea el debate: un cierre muy de C2.",
+        "fills": {
+          "[brief concession]": [
+            "remote work is no panacea",
+            "some roles undeniably require physical presence",
+            "the transition has not been painless"
+          ],
+          "[your position, reworded]": [
+            "its advantages far outweigh its drawbacks",
+            "the case in its favour is compelling",
+            "it is here to stay"
+          ],
+          "[the statement's issue]": [
+            "people should work from home",
+            "technology is a force for good",
+            "education should be free"
+          ],
+          "[the more useful question]": [
+            "we can make it work for everyone",
+            "we can harness it responsibly",
+            "its cost can be shared fairly"
+          ]
+        }
       }
-    ]
+    ],
+    "example": "Few questions polarise opinion quite as sharply as whether remote working benefits employees and employers alike. Having weighed up the arguments, I would contend that this is broadly the case – though not, perhaps, for the reasons most commonly advanced.\n\nWhat lends this view particular weight is the fact that the daily commute exacts a heavy toll on both time and well-being. This is nowhere more evident than in large cities, where employees routinely spend well over an hour a day in transit. A telling example is the abrupt shift to home working during the pandemic, which illustrates just how resilient organisations can prove when they are forced to adapt.\n\nEqually significant is the considerable saving on office space. Not only does remote work reduce overheads, but it also widens the pool of potential recruits, since companies are no longer confined to candidates who live nearby. Were employers to insist on a full return to the office, a wave of resignations would almost inevitably follow.\n\nAdmittedly, it could be argued that remote work erodes team cohesion, and this objection is not without merit, since spontaneous collaboration is undeniably harder at a distance. Yet it rests on the questionable assumption that collaboration can only flourish in an office, and overlooks the wealth of digital tools designed precisely for that purpose. Many hybrid teams, moreover, reserve their time together for the tasks that genuinely benefit from it.\n\nOn balance, then, while remote work is no panacea, I remain convinced that its advantages far outweigh its drawbacks. Ultimately, the real question is not whether people should work from home, but how we can make it work for everyone."
   },
   {
     "id": "t-email-any",
     "section": "email",
     "set": "phrases",
     "title": "Phrase bank: openings, links and closings",
-    "when": "Frases de nivel C2 que encajan en prácticamente cualquier email. Apréndete una de cada bloque para cada registro y tendrás el principio y el final hechos antes de leer la tarea.",
+    "when": "Frases C2 que encajan en prácticamente cualquier email. Apréndete una de cada bloque para cada registro y tendrás el principio y el final hechos antes de leer la tarea.",
     "blocks": [
       {
         "label": "Opening · semi-formal",
         "lines": [
-          "Thanks for getting in touch about [topic] – I'd be more than happy to share a few thoughts.",
+          "Many thanks for your email about [topic] – it sounds like a terrific initiative, and I'd be only too happy to share a few thoughts.",
           "It was great to hear about [topic], and I'm delighted to have the chance to chip in.",
-          "Many thanks for your message – [topic] sounds like a fantastic initiative."
+          "Thanks for reaching out about [topic] – it's something I've been giving quite a lot of thought to."
         ],
-        "note": "'chip in' = aportar (informal-neutro)."
+        "note": "'chip in' = aportar; 'reach out' = ponerse en contacto."
       },
       {
         "label": "Opening · formal",
         "lines": [
           "Thank you for your email regarding [topic]. I would welcome the opportunity to contribute.",
-          "I am writing in response to your recent email concerning [topic].",
+          "I am writing in response to your recent email concerning [topic], on which I would be glad to offer some thoughts.",
           "I was delighted to receive your invitation to share my views on [topic]."
         ]
       },
@@ -133,24 +321,32 @@
         "label": "Opening · informal",
         "lines": [
           "It was so good to hear from you – it's been far too long!",
-          "Thanks for your message – what fantastic news about [news]!",
-          "Sorry it's taken me a while to get back to you, but things have been hectic."
+          "What fantastic news about [news] – I couldn't be happier for you!",
+          "Apologies for taking an age to get back to you – things have been absolutely hectic."
         ]
       },
       {
         "label": "Linking the three points",
         "lines": [
-          "To start with, …",
-          "As for [second point], …",
-          "Last but not least, …"
+          "To my mind, the obvious place to start is …",
+          "When it comes to [point 2], …",
+          "As for [point 3], …"
         ],
         "note": "Usa siempre los mismos tres enlaces: así el examinador ve los tres puntos de la tarea sin buscarlos."
       },
       {
+        "label": "Making a suggestion",
+        "lines": [
+          "What I'd suggest is [idea], not least because [reason].",
+          "It might be worth considering [idea], which would go a long way towards [goal].",
+          "I'd be inclined to [action], if only because [reason]."
+        ]
+      },
+      {
         "label": "Closing · semi-formal",
         "lines": [
-          "Let me know if you'd like to go over any of this in more detail.",
-          "I hope this helps – do get back to me if anything is unclear."
+          "I hope some of this proves useful – do give me a shout if you'd like to talk any of it through.",
+          "Let me know what you think – I'd be happy to lend a hand with the arrangements."
         ]
       },
       {
@@ -158,13 +354,14 @@
         "lines": [
           "I trust these suggestions prove useful. Please do not hesitate to contact me should you require any further information.",
           "I look forward to hearing from you at your earliest convenience."
-        ]
+        ],
+        "note": "'should you require' = inversión condicional (= if you require)."
       },
       {
         "label": "Closing · informal",
         "lines": [
           "Can't wait to hear how it all goes – keep me posted!",
-          "Anyway, I'd better get going. Write back soon!"
+          "Anyway, I'd better dash. Write back soon!"
         ]
       }
     ]
@@ -174,54 +371,65 @@
     "section": "essay",
     "set": "phrases",
     "title": "Phrase bank: openings, links and closings",
-    "when": "Frases C2 que sirven para cualquier afirmación del Part 2, estés a favor, en contra o a medias. Con esto tienes la introducción, las transiciones y la conclusión casi automáticas.",
+    "when": "Frases C2 para cualquier afirmación del Part 2, estés a favor, en contra o a medias. Evitan los clichés de libro ('First and foremost', 'In conclusion') y añaden estructuras que distinguen el C2: cleft sentences, inversiones, nominalización y matices.",
     "blocks": [
       {
         "label": "Opening sentence",
         "lines": [
-          "It is often argued that [statement in your own words].",
-          "Few issues divide opinion quite as sharply as whether [statement in your own words].",
-          "In recent years, there has been growing debate about whether [statement in your own words]."
-        ]
+          "Few questions polarise opinion quite as sharply as whether [statement].",
+          "Rarely has a question generated as much heated debate as whether [statement].",
+          "It has become something of a truism that [statement], yet the claim merits closer scrutiny."
+        ],
+        "note": "'Rarely has…' = inversión negativa. 'truism' = verdad tan repetida que ya nadie la cuestiona."
       },
       {
         "label": "Stating your position",
         "lines": [
-          "While this view is by no means universally shared, I firmly believe that it holds true.",
-          "Although there is a good deal of truth in this claim, I would argue that it tells only part of the story.",
-          "This argument, however persuasive it may seem at first glance, does not stand up to scrutiny."
+          "Having weighed up the arguments, I would contend that [position].",
+          "While there is a good deal of truth in this claim, I would argue that it tells only part of the story.",
+          "However persuasive it may seem at first glance, this argument does not withstand closer scrutiny."
         ],
         "note": "Una por postura: de acuerdo, a medias, en contra."
       },
       {
         "label": "Adding a point",
         "lines": [
-          "Furthermore, there is a strong case to be made that [point].",
-          "Not only does [subject] [verb], but it also [verb].",
-          "Equally important is the fact that [point]."
+          "What lends this view particular weight is the fact that [point].",
+          "Equally significant is [noun phrase].",
+          "Not only does [subject] [verb], but it also [verb]."
         ]
       },
       {
         "label": "Giving an example",
         "lines": [
-          "A case in point is [example], which clearly illustrates how [effect].",
-          "This is borne out by [example]."
+          "A telling example is [example], which illustrates just how [adjective + clause].",
+          "This is nowhere more evident than in [area], where [what happens].",
+          "This is borne out by [evidence]."
         ]
+      },
+      {
+        "label": "Hedging (sounding nuanced)",
+        "lines": [
+          "It would be naive to assume that [simplistic idea].",
+          "Arguably, [claim].",
+          "This is not to say that [extreme version]; rather, [nuanced version]."
+        ],
+        "note": "Matizar es lo que más diferencia un C2 de un C1."
       },
       {
         "label": "Conceding and rebutting",
         "lines": [
-          "Admittedly, some would contend that [opposing view].",
-          "However, this argument fails to take into account the fact that [rebuttal].",
-          "That is not to say that [partial truth]; yet it hardly follows that [conclusion]."
+          "Admittedly, it could be argued that [opposing view], and this objection is not without merit.",
+          "Yet it rests on the questionable assumption that [assumption].",
+          "Even if we accept this, it hardly follows that [conclusion]."
         ]
       },
       {
         "label": "Concluding",
         "lines": [
-          "In conclusion, although [concession], the benefits of [topic] far outweigh the drawbacks.",
-          "All things considered, I remain unconvinced that [statement reworded].",
-          "To sum up, I agree with the statement up to a point."
+          "On balance, then, while [concession], I remain convinced that [position].",
+          "Ultimately, the real question is not whether [issue], but how [better question].",
+          "All things considered, the case for [position] is, to my mind, compelling."
         ]
       }
     ]

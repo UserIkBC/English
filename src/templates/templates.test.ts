@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { getTemplate, getTemplates, templatesFor } from "@/content/templates";
-import { splitSlots, TEMPLATE_SECTIONS } from "@/content/schema/templates";
+import { splitSlots, TEMPLATE_SECTIONS, templateSchema } from "@/content/schema/templates";
 import { recallLines, scoreRecall } from "./recall";
 import { taskText } from "./taskText";
 
@@ -81,5 +81,39 @@ describe("taskText", () => {
     const essay = taskText({ id: "w2-x", part: 2, topic: "work", statement: "Offices are obsolete.", views: ["a", "b", "c"] });
     expect(essay).toContain("Offices are obsolete.");
     expect(taskText({ id: "s4-x", part: "argument", topic: "t", statement: "Cities are too big." })).toContain("Cities are too big.");
+  });
+});
+
+describe("gap fillers and filled-in examples", () => {
+  const base = {
+    id: "t-x",
+    section: "email" as const,
+    set: "variant" as const,
+    title: "X",
+    when: "Y",
+    blocks: [
+      { label: "A", lines: ["I'd suggest [idea]."], fills: { "[idea]": ["a picnic", "a quiz"] } },
+      { label: "B", lines: ["Bye."] },
+    ],
+  };
+
+  it("accepts fillers for a gap in the block, and rejects fillers for a gap that isn't there", () => {
+    expect(templateSchema.safeParse(base).success).toBe(true);
+    const wrong = { ...base, blocks: [{ ...base.blocks[0], fills: { "[reason]": ["a", "b"] } }, base.blocks[1]] };
+    expect(templateSchema.safeParse(wrong).success).toBe(false);
+  });
+
+  it("a master template needs a filled-in example", () => {
+    expect(templateSchema.safeParse({ ...base, set: "master" }).success).toBe(false);
+    expect(templateSchema.safeParse({ ...base, set: "master", example: "Hi Laura,\n\nI'd suggest a picnic." }).success).toBe(true);
+  });
+
+  it("every master has a filled-in example and C2 fillers for every gap except names", () => {
+    for (const t of getTemplates().filter((x) => x.set === "master")) {
+      expect(t.example, t.id).toBeTruthy();
+      for (const b of t.blocks)
+        for (const slot of b.lines.flatMap((l) => splitSlots(l).filter((p) => p.slot).map((p) => p.text)))
+          if (!/name\]$/i.test(slot)) expect(b.fills?.[slot]?.length ?? 0, `${t.id} ${b.label} ${slot}`).toBeGreaterThanOrEqual(2);
+    }
   });
 });
