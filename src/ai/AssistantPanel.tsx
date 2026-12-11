@@ -7,7 +7,8 @@ import { useEffect, useRef, useState } from "react";
 import { newUid } from "@/progress/db";
 import { useAiScreenReader, type ScreenNow } from "./AiScreenContext";
 import { getPref, setPref } from "@/vocab/prefs";
-import { AI_CHATS_CHANGED, deleteChat, getChats, groupChats, matchesChat, saveChat, type AiChat } from "./chats";
+import { createNote } from "@/notes/notes";
+import { AI_CHATS_CHANGED, deleteChat, getChats, groupChats, matchesChat, pinChat, renameChat, saveChat, type AiChat } from "./chats";
 import { handleToolCall, type PendingAction } from "./clientTools";
 import { ConfirmCard } from "./ConfirmCard";
 import { Markdown } from "./Markdown";
@@ -122,6 +123,18 @@ function ChatView({
   const saved = useRef(JSON.stringify(initial));
   const autoSent = useRef(false);
   const end = useRef<HTMLDivElement>(null);
+  const [savedNotes, setSavedNotes] = useState<string[]>([]);
+  const saveToNotes = async (m: UIMessage) => {
+    const i = chat.messages.findIndex((x) => x.id === m.id);
+    const question = chat.messages.slice(0, i).reverse().find((x) => x.role === "user");
+    const body = m.parts.flatMap((p) => (p.type === "text" ? [p.text] : [])).join("\n\n");
+    try {
+      await createNote({ title: question ? titleOf([question]) : "Assistant answer", body, tags: ["assistant"] });
+      setSavedNotes((ids) => [...ids, m.id]);
+    } catch {
+      setFailure("Couldn't save the note on this device.");
+    }
+  };
 
   const [transport] = useState(
     () =>
@@ -216,6 +229,14 @@ function ChatView({
                 />
               );
             })}
+            {m.role === "assistant" && !(busy && m.id === chat.messages.at(-1)?.id) && m.parts.some((p) => p.type === "text") &&
+              (savedNotes.includes(m.id) ? (
+                <p className={styles.note}>Saved to notes</p>
+              ) : (
+                <button type="button" className={styles.linkMuted} onClick={() => void saveToNotes(m)}>
+                  Save to notes
+                </button>
+              ))}
           </div>
         ))}
         {chat.status === "submitted" && <p className={styles.muted}>Thinking…</p>}
@@ -316,11 +337,18 @@ export function AssistantPanel() {
   const [historyOpen, setHistoryOpen] = useState(false);
   const fresh = (autoSend?: string) => {
     setConfirming(false);
+    setNaming(null);
     setHistoryOpen(false);
     setCurrent((c) => ({ n: c.n + 1, messages: [], autoSend }));
   };
   const [confirming, setConfirming] = useState(false);
-  const saved = current.id !== undefined && chats.some((c) => c.id === current.id);
+  const openChat = chats.find((c) => c.id === current.id);
+  const saved = openChat !== undefined;
+  const [naming, setNaming] = useState<string | null>(null);
+  const rename = async () => {
+    if (openChat && naming !== null) await renameChat(openChat.id, naming).catch(() => {});
+    setNaming(null);
+  };
   const remove = async () => {
     if (current.id) await deleteChat(current.id).catch(() => {});
     fresh();
@@ -385,11 +413,6 @@ export function AssistantPanel() {
             <button type="button" className={styles.link} onClick={() => fresh()}>
               New chat
             </button>
-            {saved && !confirming && (
-              <button type="button" className={styles.linkMuted} onClick={() => setConfirming(true)}>
-                Delete chat
-              </button>
-            )}
             <button type="button" className={styles.size} aria-label={wide ? "Shrink assistant" : "Expand assistant"} aria-pressed={wide} title={wide ? "Shrink" : "Expand"} onClick={() => setWide(!wide)}>
               {wide ? "⇥" : "⇤"}
             </button>
@@ -397,6 +420,45 @@ export function AssistantPanel() {
               ×
             </button>
           </header>
+          {openChat && !confirming && naming === null && (
+            <div className={styles.chatBar}>
+              <span className={styles.chatName}>{openChat.title}</span>
+              <button type="button" className={styles.linkMuted} onClick={() => void pinChat(openChat.id, !openChat.pinned).catch(() => {})}>
+                {openChat.pinned ? "Unpin chat" : "Pin chat"}
+              </button>
+              <button type="button" className={styles.linkMuted} onClick={() => setNaming(openChat.title)}>
+                Rename chat
+              </button>
+              <button type="button" className={styles.linkMuted} onClick={() => setConfirming(true)}>
+                Delete chat
+              </button>
+            </div>
+          )}
+          {openChat && naming !== null && (
+            <form
+              className={styles.chatBar}
+              onSubmit={(e) => {
+                e.preventDefault();
+                void rename();
+              }}
+            >
+              <input
+                className={styles.search}
+                aria-label="Chat name"
+                value={naming}
+                maxLength={100}
+                autoFocus
+                onChange={(e) => setNaming(e.target.value)}
+                onKeyDown={(e) => e.key === "Escape" && setNaming(null)}
+              />
+              <button type="submit" className={styles.link}>
+                Save
+              </button>
+              <button type="button" className={styles.linkMuted} onClick={() => setNaming(null)}>
+                Cancel
+              </button>
+            </form>
+          )}
           {saved && confirming && (
             <div className={styles.confirmBar}>
               <span>Delete this chat?</span>
@@ -415,6 +477,7 @@ export function AssistantPanel() {
                 currentId={current.id}
                 onPick={(c) => {
                   setConfirming(false);
+                  setNaming(null);
                   setHistoryOpen(false);
                   setCurrent((x) => ({ id: c.id, n: x.n + 1, messages: c.messages as UIMessage[] }));
                 }}

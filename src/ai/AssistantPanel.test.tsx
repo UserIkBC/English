@@ -8,6 +8,7 @@ import { getDeck } from "@/vocab/deck";
 import { AiScreenProvider, useAiScreen } from "./AiScreenContext";
 import { AssistantPanel, forServer } from "./AssistantPanel";
 import { getChats, saveChat } from "./chats";
+import { getNotes } from "@/notes/notes";
 import { getPref } from "@/vocab/prefs";
 import { openAssistant } from "./explain";
 
@@ -359,5 +360,40 @@ describe("a bigger panel and an organised history", () => {
     await user.click(screen.getByRole("button", { name: "History" }));
     await user.type(screen.getByRole("searchbox", { name: "Search chats" }), "zzz");
     expect(screen.getByText("No chats match.")).toBeInTheDocument();
+  });
+});
+
+describe("pin, rename and save to notes", () => {
+  it("the open chat can be pinned and renamed; it shows under Pinned with its new name", async () => {
+    mockFetch([() => sse(textReply("Respuesta."))]);
+    const user = userEvent.setup();
+    setup();
+    await openAndSend(user, "What is a cleft sentence?");
+    await screen.findByText("Respuesta.");
+    await user.click(await screen.findByRole("button", { name: "Pin chat" }));
+    await user.click(screen.getByRole("button", { name: "Rename chat" }));
+    const name = screen.getByRole("textbox", { name: "Chat name" });
+    await user.clear(name);
+    await user.type(name, "Cleft sentences{Enter}");
+    await waitFor(async () => expect((await getChats())[0]).toMatchObject({ title: "Cleft sentences", pinned: true }));
+    await user.click(screen.getByRole("button", { name: "History" }));
+    const list = screen.getByRole("navigation", { name: "Conversations" });
+    expect(within(list).getAllByRole("heading").map((h) => h.textContent)).toEqual(["Pinned"]);
+    expect(within(list).getByRole("button", { name: "Cleft sentences" })).toBeInTheDocument();
+    await user.click(screen.getByRole("button", { name: "History" }));
+    await user.click(screen.getByRole("button", { name: "Unpin chat" }));
+    await waitFor(async () => expect((await getChats())[0].pinned).toBe(false));
+  });
+
+  it("an answer can be saved to your notes", async () => {
+    mockFetch([() => sse(textReply("A cleft sentence splits one idea into two clauses."))]);
+    const user = userEvent.setup();
+    setup();
+    await openAndSend(user, "What is a cleft sentence?");
+    await screen.findByText("A cleft sentence splits one idea into two clauses.");
+    await user.click(screen.getByRole("button", { name: "Save to notes" }));
+    expect(await screen.findByText("Saved to notes")).toBeInTheDocument();
+    const [note] = await getNotes();
+    expect(note).toMatchObject({ title: "What is a cleft sentence?", body: "A cleft sentence splits one idea into two clauses.", tags: ["assistant"] });
   });
 });

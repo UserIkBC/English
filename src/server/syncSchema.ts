@@ -125,6 +125,8 @@ export const chatRowSchema = z
     messages: z.array(z.unknown()).max(200),
     updatedAt: ms,
     deletedAt: ms.nullable(),
+    pinned: z.boolean().optional(),
+    customTitle: z.boolean().optional(),
   })
   .refine((c) => JSON.stringify(c.messages).length <= 400_000, { message: "chat too large" });
 export const syncChatsBodySchema = z.object({ chats: z.array(chatRowSchema).max(100), since: ms });

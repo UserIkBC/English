@@ -10,6 +10,8 @@ import {
   syncChats,
   groupChats,
   matchesChat,
+  pinChat,
+  renameChat,
   MAX_CHATS,
   MAX_MESSAGES,
   type AiChat,
@@ -138,5 +140,36 @@ describe("organising the history", () => {
     expect(matchesChat(c, "que diferencia")).toBe(true);
     expect(matchesChat(c, "postpone")).toBe(true);
     expect(matchesChat(c, "inversion")).toBe(false);
+  });
+});
+
+describe("pinned and renamed chats", () => {
+  const msg = (text: string) => [{ id: "m", role: "user", parts: [{ type: "text", text }] }];
+
+  it("a pinned chat goes in a Pinned group at the top, whatever its date", () => {
+    const now = new Date(2026, 11, 11, 18).getTime();
+    const c = (id: string, updatedAt: number, pinned?: boolean): AiChat => ({ id, title: id, messages: [], updatedAt, deletedAt: null, pinned });
+    const groups = groupChats([c("new", now), c("old", now - 40 * 86_400_000, true)], now);
+    expect(groups.map((g) => [g.label, g.chats.map((x) => x.id)])).toEqual([
+      ["Pinned", ["old"]],
+      ["Today", ["new"]],
+    ]);
+  });
+
+  it("pinning and renaming are kept when the chat is saved again, and synced", async () => {
+    await saveChat({ id: "a", title: "first question", messages: msg("first question") }, 1);
+    await pinChat("a", true, 2);
+    await renameChat("a", "  Inversion  ", 3);
+    await saveChat({ id: "a", title: "first question", messages: msg("first question") }, 4);
+    const [c] = await getChats();
+    expect(c).toMatchObject({ title: "Inversion", pinned: true, customTitle: true, updatedAt: 4 });
+    expect(syncChatsBodySchema.parse({ chats: [c], since: 0 }).chats[0]).toMatchObject({ pinned: true, customTitle: true });
+  });
+
+  it("pinned chats are never removed to make room for new ones", async () => {
+    await saveChat({ id: "keep", title: "keep", messages: msg("keep") }, 1);
+    await pinChat("keep", true, 2);
+    for (let i = 0; i < MAX_CHATS; i++) await saveChat({ id: `c${i}`, title: `c${i}`, messages: msg("x") }, 10 + i);
+    expect((await getChats()).some((c) => c.id === "keep")).toBe(true);
   });
 });
