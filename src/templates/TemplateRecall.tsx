@@ -5,13 +5,15 @@ import { Button } from "@/components/ui/Button";
 import type { Template } from "@/content/schema/templates";
 import study from "@/study/study.module.css";
 import { getPref, setPref } from "@/vocab/prefs";
-import { recallLines, scoreRecall, TEMPLATE_SCORES_KEY } from "./recall";
+import { recallLines, scoreRecall, TEMPLATE_PRACTISED_KEY, TEMPLATE_SCORES_KEY } from "./recall";
 import styles from "./templates.module.css";
 import { TemplateLine } from "./TemplateView";
 
 type Result = ReturnType<typeof scoreRecall>;
 
 async function saveBest(id: string, score: number) {
+  const when = (await getPref<Record<string, number>>(TEMPLATE_PRACTISED_KEY)) ?? {};
+  await setPref(TEMPLATE_PRACTISED_KEY, { ...when, [id]: Date.now() });
   const all = (await getPref<Record<string, number>>(TEMPLATE_SCORES_KEY)) ?? {};
   if ((all[id] ?? -1) >= score) return;
   await setPref(TEMPLATE_SCORES_KEY, { ...all, [id]: score });

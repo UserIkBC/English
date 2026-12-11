@@ -11,7 +11,26 @@ export type PlanPhase = "no-date" | "build" | "practice" | "final" | "eve" | "ex
 export type StudyPlan = { phase: PlanPhase; daysLeft: number | null; headline: string; tasks: PlanTask[] };
 
 /** What the study tools add to the plan: mistakes from marked work and grammar lessons with your best score. */
-export type StudyTools = { errorsToFix: number; grammar: { id: string; title: string; best: number | null }[] };
+export type TemplateMemory = { id: string; title: string; best: number | null; last: number | null };
+export type StudyTools = { errorsToFix: number; grammar: { id: string; title: string; best: number | null }[]; templates?: TemplateMemory[] };
+
+const DAY_MS = 86_400_000;
+/** Days until a memorised template is due again, from its best memory score. */
+const reviewDays = (best: number) => (best < 60 ? 1 : best < 80 ? 2 : best < 90 ? 4 : 7);
+
+/** The master template most overdue for memorising again (never memorised counts as most overdue), or null. */
+export function templateDue(templates: TemplateMemory[], now: number): TemplateMemory | null {
+  let pick: TemplateMemory | null = null;
+  let most = -1;
+  for (const t of templates) {
+    const overdue = t.best === null || t.last === null ? Infinity : now - (t.last + reviewDays(t.best) * DAY_MS);
+    if (overdue >= 0 && overdue > most) {
+      most = overdue;
+      pick = t;
+    }
+  }
+  return pick;
+}
 /** A grammar lesson counts as mastered from this best score. */
 export const GRAMMAR_MASTERED = 80;
 
@@ -49,8 +68,9 @@ export function studyPlan(input: {
   mistakes: number;
   due: number;
   study?: StudyTools;
+  now?: number;
 }): StudyPlan {
-  const { examDate, today, progress, mistakes, due, study } = input;
+  const { examDate, today, progress, mistakes, due, study, now = Date.now() } = input;
   const daysLeft = examDate ? daysBetween(today, examDate) : null;
   const phase: PlanPhase =
     daysLeft === null ? "no-date" : daysLeft < 0 ? "past" : daysLeft === 0 ? "exam-day" : daysLeft === 1 ? "eve" : daysLeft <= 7 ? "final" : daysLeft <= 28 ? "practice" : "build";
@@ -79,6 +99,17 @@ export function studyPlan(input: {
 
   if (study && study.errorsToFix > 0) {
     tasks.push({ id: "errors", label: `Fix your frequent mistakes (${Math.min(study.errorsToFix, 10)})`, detail: "Mistakes from your marked writings and recordings, with your own sentences", href: "/exam/errors", minutes: 10 });
+  }
+
+  const memory = study?.templates ? templateDue(study.templates, now) : null;
+  if (memory) {
+    tasks.push({
+      id: "template-due",
+      label: `Template · ${memory.title}`,
+      detail: memory.best === null ? "You haven't memorised it yet: do the memory exercise" : `Due for review (your best: ${memory.best}%): do the memory exercise again`,
+      href: `/templates/${memory.id}`,
+      minutes: 10,
+    });
   }
 
   const focusPool = progress.weakest.length ? progress.weakest : progress.untried;

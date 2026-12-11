@@ -2,6 +2,8 @@ import type { Template } from "@/content/schema/templates";
 
 /** Best memory-exercise score per template id, kept in the synced preferences. */
 export const TEMPLATE_SCORES_KEY = "templateScores";
+/** When each template was last memorised (ms), for spaced review in the study plan. */
+export const TEMPLATE_PRACTISED_KEY = "templatePractised";
 
 const norm = (w: string) =>
   w

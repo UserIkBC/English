@@ -1,6 +1,8 @@
 "use client";
 
 import { getGrammarLessons } from "@/content/grammar";
+import { getTemplates } from "@/content/templates";
+import { TEMPLATE_PRACTISED_KEY, TEMPLATE_SCORES_KEY } from "@/templates/recall";
 import { GRAMMAR_SCORES_KEY } from "@/grammar/GrammarPractice";
 import { collectErrors, ERROR_STREAKS_KEY, practiceQueue } from "./myErrors";
 import Link from "next/link";
@@ -35,7 +37,7 @@ type Loaded = { plan: StudyPlan; date: string | null; today: string };
 
 async function loadPlan(): Promise<Loaded> {
   const today = todayIso();
-  const [stored, attempts, mocks, writings, speakings, due, streaks, grammarScores] = await Promise.all([
+  const [stored, attempts, mocks, writings, speakings, due, streaks, grammarScores, templateScores, practised] = await Promise.all([
     getPref<unknown>(EXAM_DATE_KEY),
     getAttempts(),
     getMocks(),
@@ -44,10 +46,15 @@ async function loadPlan(): Promise<Loaded> {
     countDue(Date.now()),
     getPref<Record<string, number>>(ERROR_STREAKS_KEY),
     getPref<Record<string, number>>(GRAMMAR_SCORES_KEY),
+    getPref<Record<string, number>>(TEMPLATE_SCORES_KEY),
+    getPref<Record<string, number>>(TEMPLATE_PRACTISED_KEY),
   ]);
   const study: StudyTools = {
     errorsToFix: practiceQueue(collectErrors(writings, speakings), streaks ?? {}).length,
     grammar: getGrammarLessons().map((l) => ({ id: l.id, title: l.title, best: grammarScores?.[l.id] ?? null })),
+    templates: getTemplates()
+      .filter((t) => t.set === "master")
+      .map((t) => ({ id: t.id, title: t.title, best: templateScores?.[t.id] ?? null, last: practised?.[t.id] ?? null })),
   };
   const date = isIsoDate(stored) ? stored : null;
   const plan = studyPlan({ examDate: date, today, progress: examProgress(attempts, mocks, writings, speakings), mistakes: pendingMistakes(attempts).length, due, study });

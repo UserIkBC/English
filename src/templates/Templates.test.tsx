@@ -6,7 +6,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { resetDb } from "@/progress/db";
 import { getPref } from "@/vocab/prefs";
 import { getTemplate, templatesFor } from "@/content/templates";
-import { TEMPLATE_SCORES_KEY } from "./recall";
+import { TEMPLATE_PRACTISED_KEY, TEMPLATE_SCORES_KEY } from "./recall";
 import { ModelAnswer } from "./ModelAnswer";
 import { TemplateDrill } from "./TemplateDrill";
 import { TemplateDrawer } from "./TemplateDrawer";
@@ -51,6 +51,7 @@ describe("TemplateRecall", () => {
     await user.click(within(box).getByRole("button", { name: "Finish" }));
     expect(await within(box).findByText(/Your score: 20%/)).toBeInTheDocument();
     await waitFor(async () => expect(await getPref<Record<string, number>>(TEMPLATE_SCORES_KEY)).toEqual({ "t-presentation-master": 20 }));
+    await waitFor(async () => expect((await getPref<Record<string, number>>(TEMPLATE_PRACTISED_KEY))?.["t-presentation-master"]).toBeGreaterThan(0));
   });
 });
 

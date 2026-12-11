@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { ExamProgress, TypeStat } from "./progress";
-import { daysBetween, FULL_MOCK_HREF, studyPlan } from "./studyPlan";
+import { daysBetween, FULL_MOCK_HREF, studyPlan, templateDue } from "./studyPlan";
 
 const stat = (id: string, accuracy: number | null): TypeStat => ({ id, name: id, skill: id.startsWith("r-") ? "reading" : "listening", answered: accuracy === null ? 0 : 10, accuracy, href: `/exam/x/${id}` });
 const progress = (weakest: TypeStat[] = [], untried: TypeStat[] = []): ExamProgress => ({
@@ -103,5 +103,26 @@ describe("studyPlan with the study tools", () => {
   it("the day before the exam keeps it light: no new grammar or pronunciation", () => {
     const p = studyPlan({ ...base, examDate: "2026-12-12", today: "2026-12-11", study });
     expect(p.tasks.some((t) => t.href.startsWith("/grammar") || t.href === "/exam/pronunciation")).toBe(false);
+  });
+});
+
+describe("templates due for review", () => {
+  const DAY = 86_400_000;
+  const now = Date.UTC(2026, 11, 11, 12);
+  const t = (id: string, best: number | null, daysAgo: number | null) => ({ id, title: id, best, last: daysAgo === null ? null : now - daysAgo * DAY });
+
+  it("picks the most overdue master: never memorised first, then by how long past its interval", () => {
+    expect(templateDue([t("a", 95, 3), t("b", 70, 3), t("c", null, null)], now)?.id).toBe("c");
+    expect(templateDue([t("a", 95, 3), t("b", 70, 3)], now)?.id).toBe("b");
+    expect(templateDue([t("a", 95, 8), t("b", 85, 5)], now)?.id).toBe("a");
+    expect(templateDue([t("a", 95, 3), t("b", 85, 1), t("c", 50, 0.5)], now)).toBeNull();
+  });
+
+  it("adds a task to memorise the due template again", () => {
+    const study = { errorsToFix: 0, grammar: [], templates: [t("t-essay-master", 72, 3)] };
+    const p = studyPlan({ ...base, examDate: "2027-03-01", today: "2026-12-11", study, now });
+    const task = p.tasks.find((x) => x.id === "template-due")!;
+    expect(task.href).toBe("/templates/t-essay-master");
+    expect(task.detail).toContain("72%");
   });
 });
