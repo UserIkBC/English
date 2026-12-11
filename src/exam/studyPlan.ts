@@ -1,0 +1,107 @@
+import { SPEAKING_PARTS } from "@/content/schema/speaking";
+import { READING_TYPES } from "@/content/schema/reading";
+import { LISTENING_TYPES } from "@/content/schema/listening";
+import type { ExamProgress } from "./progress";
+
+export const EXAM_DATE_KEY = "examDate";
+export const FULL_MOCK_HREF = "/exam/full";
+
+export type PlanTask = { id: string; label: string; detail: string; href: string; minutes: number };
+export type PlanPhase = "no-date" | "build" | "practice" | "final" | "eve" | "exam-day" | "past";
+export type StudyPlan = { phase: PlanPhase; daysLeft: number | null; headline: string; tasks: PlanTask[] };
+
+const DAY = 86_400_000;
+const toDay = (iso: string) => Math.floor(Date.UTC(+iso.slice(0, 4), +iso.slice(5, 7) - 1, +iso.slice(8, 10)) / DAY);
+
+/** Whole days from one YYYY-MM-DD date to another. */
+export const daysBetween = (from: string, to: string) => toDay(to) - toDay(from);
+
+export const isIsoDate = (s: unknown): s is string => typeof s === "string" && /^\d{4}-\d{2}-\d{2}$/.test(s) && !Number.isNaN(toDay(s));
+
+const HEADLINES: Record<PlanPhase, string> = {
+  "no-date": "Set your exam date and the plan will adapt to the time you have left.",
+  build: "Building phase: steady practice of every task type, with extra time on your weak points.",
+  practice: "Exam practice phase: a full mock exam each week, and your weak points every day.",
+  final: "Final week: a full mock every other day, and short, focused review in between.",
+  eve: "The day before: keep it light. Review, rest and sleep well.",
+  "exam-day": "Exam day. Good luck — you've prepared for this!",
+  past: "Your exam date has passed. Set the next one to get a new plan.",
+};
+
+const ALL_TYPES = [
+  ...READING_TYPES.map((t) => ({ name: t.name, href: `/exam/reading/${t.id}`, skill: "Reading" })),
+  ...LISTENING_TYPES.map((t) => ({ name: t.name, href: `/exam/listening/${t.id}`, skill: "Listening" })),
+];
+
+/**
+ * Today's tasks: words due and mistakes first, then the weakest (or an untried) task type, then a part
+ * that rotates through Writing, Speaking and the other Reading/Listening types, and full mocks as the exam nears.
+ */
+export function studyPlan(input: {
+  examDate: string | null;
+  today: string;
+  progress: ExamProgress;
+  mistakes: number;
+  due: number;
+}): StudyPlan {
+  const { examDate, today, progress, mistakes, due } = input;
+  const daysLeft = examDate ? daysBetween(today, examDate) : null;
+  const phase: PlanPhase =
+    daysLeft === null ? "no-date" : daysLeft < 0 ? "past" : daysLeft === 0 ? "exam-day" : daysLeft === 1 ? "eve" : daysLeft <= 7 ? "final" : daysLeft <= 28 ? "practice" : "build";
+  const plan = (tasks: PlanTask[]): StudyPlan => ({ phase, daysLeft, headline: HEADLINES[phase], tasks });
+  if (phase === "exam-day") return plan([]);
+
+  const words = (cap: number): PlanTask | null =>
+    due > 0 ? { id: "words", label: `Review ${Math.min(due, cap)} words`, detail: "Your vocabulary deck: the words due today", href: "/vocab/review", minutes: 10 } : null;
+
+  if (phase === "eve") {
+    return plan(
+      [
+        words(20),
+        { id: "notes", label: "Read through your notes", detail: "Useful phrases, linkers and your own reminders", href: "/notes", minutes: 15 },
+      ].filter((t): t is PlanTask => t !== null),
+    );
+  }
+
+  const day = toDay(today);
+  const tasks: PlanTask[] = [];
+  const w = words(40);
+  if (w) tasks.push(w);
+  if (mistakes > 0) {
+    tasks.push({ id: "mistakes", label: `Fix your mistakes (${mistakes})`, detail: "Exercises you got wrong, until you get them right twice in a row", href: "/exam/review", minutes: 15 });
+  }
+
+  const focusPool = progress.weakest.length ? progress.weakest : progress.untried;
+  if (focusPool.length) {
+    const t = focusPool[day % focusPool.length];
+    const weak = progress.weakest.length > 0;
+    tasks.push({
+      id: "focus",
+      label: `${t.skill === "reading" ? "Reading" : "Listening"} · ${t.name}`,
+      detail: weak ? `Your weak point (${t.accuracy}% correct): two or three exercises` : "You haven't tried this task type yet",
+      href: t.href,
+      minutes: 20,
+    });
+  }
+
+  const mockToday = (phase === "final" && daysLeft! % 2 === 0) || (phase === "practice" && day % 7 === 0);
+  if (mockToday) {
+    tasks.push({ id: "mock", label: "Full mock exam", detail: "Reading, Listening, Writing and Speaking in exam conditions, with a final score", href: FULL_MOCK_HREF, minutes: 85 });
+    return plan(tasks);
+  }
+
+  const speaking = SPEAKING_PARTS[Math.floor(day / 4) % SPEAKING_PARTS.length];
+  const other = ALL_TYPES[Math.floor(day / 4) % ALL_TYPES.length];
+  const rotation: PlanTask[] = [
+    { id: "essay", label: "Writing · Essay", detail: "One essay in 45 minutes, then read the AI feedback", href: "/exam/writing/2", minutes: 45 },
+    { id: "speaking", label: `Speaking · ${speaking.label}`, detail: "Record two tasks and read the feedback", href: `/exam/speaking/${speaking.id}`, minutes: 20 },
+    { id: "email", label: "Writing · Email", detail: "One email in 15 minutes, then read the AI feedback", href: "/exam/writing/1", minutes: 20 },
+    { id: "type", label: `${other.skill} · ${other.name}`, detail: "Keep every task type fresh", href: other.href, minutes: 20 },
+  ];
+  tasks.push(rotation[day % rotation.length]);
+  if (tasks.reduce((n, t) => n + t.minutes, 0) < 45) {
+    const extra = rotation[(day + 1) % rotation.length];
+    if (!tasks.some((t) => t.href === extra.href)) tasks.push(extra);
+  }
+  return plan(tasks);
+}

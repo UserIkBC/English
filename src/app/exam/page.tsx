@@ -21,6 +21,7 @@ export default function ExamPage() {
       <LargeTitle eyebrow="Linguaskill General" title="Exam" subtitle="Target: C1 (180-199) and, ideally, close to C2 (200-210)." />
       <SectionLabel>Progress</SectionLabel>
       <GroupedList>
+        <GroupedList.Row href="/exam/plan" icon="check" label="Study plan" sub="What to do today, up to your exam date" />
         <GroupedList.Row href="/exam/progress" icon="chart" label="Your progress" sub="Estimated score over time, accuracy by task type and what to practise" />
         <GroupedList.Row href="/exam/review" icon="chart" label="Review your mistakes" sub="The exercises you got wrong, until you get them right twice in a row" />
       </GroupedList>

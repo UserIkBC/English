@@ -2,6 +2,7 @@ import { GroupedList } from "@/components/ui/GroupedList";
 import { getStories } from "@/content/load";
 import { TodayHeader } from "@/home/TodayHeader";
 import { ExamCard } from "@/home/ExamCard";
+import { StudyPlanPanel } from "@/exam/StudyPlanPanel";
 import { StoryOfTheDay } from "@/home/StoryOfTheDay";
 import { VocabRow } from "@/home/VocabRow";
 import styles from "@/home/home.module.css";
@@ -14,6 +15,7 @@ export default function TodayPage() {
       <div className={styles.grid}>
         <StoryOfTheDay stories={stories} />
         <div className={styles.side}>
+          <StudyPlanPanel compact />
           <ExamCard />
           <GroupedList>
             <GroupedList.Row href="/exam" icon="check" label="Practise exam" sub="Reading and Listening" />
