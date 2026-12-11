@@ -30,6 +30,7 @@ export default function ExamPage() {
       <GroupedList>
         <GroupedList.Row href="/grammar" icon="book" label="Grammar C1–C2" sub="Short lessons with practice: inversion, conditionals, clefts, passives…" />
         <GroupedList.Row href="/exam/phrases" icon="mic" label="Useful exam phrases" sub="For the email, the essay and Speaking, with review" />
+        <GroupedList.Row href="/exam/pronunciation" icon="mic" label="Pronunciation" sub="Listen, repeat and get AI feedback on the sounds to fix" />
       </GroupedList>
       <SectionLabel>Mock exams</SectionLabel>
       <GroupedList>

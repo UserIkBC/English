@@ -6,6 +6,7 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync
 import path from "node:path";
 import { listeningItemSchema, type ListeningItem } from "../src/content/schema/listening";
 import { planAudio, splitSentences, type AudioManifest } from "../src/content/audio";
+import { getPronunciationItems, pronunciationClips } from "../src/content/pronunciation";
 
 const ROOT = process.cwd();
 const CONTENT = path.join(ROOT, "content", "listening");
@@ -44,7 +45,8 @@ function wav(samples: Float32Array, rate: number): Buffer {
 }
 
 async function main() {
-  const items = loadItems();
+  // Listening recordings and the pronunciation sentences share the manifest and the folder.
+  const items = [...loadItems(), ...getPronunciationItems().map(pronunciationClips)];
   const manifest: AudioManifest = existsSync(MANIFEST) ? JSON.parse(readFileSync(MANIFEST, "utf8")) : {};
   const { generate, stale } = planAudio(items, manifest);
   console.log(`Grabaciones: ${generate.length} por generar, ${stale.length} sobran`);

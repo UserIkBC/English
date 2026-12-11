@@ -1,3 +1,4 @@
+import { getPronunciationItems } from "../src/content/pronunciation";
 import { getGrammarLessons } from "../src/content/grammar";
 import { validateBank, validateSpeaking, validateStories, validateVocab, validateWriting } from "../src/content/validate";
 
@@ -50,3 +51,4 @@ console.log("\nContenido válido.");
 
 // Grammar lessons: the loader parses them and fails on any problem.
 console.log(`Grammar: ${getGrammarLessons().length} lessons.`);
+console.log(`Pronunciation: ${getPronunciationItems().length} sentences.`);

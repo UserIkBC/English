@@ -1,0 +1,254 @@
+[
+ {
+  "id": "p-th-1",
+  "focus": "The th sounds",
+  "tip": "En inglés hay dos 'th': /θ/ (think, sin voz) y /ð/ (this, con voz). Saca un poco la lengua entre los dientes. No lo pronuncies como 't', 'd', 's' ni 'f'.",
+  "text": "I think there are three things we should think through together.",
+  "voice": "bm_george"
+ },
+ {
+  "id": "p-th-2",
+  "focus": "The th sounds",
+  "tip": "En inglés hay dos 'th': /θ/ (think, sin voz) y /ð/ (this, con voz). Saca un poco la lengua entre los dientes. No lo pronuncies como 't', 'd', 's' ni 'f'.",
+  "text": "Their father thought the weather would be better on Thursday.",
+  "voice": "bf_emma"
+ },
+ {
+  "id": "p-th-3",
+  "focus": "The th sounds",
+  "tip": "En inglés hay dos 'th': /θ/ (think, sin voz) y /ð/ (this, con voz). Saca un poco la lengua entre los dientes. No lo pronuncies como 't', 'd', 's' ni 'f'.",
+  "text": "Although they were tired, they thanked everyone for their enthusiasm.",
+  "voice": "bm_george"
+ },
+ {
+  "id": "p-th-4",
+  "focus": "The th sounds",
+  "tip": "En inglés hay dos 'th': /θ/ (think, sin voz) y /ð/ (this, con voz). Saca un poco la lengua entre los dientes. No lo pronuncies como 't', 'd', 's' ni 'f'.",
+  "text": "The theatre is further than the thirty minutes they mentioned.",
+  "voice": "bf_emma"
+ },
+ {
+  "id": "p-bv-1",
+  "focus": "B and V",
+  "tip": "La v inglesa se hace con los dientes de arriba sobre el labio de abajo y vibra. La b se hace con los dos labios. En español suenan igual; en inglés no.",
+  "text": "Valerie believes the village has a very vibrant bakery.",
+  "voice": "bm_george"
+ },
+ {
+  "id": "p-bv-2",
+  "focus": "B and V",
+  "tip": "La v inglesa se hace con los dientes de arriba sobre el labio de abajo y vibra. La b se hace con los dos labios. En español suenan igual; en inglés no.",
+  "text": "We've invited everybody over for a barbecue this evening.",
+  "voice": "bf_emma"
+ },
+ {
+  "id": "p-bv-3",
+  "focus": "B and V",
+  "tip": "La v inglesa se hace con los dientes de arriba sobre el labio de abajo y vibra. La b se hace con los dos labios. En español suenan igual; en inglés no.",
+  "text": "The government's latest move has been very valuable.",
+  "voice": "bm_george"
+ },
+ {
+  "id": "p-bv-4",
+  "focus": "B and V",
+  "tip": "La v inglesa se hace con los dientes de arriba sobre el labio de abajo y vibra. La b se hace con los dos labios. En español suenan igual; en inglés no.",
+  "text": "Vivid voices kept the debate lively but balanced.",
+  "voice": "bf_emma"
+ },
+ {
+  "id": "p-vowels-1",
+  "focus": "Short and long vowels",
+  "tip": "Ship/sheep, full/fool, live/leave: la vocal larga dura más y tensa la boca; la corta es más relajada. Confundirlas cambia la palabra.",
+  "text": "Please sit in this seat while I fill in the form for the team.",
+  "voice": "bm_george"
+ },
+ {
+  "id": "p-vowels-2",
+  "focus": "Short and long vowels",
+  "tip": "Ship/sheep, full/fool, live/leave: la vocal larga dura más y tensa la boca; la corta es más relajada. Confundirlas cambia la palabra.",
+  "text": "The ship carried a full load of sheep across the bay.",
+  "voice": "bf_emma"
+ },
+ {
+  "id": "p-vowels-3",
+  "focus": "Short and long vowels",
+  "tip": "Ship/sheep, full/fool, live/leave: la vocal larga dura más y tensa la boca; la corta es más relajada. Confundirlas cambia la palabra.",
+  "text": "He was a fool to think the pool would be full in June.",
+  "voice": "bm_george"
+ },
+ {
+  "id": "p-vowels-4",
+  "focus": "Short and long vowels",
+  "tip": "Ship/sheep, full/fool, live/leave: la vocal larga dura más y tensa la boca; la corta es más relajada. Confundirlas cambia la palabra.",
+  "text": "Let's look at the book before we choose the food.",
+  "voice": "bf_emma"
+ },
+ {
+  "id": "p-s-1",
+  "focus": "S + consonant at the start",
+  "tip": "No añadas una 'e' delante: 'Spain', no 'Espain'; 'study', no 'estudy'. Empieza directamente con la s.",
+  "text": "Students in Spain often study abroad in Scotland.",
+  "voice": "bm_george"
+ },
+ {
+  "id": "p-s-2",
+  "focus": "S + consonant at the start",
+  "tip": "No añadas una 'e' delante: 'Spain', no 'Espain'; 'study', no 'estudy'. Empieza directamente con la s.",
+  "text": "The speaker started with a strong statement about sport.",
+  "voice": "bf_emma"
+ },
+ {
+  "id": "p-s-3",
+  "focus": "S + consonant at the start",
+  "tip": "No añadas una 'e' delante: 'Spain', no 'Espain'; 'study', no 'estudy'. Empieza directamente con la s.",
+  "text": "Stress at school can spoil a student's sleep.",
+  "voice": "bm_george"
+ },
+ {
+  "id": "p-s-4",
+  "focus": "S + consonant at the start",
+  "tip": "No añadas una 'e' delante: 'Spain', no 'Espain'; 'study', no 'estudy'. Empieza directamente con la s.",
+  "text": "Smart strategies can stop small problems from spreading.",
+  "voice": "bf_emma"
+ },
+ {
+  "id": "p-ed-1",
+  "focus": "-ed endings",
+  "tip": "La -ed suena /t/ tras sonidos sordos (worked), /d/ tras sonoros (played) y solo /ɪd/ tras t o d (wanted, needed). No digas 'work-ed'.",
+  "text": "She worked hard, played well and finally decided to rest.",
+  "voice": "bm_george"
+ },
+ {
+  "id": "p-ed-2",
+  "focus": "-ed endings",
+  "tip": "La -ed suena /t/ tras sonidos sordos (worked), /d/ tras sonoros (played) y solo /ɪd/ tras t o d (wanted, needed). No digas 'work-ed'.",
+  "text": "We looked, waited and then asked for directions.",
+  "voice": "bf_emma"
+ },
+ {
+  "id": "p-ed-3",
+  "focus": "-ed endings",
+  "tip": "La -ed suena /t/ tras sonidos sordos (worked), /d/ tras sonoros (played) y solo /ɪd/ tras t o d (wanted, needed). No digas 'work-ed'.",
+  "text": "They needed more time, so they postponed the meeting.",
+  "voice": "bm_george"
+ },
+ {
+  "id": "p-ed-4",
+  "focus": "-ed endings",
+  "tip": "La -ed suena /t/ tras sonidos sordos (worked), /d/ tras sonoros (played) y solo /ɪd/ tras t o d (wanted, needed). No digas 'work-ed'.",
+  "text": "He stopped, laughed and wanted to know what had happened.",
+  "voice": "bf_emma"
+ },
+ {
+  "id": "p-weak-1",
+  "focus": "Weak forms and the schwa",
+  "tip": "Las palabras gramaticales (to, for, of, can, and, a, the) se dicen débiles, con la vocal neutra /ə/: 'to' suena 'tə'. Si las dices fuertes, suenas robótico.",
+  "text": "I'd like to go for a walk and then have a cup of tea.",
+  "voice": "bm_george"
+ },
+ {
+  "id": "p-weak-2",
+  "focus": "Weak forms and the schwa",
+  "tip": "Las palabras gramaticales (to, for, of, can, and, a, the) se dicen débiles, con la vocal neutra /ə/: 'to' suena 'tə'. Si las dices fuertes, suenas robótico.",
+  "text": "Can you tell me what time the shops are open?",
+  "voice": "bf_emma"
+ },
+ {
+  "id": "p-weak-3",
+  "focus": "Weak forms and the schwa",
+  "tip": "Las palabras gramaticales (to, for, of, can, and, a, the) se dicen débiles, con la vocal neutra /ə/: 'to' suena 'tə'. Si las dices fuertes, suenas robótico.",
+  "text": "Some of the students were waiting for the bus at the station.",
+  "voice": "bm_george"
+ },
+ {
+  "id": "p-weak-4",
+  "focus": "Weak forms and the schwa",
+  "tip": "Las palabras gramaticales (to, for, of, can, and, a, the) se dicen débiles, con la vocal neutra /ə/: 'to' suena 'tə'. Si las dices fuertes, suenas robótico.",
+  "text": "There was a lot of interest from a number of companies.",
+  "voice": "bf_emma"
+ },
+ {
+  "id": "p-hj-1",
+  "focus": "H and J",
+  "tip": "La h inglesa es solo aire suave, no la jota española. Y la j de 'job' (/dʒ/) es distinta de la y de 'yes' (/j/).",
+  "text": "Harry's house has a huge garden behind the hotel.",
+  "voice": "bm_george"
+ },
+ {
+  "id": "p-hj-2",
+  "focus": "H and J",
+  "tip": "La h inglesa es solo aire suave, no la jota española. Y la j de 'job' (/dʒ/) es distinta de la y de 'yes' (/j/).",
+  "text": "Yes, the young journalist used to enjoy his job.",
+  "voice": "bf_emma"
+ },
+ {
+  "id": "p-hj-3",
+  "focus": "H and J",
+  "tip": "La h inglesa es solo aire suave, no la jota española. Y la j de 'job' (/dʒ/) es distinta de la y de 'yes' (/j/).",
+  "text": "How happy he was to have his health back!",
+  "voice": "bm_george"
+ },
+ {
+  "id": "p-hj-4",
+  "focus": "H and J",
+  "tip": "La h inglesa es solo aire suave, no la jota española. Y la j de 'job' (/dʒ/) es distinta de la y de 'yes' (/j/).",
+  "text": "Yesterday, a jury of judges joined the yearly event.",
+  "voice": "bf_emma"
+ },
+ {
+  "id": "p-stress-1",
+  "focus": "Word stress",
+  "tip": "Muchas palabras llevan el acento en otra sílaba que en español: COMfortable, deVELopment, PHOtograph pero phoTOgraphy. El acento equivocado hace que no te entiendan.",
+  "text": "The development of photography was a comfortable success.",
+  "voice": "bm_george"
+ },
+ {
+  "id": "p-stress-2",
+  "focus": "Word stress",
+  "tip": "Muchas palabras llevan el acento en otra sílaba que en español: COMfortable, deVELopment, PHOtograph pero phoTOgraphy. El acento equivocado hace que no te entiendan.",
+  "text": "It is necessary to analyse the economy before we make a decision.",
+  "voice": "bf_emma"
+ },
+ {
+  "id": "p-stress-3",
+  "focus": "Word stress",
+  "tip": "Muchas palabras llevan el acento en otra sílaba que en español: COMfortable, deVELopment, PHOtograph pero phoTOgraphy. El acento equivocado hace que no te entiendan.",
+  "text": "A comfortable environment improves concentration and productivity.",
+  "voice": "bm_george"
+ },
+ {
+  "id": "p-stress-4",
+  "focus": "Word stress",
+  "tip": "Muchas palabras llevan el acento en otra sílaba que en español: COMfortable, deVELopment, PHOtograph pero phoTOgraphy. El acento equivocado hace que no te entiendan.",
+  "text": "The photographer's photograph won an international award.",
+  "voice": "bf_emma"
+ },
+ {
+  "id": "p-link-1",
+  "focus": "Linking and sentence stress",
+  "tip": "En inglés las palabras se unen (an_apple, turn_it_off) y solo se acentúan las palabras con contenido. Intenta unirlas y marca el ritmo.",
+  "text": "Turn it off and put it away, it's an old one.",
+  "voice": "bm_george"
+ },
+ {
+  "id": "p-link-2",
+  "focus": "Linking and sentence stress",
+  "tip": "En inglés las palabras se unen (an_apple, turn_it_off) y solo se acentúan las palabras con contenido. Intenta unirlas y marca el ritmo.",
+  "text": "I'm going to ask him about it at eleven.",
+  "voice": "bf_emma"
+ },
+ {
+  "id": "p-link-3",
+  "focus": "Linking and sentence stress",
+  "tip": "En inglés las palabras se unen (an_apple, turn_it_off) y solo se acentúan las palabras con contenido. Intenta unirlas y marca el ritmo.",
+  "text": "What do you want to do at the end of August?",
+  "voice": "bm_george"
+ },
+ {
+  "id": "p-link-4",
+  "focus": "Linking and sentence stress",
+  "tip": "En inglés las palabras se unen (an_apple, turn_it_off) y solo se acentúan las palabras con contenido. Intenta unirlas y marca el ritmo.",
+  "text": "Pick it up and take it upstairs as soon as you can.",
+  "voice": "bf_emma"
+ }
+]

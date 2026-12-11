@@ -7,6 +7,8 @@ on:
     branches: [main]
     paths:
       - "content/listening/**"
+      - "content/pronunciation/**"
+      - "src/content/pronunciation.ts"
       - "!content/listening/audio-manifest.json"
       - "scripts/generate-audio.ts"
       - "src/content/audio.ts"

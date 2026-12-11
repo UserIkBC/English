@@ -14,7 +14,7 @@ export function clipHash(clip: ListeningClip): string {
 export type AudioJob = { key: string; file: string; hash: string; clip: ListeningClip };
 
 /** Qué grabaciones hay que generar (faltan o cambió el guion) y qué entradas del manifiesto sobran. */
-export function planAudio(items: ListeningItem[], manifest: AudioManifest): { generate: AudioJob[]; stale: string[] } {
+export function planAudio(items: Pick<ListeningItem, "id" | "clips">[], manifest: AudioManifest): { generate: AudioJob[]; stale: string[] } {
   const generate: AudioJob[] = [];
   const wanted = new Set<string>();
   for (const it of items) {
@@ -29,7 +29,7 @@ export function planAudio(items: ListeningItem[], manifest: AudioManifest): { ge
   return { generate, stale };
 }
 
-export function audioUrls(item: ListeningItem, manifest: AudioManifest): (string | null)[] {
+export function audioUrls(item: Pick<ListeningItem, "id" | "clips">, manifest: AudioManifest): (string | null)[] {
   return item.clips.map((clip, n) => {
     const e = manifest[`${item.id}#${n}`];
     return e && e.hash === clipHash(clip) ? `${AUDIO_DIR}/${e.file}` : null;
