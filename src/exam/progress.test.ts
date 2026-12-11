@@ -58,3 +58,15 @@ describe("examProgress", () => {
     expect(examProgress([], [], []).overall).toBeNull();
   });
 });
+
+describe("speaking in the progress", () => {
+  const sp = (part: "warmup" | "presentation" | "argument", scale: number, at: number) =>
+    ({ uid: `s${at}`, part, itemId: "s", seconds: 30, at, updatedAt: at, result: { overall: { scale, cefr: "C1" } } }) as never;
+
+  it("estimates Speaking from the latest answer of each marked part (not the warm-up) and counts it in the overall score", () => {
+    const p = examProgress([], [mock("reading", 180, 1)], [], [sp("presentation", 170, 1), sp("presentation", 180, 2), sp("argument", 190, 3), sp("warmup", 100, 4)]);
+    expect(p.latest.speaking).toEqual({ score: 185, change: null });
+    expect(p.history.speaking.map((h) => h.score)).toEqual([170, 180, 190]);
+    expect(p.overall).toMatchObject({ score: 183, skills: 2 });
+  });
+});

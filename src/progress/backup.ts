@@ -15,13 +15,14 @@ const BY_KEY = [
   "aiChats",
   "vocabExtraExamples",
   "notes",
+  "speakingAttempts",
 ] as const;
 const TABLES = [...BY_UID, ...BY_KEY] as const;
 type TableName = (typeof TABLES)[number];
 
 const STORIES_KEY = "english:read-stories";
 /** Watermarks of the account sync: cleared after a restore so the restored rows are uploaded again. */
-const SENT_MARKS = ["ai-chats-sync:sent", "notes-sync:sent", "writing-sync:sent", REVIEWS_SENT_KEY];
+const SENT_MARKS = ["ai-chats-sync:sent", "notes-sync:sent", "writing-sync:sent", "speaking-sync:sent", REVIEWS_SENT_KEY];
 
 export type Backup = {
   app: "english";

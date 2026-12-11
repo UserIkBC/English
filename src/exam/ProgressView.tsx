@@ -6,6 +6,7 @@ import { SYNCED } from "@/account/AccountSync";
 import { ATTEMPT_RECORDED, getAttempts } from "@/progress/attempts";
 import { getMocks, MOCK_RECORDED } from "@/progress/mocks";
 import { getWritings, WRITING_CHANGED } from "@/writing/attempts";
+import { getSpeakings, SPEAKING_CHANGED } from "@/speaking/attempts";
 import { examProgress, type ExamProgress, type Latest, type ScorePoint, type Skill } from "./progress";
 import styles from "./progress.module.css";
 
@@ -13,6 +14,7 @@ const SKILLS: { id: Skill; label: string; how: string }[] = [
   { id: "reading", label: "Reading", how: "from your Reading mock exams" },
   { id: "listening", label: "Listening", how: "from your Listening mock exams" },
   { id: "writing", label: "Writing", how: "latest email 25% + latest essay 75%, from AI feedback" },
+  { id: "speaking", label: "Speaking", how: "average of your latest recorded answer in each part, from AI feedback" },
 ];
 
 const date = (at: number) => new Date(at).toLocaleDateString("en-GB", { day: "numeric", month: "short" });
@@ -75,7 +77,7 @@ export function ProgressView({ data }: { data: ExamProgress }) {
             </p>
           </>
         ) : (
-          <p>Do a mock exam (Reading or Listening) or get AI feedback on a writing to see your estimated level here.</p>
+          <p>Do a mock exam, or get AI feedback on a writing or a recorded Speaking answer, to see your estimated level here.</p>
         )}
       </section>
 
@@ -147,11 +149,11 @@ export function ExamProgressPanel() {
   useEffect(() => {
     let alive = true;
     const load = () =>
-      void Promise.all([getAttempts(), getMocks(), getWritings()]).then(([a, m, w]) => {
-        if (alive) setData(examProgress(a, m, w));
+      void Promise.all([getAttempts(), getMocks(), getWritings(), getSpeakings()]).then(([a, m, w, s]) => {
+        if (alive) setData(examProgress(a, m, w, s));
       });
     load();
-    const events = [SYNCED, ATTEMPT_RECORDED, MOCK_RECORDED, WRITING_CHANGED];
+    const events = [SYNCED, ATTEMPT_RECORDED, MOCK_RECORDED, WRITING_CHANGED, SPEAKING_CHANGED];
     for (const e of events) window.addEventListener(e, load);
     return () => {
       alive = false;

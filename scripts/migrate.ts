@@ -151,6 +151,18 @@ async function main() {
     create index if not exists note_seq_idx on note (user_id, seq);
   `);
   console.log("Tabla note lista");
+  await pool.query(`
+    create table if not exists speaking_attempt (
+      user_id text not null references "user"(id) on delete cascade,
+      id text not null,
+      data jsonb not null,
+      updated_at bigint not null,
+      seq bigint not null default nextval('sync_seq'),
+      primary key (user_id, id)
+    );
+    create index if not exists speaking_attempt_seq_idx on speaking_attempt (user_id, seq);
+  `);
+  console.log("Tabla speaking_attempt lista");
   await pool.end();
 }
 

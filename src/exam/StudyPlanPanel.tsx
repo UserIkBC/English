@@ -8,6 +8,7 @@ import { getMocks, MOCK_RECORDED } from "@/progress/mocks";
 import { countDue, VOCAB_CHANGED } from "@/vocab/deck";
 import { getPref, setPref } from "@/vocab/prefs";
 import { getWritings, WRITING_CHANGED } from "@/writing/attempts";
+import { getSpeakings, SPEAKING_CHANGED } from "@/speaking/attempts";
 import { pendingMistakes } from "./mistakes";
 import { examProgress } from "./progress";
 import { EXAM_DATE_KEY, isIsoDate, studyPlan, type StudyPlan } from "./studyPlan";
@@ -31,9 +32,9 @@ type Loaded = { plan: StudyPlan; date: string | null; today: string };
 
 async function loadPlan(): Promise<Loaded> {
   const today = todayIso();
-  const [stored, attempts, mocks, writings, due] = await Promise.all([getPref<unknown>(EXAM_DATE_KEY), getAttempts(), getMocks(), getWritings(), countDue(Date.now())]);
+  const [stored, attempts, mocks, writings, speakings, due] = await Promise.all([getPref<unknown>(EXAM_DATE_KEY), getAttempts(), getMocks(), getWritings(), getSpeakings(), countDue(Date.now())]);
   const date = isIsoDate(stored) ? stored : null;
-  const plan = studyPlan({ examDate: date, today, progress: examProgress(attempts, mocks, writings), mistakes: pendingMistakes(attempts).length, due });
+  const plan = studyPlan({ examDate: date, today, progress: examProgress(attempts, mocks, writings, speakings), mistakes: pendingMistakes(attempts).length, due });
   return { plan, date, today };
 }
 
@@ -51,7 +52,7 @@ export function StudyPlanPanel({ compact = false }: { compact?: boolean }) {
         setDone(readDone(d.today));
       });
     load();
-    const events = [SYNCED, ATTEMPT_RECORDED, MOCK_RECORDED, WRITING_CHANGED, VOCAB_CHANGED];
+    const events = [SYNCED, ATTEMPT_RECORDED, MOCK_RECORDED, WRITING_CHANGED, VOCAB_CHANGED, SPEAKING_CHANGED];
     for (const e of events) window.addEventListener(e, load);
     return () => {
       alive = false;

@@ -6,6 +6,8 @@ import { Button } from "@/components/ui/Button";
 import type { SpeakingItem, SpeakingPartInfo } from "@/content/schema/speaking";
 import type { SpeakingModel } from "@/content/schema/speakingModels";
 import { openAssistant } from "@/ai/explain";
+import { SpeakingRecorder } from "./SpeakingRecorder";
+import { taskText } from "./task";
 import styles from "./speaking.module.css";
 
 /** One task as it would appear in the exam (for the summary part, the key points you would hear). */
@@ -66,22 +68,6 @@ export function SpeakingTask({ item }: { item: SpeakingItem }) {
           <p className={styles.label}>Give arguments for and against, then your conclusion with reasons.</p>
         </>
       );
-  }
-}
-
-/** A short text of a task, for the assistant. */
-function taskText(item: SpeakingItem): string {
-  switch (item.part) {
-    case "warmup":
-      return item.question;
-    case "presentation":
-      return `${item.title} — ${item.points.join("; ")}`;
-    case "summary":
-      return `${item.setting} Key points: ${item.keyPoints.join(" ")} Follow-up questions: ${item.questions.join(" ")}`;
-    case "recommendation":
-      return `${item.from}: ${item.message} Options: ${item.options.map((o) => `${o.name} (${o.details})`).join("; ")}`;
-    case "argument":
-      return item.statement;
   }
 }
 
@@ -290,6 +276,7 @@ export function SpeakingPart({
       {picked && (
         <section className={styles.picked} aria-label="Your task">
           <ExamPractice key={picked.id} item={picked} />
+          <SpeakingRecorder key={`rec-${picked.id}`} item={picked} />
           <TaskSupport item={picked} part={part} vocab={vocab} />
         </section>
       )}

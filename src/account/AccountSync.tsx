@@ -8,6 +8,7 @@ import { STORY_READ, sendReadsToServer, syncReads } from "@/stories/reads";
 import { VOCAB_CHANGED } from "@/vocab/deck";
 import { sendVocabToServer, syncVocab } from "@/vocab/sync";
 import { WRITING_CHANGED, sendWritingToServer, syncWriting } from "@/writing/attempts";
+import { SPEAKING_CHANGED, sendSpeakingToServer, syncSpeaking } from "@/speaking/attempts";
 import { AI_CHATS_CHANGED, sendChatsToServer, syncChats } from "@/ai/chats";
 import { NOTES_CHANGED, sendNotesToServer, syncNotes } from "@/notes/notes";
 import { authClient } from "./client";
@@ -39,6 +40,7 @@ export function AccountSync() {
       await syncWriting(sendWritingToServer);
       await syncChats(sendChatsToServer);
       await syncNotes(sendNotesToServer);
+      await syncSpeaking(sendSpeakingToServer);
       running = false;
       if (r.ok) {
         localStorage.setItem(LAST_SYNC, String(Date.now()));
@@ -57,6 +59,7 @@ export function AccountSync() {
     window.addEventListener(WRITING_CHANGED, soon);
     window.addEventListener(AI_CHATS_CHANGED, soon);
     window.addEventListener(NOTES_CHANGED, soon);
+    window.addEventListener(SPEAKING_CHANGED, soon);
     window.addEventListener("online", run);
     window.addEventListener("focus", soon);
     return () => {
@@ -67,6 +70,7 @@ export function AccountSync() {
       window.removeEventListener(WRITING_CHANGED, soon);
       window.removeEventListener(AI_CHATS_CHANGED, soon);
       window.removeEventListener(NOTES_CHANGED, soon);
+      window.removeEventListener(SPEAKING_CHANGED, soon);
       window.removeEventListener("online", run);
       window.removeEventListener("focus", soon);
       if (timer.current) clearTimeout(timer.current);

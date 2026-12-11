@@ -7,6 +7,7 @@ import type { WritingAttempt } from "@/writing/attempts";
 import type { AiChat } from "@/ai/chats";
 import type { ExtraExample } from "@/vocab/extraExamples";
 import type { Note } from "@/notes/notes";
+import type { SpeakingAttempt } from "@/speaking/attempts";
 
 export function newUid(): string {
   return globalThis.crypto?.randomUUID?.() ?? `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
@@ -24,6 +25,7 @@ export class EnglishDB extends Dexie {
   aiChats!: EntityTable<AiChat, "id">;
   vocabExtraExamples!: EntityTable<ExtraExample, "uid">;
   notes!: EntityTable<Note, "id">;
+  speakingAttempts!: EntityTable<SpeakingAttempt, "uid">;
 
   constructor() {
     super("english");
@@ -54,6 +56,8 @@ export class EnglishDB extends Dexie {
     this.version(6).stores({ writingAttempts: "&uid, part, at", aiChats: "&id, updatedAt", vocabExtraExamples: "&uid, itemId" });
     // v7: personal notes.
     this.version(7).stores({ notes: "&id, updatedAt" });
+    // v8: graded Speaking answers (no audio).
+    this.version(8).stores({ speakingAttempts: "&uid, part, at" });
   }
 }
 

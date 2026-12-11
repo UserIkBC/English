@@ -2,6 +2,7 @@ import { z } from "zod";
 import { LEVELS } from "@/content/schema/reading";
 import { EXAM_TYPE_IDS } from "@/content/schema/exam";
 import { storedFeedbackSchema } from "@/writing/feedback";
+import { storedSpeakingFeedbackSchema } from "@/speaking/feedback";
 
 const attempt = z.object({
   uid: z.string().min(8).max(64),
@@ -149,3 +150,14 @@ export const noteRowSchema = z.object({
   deletedAt: ms.nullable(),
 });
 export const syncNotesBodySchema = z.object({ notes: z.array(noteRowSchema).max(100), since: ms });
+
+export const speakingRowSchema = z.object({
+  uid: z.string().min(8).max(64),
+  part: z.enum(["warmup", "presentation", "summary", "recommendation", "argument"]),
+  itemId: z.string().regex(/^s[0-4]-[a-z0-9-]{1,78}$/),
+  seconds: z.number().min(0).max(600),
+  result: storedSpeakingFeedbackSchema,
+  at: ms,
+  updatedAt: ms,
+});
+export const syncSpeakingBodySchema = z.object({ speakings: z.array(speakingRowSchema).max(500), since: ms });

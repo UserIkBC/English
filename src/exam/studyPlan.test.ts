@@ -7,8 +7,8 @@ const progress = (weakest: TypeStat[] = [], untried: TypeStat[] = []): ExamProgr
   types: [...weakest, ...untried],
   weakest,
   untried,
-  history: { reading: [], listening: [], writing: [] },
-  latest: { reading: null, listening: null, writing: null },
+  history: { reading: [], listening: [], writing: [], speaking: [] },
+  latest: { reading: null, listening: null, writing: null, speaking: null },
   overall: null,
 });
 

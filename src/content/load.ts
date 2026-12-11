@@ -107,6 +107,10 @@ export function getSpeakingItems(part: SpeakingPartId): SpeakingItem[] {
   return SPEAKING.filter((i) => i.part === part);
 }
 
+export function getSpeakingItem(id: string): SpeakingItem | undefined {
+  return SPEAKING.find((i) => i.id === id);
+}
+
 import speakingVocab from "../../content/speaking/vocabulary.json";
 
 const SPEAKING_VOCAB = z.record(z.string(), z.array(z.object({ term: z.string().min(1), meaning: z.string().min(1) }))).parse(speakingVocab);
