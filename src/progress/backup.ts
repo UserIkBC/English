@@ -16,6 +16,7 @@ const BY_KEY = [
   "vocabExtraExamples",
   "notes",
   "speakingAttempts",
+  "removed",
 ] as const;
 const TABLES = [...BY_UID, ...BY_KEY] as const;
 type TableName = (typeof TABLES)[number];
@@ -72,10 +73,12 @@ export async function importBackup(raw: unknown): Promise<{ ok: boolean; added: 
   let added = 0;
   try {
     await db.transaction("rw", [...TABLES], async () => {
+      // Results deleted here or in the backup stay deleted.
+      const removed = new Set<unknown>([...(await db.table("removed").toArray()).map((r) => r.uid), ...(data.tables.removed ?? []).map((r) => r.uid)]);
       for (const t of BY_UID) {
         const table = db.table(t);
         for (const row of data.tables[t] ?? []) {
-          if (typeof row.uid !== "string") continue;
+          if (typeof row.uid !== "string" || removed.has(row.uid)) continue;
           if (await table.where("uid").equals(row.uid).count()) continue;
           const { id: _id, ...rest } = row;
           void _id;
@@ -89,6 +92,7 @@ export async function importBackup(raw: unknown): Promise<{ ok: boolean; added: 
         for (const row of data.tables[t] ?? []) {
           const id = row[key];
           if (typeof id !== "string" && typeof id !== "number") continue;
+          if (t !== "removed" && removed.has(row.uid)) continue;
           const current = (await table.get(id)) as Record<string, unknown> | undefined;
           if (current && updatedAt(row) <= updatedAt(current)) continue;
           await table.put(row);

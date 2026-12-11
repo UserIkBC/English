@@ -9,6 +9,7 @@ import { VOCAB_CHANGED } from "@/vocab/deck";
 import { sendVocabToServer, syncVocab } from "@/vocab/sync";
 import { WRITING_CHANGED, sendWritingToServer, syncWriting } from "@/writing/attempts";
 import { SPEAKING_CHANGED, sendSpeakingToServer, syncSpeaking } from "@/speaking/attempts";
+import { REMOVED_CHANGED, sendRemovedToServer, syncRemoved } from "@/progress/removed";
 import { AI_CHATS_CHANGED, sendChatsToServer, syncChats } from "@/ai/chats";
 import { NOTES_CHANGED, sendNotesToServer, syncNotes } from "@/notes/notes";
 import { authClient } from "./client";
@@ -33,6 +34,8 @@ export function AccountSync() {
     const run = async () => {
       if (running || !navigator.onLine) return;
       running = true;
+      // Deletions first, so a deleted result is never uploaded again.
+      await syncRemoved(sendRemovedToServer);
       const r = await syncAttempts(sendToServer);
       await syncMocks(sendMocksToServer);
       await syncReads(sendReadsToServer);
@@ -60,6 +63,7 @@ export function AccountSync() {
     window.addEventListener(AI_CHATS_CHANGED, soon);
     window.addEventListener(NOTES_CHANGED, soon);
     window.addEventListener(SPEAKING_CHANGED, soon);
+    window.addEventListener(REMOVED_CHANGED, soon);
     window.addEventListener("online", run);
     window.addEventListener("focus", soon);
     return () => {
@@ -71,6 +75,7 @@ export function AccountSync() {
       window.removeEventListener(AI_CHATS_CHANGED, soon);
       window.removeEventListener(NOTES_CHANGED, soon);
       window.removeEventListener(SPEAKING_CHANGED, soon);
+      window.removeEventListener(REMOVED_CHANGED, soon);
       window.removeEventListener("online", run);
       window.removeEventListener("focus", soon);
       if (timer.current) clearTimeout(timer.current);

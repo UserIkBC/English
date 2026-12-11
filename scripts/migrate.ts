@@ -163,6 +163,16 @@ async function main() {
     create index if not exists speaking_attempt_seq_idx on speaking_attempt (user_id, seq);
   `);
   console.log("Tabla speaking_attempt lista");
+  await pool.query(`
+    create table if not exists removed_result (
+      user_id text not null references "user"(id) on delete cascade,
+      id text not null,
+      kind text not null,
+      at bigint not null,
+      primary key (user_id, id)
+    );
+  `);
+  console.log("Tabla removed_result lista");
   await pool.end();
 }
 

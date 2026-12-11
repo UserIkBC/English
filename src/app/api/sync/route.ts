@@ -16,7 +16,8 @@ export async function POST(req: Request) {
   if (list.length) {
     await pool.query(
       `insert into attempt (id, user_id, item_id, type, level, correct, total, at)
-       select * from unnest($1::text[], $2::text[], $3::text[], $4::text[], $5::text[], $6::int[], $7::int[], $8::bigint[])
+       select * from unnest($1::text[], $2::text[], $3::text[], $4::text[], $5::text[], $6::int[], $7::int[], $8::bigint[]) as t(id, user_id, item_id, type, level, correct, total, at)
+       where not exists (select 1 from removed_result r where r.user_id = t.user_id and r.id = t.id)
        on conflict (id) do nothing`,
       [
         list.map((a) => a.uid),

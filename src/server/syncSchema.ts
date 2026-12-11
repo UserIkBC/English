@@ -161,3 +161,7 @@ export const speakingRowSchema = z.object({
   updatedAt: ms,
 });
 export const syncSpeakingBodySchema = z.object({ speakings: z.array(speakingRowSchema).max(500), since: ms });
+
+export const REMOVED_KINDS = ["attempt", "mock", "writing", "speaking"] as const;
+export const removedRowSchema = z.object({ uid: z.string().min(8).max(64), kind: z.enum(REMOVED_KINDS), at: ms });
+export const syncRemovedBodySchema = z.object({ removed: z.array(removedRowSchema).max(5000) });

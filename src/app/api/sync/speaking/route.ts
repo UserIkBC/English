@@ -20,6 +20,7 @@ export async function POST(req: Request) {
     await pool.query(
       `insert into speaking_attempt (user_id, id, data, updated_at)
        select $1, e->>'uid', e, (e->>'updatedAt')::bigint from jsonb_array_elements($2::jsonb) e
+       where not exists (select 1 from removed_result r where r.user_id = $1 and r.id = e->>'uid')
        on conflict (user_id, id) do update set data = excluded.data, updated_at = excluded.updated_at, seq = nextval('sync_seq')
        where excluded.updated_at > speaking_attempt.updated_at`,
       [userId, JSON.stringify(speakings)],

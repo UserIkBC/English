@@ -60,3 +60,15 @@ describe("backup", () => {
     expect(await db!.attempts.count()).toBe(0);
   });
 });
+
+describe("backup and deleted results", () => {
+  it("restoring an older backup does not bring back a result you deleted", async () => {
+    const { removeResults } = await import("./removed");
+    await recordAttempt(attempt);
+    const file = await exportBackup(10);
+    const uid = (await getAttempts())[0].uid!;
+    await removeResults([{ kind: "attempt", uid }], 20);
+    await importBackup(file);
+    expect(await getAttempts()).toEqual([]);
+  });
+});
