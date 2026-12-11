@@ -798,5 +798,185 @@
     "file": "l-sentence-0014-0-3d9eec55eb.mp3",
     "hash": "3d9eec55eb",
     "seconds": 75.5
+  },
+  "p-bv-1#0": {
+    "file": "p-bv-1-0-5f83dc0793.mp3",
+    "hash": "5f83dc0793",
+    "seconds": 5.6
+  },
+  "p-bv-2#0": {
+    "file": "p-bv-2-0-8d0fdff29f.mp3",
+    "hash": "8d0fdff29f",
+    "seconds": 4.9
+  },
+  "p-bv-3#0": {
+    "file": "p-bv-3-0-1ebfc89f51.mp3",
+    "hash": "1ebfc89f51",
+    "seconds": 5.2
+  },
+  "p-bv-4#0": {
+    "file": "p-bv-4-0-8234e3c83e.mp3",
+    "hash": "8234e3c83e",
+    "seconds": 4.7
+  },
+  "p-ed-1#0": {
+    "file": "p-ed-1-0-4f2082e809.mp3",
+    "hash": "4f2082e809",
+    "seconds": 5.6
+  },
+  "p-ed-2#0": {
+    "file": "p-ed-2-0-b87fe04928.mp3",
+    "hash": "b87fe04928",
+    "seconds": 4.5
+  },
+  "p-ed-3#0": {
+    "file": "p-ed-3-0-7d87ace1bb.mp3",
+    "hash": "7d87ace1bb",
+    "seconds": 4.9
+  },
+  "p-ed-4#0": {
+    "file": "p-ed-4-0-be2faa8c90.mp3",
+    "hash": "be2faa8c90",
+    "seconds": 4.5
+  },
+  "p-hj-1#0": {
+    "file": "p-hj-1-0-52aafa8845.mp3",
+    "hash": "52aafa8845",
+    "seconds": 5.4
+  },
+  "p-hj-2#0": {
+    "file": "p-hj-2-0-c881536fd5.mp3",
+    "hash": "c881536fd5",
+    "seconds": 4.6
+  },
+  "p-hj-3#0": {
+    "file": "p-hj-3-0-1221941fa6.mp3",
+    "hash": "1221941fa6",
+    "seconds": 4.2
+  },
+  "p-hj-4#0": {
+    "file": "p-hj-4-0-72879afeb6.mp3",
+    "hash": "72879afeb6",
+    "seconds": 4.9
+  },
+  "p-link-1#0": {
+    "file": "p-link-1-0-4b4b4a3ee6.mp3",
+    "hash": "4b4b4a3ee6",
+    "seconds": 4.5
+  },
+  "p-link-2#0": {
+    "file": "p-link-2-0-9dfd25a106.mp3",
+    "hash": "9dfd25a106",
+    "seconds": 4
+  },
+  "p-link-3#0": {
+    "file": "p-link-3-0-40e07fde36.mp3",
+    "hash": "40e07fde36",
+    "seconds": 3.9
+  },
+  "p-link-4#0": {
+    "file": "p-link-4-0-09765f3af1.mp3",
+    "hash": "09765f3af1",
+    "seconds": 4.3
+  },
+  "p-s-1#0": {
+    "file": "p-s-1-0-6805d98ab5.mp3",
+    "hash": "6805d98ab5",
+    "seconds": 5.4
+  },
+  "p-s-2#0": {
+    "file": "p-s-2-0-bd25e089b5.mp3",
+    "hash": "bd25e089b5",
+    "seconds": 4.8
+  },
+  "p-s-3#0": {
+    "file": "p-s-3-0-13d7430edf.mp3",
+    "hash": "13d7430edf",
+    "seconds": 4.4
+  },
+  "p-s-4#0": {
+    "file": "p-s-4-0-a9c595d973.mp3",
+    "hash": "a9c595d973",
+    "seconds": 4.9
+  },
+  "p-stress-1#0": {
+    "file": "p-stress-1-0-a8222fd687.mp3",
+    "hash": "a8222fd687",
+    "seconds": 5.4
+  },
+  "p-stress-2#0": {
+    "file": "p-stress-2-0-227448ec10.mp3",
+    "hash": "227448ec10",
+    "seconds": 5.7
+  },
+  "p-stress-3#0": {
+    "file": "p-stress-3-0-db047e6dd1.mp3",
+    "hash": "db047e6dd1",
+    "seconds": 6.4
+  },
+  "p-stress-4#0": {
+    "file": "p-stress-4-0-4533c9e62e.mp3",
+    "hash": "4533c9e62e",
+    "seconds": 5
+  },
+  "p-th-1#0": {
+    "file": "p-th-1-0-8bb0c967d3.mp3",
+    "hash": "8bb0c967d3",
+    "seconds": 5.2
+  },
+  "p-th-2#0": {
+    "file": "p-th-2-0-59260575da.mp3",
+    "hash": "59260575da",
+    "seconds": 4.5
+  },
+  "p-th-3#0": {
+    "file": "p-th-3-0-6960c0cec5.mp3",
+    "hash": "6960c0cec5",
+    "seconds": 5.8
+  },
+  "p-th-4#0": {
+    "file": "p-th-4-0-4383297013.mp3",
+    "hash": "4383297013",
+    "seconds": 4.8
+  },
+  "p-vowels-1#0": {
+    "file": "p-vowels-1-0-56e6b16c8b.mp3",
+    "hash": "56e6b16c8b",
+    "seconds": 5.4
+  },
+  "p-vowels-2#0": {
+    "file": "p-vowels-2-0-adbf07fdc8.mp3",
+    "hash": "adbf07fdc8",
+    "seconds": 4.4
+  },
+  "p-vowels-3#0": {
+    "file": "p-vowels-3-0-833892c09a.mp3",
+    "hash": "833892c09a",
+    "seconds": 5.3
+  },
+  "p-vowels-4#0": {
+    "file": "p-vowels-4-0-cd0b21ff10.mp3",
+    "hash": "cd0b21ff10",
+    "seconds": 4.1
+  },
+  "p-weak-1#0": {
+    "file": "p-weak-1-0-02659acbe0.mp3",
+    "hash": "02659acbe0",
+    "seconds": 4.9
+  },
+  "p-weak-2#0": {
+    "file": "p-weak-2-0-1f6c0b691e.mp3",
+    "hash": "1f6c0b691e",
+    "seconds": 4
+  },
+  "p-weak-3#0": {
+    "file": "p-weak-3-0-0557dc023f.mp3",
+    "hash": "0557dc023f",
+    "seconds": 5.4
+  },
+  "p-weak-4#0": {
+    "file": "p-weak-4-0-717b683919.mp3",
+    "hash": "717b683919",
+    "seconds": 4.3
   }
 }
